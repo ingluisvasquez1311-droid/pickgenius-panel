@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PickGenius Fase 6 — Panel de Control Quant (Auto-Sync 5m)</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <style>
+    :root {
+      --bg: #0b1120;
+      --surface: #111827;
+      --surface-2: #1e293b;
+      --border: #263349;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --green: #22c55e;
+      --green-bg: rgba(34, 197, 94, 0.14);
+      --red: #ef4444;
+      --red-bg: rgba(239, 68, 68, 0.14);
+      --amber: #f59e0b;
+      --amber-bg: rgba(245, 158, 11, 0.14);
+      --purple: #a855f7;
+      --purple-bg: rgba(168, 85, 247, 0.14);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding: 20px;
+    }
+
+    .container { max-width: 1360px; margin: 0 auto; }
+
+    /* Header */
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      padding: 18px 22px;
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      margin-bottom: 20px;
+    }
+    .brand h1 {
+      font-size: 1.35rem;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .badge-fase {
+      font-size: 0.72rem;
+      background: var(--accent);
+      color: #0b1120;
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-weight: 800;
+      text-transform: uppercase;
+    }
+    .brand p { color: var(--muted); font-size: 0.85rem; margin-top: 2px; }
+
+    .controls {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .status-pill {
+      font-size: 0.8rem;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+    }
+    .status-pill.live { color: var(--green); border-color: rgba(34,197,94,0.4); }
+    .status-pill.error { color: var(--red); border-color: rgba(239,68,68,0.4); }
+    .status-pill.timer { color: var(--accent); border-color: rgba(56,189,248,0.35); }
+
+    button {
+      background: var(--accent);
+      color: #0b1120;
+      border: none;
+      padding: 8px 15px;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 0.85rem;
+      cursor: pointer;
+      transition: opacity 0.15s ease, transform 0.1s ease;
+    }
+    button:hover { opacity: 0.9; }
+    button:active { transform: scale(0.98); }
+    button.secondary {
+      background: var(--surface-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    button.auto-on {
+      background: var(--green-bg);
+      color: var(--green);
+      border: 1px solid rgba(34, 197, 94, 0.45);
+    }
+    button.auto-off {
+      background: var(--surface-2);
+      color: var(--muted);
+      border: 1px solid var(--border);
+    }
+
+    /* KPI Grid */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px 18px;
+    }
+    .kpi-label {
+      font-size: 0.78rem;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      font-weight: 600;
+    }
+    .kpi-value {
+      font-size: 1.6rem;
+      font-weight: 800;
+      margin: 6px 0 4px;
+      font-variant-numeric: tabular-nums;
+    }
+    .kpi-sub { font-size: 0.8rem; color: var(--muted); }
+    .pos { color: var(--green); }
+    .neg { color: var(--red); }
+    .warn { color: var(--amber); }
+    .cyan { color: var(--accent); }
+
+    /* NBA Cup Agenda Banner */
+    .agenda-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 14px;
+      margin-top: 12px;
+    }
+    .match-box {
+      background: rgba(30, 41, 59, 0.65);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px;
+    }
+    .match-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 6px;
+      gap: 8px;
+    }
+    .match-teams { font-weight: 700; font-size: 0.95rem; }
+    .match-meta { font-size: 0.8rem; color: var(--muted); margin-top: 4px; }
+    .rule-banner {
+      margin-top: 12px;
+      padding: 10px 14px;
+      border-radius: 8px;
+      background: var(--purple-bg);
+      border: 1px solid rgba(168, 85, 247, 0.35);
+      font-size: 0.84rem;
+      color: #e9d5ff;
+    }
+
+    /* Charts Grid */
+    .charts-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr;
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+    @media (max-width: 960px) {
+      .charts-grid { grid-template-columns: 1fr; }
+    }
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 14px;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .card-title {
+      font-size: 1rem;
+      font-weight: 700;
+    }
+    .chart-box { position: relative; height: 270px; width: 100%; }
+
+    /* Tables */
+    .table-wrap { overflow-x: auto; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.86rem;
+    }
+    th, td {
+      padding: 10px 12px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+      white-space: nowrap;
+    }
+    th {
+      color: var(--muted);
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      background: rgba(30, 41, 59, 0.5);
+    }
+    tbody tr:hover { background: rgba(56, 189, 248, 0.05); }
+    .num { text-align: right; font-variant-numeric: tabular-nums; }
+
+    .pill {
+      display: inline-block;
+      padding: 3px 8px;
+      border-radius: 6px;
+      font-size: 0.75rem;
+      font-weight: 700;
+    }
+    .pill-green { background: var(--green-bg); color: var(--green); }
+    .pill-red { background: var(--red-bg); color: var(--red); }
+    .pill-amber { background: var(--amber-bg); color: var(--amber); }
+    .pill-purple { background: var(--purple-bg); color: var(--purple); }
+    .pill-muted { background: var(--surface-2); color: var(--muted); }
+
+    .section-gap { margin-bottom: 20px; }
+
+    /* Filter tabs */
+    .tabs { display: flex; gap: 6px; }
+    .tab-btn {
+      background: var(--surface-2);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      padding: 5px 11px;
+      font-size: 0.78rem;
+      border-radius: 6px;
+    }
+    .tab-btn.active {
+      background: var(--accent);
+      color: #0b1120;
+      border-color: var(--accent);
+    }
+
+    /* Config Drawer */
+    .config-bar {
+      display: none;
+      margin-bottom: 18px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px;
+      gap: 10px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .config-bar.open { display: flex; }
+    .config-bar input {
+      flex: 1;
+      min-width: 260px;
+      background: var(--bg);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 8px 12px;
+      border-radius: 8px;
+      font-size: 0.85rem;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.78rem;
+      padding: 12px 0 4px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <h1>⚡ PickGenius Quant <span class="badge-fase">Fase 6</span></h1>
+        <p>Gestión Compuesta 40/60 • Motor Poisson/Normal • Tracker CLV% • Bot @SaluNet_bot</p>
+      </div>
+      <div class="controls">
+        <span id="statusPill" class="status-pill">Conectando con Google Sheets...</span>
+        <span id="countdownPill" class="status-pill timer">⏱️ Sync en 05:00</span>
+        <button id="btnAutoSync" class="auto-on" onclick="toggleAutoSync()">🟢 Auto 5m: ON</button>
+        <button onclick="cargarDatos(true)">🔄 Actualizar</button>
+        <button class="secondary" onclick="toggleConfig()">⚙️ API URL</button>
+      </div>
+    </header>
+
+    <div id="configBar" class="config-bar">
+      <label style="font-size:0.82rem; color:var(--muted); font-weight:600;">URL Web App (/exec):</label>
+      <input id="apiUrlInput" type="text" />
+      <button onclick="guardarUrl()">Guardar y Recargar</button>
+    </div>
+
+    <!-- KPIs Principales -->
+    <section class="kpi-grid">
+      <div class="card">
+        <div class="kpi-label">Banca Total Actual</div>
+        <div id="kpiBanca" class="kpi-value cyan">—</div>
+        <div id="kpiBancaSub" class="kpi-sub">Cargando patrimonio...</div>
+      </div>
+      <div class="card">
+        <div class="kpi-label">Bóveda Blindada (40%)</div>
+        <div id="kpiBoveda" class="kpi-value pos">—</div>
+        <div class="kpi-sub">Capital protegido por trinquete</div>
+      </div>
+      <div class="card">
+        <div class="kpi-label">Rotación Activa (60%)</div>
+        <div id="kpiRotacion" class="kpi-value">—</div>
+        <div id="kpiUnidadSub" class="kpi-sub">1.0u: — | 0.5u: —</div>
+      </div>
+      <div class="card">
+        <div class="kpi-label">ROI &amp; Rendimiento</div>
+        <div id="kpiRoi" class="kpi-value">—</div>
+        <div id="kpiBoletosSub" class="kpi-sub">Ganados: — | Perdidos: —</div>
+      </div>
+      <div class="card">
+        <div class="kpi-label">Tracker CLV% (Fase 6)</div>
+        <div id="kpiClv" class="kpi-value">—</div>
+        <div id="kpiClvSub" class="kpi-sub">Cierres: 0 | Beat Closing: 0%</div>
+      </div>
+    </section>
+
+    <!-- Agenda Operativa Hoy: NBA Cup Semifinals + Regla de Ajuste -->
+    <section class="card section-gap">
+      <div class="card-header" style="margin-bottom: 4px;">
+        <div class="card-title">🏀 Plan de Hoy — Emirates NBA Cup Semifinals (Martes 2026-12-08)</div>
+        <span class="pill pill-amber">Validar líneas finales en BetPlay / Betano</span>
+      </div>
+      <div class="agenda-grid">
+        <div class="match-box">
+          <div class="match-head">
+            <span class="match-teams">Boston Celtics @ Atlanta Hawks</span>
+            <span class="pill pill-muted">7:00 PM COT</span>
+          </div>
+          <div class="match-meta">
+            <strong>Líneas ref.:</strong> Total 217.5 • Spread BOS -5.5 • <strong>Implícitos:</strong> BOS ~111.5 | ATL ~106.0
+          </div>
+          <div class="match-meta">
+            <strong>Foco:</strong> Puntos Totales de Equipo (Under/Over) + Rebotes. Ambos Top 5 en defensa; duelo previo 87-86; Hawks sin Lu Dort ni CJ McCollum.
+          </div>
+        </div>
+        <div class="match-box">
+          <div class="match-head">
+            <span class="match-teams">San Antonio Spurs @ Memphis Grizzlies</span>
+            <span class="pill pill-muted">9:30 PM COT</span>
+          </div>
+          <div class="match-meta">
+            <strong>Líneas ref.:</strong> Total 218.5 • Spread SAS -8.5 • <strong>Implícitos:</strong> SAS ~113.5 | MEM ~105.0
+          </div>
+          <div class="match-meta">
+            <strong>Foco:</strong> Puntos Totales de Equipo (Under/Over) + Rebotes. Grizzlies 4 Unders en sus últimos 5 juegos (102-88 en cuartos).
+          </div>
+        </div>
+      </div>
+      <div class="rule-banner">
+        <strong>📌 Regla de Ajuste Activa (NBA / NBA Cup):</strong> Mercados habilitados = <strong>Puntos Totales de Equipo (Menos de / Más de)</strong> + <strong>Rebotes</strong> (no limitarse solo a rebotes). Contrastar siempre líneas y cuotas reales contra la base de datos de BetPlay / Betano antes de confirmar entrada.
+      </div>
+    </section>
+
+    <!-- Gráficos -->
+    <section class="charts-grid">
+      <div class="card">
+        <div class="card-header">
+          <div class="card-title">📈 Curva de Ganancia Acumulada (COP)</div>
+          <span id="maxPnlBadge" class="pill pill-muted">Máx: —</span>
+        </div>
+        <div class="chart-box"><canvas id="chartPnl"></canvas></div>
+      </div>
+      <div class="card">
+        <div class="card-header">
+          <div class="card-title">🏆 PnL Neto por Liga (COP)</div>
+          <span class="pill pill-muted">Top Ligas</span>
+        </div>
+        <div class="chart-box"><canvas id="chartLeagues"></canvas></div>
+      </div>
+    </section>
+
+    <!-- Motor Cuantitativo -->
+    <section class="card section-gap">
+      <div class="card-header">
+        <div class="card-title">🎯 Motor Cuantitativo — Oportunidades (+EV / Kelly 25%)</div>
+        <div class="tabs">
+          <button id="tabValue" class="tab-btn active" onclick="setOppFilter('value')">Solo VALUE</button>
+          <button id="tabAll" class="tab-btn" onclick="setOppFilter('all')">Todas</button>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Modelo</th>
+              <th>Partido</th>
+              <th>Liga</th>
+              <th>Mercado</th>
+              <th class="num">Cuota</th>
+              <th class="num">Prob. Real</th>
+              <th class="num">Edge</th>
+              <th class="num">EV %</th>
+              <th>Veredicto</th>
+              <th class="num">Estaca COP</th>
+            </tr>
+          </thead>
+          <tbody id="oppsBody">
+            <tr><td colspan="10" style="text-align:center; color:var(--muted);">Cargando oportunidades...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Backtesting y Calibración por Liga -->
+    <section class="card section-gap">
+      <div class="card-header">
+        <div class="card-title">🔬 Backtesting &amp; Calibración por Liga (Regla Operativa Fase 6)</div>
+        <span class="pill pill-purple">Escalar ≥5% | Selectivo ≥0% | Frenar &lt;0%</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Liga</th>
+              <th class="num">Boletos</th>
+              <th class="num">Ganados</th>
+              <th class="num">Perdidos</th>
+              <th class="num">Win Rate</th>
+              <th class="num">Stake COP</th>
+              <th class="num">Ganancia COP</th>
+              <th class="num">ROI %</th>
+              <th>Acción Fase 6</th>
+            </tr>
+          </thead>
+          <tbody id="leaguesBody">
+            <tr><td colspan="9" style="text-align:center; color:var(--muted);">Cargando backtesting por liga...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <footer>
+      PickGenius Quant • Auto-Sync cada 5 minutos activo • Última sincronización: <span id="lastUpdated">—</span>
+    </footer>
+  </div>
+
+  <script>
+    const DEFAULT_API_URL = 'https://script.google.com/macros/s/AKfycby58yhOXTO70hDALz_QQbCHEj2kmDO6DkBWbhzajwdeADiOKicG5atc8Wi6Mh4GbK3E/exec';
+    const SYNC_INTERVAL_SECONDS = 300; // 5 minutos exactos
+
+    let currentData = null;
+    let oppFilter = 'value';
+    let pnlChart = null;
+    let leaguesChart = null;
+    let autoSyncEnabled = localStorage.getItem('pickgenius_autosync') !== 'off';
+    let secondsRemaining = SYNC_INTERVAL_SECONDS;
+    let isFetching = false;
+
+    function getApiUrl() {
+      return localStorage.getItem('pickgenius_api_url') || DEFAULT_API_URL;
+    }
+
+    function toggleConfig() {
+      const bar = document.getElementById('configBar');
+      document.getElementById('apiUrlInput').value = getApiUrl();
+      bar.classList.toggle('open');
+    }
+
+    function guardarUrl() {
+      const val = document.getElementById('apiUrlInput').value.trim();
+      if (val) {
+        localStorage.setItem('pickgenius_api_url', val);
+        document.getElementById('configBar').classList.remove('open');
+        cargarDatos(true);
+      }
+    }
+
+    function updateAutoSyncUI() {
+      const btn = document.getElementById('btnAutoSync');
+      const pill = document.getElementById('countdownPill');
+      if (autoSyncEnabled) {
+        btn.className = 'auto-on';
+        btn.textContent = '🟢 Auto 5m: ON';
+        const mm = String(Math.floor(secondsRemaining / 60)).padStart(2, '0');
+        const ss = String(secondsRemaining % 60).padStart(2, '0');
+        pill.textContent = `⏱️ Sync en ${mm}:${ss}`;
+        pill.style.opacity = '1';
+      } else {
+        btn.className = 'auto-off';
+        btn.textContent = '⏸️ Auto 5m: OFF';
+        pill.textContent = '⏱️ Pausado';
+        pill.style.opacity = '0.6';
+      }
+    }
+
+    function toggleAutoSync() {
+      autoSyncEnabled = !autoSyncEnabled;
+      localStorage.setItem('pickgenius_autosync', autoSyncEnabled ? 'on' : 'off');
+      if (autoSyncEnabled) secondsRemaining = SYNC_INTERVAL_SECONDS;
+      updateAutoSyncUI();
+    }
+
+    function fmtCOP(n) {
+      const num = Math.round(Number(n) || 0);
+      return (num < 0 ? '-$' : '$') + Math.abs(num).toLocaleString('es-CO') + ' COP';
+    }
+
+    function setOppFilter(mode) {
+      oppFilter = mode;
+      document.getElementById('tabValue').classList.toggle('active', mode === 'value');
+      document.getElementById('tabAll').classList.toggle('active', mode === 'all');
+      if (currentData) renderOpps(currentData.opps || []);
+    }
+
+    async function cargarDatos(resetTimer = false) {
+      if (isFetching) return;
+      isFetching = true;
+      if (resetTimer) secondsRemaining = SYNC_INTERVAL_SECONDS;
+
+      const pill = document.getElementById('statusPill');
+      pill.className = 'status-pill';
+      pill.textContent = '⏳ Sincronizando...';
+
+      try {
+        const url = getApiUrl() + (getApiUrl().includes('?') ? '&' : '?') + 't=' + Date.now();
+        const res = await fetch(url, { method: 'GET' });
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        const data = await res.json();
+        if (!data.ok) throw new Error(data.error || 'Respuesta inválida');
+
+        currentData = data;
+        localStorage.setItem('pickgenius_cache', JSON.stringify(data));
+        renderAll(data);
+
+        pill.className = 'status-pill live';
+        pill.textContent = '🟢 En vivo (' + (data.version || 'Fase 6') + ')';
+      } catch (err) {
+        console.error(err);
+        pill.className = 'status-pill error';
+        pill.textContent = '⚠️ Error de conexión';
+        const cached = localStorage.getItem('pickgenius_cache');
+        if (cached) {
+          currentData = JSON.parse(cached);
+          renderAll(currentData);
+          pill.textContent = '🟠 Caché local (sin red)';
+        }
+      } finally {
+        isFetching = false;
+        secondsRemaining = SYNC_INTERVAL_SECONDS;
+        updateAutoSyncUI();
+      }
+    }
+
+    function renderAll(data) {
+      const b = data.banca || {};
+      const r = data.resumen || {};
+      const clv = data.clv || { promedioPct: 0, conCierre: 0, positivos: 0, beatPct: 0 };
+
+      document.getElementById('kpiBanca').textContent = fmtCOP(b.bancaTotal);
+      document.getElementById('kpiBancaSub').textContent =
+        `Inicial: ${fmtCOP(b.capitalInicial)} | Neto: ${fmtCOP(b.gananciaNeta)}`;
+
+      document.getElementById('kpiBoveda').textContent = fmtCOP(b.boveda40);
+      document.getElementById('kpiRotacion').textContent = fmtCOP(b.rotacion60);
+      const u1 = Math.round(b.unidad1u || 0);
+      const u05 = Math.round(u1 / 2);
+      document.getElementById('kpiUnidadSub').textContent =
+        `1.0u: $${u1.toLocaleString('es-CO')} | 0.5u: $${u05.toLocaleString('es-CO')}`;
+
+      const roiEl = document.getElementById('kpiRoi');
+      const roiVal = Number(r.roi || 0);
+      roiEl.textContent = (roiVal >= 0 ? '+' : '') + roiVal.toFixed(2) + '%';
+      roiEl.className = 'kpi-value ' + (roiVal >= 0 ? 'pos' : 'neg');
+      document.getElementById('kpiBoletosSub').textContent =
+        `✅ ${r.ganados || 0} | ❌ ${r.perdidos || 0} | ⏳ ${r.pendientes || 0} (Total: ${r.totalBoletos || 0})`;
+
+      const clvEl = document.getElementById('kpiClv');
+      const clvVal = Number(clv.promedioPct || 0);
+      clvEl.textContent = clv.conCierre > 0
+        ? ((clvVal >= 0 ? '+' : '') + clvVal.toFixed(2) + '%')
+        : 'Sin cierres';
+      clvEl.className = 'kpi-value ' + (clv.conCierre === 0 ? 'warn' : (clvVal > 0 ? 'pos' : 'neg'));
+      document.getElementById('kpiClvSub').textContent =
+        `Cierres: ${clv.conCierre || 0} | Beat Closing: ${clv.beatPct || 0}%`;
+
+      document.getElementById('maxPnlBadge').textContent = 'Máx PnL: ' + fmtCOP(r.maxHistoricoPnL || 0);
+      document.getElementById('lastUpdated').textContent = data.updatedAt || '—';
+
+      renderCharts(data.daily || [], data.leagues || []);
+      renderOpps(data.opps || []);
+      renderLeagues(data.leagues || []);
+    }
+
+    function renderCharts(daily, leagues) {
+      const ctxPnl = document.getElementById('chartPnl').getContext('2d');
+      if (pnlChart) pnlChart.destroy();
+      pnlChart = new Chart(ctxPnl, {
+        type: 'line',
+        data: {
+          labels: daily.map(d => d.fecha),
+          datasets: [{
+            label: 'PnL Acumulado (COP)',
+            data: daily.map(d => d.acumulado),
+            borderColor: '#38bdf8',
+            backgroundColor: 'rgba(56, 189, 248, 0.14)',
+            borderWidth: 2.5,
+            fill: true,
+            tension: 0.25,
+            pointRadius: 3
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          animation: false,
+          plugins: { legend: { display: false } },
+          scales: {
+            x: { ticks: { color: '#94a3b8' }, grid: { color: 'rgba(148,163,184,0.08)' } },
+            y: { ticks: { color: '#94a3b8' }, grid: { color: 'rgba(148,163,184,0.08)' } }
+          }
+        }
+      });
+
+      const topLeagues = leagues.slice(0, 8);
+      const ctxLg = document.getElementById('chartLeagues').getContext('2d');
+      if (leaguesChart) leaguesChart.destroy();
+      leaguesChart = new Chart(ctxLg, {
+        type: 'bar',
+        data: {
+          labels: topLeagues.map(l => l.liga),
+          datasets: [{
+            label: 'Ganancia Neta (COP)',
+            data: topLeagues.map(l => l.ganancia),
+            backgroundColor: topLeagues.map(l => l.ganancia >= 0 ? 'rgba(34,197,94,0.75)' : 'rgba(239,68,68,0.75)'),
+            borderRadius: 6
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          animation: false,
+          plugins: { legend: { display: false } },
+          scales: {
+            x: { ticks: { color: '#94a3b8' }, grid: { display: false } },
+            y: { ticks: { color: '#94a3b8' }, grid: { color: 'rgba(148,163,184,0.08)' } }
+          }
+        }
+      });
+    }
+
+    function renderOpps(opps) {
+      const tbody = document.getElementById('oppsBody');
+      const filtered = oppFilter === 'value'
+        ? opps.filter(o => String(o.veredicto || '').toUpperCase().includes('VALUE'))
+        : opps;
+
+      if (!filtered.length) {
+        tbody.innerHTML = `<tr><td colspan="10" style="text-align:center; color:var(--muted);">No hay oportunidades ${oppFilter === 'value' ? '+EV ' : ''}cargadas en Motor_Cuantitativo.</td></tr>`;
+        return;
+      }
+
+      tbody.innerHTML = filtered.map(o => {
+        const isVal = String(o.veredicto || '').toUpperCase().includes('VALUE');
+        const modelPill = o.modelo === 'Normal' ? 'pill-purple' : 'pill-muted';
+        return `
+          <tr>
+            <td><span class="pill ${modelPill}">${o.modelo}</span></td>
+            <td><strong>${o.partido}</strong></td>
+            <td>${o.liga}</td>
+            <td>${o.mercado} (${o.direccion} ${o.linea})</td>
+            <td class="num">${Number(o.cuota).toFixed(2)}</td>
+            <td class="num">${o.probReal}%</td>
+            <td class="num ${o.edge >= 0 ? 'pos' : 'neg'}">${o.edge >= 0 ? '+' : ''}${o.edge}%</td>
+            <td class="num ${o.ev >= 5 ? 'pos' : 'neg'}"><strong>${o.ev >= 0 ? '+' : ''}${o.ev}%</strong></td>
+            <td><span class="pill ${isVal ? 'pill-green' : 'pill-red'}">${o.veredicto}</span></td>
+            <td class="num"><strong>$${Math.round(o.estaca || 0).toLocaleString('es-CO')}</strong></td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    function renderLeagues(leagues) {
+      const tbody = document.getElementById('leaguesBody');
+      if (!leagues.length) {
+        tbody.innerHTML = `<tr><td colspan="9" style="text-align:center; color:var(--muted);">Sin datos de ligas todavía.</td></tr>`;
+        return;
+      }
+
+      tbody.innerHTML = leagues.map(l => {
+        const cerrados = (l.ganados || 0) + (l.perdidos || 0);
+        let accion = 'Muestra baja (0.5u)';
+        let pillClass = 'pill-muted';
+        if (cerrados >= 3) {
+          if (l.roi >= 5) { accion = 'Escalar: EV>=5% (1.0u)'; pillClass = 'pill-green'; }
+          else if (l.roi >= 0) { accion = 'Selectivo: EV>=7% (0.5u)'; pillClass = 'pill-amber'; }
+          else { accion = 'Frenar: EV>=10% (0.25u)'; pillClass = 'pill-red'; }
+        }
+        return `
+          <tr>
+            <td><strong>${l.liga}</strong></td>
+            <td class="num">${l.boletos}</td>
+            <td class="num pos">${l.ganados}</td>
+            <td class="num neg">${l.perdidos}</td>
+            <td class="num">${l.win_rate}%</td>
+            <td class="num">$${Math.round(l.stake).toLocaleString('es-CO')}</td>
+            <td class="num ${l.ganancia >= 0 ? 'pos' : 'neg'}"><strong>${fmtCOP(l.ganancia)}</strong></td>
+            <td class="num ${l.roi >= 0 ? 'pos' : 'neg'}">${l.roi >= 0 ? '+' : ''}${l.roi}%</td>
+            <td><span class="pill ${pillClass}">${accion}</span></td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    setInterval(() => {
+      if (!autoSyncEnabled || isFetching) return;
+      secondsRemaining--;
+      if (secondsRemaining <= 0) {
+        cargarDatos(true);
+      } else {
+        updateAutoSyncUI();
+      }
+    }, 1000);
+
+    document.addEventListener('visibilitychange', () => {
+      if (!document.hidden && autoSyncEnabled && secondsRemaining <= 5) {
+        cargarDatos(true);
+      }
+    });
+
+    updateAutoSyncUI();
+    cargarDatos(true);
+  </script>
+</body>
+</html>
