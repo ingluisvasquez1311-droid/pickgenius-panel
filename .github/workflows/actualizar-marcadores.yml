@@ -1,0 +1,70 @@
+name: Actualizar Marcadores ESPN
+
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch-scores:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repositorio
+        uses: actions/checkout@v4
+
+      - name: Descargar marcadores de ESPN
+        run: |
+          node -e '
+          const fs = require("fs");
+          const rutas = [
+            { ruta: "basketball/nba", etiqueta: "NBA" },
+            { ruta: "soccer/col.1", etiqueta: "Liga BetPlay" },
+            { ruta: "soccer/uefa.champions", etiqueta: "Champions" },
+            { ruta: "soccer/eng.1", etiqueta: "Premier" },
+            { ruta: "soccer/esp.1", etiqueta: "LaLiga" }
+          ];
+
+          const hoy = new Date();
+          const ayer = new Date(hoy.getTime() - 86400000);
+          const fmt = d => d.toISOString().slice(0, 10).replace(/-/g, "");
+          const fechas = ["", fmt(hoy), fmt(ayer)];
+
+          (async () => {
+            const lista = new Set();
+            for (const r of rutas) {
+              for (const f of fechas) {
+                const url = `https://site.api.espn.com/apis/site/v2/sports/${r.ruta}/scoreboard${f ? "?dates=" + f : ""}`;
+                try {
+                  const res = await fetch(url, { headers: { "User-Agent": "Mozilla/5.0" } });
+                  if (!res.ok) continue;
+                  const json = await res.json();
+                  for (const ev of (json.events || [])) {
+                    const comp = ev.competitions?.[0];
+                    if (!comp) continue;
+                    const local = comp.competitors?.find(c => c.homeAway === "home");
+                    const visita = comp.competitors?.find(c => c.homeAway === "away");
+                    if (!local || !visita) continue;
+                    const fin = comp.status?.type?.completed ? "SI" : "NO";
+                    const det = comp.status?.type?.shortDetail || comp.status?.type?.name || "";
+                    const fec = (ev.date || "").slice(0, 10);
+                    lista.add(`[${r.etiqueta} | ${fec}] ${local.team.displayName} ${local.score} - ${visita.score} ${visita.team.displayName} | Terminado: ${fin} (${det})`);
+                  }
+                } catch (e) {}
+              }
+            }
+            const salida = { actualizado: new Date().toISOString(), partidos: [...lista] };
+            fs.writeFileSync("marcadores.json", JSON.stringify(salida, null, 2));
+            console.log("Partidos guardados:", salida.partidos.length);
+          })();
+          '
+
+      - name: Publicar marcadores.json
+        run: |
+          git config user.name "PickGenius Bot"
+          git config user.email "bot@pickgenius.local"
+          git add marcadores.json
+          git diff --staged --quiet || git commit -m "chore: actualizar marcadores ESPN"
+          git push
