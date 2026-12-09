@@ -10,30 +10,42 @@ jobs:
       - name: Probar acceso y respuesta desde GitHub
         run: |
           node -e '
+          const params = "channel_id=1&client_id=200&lang=es_CO&market=CO&useCombined=true&useCombinedLive=true";
           const endpoints = [
-            "https://betplay.com.co/",
-            "https://sb1sports-api.betplay.com.co/api/sport/v1/events?sportId=1",
-            "https://sportsbook-api.betplay.com.co/api/v1/events"
+            { nombre: "Fútbol (Todos)", url: `https://us.offering-api.kambicdn.com/offering/v2018/betplay/listView/football/all/all/all/matches.json?${params}` },
+            { nombre: "NBA", url: `https://us.offering-api.kambicdn.com/offering/v2018/betplay/listView/basketball/nba/all/all/matches.json?${params}` },
+            { nombre: "NHL", url: `https://us.offering-api.kambicdn.com/offering/v2018/betplay/listView/ice_hockey/nhl/all/all/matches.json?${params}` }
           ];
 
           (async () => {
-            for (const url of endpoints) {
+            for (const ep of endpoints) {
               try {
-                const res = await fetch(url, {
+                const res = await fetch(ep.url, {
                   headers: {
                     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
-                    "Accept": "application/json, text/plain, */*",
-                    "Accept-Language": "es-CO,es;q=0.9",
+                    "Accept": "application/json",
                     "Origin": "https://betplay.com.co",
                     "Referer": "https://betplay.com.co/"
                   }
                 });
-                const text = await res.text();
-                console.log("=== URL:", url);
-                console.log("HTTP Status:", res.status, "| Content-Type:", res.headers.get("content-type"));
-                console.log("Muestra (primeros 400 chars):", text.slice(0, 400).replace(/\n+/g, " "));
+                console.log(`\n=== ${ep.nombre} ===`);
+                console.log("HTTP Status:", res.status);
+                if (res.status !== 200) {
+                  const errText = await res.text();
+                  console.log("Respuesta:", errText.slice(0, 300));
+                  continue;
+                }
+                const data = await res.json();
+                const events = data.events || [];
+                console.log(`Eventos encontrados: ${events.length}`);
+                events.slice(0, 3).forEach((item, idx) => {
+                  const ev = item.event || {};
+                  const offers = item.betOffers || [];
+                  const cuotas = offers[0]?.outcomes?.map(o => `${o.label}: ${(o.odds / 1000).toFixed(2)}`).join(" | ") || "Sin cuotas";
+                  console.log(`  ${idx + 1}. [${ev.group}] ${ev.name} (${ev.start}) -> ${cuotas}`);
+                });
               } catch (err) {
-                console.log("=== URL:", url);
+                console.log(`\n=== ${ep.nombre} ===`);
                 console.log("Error de red:", err.message);
               }
             }
