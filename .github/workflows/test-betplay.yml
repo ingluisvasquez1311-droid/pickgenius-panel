@@ -1,0 +1,41 @@
+name: Test Diagnostico Cuotas BetPlay
+
+on:
+  workflow_dispatch:
+
+jobs:
+  diagnostico-betplay:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Probar acceso y respuesta desde GitHub
+        run: |
+          node -e '
+          const endpoints = [
+            "https://betplay.com.co/",
+            "https://sb1sports-api.betplay.com.co/api/sport/v1/events?sportId=1",
+            "https://sportsbook-api.betplay.com.co/api/v1/events"
+          ];
+
+          (async () => {
+            for (const url of endpoints) {
+              try {
+                const res = await fetch(url, {
+                  headers: {
+                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+                    "Accept": "application/json, text/plain, */*",
+                    "Accept-Language": "es-CO,es;q=0.9",
+                    "Origin": "https://betplay.com.co",
+                    "Referer": "https://betplay.com.co/"
+                  }
+                });
+                const text = await res.text();
+                console.log("=== URL:", url);
+                console.log("HTTP Status:", res.status, "| Content-Type:", res.headers.get("content-type"));
+                console.log("Muestra (primeros 400 chars):", text.slice(0, 400).replace(/\n+/g, " "));
+              } catch (err) {
+                console.log("=== URL:", url);
+                console.log("Error de red:", err.message);
+              }
+            }
+          })();
+          '
