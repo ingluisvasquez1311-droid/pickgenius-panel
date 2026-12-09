@@ -1,0 +1,106 @@
+name: Actualizar Cuotas BetPlay 24h
+
+on:
+  schedule:
+    - cron: '0 */2 * * *' # Corre cada 2 horas
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  descargar-cuotas-24h:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repositorio
+        uses: actions/checkout@v4
+
+      - name: Descargar y filtrar eventos de las próximas 24 horas
+        run: |
+          node -e '
+          const fs = require("fs");
+          const params = "channel_id=1&client_id=200&lang=es_CO&market=CO&useCombined=true&useCombinedLive=true";
+          const fuentes = [
+            { deporte: "Fútbol", url: `https://us.offering-api.kambicdn.com/offering/v2018/betplay/listView/football/all/all/all/matches.json?${params}` },
+            { deporte: "Baloncesto", url: `https://us.offering-api.kambicdn.com/offering/v2018/betplay/listView/basketball/all/all/all/matches.json?${params}` },
+            { deporte: "NHL", url: `https://us.offering-api.kambicdn.com/offering/v2018/betplay/listView/ice_hockey/nhl/all/all/matches.json?${params}` },
+            { deporte: "Tenis", url: `https://us.offering-api.kambicdn.com/offering/v2018/betplay/listView/tennis/all/all/all/matches.json?${params}` },
+            { deporte: "Béisbol", url: `https://us.offering-api.kambicdn.com/offering/v2018/betplay/listView/baseball/all/all/all/matches.json?${params}` },
+            { deporte: "Fútbol Americano", url: `https://us.offering-api.kambicdn.com/offering/v2018/betplay/listView/american_football/all/all/all/matches.json?${params}` }
+          ];
+
+          const ahora = Date.now();
+          const limite24h = ahora + 24 * 60 * 60 * 1000;
+
+          (async () => {
+            const resultado = {
+              actualizado_utc: new Date().toISOString(),
+              ventana_horas: 24,
+              total_eventos: 0,
+              resumen_por_deporte: {},
+              eventos: []
+            };
+
+            for (const f of fuentes) {
+              try {
+                const res = await fetch(f.url, {
+                  headers: {
+                    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+                    "Accept": "application/json",
+                    "Origin": "https://betplay.com.co",
+                    "Referer": "https://betplay.com.co/"
+                  }
+                });
+                if (res.status !== 200) {
+                  console.log(`⚠️ ${f.deporte}: HTTP ${res.status}`);
+                  continue;
+                }
+                const data = await res.json();
+                let conteo24h = 0;
+
+                for (const item of (data.events || [])) {
+                  const ev = item.event || {};
+                  const startMs = Date.parse(ev.start);
+                  if (isNaN(startMs) || startMs < ahora - 15 * 60 * 1000 || startMs > limite24h) continue;
+
+                  const mercados = (item.betOffers || []).slice(0, 3).map(bo => ({
+                    tipo: bo.criterion?.label || bo.betOfferType?.name || "Mercado",
+                    opciones: (bo.outcomes || []).map(o => ({
+                      label: o.label,
+                      linea: o.line ? o.line / 1000 : null,
+                      cuota: o.odds ? Number((o.odds / 1000).toFixed(2)) : null
+                    }))
+                  }));
+
+                  resultado.eventos.push({
+                    id: ev.id,
+                    deporte: f.deporte,
+                    liga: ev.group || "",
+                    partido: ev.name || "",
+                    inicio_utc: ev.start,
+                    mercados
+                  });
+                  conteo24h++;
+                }
+
+                resultado.resumen_por_deporte[f.deporte] = conteo24h;
+                console.log(`✅ ${f.deporte}: ${conteo24h} eventos en las próximas 24h`);
+              } catch (e) {
+                console.error(`❌ Error en ${f.deporte}:`, e.message);
+              }
+            }
+
+            resultado.eventos.sort((a, b) => a.inicio_utc.localeCompare(b.inicio_utc));
+            resultado.total_eventos = resultado.eventos.length;
+            fs.writeFileSync("cuotas-24h.json", JSON.stringify(resultado, null, 2));
+            console.log(`📦 Guardado cuotas-24h.json con ${resultado.total_eventos} eventos totales.`);
+          })();
+          '
+
+      - name: Publicar cuotas-24h.json en GitHub
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add cuotas-24h.json
+          git diff --staged --quiet || git commit -m "chore: actualizar cuotas BetPlay 24h"
+          git push
