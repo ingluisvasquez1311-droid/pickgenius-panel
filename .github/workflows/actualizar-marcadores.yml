@@ -15,7 +15,7 @@ jobs:
       - name: Checkout repositorio
         uses: actions/checkout@v4
 
-      - name: Descargar marcadores de ESPN
+      - name: Descargar marcadores y Box Scores NBA de ESPN
         run: |
           node -e '
           const fs = require("fs");
@@ -51,6 +51,8 @@ jobs:
 
           (async () => {
             const lista = new Set();
+            const nbaTerminados = new Map();
+
             for (const r of rutas) {
               for (const f of fechas) {
                 const url = `https://site.api.espn.com/apis/site/v2/sports/${r.ruta}/scoreboard${f ? "?dates=" + f : ""}`;
@@ -64,17 +66,67 @@ jobs:
                     const local = comp.competitors?.find(c => c.homeAway === "home");
                     const visita = comp.competitors?.find(c => c.homeAway === "away");
                     if (!local || !visita) continue;
-                    const fin = comp.status?.type?.completed ? "SI" : "NO";
+                    const terminado = Boolean(comp.status?.type?.completed);
                     const det = comp.status?.type?.shortDetail || comp.status?.type?.name || "";
                     const fec = (ev.date || "").slice(0, 10);
-                    lista.add(`[${r.etiqueta} | ${fec}] ${local.team.displayName} ${local.score} - ${visita.score} ${visita.team.displayName} | Terminado: ${fin} (${det})`);
+                    const linea = `[${r.etiqueta} | ${fec}] ${local.team.displayName} ${local.score} - ${visita.score} ${visita.team.displayName} | Terminado: ${terminado ? "SI" : "NO"} (${det})`;
+                    lista.add(linea);
+
+                    if (r.ruta === "basketball/nba" && terminado && ev.id) {
+                      nbaTerminados.set(ev.id, `${local.team.displayName} vs ${visita.team.displayName} (${fec})`);
+                    }
                   }
                 } catch (e) {}
               }
             }
-            const salida = { actualizado: new Date().toISOString(), partidos: [...lista] };
+
+            // Descargar Box Score oficial de partidos NBA terminados
+            const boxscoresNba = [];
+            for (const [eventId, titulo] of nbaTerminados.entries()) {
+              try {
+                const urlBox = `https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=${eventId}`;
+                const res = await fetch(urlBox, { headers: { "User-Agent": "Mozilla/5.0" } });
+                if (!res.ok) continue;
+                const data = await res.json();
+                const equiposBox = data.boxscore?.players || [];
+                const jugadores = [];
+
+                for (const eq of equiposBox) {
+                  const statBlock = eq.statistics?.[0];
+                  if (!statBlock) continue;
+                  const labels = (statBlock.labels || statBlock.names || []).map(l => String(l).toUpperCase());
+                  const iPts = labels.indexOf("PTS");
+                  const iReb = labels.indexOf("REB");
+                  const iAst = labels.indexOf("AST");
+                  const i3pt = labels.indexOf("3PT");
+
+                  for (const ath of (statBlock.athletes || [])) {
+                    const stats = ath.stats || [];
+                    if (stats.length === 0) continue;
+                    const nombre = ath.athlete?.displayName || "";
+                    const pts = iPts >= 0 ? stats[iPts] : "-";
+                    const reb = iReb >= 0 ? stats[iReb] : "-";
+                    const ast = iAst >= 0 ? stats[iAst] : "-";
+                    const triples = i3pt >= 0 ? String(stats[i3pt]).split("-")[0] : "-";
+                    if (nombre) {
+                      jugadores.push(`${nombre}: ${pts} PTS, ${reb} REB, ${ast} AST, ${triples} 3PT`);
+                    }
+                  }
+                }
+
+                if (jugadores.length > 0) {
+                  boxscoresNba.push(`=== BOX SCORE NBA: ${titulo} ===\n${jugadores.join(" | ")}`);
+                }
+              } catch (e) {}
+            }
+
+            const salida = {
+              actualizado: new Date().toISOString(),
+              partidos: [...lista],
+              boxscores_nba: boxscoresNba
+            };
             fs.writeFileSync("marcadores.json", JSON.stringify(salida, null, 2));
-            console.log("Partidos guardados:", salida.partidos.length);
+            console.log("Partidos guardados:", salida.partidos.length, "| Box Scores NBA:", salida.boxscores_nba.length);
           })();
           '
 
@@ -83,5 +135,5 @@ jobs:
           git config user.name "PickGenius Bot"
           git config user.email "bot@pickgenius.local"
           git add marcadores.json
-          git diff --staged --quiet || git commit -m "chore: actualizar marcadores ESPN"
+          git diff --staged --quiet || git commit -m "chore: actualizar marcadores y box scores NBA"
           git push
