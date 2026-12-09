@@ -20,11 +20,28 @@ jobs:
           node -e '
           const fs = require("fs");
           const rutas = [
+            // Baloncesto y Hockey
             { ruta: "basketball/nba", etiqueta: "NBA" },
+            { ruta: "basketball/mens-college-basketball", etiqueta: "NCAA" },
+            { ruta: "hockey/nhl", etiqueta: "NHL" },
+            // Fútbol Colombia y Sudamérica
             { ruta: "soccer/col.1", etiqueta: "Liga BetPlay" },
+            { ruta: "soccer/conmebol.libertadores", etiqueta: "Libertadores" },
+            { ruta: "soccer/conmebol.sudamericana", etiqueta: "Sudamericana" },
+            { ruta: "soccer/arg.1", etiqueta: "Liga Argentina" },
+            { ruta: "soccer/bra.1", etiqueta: "Brasileirao" },
+            // Fútbol Europa
             { ruta: "soccer/uefa.champions", etiqueta: "Champions" },
-            { ruta: "soccer/eng.1", etiqueta: "Premier" },
-            { ruta: "soccer/esp.1", etiqueta: "LaLiga" }
+            { ruta: "soccer/uefa.europa", etiqueta: "Europa League" },
+            { ruta: "soccer/uefa.europa.conf", etiqueta: "Conference League" },
+            { ruta: "soccer/eng.1", etiqueta: "Premier League" },
+            { ruta: "soccer/eng.2", etiqueta: "Championship" },
+            { ruta: "soccer/esp.1", etiqueta: "LaLiga" },
+            { ruta: "soccer/ita.1", etiqueta: "Serie A" },
+            { ruta: "soccer/ger.1", etiqueta: "Bundesliga" },
+            { ruta: "soccer/fra.1", etiqueta: "Ligue 1" },
+            { ruta: "soccer/ned.1", etiqueta: "Eredivisie" },
+            { ruta: "soccer/por.1", etiqueta: "Liga Portugal" }
           ];
 
           const hoy = new Date();
