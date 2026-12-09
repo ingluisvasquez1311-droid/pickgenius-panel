@@ -1,1018 +1,16 @@
 {
-  "actualizado_utc": "2026-12-09T12:24:39.013Z",
+  "actualizado_utc": "2026-12-09T12:44:42.358Z",
   "ventana_horas": 24,
-  "total_eventos": 371,
+  "total_eventos": 375,
   "resumen_por_deporte": {
-    "Fútbol": 211,
-    "Baloncesto": 49,
+    "Fútbol": 214,
+    "Baloncesto": 51,
     "NHL": 3,
-    "Tenis": 108,
+    "Tenis": 107,
     "Béisbol": 0,
     "Fútbol Americano": 0
   },
   "eventos": [
-    {
-      "id": 1030120950,
-      "deporte": "Tenis",
-      "liga": "Portugal",
-      "partido": "Elza Tomase - Linda Salvi",
-      "inicio_utc": "2026-12-09T12:11:00Z",
-      "mercados": [
-        {
-          "tipo": "Cuotas del partido",
-          "opciones": [
-            {
-              "label": "Elza Tomase",
-              "linea": null,
-              "cuota": 1.08
-            },
-            {
-              "label": "Linda Salvi",
-              "linea": null,
-              "cuota": 5.5
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 1029507474,
-      "deporte": "Fútbol",
-      "liga": "División 2",
-      "partido": "AL Qwarah - Afief",
-      "inicio_utc": "2026-12-09T12:15:00Z",
-      "mercados": [
-        {
-          "tipo": "Resultado Final",
-          "opciones": [
-            {
-              "label": "1",
-              "linea": null,
-              "cuota": 1.16
-            },
-            {
-              "label": "X",
-              "linea": null,
-              "cuota": 5.8
-            },
-            {
-              "label": "2",
-              "linea": null,
-              "cuota": 11
-            }
-          ]
-        },
-        {
-          "tipo": "Total de goles",
-          "opciones": [
-            {
-              "label": "Más de",
-              "linea": 3.5,
-              "cuota": 2
-            },
-            {
-              "label": "Menos de",
-              "linea": 3.5,
-              "cuota": 1.62
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 1030150410,
-      "deporte": "Fútbol",
-      "liga": "Cyber Live Arena (2x4 min)",
-      "partido": "Marseille (Nona) - Lyon (Solowei13)",
-      "inicio_utc": "2026-12-09T12:16:00Z",
-      "mercados": [
-        {
-          "tipo": "Resultado Final",
-          "opciones": [
-            {
-              "label": "1",
-              "linea": null,
-              "cuota": 2.8
-            },
-            {
-              "label": "X",
-              "linea": null,
-              "cuota": 1.79
-            },
-            {
-              "label": "2",
-              "linea": null,
-              "cuota": 4
-            }
-          ]
-        },
-        {
-          "tipo": "Total de goles",
-          "opciones": [
-            {
-              "label": "Más de",
-              "linea": 4.5,
-              "cuota": 1.6
-            },
-            {
-              "label": "Menos de",
-              "linea": 4.5,
-              "cuota": 2.12
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 1030150411,
-      "deporte": "Fútbol",
-      "liga": "Cyber Live Arena (2x4 min)",
-      "partido": "Lille (Xellark) - PSG (Shot)",
-      "inicio_utc": "2026-12-09T12:16:00Z",
-      "mercados": [
-        {
-          "tipo": "Resultado Final",
-          "opciones": [
-            {
-              "label": "1",
-              "linea": null,
-              "cuota": null
-            },
-            {
-              "label": "X",
-              "linea": null,
-              "cuota": null
-            },
-            {
-              "label": "2",
-              "linea": null,
-              "cuota": null
-            }
-          ]
-        },
-        {
-          "tipo": "Total de goles",
-          "opciones": [
-            {
-              "label": "Más de",
-              "linea": 6.5,
-              "cuota": 2.04
-            },
-            {
-              "label": "Menos de",
-              "linea": 6.5,
-              "cuota": 1.64
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 1030150252,
-      "deporte": "Fútbol",
-      "liga": "Cyber Live Arena (2x4 min)",
-      "partido": "Nueva Zelanda (drksd3) - Northern Ireland (Sxitted)",
-      "inicio_utc": "2026-12-09T12:16:00Z",
-      "mercados": [
-        {
-          "tipo": "Resultado Final",
-          "opciones": [
-            {
-              "label": "1",
-              "linea": null,
-              "cuota": 19
-            },
-            {
-              "label": "X",
-              "linea": null,
-              "cuota": 3.5
-            },
-            {
-              "label": "2",
-              "linea": null,
-              "cuota": 1.26
-            }
-          ]
-        },
-        {
-          "tipo": "Total de goles",
-          "opciones": [
-            {
-              "label": "Más de",
-              "linea": 4.5,
-              "cuota": 2.07
-            },
-            {
-              "label": "Menos de",
-              "linea": 4.5,
-              "cuota": 1.62
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 1030150327,
-      "deporte": "Fútbol",
-      "liga": "Cyber Live Arena (2x4 min)",
-      "partido": "Real Betis (aloha) - Barcelona (shatik666)",
-      "inicio_utc": "2026-12-09T12:16:00Z",
-      "mercados": [
-        {
-          "tipo": "Resultado Final",
-          "opciones": [
-            {
-              "label": "1",
-              "linea": null,
-              "cuota": 23
-            },
-            {
-              "label": "X",
-              "linea": null,
-              "cuota": 3.9
-            },
-            {
-              "label": "2",
-              "linea": null,
-              "cuota": 1.2
-            }
-          ]
-        },
-        {
-          "tipo": "Total de goles",
-          "opciones": [
-            {
-              "label": "Más de",
-              "linea": 5.5,
-              "cuota": 1.76
-            },
-            {
-              "label": "Menos de",
-              "linea": 5.5,
-              "cuota": 1.89
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 1030150328,
-      "deporte": "Fútbol",
-      "liga": "Cyber Live Arena (2x4 min)",
-      "partido": "Real Madrid (Space_17) - Atlético Madrid (Shark)",
-      "inicio_utc": "2026-12-09T12:16:00Z",
-      "mercados": [
-        {
-          "tipo": "Resultado Final",
-          "opciones": [
-            {
-              "label": "1",
-              "linea": null,
-              "cuota": 8.5
-            },
-            {
-              "label": "X",
-              "linea": null,
-              "cuota": 3.65
-            },
-            {
-              "label": "2",
-              "linea": null,
-              "cuota": 1.32
-            }
-          ]
-        },
-        {
-          "tipo": "Total de goles",
-          "opciones": [
-            {
-              "label": "Más de",
-              "linea": 8.5,
-              "cuota": 1.94
-            },
-            {
-              "label": "Menos de",
-              "linea": 8.5,
-              "cuota": 1.7
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 1030147040,
-      "deporte": "Fútbol",
-      "liga": "Esports Battle (2x4min)",
-      "partido": "Braga (saportj) - Benfica (Loka)",
-      "inicio_utc": "2026-12-09T12:18:00Z",
-      "mercados": [
-        {
-          "tipo": "Resultado Final",
-          "opciones": [
-            {
-              "label": "1",
-              "linea": null,
-              "cuota": null
-            },
-            {
-              "label": "X",
-              "linea": null,
-              "cuota": null
-            },
-            {
-              "label": "2",
-              "linea": null,
-              "cuota": null
-            }
-          ]
-        },
-        {
-          "tipo": "Total de goles",
-          "opciones": [
-            {
-              "label": "Más de",
-              "linea": 7.5,
-              "cuota": 2.33
-            },
-            {
-              "label": "Menos de",
-              "linea": 7.5,
-              "cuota": 1.48
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 1030147070,
-      "deporte": "Fútbol",
-      "liga": "Esports Battle (2x4min)",
-      "partido": "Vitoria SC (Smetana) - Sporting CP (dirowe)",
-      "inicio_utc": "2026-12-09T12:18:00Z",
-      "mercados": [
-        {
-          "tipo": "Resultado Final",
-          "opciones": [
-            {
-              "label": "1",
-              "linea": null,
-              "cuota": 1.21
-            },
-            {
-              "label": "X",
-              "linea": null,
-              "cuota": 5.75
-            },
-            {
-              "label": "2",
-              "linea": null,
-              "cuota": 7
-            }
-          ]
-        },
-        {
-          "tipo": "Total de goles",
-          "opciones": [
-            {
-              "label": "Más de",
-              "linea": 5.5,
-              "cuota": 2.04
-            },
-            {
-              "label": "Menos de",
-              "linea": 5.5,
-              "cuota": 1.64
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 1030146788,
-      "deporte": "Fútbol",
-      "liga": "Esports Battle (2x4min)",
-      "partido": "Leipzig (A1ose) - Stuttgart (dor1an)",
-      "inicio_utc": "2026-12-09T12:18:00Z",
-      "mercados": [
-        {
-          "tipo": "Resultado Final",
-          "opciones": [
-            {
-              "label": "1",
-              "linea": null,
-              "cuota": 1.04
-            },
-            {
-              "label": "X",
-              "linea": null,
-              "cuota": 8.5
-            },
-            {
-              "label": "2",
-              "linea": null,
-              "cuota": 20
-            }
-          ]
-        },
-        {
-          "tipo": "Total de goles",
-          "opciones": [
-            {
-              "label": "Más de",
-              "linea": 4.5,
-              "cuota": 2.2
-            },
-            {
-              "label": "Menos de",
-              "linea": 4.5,
-              "cuota": 1.54
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 1030146779,
-      "deporte": "Fútbol",
-      "liga": "Esports Battle (2x4min)",
-      "partido": "Bayern Munchen (cl1vlind) - Frankfurt (RuBIX)",
-      "inicio_utc": "2026-12-09T12:18:00Z",
-      "mercados": [
-        {
-          "tipo": "Resultado Final",
-          "opciones": [
-            {
-              "label": "1",
-              "linea": null,
-              "cuota": 17
-            },
-            {
-              "label": "X",
-              "linea": null,
-              "cuota": 8
-            },
-            {
-              "label": "2",
-              "linea": null,
-              "cuota": 1.06
-            }
-          ]
-        },
-        {
-          "tipo": "Total de goles",
-          "opciones": [
-            {
-              "label": "Más de",
-              "linea": 4.5,
-              "cuota": 2.23
-            },
-            {
-              "label": "Menos de",
-              "linea": 4.5,
-              "cuota": 1.53
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 1028788337,
-      "deporte": "Fútbol",
-      "liga": "División 2",
-      "partido": "Al Gottah - Al-Safa",
-      "inicio_utc": "2026-12-09T12:20:00Z",
-      "mercados": [
-        {
-          "tipo": "Resultado Final",
-          "opciones": [
-            {
-              "label": "1",
-              "linea": null,
-              "cuota": 1.68
-            },
-            {
-              "label": "X",
-              "linea": null,
-              "cuota": 3.65
-            },
-            {
-              "label": "2",
-              "linea": null,
-              "cuota": 3.75
-            }
-          ]
-        },
-        {
-          "tipo": "Total de goles",
-          "opciones": [
-            {
-              "label": "Más de",
-              "linea": 2.5,
-              "cuota": 1.78
-            },
-            {
-              "label": "Menos de",
-              "linea": 2.5,
-              "cuota": 1.81
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 1030155975,
-      "deporte": "Fútbol",
-      "liga": "Esports Battle (2x4min)",
-      "partido": "Nottm Forest (Maslja) - Newcastle (Paka)",
-      "inicio_utc": "2026-12-09T12:22:00Z",
-      "mercados": [
-        {
-          "tipo": "Resultado Final",
-          "opciones": [
-            {
-              "label": "1",
-              "linea": null,
-              "cuota": 1.58
-            },
-            {
-              "label": "X",
-              "linea": null,
-              "cuota": 3.4
-            },
-            {
-              "label": "2",
-              "linea": null,
-              "cuota": 4.1
-            }
-          ]
-        },
-        {
-          "tipo": "Total de goles",
-          "opciones": [
-            {
-              "label": "Más de",
-              "linea": 5.5,
-              "cuota": 1.94
-            },
-            {
-              "label": "Menos de",
-              "linea": 5.5,
-              "cuota": 1.7
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 1030155983,
-      "deporte": "Fútbol",
-      "liga": "Esports Battle (2x4min)",
-      "partido": "Aston Villa (Bjela) - Man Utd (Jokadinho)",
-      "inicio_utc": "2026-12-09T12:22:00Z",
-      "mercados": [
-        {
-          "tipo": "Resultado Final",
-          "opciones": [
-            {
-              "label": "1",
-              "linea": null,
-              "cuota": 3.15
-            },
-            {
-              "label": "X",
-              "linea": null,
-              "cuota": 4.7
-            },
-            {
-              "label": "2",
-              "linea": null,
-              "cuota": 1.58
-            }
-          ]
-        },
-        {
-          "tipo": "Total de goles",
-          "opciones": [
-            {
-              "label": "Más de",
-              "linea": 5.5,
-              "cuota": 2.14
-            },
-            {
-              "label": "Menos de",
-              "linea": 5.5,
-              "cuota": 1.58
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 1030147691,
-      "deporte": "Tenis",
-      "liga": "Monastir",
-      "partido": "Andrei Radu - Sebastian Heinrich",
-      "inicio_utc": "2026-12-09T12:24:00Z",
-      "mercados": [
-        {
-          "tipo": "Cuotas del partido",
-          "opciones": [
-            {
-              "label": "Sebastian Heinrich",
-              "linea": null,
-              "cuota": 2.08
-            },
-            {
-              "label": "Andrei Radu",
-              "linea": null,
-              "cuota": 1.64
-            }
-          ]
-        },
-        {
-          "tipo": "Hándicap de juegos",
-          "opciones": [
-            {
-              "label": "Andrei Radu",
-              "linea": -0.5,
-              "cuota": 1.68
-            },
-            {
-              "label": "Sebastian Heinrich",
-              "linea": 0.5,
-              "cuota": 2.06
-            }
-          ]
-        },
-        {
-          "tipo": "Total de juegos",
-          "opciones": [
-            {
-              "label": "Más de",
-              "linea": 21.5,
-              "cuota": 1.76
-            },
-            {
-              "label": "Menos de",
-              "linea": 21.5,
-              "cuota": 1.91
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 1030146863,
-      "deporte": "Fútbol",
-      "liga": "Esports Battle (2x4min)",
-      "partido": "Arsenal (Bomb1to) - Man City (Uncle)",
-      "inicio_utc": "2026-12-09T12:25:00Z",
-      "mercados": [
-        {
-          "tipo": "Resultado Final",
-          "opciones": [
-            {
-              "label": "1",
-              "linea": null,
-              "cuota": 2.45
-            },
-            {
-              "label": "X",
-              "linea": null,
-              "cuota": 2.7
-            },
-            {
-              "label": "2",
-              "linea": null,
-              "cuota": 2.6
-            }
-          ]
-        },
-        {
-          "tipo": "Total de goles",
-          "opciones": [
-            {
-              "label": "Más de",
-              "linea": 5.5,
-              "cuota": 1.55
-            },
-            {
-              "label": "Menos de",
-              "linea": 5.5,
-              "cuota": 2.2
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 1030147001,
-      "deporte": "Fútbol",
-      "liga": "Batalla eSports (2x6min)",
-      "partido": "Paris (Frantsuz) - Liverpool (v1nniePuh)",
-      "inicio_utc": "2026-12-09T12:26:00Z",
-      "mercados": [
-        {
-          "tipo": "Resultado Final",
-          "opciones": [
-            {
-              "label": "1",
-              "linea": null,
-              "cuota": 2.07
-            },
-            {
-              "label": "X",
-              "linea": null,
-              "cuota": 5.5
-            },
-            {
-              "label": "2",
-              "linea": null,
-              "cuota": 2.1
-            }
-          ]
-        },
-        {
-          "tipo": "Total de goles",
-          "opciones": [
-            {
-              "label": "Más de",
-              "linea": 9.5,
-              "cuota": 1.94
-            },
-            {
-              "label": "Menos de",
-              "linea": 9.5,
-              "cuota": 1.73
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 1030150412,
-      "deporte": "Fútbol",
-      "liga": "Cyber Live Arena (2x4 min)",
-      "partido": "Marseille (Nona) - PSG (Shot)",
-      "inicio_utc": "2026-12-09T12:27:00Z",
-      "mercados": [
-        {
-          "tipo": "Resultado Final",
-          "opciones": [
-            {
-              "label": "1",
-              "linea": null,
-              "cuota": 2.2
-            },
-            {
-              "label": "X",
-              "linea": null,
-              "cuota": 4.5
-            },
-            {
-              "label": "2",
-              "linea": null,
-              "cuota": 2.14
-            }
-          ]
-        },
-        {
-          "tipo": "Total de goles",
-          "opciones": [
-            {
-              "label": "Más de",
-              "linea": 6.5,
-              "cuota": 1.7
-            },
-            {
-              "label": "Menos de",
-              "linea": 6.5,
-              "cuota": 1.97
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 1030150413,
-      "deporte": "Fútbol",
-      "liga": "Cyber Live Arena (2x4 min)",
-      "partido": "Lyon (Solowei13) - Lille (Xellark)",
-      "inicio_utc": "2026-12-09T12:27:00Z",
-      "mercados": [
-        {
-          "tipo": "Resultado Final",
-          "opciones": [
-            {
-              "label": "1",
-              "linea": null,
-              "cuota": 1.65
-            },
-            {
-              "label": "X",
-              "linea": null,
-              "cuota": 4.9
-            },
-            {
-              "label": "2",
-              "linea": null,
-              "cuota": 3.05
-            }
-          ]
-        },
-        {
-          "tipo": "Total de goles",
-          "opciones": [
-            {
-              "label": "Más de",
-              "linea": 6.5,
-              "cuota": 1.67
-            },
-            {
-              "label": "Menos de",
-              "linea": 6.5,
-              "cuota": 2
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 1030150254,
-      "deporte": "Fútbol",
-      "liga": "Cyber Live Arena (2x4 min)",
-      "partido": "Nueva Zelanda (drksd3) - Egipto (Gammi)",
-      "inicio_utc": "2026-12-09T12:27:00Z",
-      "mercados": [
-        {
-          "tipo": "Resultado Final",
-          "opciones": [
-            {
-              "label": "1",
-              "linea": null,
-              "cuota": 1.86
-            },
-            {
-              "label": "X",
-              "linea": null,
-              "cuota": 4.8
-            },
-            {
-              "label": "2",
-              "linea": null,
-              "cuota": 2.5
-            }
-          ]
-        },
-        {
-          "tipo": "Total de goles",
-          "opciones": [
-            {
-              "label": "Más de",
-              "linea": 7.5,
-              "cuota": 1.93
-            },
-            {
-              "label": "Menos de",
-              "linea": 7.5,
-              "cuota": 1.73
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 1030150255,
-      "deporte": "Fútbol",
-      "liga": "Cyber Live Arena (2x4 min)",
-      "partido": "Northern Ireland (Sxitted) - Finlandia (T3RZ)",
-      "inicio_utc": "2026-12-09T12:27:00Z",
-      "mercados": [
-        {
-          "tipo": "Resultado Final",
-          "opciones": [
-            {
-              "label": "1",
-              "linea": null,
-              "cuota": 2.8
-            },
-            {
-              "label": "X",
-              "linea": null,
-              "cuota": 4.7
-            },
-            {
-              "label": "2",
-              "linea": null,
-              "cuota": 1.75
-            }
-          ]
-        },
-        {
-          "tipo": "Total de goles",
-          "opciones": [
-            {
-              "label": "Más de",
-              "linea": 6.5,
-              "cuota": 2
-            },
-            {
-              "label": "Menos de",
-              "linea": 6.5,
-              "cuota": 1.67
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 1030150330,
-      "deporte": "Fútbol",
-      "liga": "Cyber Live Arena (2x4 min)",
-      "partido": "Barcelona (shatik666) - Real Madrid (Space_17)",
-      "inicio_utc": "2026-12-09T12:27:00Z",
-      "mercados": [
-        {
-          "tipo": "Resultado Final",
-          "opciones": [
-            {
-              "label": "1",
-              "linea": null,
-              "cuota": 1.9
-            },
-            {
-              "label": "X",
-              "linea": null,
-              "cuota": 4.8
-            },
-            {
-              "label": "2",
-              "linea": null,
-              "cuota": 2.43
-            }
-          ]
-        },
-        {
-          "tipo": "Total de goles",
-          "opciones": [
-            {
-              "label": "Más de",
-              "linea": 7.5,
-              "cuota": 1.73
-            },
-            {
-              "label": "Menos de",
-              "linea": 7.5,
-              "cuota": 1.93
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 1030150329,
-      "deporte": "Fútbol",
-      "liga": "Cyber Live Arena (2x4 min)",
-      "partido": "Real Betis (aloha) - Atlético Madrid (Shark)",
-      "inicio_utc": "2026-12-09T12:27:00Z",
-      "mercados": [
-        {
-          "tipo": "Resultado Final",
-          "opciones": [
-            {
-              "label": "1",
-              "linea": null,
-              "cuota": 2.25
-            },
-            {
-              "label": "X",
-              "linea": null,
-              "cuota": 4.5
-            },
-            {
-              "label": "2",
-              "linea": null,
-              "cuota": 2.08
-            }
-          ]
-        },
-        {
-          "tipo": "Total de goles",
-          "opciones": [
-            {
-              "label": "Más de",
-              "linea": 6.5,
-              "cuota": 1.87
-            },
-            {
-              "label": "Menos de",
-              "linea": 6.5,
-              "cuota": 1.77
-            }
-          ]
-        }
-      ]
-    },
     {
       "id": 1030001782,
       "deporte": "Fútbol",
@@ -1026,17 +24,17 @@
             {
               "label": "1",
               "linea": null,
-              "cuota": 3.6
+              "cuota": 9
             },
             {
               "label": "X",
               "linea": null,
-              "cuota": 3.4
+              "cuota": 5.1
             },
             {
               "label": "2",
               "linea": null,
-              "cuota": 1.79
+              "cuota": 1.22
             }
           ]
         },
@@ -1045,145 +43,13 @@
           "opciones": [
             {
               "label": "Más de",
-              "linea": 2.5,
-              "cuota": 1.98
+              "linea": 3.5,
+              "cuota": 2.33
             },
             {
               "label": "Menos de",
-              "linea": 2.5,
-              "cuota": 1.64
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 1030001783,
-      "deporte": "Fútbol",
-      "liga": "2ª División",
-      "partido": "RA Sporting Club - Ittihad  El-Shorta",
-      "inicio_utc": "2026-12-09T12:30:00Z",
-      "mercados": [
-        {
-          "tipo": "Resultado Final",
-          "opciones": [
-            {
-              "label": "1",
-              "linea": null,
-              "cuota": 1.6
-            },
-            {
-              "label": "X",
-              "linea": null,
-              "cuota": 3.4
-            },
-            {
-              "label": "2",
-              "linea": null,
-              "cuota": 4.8
-            }
-          ]
-        },
-        {
-          "tipo": "Total de goles",
-          "opciones": [
-            {
-              "label": "Más de",
-              "linea": 2.5,
-              "cuota": 1.8
-            },
-            {
-              "label": "Menos de",
-              "linea": 2.5,
-              "cuota": 1.81
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 1030001784,
-      "deporte": "Fútbol",
-      "liga": "2ª División",
-      "partido": "Al Shanwani SC - Al Qanater Al Khayreyah Club",
-      "inicio_utc": "2026-12-09T12:30:00Z",
-      "mercados": [
-        {
-          "tipo": "Resultado Final",
-          "opciones": [
-            {
-              "label": "1",
-              "linea": null,
-              "cuota": 3.9
-            },
-            {
-              "label": "X",
-              "linea": null,
-              "cuota": 3.35
-            },
-            {
-              "label": "2",
-              "linea": null,
-              "cuota": 1.74
-            }
-          ]
-        },
-        {
-          "tipo": "Total de goles",
-          "opciones": [
-            {
-              "label": "Más de",
-              "linea": 2.5,
-              "cuota": 1.95
-            },
-            {
-              "label": "Menos de",
-              "linea": 2.5,
-              "cuota": 1.68
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 1030147079,
-      "deporte": "Fútbol",
-      "liga": "Esports Battle (2x4min)",
-      "partido": "Porto (berg) - Benfica (Loka)",
-      "inicio_utc": "2026-12-09T12:30:00Z",
-      "mercados": [
-        {
-          "tipo": "Resultado Final",
-          "opciones": [
-            {
-              "label": "1",
-              "linea": null,
-              "cuota": 3.3
-            },
-            {
-              "label": "X",
-              "linea": null,
-              "cuota": 6
-            },
-            {
-              "label": "2",
-              "linea": null,
+              "linea": 3.5,
               "cuota": 1.47
-            }
-          ]
-        },
-        {
-          "tipo": "Total de goles",
-          "opciones": [
-            {
-              "label": "Más de",
-              "linea": 6.5,
-              "cuota": 1.81
-            },
-            {
-              "label": "Menos de",
-              "linea": 6.5,
-              "cuota": 1.85
             }
           ]
         }
@@ -1202,17 +68,17 @@
             {
               "label": "1",
               "linea": null,
-              "cuota": 1.54
+              "cuota": 1.38
             },
             {
               "label": "X",
               "linea": null,
-              "cuota": 4.5
+              "cuota": 4.8
             },
             {
               "label": "2",
               "linea": null,
-              "cuota": 4.1
+              "cuota": 5.4
             }
           ]
         },
@@ -1222,23 +88,47 @@
             {
               "label": "Más de",
               "linea": 3.5,
-              "cuota": 1.57
+              "cuota": 1.79
             },
             {
               "label": "Menos de",
               "linea": 3.5,
-              "cuota": 2.12
+              "cuota": 1.84
             }
           ]
         }
       ]
     },
     {
-      "id": 1030001804,
+      "id": 1030120942,
+      "deporte": "Tenis",
+      "liga": "Portugal",
+      "partido": "Victoria Borodulina - Natalija Senic",
+      "inicio_utc": "2026-12-09T12:31:00Z",
+      "mercados": [
+        {
+          "tipo": "Cuotas del partido",
+          "opciones": [
+            {
+              "label": "Victoria Borodulina",
+              "linea": null,
+              "cuota": 15
+            },
+            {
+              "label": "Natalija Senic",
+              "linea": null,
+              "cuota": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1030001783,
       "deporte": "Fútbol",
       "liga": "2ª División",
-      "partido": "El Alameen - Gomhoryet Shepin",
-      "inicio_utc": "2026-12-09T12:30:00Z",
+      "partido": "RA Sporting Club - Ittihad  El-Shorta",
+      "inicio_utc": "2026-12-09T12:34:00Z",
       "mercados": [
         {
           "tipo": "Resultado Final",
@@ -1246,17 +136,17 @@
             {
               "label": "1",
               "linea": null,
-              "cuota": 2.38
+              "cuota": 1.2
             },
             {
               "label": "X",
               "linea": null,
-              "cuota": 2.95
+              "cuota": 4.8
             },
             {
               "label": "2",
               "linea": null,
-              "cuota": 2.7
+              "cuota": 10
             }
           ]
         },
@@ -1265,13 +155,13 @@
           "opciones": [
             {
               "label": "Más de",
-              "linea": 2.5,
-              "cuota": 2.33
+              "linea": 3.5,
+              "cuota": 2
             },
             {
               "label": "Menos de",
-              "linea": 2.5,
-              "cuota": 1.47
+              "linea": 3.5,
+              "cuota": 1.62
             }
           ]
         }
@@ -1282,7 +172,7 @@
       "deporte": "Fútbol",
       "liga": "2ª División",
       "partido": "El Obour SC - Egypt Insurance",
-      "inicio_utc": "2026-12-09T12:30:00Z",
+      "inicio_utc": "2026-12-09T12:34:00Z",
       "mercados": [
         {
           "tipo": "Resultado Final",
@@ -1290,12 +180,12 @@
             {
               "label": "1",
               "linea": null,
-              "cuota": 3.95
+              "cuota": 4
             },
             {
               "label": "X",
               "linea": null,
-              "cuota": 3.05
+              "cuota": 2.88
             },
             {
               "label": "2",
@@ -1309,57 +199,13 @@
           "opciones": [
             {
               "label": "Más de",
-              "linea": 2.5,
-              "cuota": 2.07
+              "linea": 1.5,
+              "cuota": 1.43
             },
             {
               "label": "Menos de",
-              "linea": 2.5,
-              "cuota": 1.6
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 1030001807,
-      "deporte": "Fútbol",
-      "liga": "2ª División",
-      "partido": "Fc Mustaqbal - Diamond FC",
-      "inicio_utc": "2026-12-09T12:30:00Z",
-      "mercados": [
-        {
-          "tipo": "Resultado Final",
-          "opciones": [
-            {
-              "label": "1",
-              "linea": null,
-              "cuota": 2.75
-            },
-            {
-              "label": "X",
-              "linea": null,
-              "cuota": 3.05
-            },
-            {
-              "label": "2",
-              "linea": null,
-              "cuota": 2.28
-            }
-          ]
-        },
-        {
-          "tipo": "Total de goles",
-          "opciones": [
-            {
-              "label": "Más de",
-              "linea": 2.5,
-              "cuota": 2.12
-            },
-            {
-              "label": "Menos de",
-              "linea": 2.5,
-              "cuota": 1.57
+              "linea": 1.5,
+              "cuota": 2.4
             }
           ]
         }
@@ -1370,7 +216,7 @@
       "deporte": "Fútbol",
       "liga": "2ª División",
       "partido": "Gezira SC - Alo Egypt",
-      "inicio_utc": "2026-12-09T12:30:00Z",
+      "inicio_utc": "2026-12-09T12:34:00Z",
       "mercados": [
         {
           "tipo": "Resultado Final",
@@ -1378,17 +224,697 @@
             {
               "label": "1",
               "linea": null,
-              "cuota": 2.75
+              "cuota": 2.7
             },
             {
               "label": "X",
               "linea": null,
-              "cuota": 2.9
+              "cuota": 2.7
             },
             {
               "label": "2",
               "linea": null,
+              "cuota": 2.45
+            }
+          ]
+        },
+        {
+          "tipo": "Total de goles",
+          "opciones": [
+            {
+              "label": "Más de",
+              "linea": 1.5,
+              "cuota": 1.46
+            },
+            {
+              "label": "Menos de",
+              "linea": 1.5,
               "cuota": 2.33
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1030001784,
+      "deporte": "Fútbol",
+      "liga": "2ª División",
+      "partido": "Al Shanwani SC - Al Qanater Al Khayreyah Club",
+      "inicio_utc": "2026-12-09T12:35:00Z",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "1",
+              "linea": null,
+              "cuota": 8.5
+            },
+            {
+              "label": "X",
+              "linea": null,
+              "cuota": 4.9
+            },
+            {
+              "label": "2",
+              "linea": null,
+              "cuota": 1.23
+            }
+          ]
+        },
+        {
+          "tipo": "Total de goles",
+          "opciones": [
+            {
+              "label": "Más de",
+              "linea": 3.5,
+              "cuota": 2.12
+            },
+            {
+              "label": "Menos de",
+              "linea": 3.5,
+              "cuota": 1.55
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1030001804,
+      "deporte": "Fútbol",
+      "liga": "2ª División",
+      "partido": "El Alameen - Gomhoryet Shepin",
+      "inicio_utc": "2026-12-09T12:35:00Z",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "1",
+              "linea": null,
+              "cuota": 2.45
+            },
+            {
+              "label": "X",
+              "linea": null,
+              "cuota": 2.8
+            },
+            {
+              "label": "2",
+              "linea": null,
+              "cuota": 2.65
+            }
+          ]
+        },
+        {
+          "tipo": "Total de goles",
+          "opciones": [
+            {
+              "label": "Más de",
+              "linea": 1.5,
+              "cuota": 1.48
+            },
+            {
+              "label": "Menos de",
+              "linea": 1.5,
+              "cuota": 2.3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1028788341,
+      "deporte": "Fútbol",
+      "liga": "División 2",
+      "partido": "Hetten FC - Al-Ain",
+      "inicio_utc": "2026-12-09T12:35:00Z",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "1",
+              "linea": null,
+              "cuota": 14
+            },
+            {
+              "label": "X",
+              "linea": null,
+              "cuota": 6.4
+            },
+            {
+              "label": "2",
+              "linea": null,
+              "cuota": 1.12
+            }
+          ]
+        },
+        {
+          "tipo": "Total de goles",
+          "opciones": [
+            {
+              "label": "Más de",
+              "linea": 3.5,
+              "cuota": 2.08
+            },
+            {
+              "label": "Menos de",
+              "linea": 3.5,
+              "cuota": 1.58
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1030146858,
+      "deporte": "Fútbol",
+      "liga": "Esports Battle (2x4min)",
+      "partido": "Man City (Uncle) - Juventus (Wboy)",
+      "inicio_utc": "2026-12-09T12:37:00Z",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "1",
+              "linea": null,
+              "cuota": 3.1
+            },
+            {
+              "label": "X",
+              "linea": null,
+              "cuota": 1.8
+            },
+            {
+              "label": "2",
+              "linea": null,
+              "cuota": 3.5
+            }
+          ]
+        },
+        {
+          "tipo": "Total de goles",
+          "opciones": [
+            {
+              "label": "Más de",
+              "linea": 3.5,
+              "cuota": 2.5
+            },
+            {
+              "label": "Menos de",
+              "linea": 3.5,
+              "cuota": 1.41
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1030144505,
+      "deporte": "Tenis",
+      "liga": "Trnava",
+      "partido": "Milos Karol - Antoine Ghibaudo",
+      "inicio_utc": "2026-12-09T12:37:00Z",
+      "mercados": [
+        {
+          "tipo": "Cuotas del partido",
+          "opciones": [
+            {
+              "label": "Antoine Ghibaudo",
+              "linea": null,
+              "cuota": 2.25
+            },
+            {
+              "label": "Milos Karol",
+              "linea": null,
+              "cuota": 1.58
+            }
+          ]
+        },
+        {
+          "tipo": "Hándicap de juegos",
+          "opciones": [
+            {
+              "label": "Milos Karol",
+              "linea": -2.5,
+              "cuota": 1.85
+            },
+            {
+              "label": "Antoine Ghibaudo",
+              "linea": 2.5,
+              "cuota": 1.85
+            }
+          ]
+        },
+        {
+          "tipo": "Total de juegos",
+          "opciones": [
+            {
+              "label": "Más de",
+              "linea": 22.5,
+              "cuota": 1.8
+            },
+            {
+              "label": "Menos de",
+              "linea": 22.5,
+              "cuota": 1.88
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1030150414,
+      "deporte": "Fútbol",
+      "liga": "Cyber Live Arena (2x4 min)",
+      "partido": "Lille (Xellark) - Marseille (Nona)",
+      "inicio_utc": "2026-12-09T12:38:00Z",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "1",
+              "linea": null,
+              "cuota": 1.46
+            },
+            {
+              "label": "X",
+              "linea": null,
+              "cuota": 3.55
+            },
+            {
+              "label": "2",
+              "linea": null,
+              "cuota": 5.2
+            }
+          ]
+        },
+        {
+          "tipo": "Total de goles",
+          "opciones": [
+            {
+              "label": "Más de",
+              "linea": 9.5,
+              "cuota": 2.14
+            },
+            {
+              "label": "Menos de",
+              "linea": 9.5,
+              "cuota": 1.58
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1030150415,
+      "deporte": "Fútbol",
+      "liga": "Cyber Live Arena (2x4 min)",
+      "partido": "Lyon (Solowei13) - PSG (Shot)",
+      "inicio_utc": "2026-12-09T12:38:00Z",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "1",
+              "linea": null,
+              "cuota": 1.09
+            },
+            {
+              "label": "X",
+              "linea": null,
+              "cuota": 6.75
+            },
+            {
+              "label": "2",
+              "linea": null,
+              "cuota": 16
+            }
+          ]
+        },
+        {
+          "tipo": "Total de goles",
+          "opciones": [
+            {
+              "label": "Más de",
+              "linea": 8.5,
+              "cuota": 2.25
+            },
+            {
+              "label": "Menos de",
+              "linea": 8.5,
+              "cuota": 1.52
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1030150256,
+      "deporte": "Fútbol",
+      "liga": "Cyber Live Arena (2x4 min)",
+      "partido": "Finlandia (T3RZ) - Nueva Zelanda (drksd3)",
+      "inicio_utc": "2026-12-09T12:38:00Z",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "1",
+              "linea": null,
+              "cuota": 1.11
+            },
+            {
+              "label": "X",
+              "linea": null,
+              "cuota": 6.25
+            },
+            {
+              "label": "2",
+              "linea": null,
+              "cuota": 14
+            }
+          ]
+        },
+        {
+          "tipo": "Total de goles",
+          "opciones": [
+            {
+              "label": "Más de",
+              "linea": 8.5,
+              "cuota": 1.94
+            },
+            {
+              "label": "Menos de",
+              "linea": 8.5,
+              "cuota": 1.7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1030150257,
+      "deporte": "Fútbol",
+      "liga": "Cyber Live Arena (2x4 min)",
+      "partido": "Northern Ireland (Sxitted) - Egipto (Gammi)",
+      "inicio_utc": "2026-12-09T12:38:00Z",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "1",
+              "linea": null,
+              "cuota": 2.9
+            },
+            {
+              "label": "X",
+              "linea": null,
+              "cuota": 2.7
+            },
+            {
+              "label": "2",
+              "linea": null,
+              "cuota": 2.23
+            }
+          ]
+        },
+        {
+          "tipo": "Total de goles",
+          "opciones": [
+            {
+              "label": "Más de",
+              "linea": 3.5,
+              "cuota": 1.54
+            },
+            {
+              "label": "Menos de",
+              "linea": 3.5,
+              "cuota": 2.2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1030150332,
+      "deporte": "Fútbol",
+      "liga": "Cyber Live Arena (2x4 min)",
+      "partido": "Barcelona (shatik666) - Atlético Madrid (Shark)",
+      "inicio_utc": "2026-12-09T12:38:00Z",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "1",
+              "linea": null,
+              "cuota": 16
+            },
+            {
+              "label": "X",
+              "linea": null,
+              "cuota": 7
+            },
+            {
+              "label": "2",
+              "linea": null,
+              "cuota": 1.08
+            }
+          ]
+        },
+        {
+          "tipo": "Total de goles",
+          "opciones": [
+            {
+              "label": "Más de",
+              "linea": 8.5,
+              "cuota": 2.25
+            },
+            {
+              "label": "Menos de",
+              "linea": 8.5,
+              "cuota": 1.52
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1030150331,
+      "deporte": "Fútbol",
+      "liga": "Cyber Live Arena (2x4 min)",
+      "partido": "Real Madrid (Space_17) - Real Betis (aloha)",
+      "inicio_utc": "2026-12-09T12:38:00Z",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "1",
+              "linea": null,
+              "cuota": 6.4
+            },
+            {
+              "label": "X",
+              "linea": null,
+              "cuota": 4.6
+            },
+            {
+              "label": "2",
+              "linea": null,
+              "cuota": 1.29
+            }
+          ]
+        },
+        {
+          "tipo": "Total de goles",
+          "opciones": [
+            {
+              "label": "Más de",
+              "linea": 11.5,
+              "cuota": 1.46
+            },
+            {
+              "label": "Menos de",
+              "linea": 11.5,
+              "cuota": 2.38
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1030146822,
+      "deporte": "Fútbol",
+      "liga": "Esports Battle (2x4min)",
+      "partido": "Atleti (A1ose) - Athletic Club (v1nn)",
+      "inicio_utc": "2026-12-09T12:40:00Z",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "1",
+              "linea": null,
+              "cuota": 2.8
+            },
+            {
+              "label": "X",
+              "linea": null,
+              "cuota": 3.15
+            },
+            {
+              "label": "2",
+              "linea": null,
+              "cuota": 2.02
+            }
+          ]
+        },
+        {
+          "tipo": "Total de goles",
+          "opciones": [
+            {
+              "label": "Más de",
+              "linea": 5.5,
+              "cuota": 1.68
+            },
+            {
+              "label": "Menos de",
+              "linea": 5.5,
+              "cuota": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1030146776,
+      "deporte": "Fútbol",
+      "liga": "Esports Battle (2x4min)",
+      "partido": "Villarreal (cl1vlind) - Real Madrid (dor1an)",
+      "inicio_utc": "2026-12-09T12:40:00Z",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "1",
+              "linea": null,
+              "cuota": 3.8
+            },
+            {
+              "label": "X",
+              "linea": null,
+              "cuota": 2.8
+            },
+            {
+              "label": "2",
+              "linea": null,
+              "cuota": 1.82
+            }
+          ]
+        },
+        {
+          "tipo": "Total de goles",
+          "opciones": [
+            {
+              "label": "Más de",
+              "linea": 5.5,
+              "cuota": 1.46
+            },
+            {
+              "label": "Menos de",
+              "linea": 5.5,
+              "cuota": 2.38
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1030145444,
+      "deporte": "Tenis",
+      "liga": "Sharm El Sheikh",
+      "partido": "Nicola Cucchi - Frederic Schlossmann",
+      "inicio_utc": "2026-12-09T12:40:00Z",
+      "mercados": [
+        {
+          "tipo": "Cuotas del partido",
+          "opciones": [
+            {
+              "label": "Nicola Cucchi",
+              "linea": null,
+              "cuota": 5.3
+            },
+            {
+              "label": "Frederic Schlossmann",
+              "linea": null,
+              "cuota": 1.11
+            }
+          ]
+        },
+        {
+          "tipo": "Hándicap de juegos",
+          "opciones": [
+            {
+              "label": "Nicola Cucchi",
+              "linea": 5.5,
+              "cuota": 1.88
+            },
+            {
+              "label": "Frederic Schlossmann",
+              "linea": -5.5,
+              "cuota": 1.78
+            }
+          ]
+        },
+        {
+          "tipo": "Total de juegos",
+          "opciones": [
+            {
+              "label": "Más de",
+              "linea": 19.5,
+              "cuota": 1.98
+            },
+            {
+              "label": "Menos de",
+              "linea": 19.5,
+              "cuota": 1.7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1030151570,
+      "deporte": "Fútbol",
+      "liga": "División 2",
+      "partido": "Weg Taif SC - Al Rayyan",
+      "inicio_utc": "2026-12-09T12:41:00Z",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "1",
+              "linea": null,
+              "cuota": 1.67
+            },
+            {
+              "label": "X",
+              "linea": null,
+              "cuota": 3.45
+            },
+            {
+              "label": "2",
+              "linea": null,
+              "cuota": 4.1
             }
           ]
         },
@@ -1398,12 +924,286 @@
             {
               "label": "Más de",
               "linea": 2.5,
-              "cuota": 2.2
+              "cuota": 1.7
             },
             {
               "label": "Menos de",
               "linea": 2.5,
-              "cuota": 1.53
+              "cuota": 1.91
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1029989891,
+      "deporte": "Fútbol",
+      "liga": "2ª División",
+      "partido": "Porto El Sokhna SC - MS Aga",
+      "inicio_utc": "2026-12-09T12:41:00Z",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "1",
+              "linea": null,
+              "cuota": 1.98
+            },
+            {
+              "label": "X",
+              "linea": null,
+              "cuota": 3.2
+            },
+            {
+              "label": "2",
+              "linea": null,
+              "cuota": 3.1
+            }
+          ]
+        },
+        {
+          "tipo": "Total de goles",
+          "opciones": [
+            {
+              "label": "Más de",
+              "linea": 2.5,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de",
+              "linea": 2.5,
+              "cuota": 1.71
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1030147085,
+      "deporte": "Fútbol",
+      "liga": "Esports Battle (2x4min)",
+      "partido": "Sporting CP (dirowe) - Porto (berg)",
+      "inicio_utc": "2026-12-09T12:42:00Z",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "1",
+              "linea": null,
+              "cuota": 1.87
+            },
+            {
+              "label": "X",
+              "linea": null,
+              "cuota": 4.9
+            },
+            {
+              "label": "2",
+              "linea": null,
+              "cuota": 2.35
+            }
+          ]
+        },
+        {
+          "tipo": "Total de goles",
+          "opciones": [
+            {
+              "label": "Más de",
+              "linea": 7.5,
+              "cuota": 2.2
+            },
+            {
+              "label": "Menos de",
+              "linea": 7.5,
+              "cuota": 1.55
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1030147099,
+      "deporte": "Fútbol",
+      "liga": "Esports Battle (2x4min)",
+      "partido": "Vitoria SC (Smetana) - Braga (saportj)",
+      "inicio_utc": "2026-12-09T12:42:00Z",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "1",
+              "linea": null,
+              "cuota": 1.15
+            },
+            {
+              "label": "X",
+              "linea": null,
+              "cuota": 7
+            },
+            {
+              "label": "2",
+              "linea": null,
+              "cuota": 7.5
+            }
+          ]
+        },
+        {
+          "tipo": "Total de goles",
+          "opciones": [
+            {
+              "label": "Más de",
+              "linea": 7.5,
+              "cuota": 1.81
+            },
+            {
+              "label": "Menos de",
+              "linea": 7.5,
+              "cuota": 1.83
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1030145455,
+      "deporte": "Tenis",
+      "liga": "Sharm El Sheikh",
+      "partido": "Luke Hooper - Alec Beckley",
+      "inicio_utc": "2026-12-09T12:42:00Z",
+      "mercados": [
+        {
+          "tipo": "Cuotas del partido",
+          "opciones": [
+            {
+              "label": "Luke Hooper",
+              "linea": null,
+              "cuota": 5.25
+            },
+            {
+              "label": "Alec Beckley",
+              "linea": null,
+              "cuota": 1.11
+            }
+          ]
+        },
+        {
+          "tipo": "Hándicap de juegos",
+          "opciones": [
+            {
+              "label": "Luke Hooper",
+              "linea": 5.5,
+              "cuota": 1.87
+            },
+            {
+              "label": "Alec Beckley",
+              "linea": -5.5,
+              "cuota": 1.78
+            }
+          ]
+        },
+        {
+          "tipo": "Total de juegos",
+          "opciones": [
+            {
+              "label": "Más de",
+              "linea": 19.5,
+              "cuota": 1.85
+            },
+            {
+              "label": "Menos de",
+              "linea": 19.5,
+              "cuota": 1.81
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1030147012,
+      "deporte": "Fútbol",
+      "liga": "Batalla eSports (2x6min)",
+      "partido": "Liverpool (v1nniePuh) - Bayern Munchen (flamez)",
+      "inicio_utc": "2026-12-09T12:44:00Z",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "1",
+              "linea": null,
+              "cuota": 1.9
+            },
+            {
+              "label": "X",
+              "linea": null,
+              "cuota": 5.5
+            },
+            {
+              "label": "2",
+              "linea": null,
+              "cuota": 2.2
+            }
+          ]
+        },
+        {
+          "tipo": "Total de goles",
+          "opciones": [
+            {
+              "label": "Más de",
+              "linea": 9.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de",
+              "linea": 9.5,
+              "cuota": 1.75
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1030072634,
+      "deporte": "Fútbol",
+      "liga": "Premier League sub-22",
+      "partido": "Eastern District SA Sub-22 - Hong Kong Rangers FC Sub-22",
+      "inicio_utc": "2026-12-09T12:45:00Z",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "1",
+              "linea": null,
+              "cuota": 3.55
+            },
+            {
+              "label": "X",
+              "linea": null,
+              "cuota": 3.9
+            },
+            {
+              "label": "2",
+              "linea": null,
+              "cuota": 1.7
+            }
+          ]
+        },
+        {
+          "tipo": "Total de goles",
+          "opciones": [
+            {
+              "label": "Más de",
+              "linea": 3.5,
+              "cuota": 2.02
+            },
+            {
+              "label": "Menos de",
+              "linea": 3.5,
+              "cuota": 1.64
             }
           ]
         }
@@ -1414,7 +1214,7 @@
       "deporte": "Fútbol",
       "liga": "2ª División",
       "partido": "Nogoom El Mostakbal - Orange Sport FSI",
-      "inicio_utc": "2026-12-09T12:30:00Z",
+      "inicio_utc": "2026-12-09T12:46:00Z",
       "mercados": [
         {
           "tipo": "Resultado Final",
@@ -1448,1115 +1248,6 @@
               "label": "Menos de",
               "linea": 2.5,
               "cuota": 1.96
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 1029989891,
-      "deporte": "Fútbol",
-      "liga": "2ª División",
-      "partido": "Porto El Sokhna SC - MS Aga",
-      "inicio_utc": "2026-12-09T12:30:00Z",
-      "mercados": [
-        {
-          "tipo": "Resultado Final",
-          "opciones": [
-            {
-              "label": "1",
-              "linea": null,
-              "cuota": 2.17
-            },
-            {
-              "label": "X",
-              "linea": null,
-              "cuota": 3.2
-            },
-            {
-              "label": "2",
-              "linea": null,
-              "cuota": 2.8
-            }
-          ]
-        },
-        {
-          "tipo": "Total de goles",
-          "opciones": [
-            {
-              "label": "Más de",
-              "linea": 2.5,
-              "cuota": 1.85
-            },
-            {
-              "label": "Menos de",
-              "linea": 2.5,
-              "cuota": 1.75
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 1030147053,
-      "deporte": "Fútbol",
-      "liga": "Esports Battle (2x4min)",
-      "partido": "Braga (saportj) - Sporting CP (dirowe)",
-      "inicio_utc": "2026-12-09T12:30:00Z",
-      "mercados": [
-        {
-          "tipo": "Resultado Final",
-          "opciones": [
-            {
-              "label": "1",
-              "linea": null,
-              "cuota": 2.32
-            },
-            {
-              "label": "X",
-              "linea": null,
-              "cuota": 5.6
-            },
-            {
-              "label": "2",
-              "linea": null,
-              "cuota": 1.89
-            }
-          ]
-        },
-        {
-          "tipo": "Total de goles",
-          "opciones": [
-            {
-              "label": "Más de",
-              "linea": 6.5,
-              "cuota": 2.08
-            },
-            {
-              "label": "Menos de",
-              "linea": 6.5,
-              "cuota": 1.64
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 1030135336,
-      "deporte": "Tenis",
-      "liga": "Trnava",
-      "partido": "Nikolai Barsukov - Calvin Hemery",
-      "inicio_utc": "2026-12-09T12:30:00Z",
-      "mercados": [
-        {
-          "tipo": "Cuotas del partido",
-          "opciones": [
-            {
-              "label": "Calvin Hemery",
-              "linea": null,
-              "cuota": 1.18
-            },
-            {
-              "label": "Nikolai Barsukov",
-              "linea": null,
-              "cuota": 4.7
-            }
-          ]
-        },
-        {
-          "tipo": "Total de juegos",
-          "opciones": [
-            {
-              "label": "Más de",
-              "linea": 20.5,
-              "cuota": 1.82
-            },
-            {
-              "label": "Menos de",
-              "linea": 20.5,
-              "cuota": 1.91
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 1030114823,
-      "deporte": "Tenis",
-      "liga": "Trnava",
-      "partido": "Lui Maxted - Tomas Talajka",
-      "inicio_utc": "2026-12-09T12:30:00Z",
-      "mercados": [
-        {
-          "tipo": "Cuotas del partido",
-          "opciones": [
-            {
-              "label": "Lui Maxted",
-              "linea": null,
-              "cuota": 1.03
-            },
-            {
-              "label": "Tomas Talajka",
-              "linea": null,
-              "cuota": 12.5
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 1030120942,
-      "deporte": "Tenis",
-      "liga": "Portugal",
-      "partido": "Victoria Borodulina - Natalija Senic",
-      "inicio_utc": "2026-12-09T12:30:00Z",
-      "mercados": [
-        {
-          "tipo": "Cuotas del partido",
-          "opciones": [
-            {
-              "label": "Victoria Borodulina",
-              "linea": null,
-              "cuota": 10.5
-            },
-            {
-              "label": "Natalija Senic",
-              "linea": null,
-              "cuota": 1.04
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 1030144505,
-      "deporte": "Tenis",
-      "liga": "Trnava",
-      "partido": "Milos Karol - Antoine Ghibaudo",
-      "inicio_utc": "2026-12-09T12:30:00Z",
-      "mercados": [
-        {
-          "tipo": "Cuotas del partido",
-          "opciones": [
-            {
-              "label": "Antoine Ghibaudo",
-              "linea": null,
-              "cuota": 2.18
-            },
-            {
-              "label": "Milos Karol",
-              "linea": null,
-              "cuota": 1.65
-            }
-          ]
-        },
-        {
-          "tipo": "Hándicap de juegos",
-          "opciones": [
-            {
-              "label": "Milos Karol",
-              "linea": -1.5,
-              "cuota": 1.79
-            },
-            {
-              "label": "Antoine Ghibaudo",
-              "linea": 1.5,
-              "cuota": 1.96
-            }
-          ]
-        },
-        {
-          "tipo": "Total de juegos",
-          "opciones": [
-            {
-              "label": "Más de",
-              "linea": 22.5,
-              "cuota": 1.83
-            },
-            {
-              "label": "Menos de",
-              "linea": 22.5,
-              "cuota": 1.89
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 1030147254,
-      "deporte": "Tenis",
-      "liga": "Monastir",
-      "partido": "Felix Balshaw - Fausto Tabacco",
-      "inicio_utc": "2026-12-09T12:30:00Z",
-      "mercados": [
-        {
-          "tipo": "Cuotas del partido",
-          "opciones": [
-            {
-              "label": "Fausto Tabacco",
-              "linea": null,
-              "cuota": 3.3
-            },
-            {
-              "label": "Felix Balshaw",
-              "linea": null,
-              "cuota": 1.32
-            }
-          ]
-        },
-        {
-          "tipo": "Hándicap de juegos",
-          "opciones": [
-            {
-              "label": "Felix Balshaw",
-              "linea": -4.5,
-              "cuota": 2.04
-            },
-            {
-              "label": "Fausto Tabacco",
-              "linea": 4.5,
-              "cuota": 1.73
-            }
-          ]
-        },
-        {
-          "tipo": "Total de juegos",
-          "opciones": [
-            {
-              "label": "Más de",
-              "linea": 21.5,
-              "cuota": 1.89
-            },
-            {
-              "label": "Menos de",
-              "linea": 21.5,
-              "cuota": 1.83
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 1030146687,
-      "deporte": "Tenis",
-      "liga": "Sharm El Sheikh",
-      "partido": "Stephanie Judith Visscher - Laima Vladson",
-      "inicio_utc": "2026-12-09T12:31:00Z",
-      "mercados": [
-        {
-          "tipo": "Cuotas del partido",
-          "opciones": [
-            {
-              "label": "Stephanie Judith Visscher",
-              "linea": null,
-              "cuota": 1.5
-            },
-            {
-              "label": "Laima Vladson",
-              "linea": null,
-              "cuota": 2.38
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 1030155968,
-      "deporte": "Fútbol",
-      "liga": "Esports Battle (2x4min)",
-      "partido": "Man Utd (Jokadinho) - Nottm Forest (Maslja)",
-      "inicio_utc": "2026-12-09T12:34:00Z",
-      "mercados": [
-        {
-          "tipo": "Resultado Final",
-          "opciones": [
-            {
-              "label": "1",
-              "linea": null,
-              "cuota": 2.7
-            },
-            {
-              "label": "X",
-              "linea": null,
-              "cuota": 5.5
-            },
-            {
-              "label": "2",
-              "linea": null,
-              "cuota": 1.71
-            }
-          ]
-        },
-        {
-          "tipo": "Total de goles",
-          "opciones": [
-            {
-              "label": "Más de",
-              "linea": 6.5,
-              "cuota": 1.79
-            },
-            {
-              "label": "Menos de",
-              "linea": 6.5,
-              "cuota": 1.87
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 1030155977,
-      "deporte": "Fútbol",
-      "liga": "Esports Battle (2x4min)",
-      "partido": "Newcastle (Paka) - Brighton (borees)",
-      "inicio_utc": "2026-12-09T12:34:00Z",
-      "mercados": [
-        {
-          "tipo": "Resultado Final",
-          "opciones": [
-            {
-              "label": "1",
-              "linea": null,
-              "cuota": 2.4
-            },
-            {
-              "label": "X",
-              "linea": null,
-              "cuota": 4.4
-            },
-            {
-              "label": "2",
-              "linea": null,
-              "cuota": 1.98
-            }
-          ]
-        },
-        {
-          "tipo": "Total de goles",
-          "opciones": [
-            {
-              "label": "Más de",
-              "linea": 5.5,
-              "cuota": 1.84
-            },
-            {
-              "label": "Menos de",
-              "linea": 5.5,
-              "cuota": 1.83
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 1028788341,
-      "deporte": "Fútbol",
-      "liga": "División 2",
-      "partido": "Hetten FC - Al-Ain",
-      "inicio_utc": "2026-12-09T12:35:00Z",
-      "mercados": [
-        {
-          "tipo": "Resultado Final",
-          "opciones": [
-            {
-              "label": "1",
-              "linea": null,
-              "cuota": 6.25
-            },
-            {
-              "label": "X",
-              "linea": null,
-              "cuota": 3.9
-            },
-            {
-              "label": "2",
-              "linea": null,
-              "cuota": 1.43
-            }
-          ]
-        },
-        {
-          "tipo": "Total de goles",
-          "opciones": [
-            {
-              "label": "Más de",
-              "linea": 2.5,
-              "cuota": 1.77
-            },
-            {
-              "label": "Menos de",
-              "linea": 2.5,
-              "cuota": 1.86
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 1030146858,
-      "deporte": "Fútbol",
-      "liga": "Esports Battle (2x4min)",
-      "partido": "Man City (Uncle) - Juventus (Wboy)",
-      "inicio_utc": "2026-12-09T12:37:00Z",
-      "mercados": [
-        {
-          "tipo": "Resultado Final",
-          "opciones": [
-            {
-              "label": "1",
-              "linea": null,
-              "cuota": 2.08
-            },
-            {
-              "label": "X",
-              "linea": null,
-              "cuota": 3.45
-            },
-            {
-              "label": "2",
-              "linea": null,
-              "cuota": 2.63
-            }
-          ]
-        },
-        {
-          "tipo": "Total de goles",
-          "opciones": [
-            {
-              "label": "Más de",
-              "linea": 6.5,
-              "cuota": 2.08
-            },
-            {
-              "label": "Menos de",
-              "linea": 6.5,
-              "cuota": 1.63
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 1030150414,
-      "deporte": "Fútbol",
-      "liga": "Cyber Live Arena (2x4 min)",
-      "partido": "Lille (Xellark) - Marseille (Nona)",
-      "inicio_utc": "2026-12-09T12:38:00Z",
-      "mercados": [
-        {
-          "tipo": "Resultado Final",
-          "opciones": [
-            {
-              "label": "1",
-              "linea": null,
-              "cuota": 2.12
-            },
-            {
-              "label": "X",
-              "linea": null,
-              "cuota": 4.5
-            },
-            {
-              "label": "2",
-              "linea": null,
-              "cuota": 2.2
-            }
-          ]
-        },
-        {
-          "tipo": "Total de goles",
-          "opciones": [
-            {
-              "label": "Más de",
-              "linea": 7.5,
-              "cuota": 2.07
-            },
-            {
-              "label": "Menos de",
-              "linea": 7.5,
-              "cuota": 1.62
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 1030150415,
-      "deporte": "Fútbol",
-      "liga": "Cyber Live Arena (2x4 min)",
-      "partido": "Lyon (Solowei13) - PSG (Shot)",
-      "inicio_utc": "2026-12-09T12:38:00Z",
-      "mercados": [
-        {
-          "tipo": "Resultado Final",
-          "opciones": [
-            {
-              "label": "1",
-              "linea": null,
-              "cuota": 2.12
-            },
-            {
-              "label": "X",
-              "linea": null,
-              "cuota": 4.7
-            },
-            {
-              "label": "2",
-              "linea": null,
-              "cuota": 2.17
-            }
-          ]
-        },
-        {
-          "tipo": "Total de goles",
-          "opciones": [
-            {
-              "label": "Más de",
-              "linea": 7.5,
-              "cuota": 1.95
-            },
-            {
-              "label": "Menos de",
-              "linea": 7.5,
-              "cuota": 1.71
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 1030150256,
-      "deporte": "Fútbol",
-      "liga": "Cyber Live Arena (2x4 min)",
-      "partido": "Finlandia (T3RZ) - Nueva Zelanda (drksd3)",
-      "inicio_utc": "2026-12-09T12:38:00Z",
-      "mercados": [
-        {
-          "tipo": "Resultado Final",
-          "opciones": [
-            {
-              "label": "1",
-              "linea": null,
-              "cuota": 2.12
-            },
-            {
-              "label": "X",
-              "linea": null,
-              "cuota": 4.8
-            },
-            {
-              "label": "2",
-              "linea": null,
-              "cuota": 2.14
-            }
-          ]
-        },
-        {
-          "tipo": "Total de goles",
-          "opciones": [
-            {
-              "label": "Más de",
-              "linea": 7.5,
-              "cuota": 1.66
-            },
-            {
-              "label": "Menos de",
-              "linea": 7.5,
-              "cuota": 2.02
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 1030150257,
-      "deporte": "Fútbol",
-      "liga": "Cyber Live Arena (2x4 min)",
-      "partido": "Northern Ireland (Sxitted) - Egipto (Gammi)",
-      "inicio_utc": "2026-12-09T12:38:00Z",
-      "mercados": [
-        {
-          "tipo": "Resultado Final",
-          "opciones": [
-            {
-              "label": "1",
-              "linea": null,
-              "cuota": 2.75
-            },
-            {
-              "label": "X",
-              "linea": null,
-              "cuota": 4.7
-            },
-            {
-              "label": "2",
-              "linea": null,
-              "cuota": 1.76
-            }
-          ]
-        },
-        {
-          "tipo": "Total de goles",
-          "opciones": [
-            {
-              "label": "Más de",
-              "linea": 6.5,
-              "cuota": 1.78
-            },
-            {
-              "label": "Menos de",
-              "linea": 6.5,
-              "cuota": 1.86
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 1030150332,
-      "deporte": "Fútbol",
-      "liga": "Cyber Live Arena (2x4 min)",
-      "partido": "Barcelona (shatik666) - Atlético Madrid (Shark)",
-      "inicio_utc": "2026-12-09T12:38:00Z",
-      "mercados": [
-        {
-          "tipo": "Resultado Final",
-          "opciones": [
-            {
-              "label": "1",
-              "linea": null,
-              "cuota": 2.45
-            },
-            {
-              "label": "X",
-              "linea": null,
-              "cuota": 4.6
-            },
-            {
-              "label": "2",
-              "linea": null,
-              "cuota": 1.93
-            }
-          ]
-        },
-        {
-          "tipo": "Total de goles",
-          "opciones": [
-            {
-              "label": "Más de",
-              "linea": 6.5,
-              "cuota": 1.74
-            },
-            {
-              "label": "Menos de",
-              "linea": 6.5,
-              "cuota": 1.91
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 1030150331,
-      "deporte": "Fútbol",
-      "liga": "Cyber Live Arena (2x4 min)",
-      "partido": "Real Madrid (Space_17) - Real Betis (aloha)",
-      "inicio_utc": "2026-12-09T12:38:00Z",
-      "mercados": [
-        {
-          "tipo": "Resultado Final",
-          "opciones": [
-            {
-              "label": "1",
-              "linea": null,
-              "cuota": 3.2
-            },
-            {
-              "label": "X",
-              "linea": null,
-              "cuota": 5.2
-            },
-            {
-              "label": "2",
-              "linea": null,
-              "cuota": 1.58
-            }
-          ]
-        },
-        {
-          "tipo": "Total de goles",
-          "opciones": [
-            {
-              "label": "Más de",
-              "linea": 7.5,
-              "cuota": 1.86
-            },
-            {
-              "label": "Menos de",
-              "linea": 7.5,
-              "cuota": 1.79
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 1030151570,
-      "deporte": "Fútbol",
-      "liga": "División 2",
-      "partido": "Weg Taif SC - Al Rayyan",
-      "inicio_utc": "2026-12-09T12:40:00Z",
-      "mercados": [
-        {
-          "tipo": "Resultado Final",
-          "opciones": [
-            {
-              "label": "1",
-              "linea": null,
-              "cuota": 1.74
-            },
-            {
-              "label": "X",
-              "linea": null,
-              "cuota": 3.5
-            },
-            {
-              "label": "2",
-              "linea": null,
-              "cuota": 3.85
-            }
-          ]
-        },
-        {
-          "tipo": "Total de goles",
-          "opciones": [
-            {
-              "label": "Más de",
-              "linea": 2.5,
-              "cuota": 1.73
-            },
-            {
-              "label": "Menos de",
-              "linea": 2.5,
-              "cuota": 1.9
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 1030146822,
-      "deporte": "Fútbol",
-      "liga": "Esports Battle (2x4min)",
-      "partido": "Atleti (A1ose) - Athletic Club (v1nn)",
-      "inicio_utc": "2026-12-09T12:40:00Z",
-      "mercados": [
-        {
-          "tipo": "Resultado Final",
-          "opciones": [
-            {
-              "label": "1",
-              "linea": null,
-              "cuota": 2.7
-            },
-            {
-              "label": "X",
-              "linea": null,
-              "cuota": 4.2
-            },
-            {
-              "label": "2",
-              "linea": null,
-              "cuota": 1.85
-            }
-          ]
-        },
-        {
-          "tipo": "Total de goles",
-          "opciones": [
-            {
-              "label": "Más de",
-              "linea": 7.5,
-              "cuota": 1.93
-            },
-            {
-              "label": "Menos de",
-              "linea": 7.5,
-              "cuota": 1.75
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 1030146776,
-      "deporte": "Fútbol",
-      "liga": "Esports Battle (2x4min)",
-      "partido": "Villarreal (cl1vlind) - Real Madrid (dor1an)",
-      "inicio_utc": "2026-12-09T12:40:00Z",
-      "mercados": [
-        {
-          "tipo": "Resultado Final",
-          "opciones": [
-            {
-              "label": "1",
-              "linea": null,
-              "cuota": 1.9
-            },
-            {
-              "label": "X",
-              "linea": null,
-              "cuota": 3.5
-            },
-            {
-              "label": "2",
-              "linea": null,
-              "cuota": 2.95
-            }
-          ]
-        },
-        {
-          "tipo": "Total de goles",
-          "opciones": [
-            {
-              "label": "Más de",
-              "linea": 6.5,
-              "cuota": 2.18
-            },
-            {
-              "label": "Menos de",
-              "linea": 6.5,
-              "cuota": 1.56
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 1030147746,
-      "deporte": "Tenis",
-      "liga": "Copenhagen",
-      "partido": "Daniel De Jonge - Carl Emil Overbeck",
-      "inicio_utc": "2026-12-09T12:40:00Z",
-      "mercados": [
-        {
-          "tipo": "Cuotas del partido",
-          "opciones": [
-            {
-              "label": "Daniel De Jonge",
-              "linea": null,
-              "cuota": 3.05
-            },
-            {
-              "label": "Carl Emil Overbeck",
-              "linea": null,
-              "cuota": 1.36
-            }
-          ]
-        },
-        {
-          "tipo": "Hándicap de juegos",
-          "opciones": [
-            {
-              "label": "Daniel De Jonge",
-              "linea": 3.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Carl Emil Overbeck",
-              "linea": -3.5,
-              "cuota": 1.84
-            }
-          ]
-        },
-        {
-          "tipo": "Total de juegos",
-          "opciones": [
-            {
-              "label": "Más de",
-              "linea": 22.5,
-              "cuota": 1.95
-            },
-            {
-              "label": "Menos de",
-              "linea": 22.5,
-              "cuota": 1.78
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 1030147085,
-      "deporte": "Fútbol",
-      "liga": "Esports Battle (2x4min)",
-      "partido": "Sporting CP (dirowe) - Porto (berg)",
-      "inicio_utc": "2026-12-09T12:42:00Z",
-      "mercados": [
-        {
-          "tipo": "Resultado Final",
-          "opciones": [
-            {
-              "label": "1",
-              "linea": null,
-              "cuota": 1.87
-            },
-            {
-              "label": "X",
-              "linea": null,
-              "cuota": 5.6
-            },
-            {
-              "label": "2",
-              "linea": null,
-              "cuota": 2.33
-            }
-          ]
-        },
-        {
-          "tipo": "Total de goles",
-          "opciones": [
-            {
-              "label": "Más de",
-              "linea": 7.5,
-              "cuota": 2.06
-            },
-            {
-              "label": "Menos de",
-              "linea": 7.5,
-              "cuota": 1.63
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 1030147099,
-      "deporte": "Fútbol",
-      "liga": "Esports Battle (2x4min)",
-      "partido": "Vitoria SC (Smetana) - Braga (saportj)",
-      "inicio_utc": "2026-12-09T12:42:00Z",
-      "mercados": [
-        {
-          "tipo": "Resultado Final",
-          "opciones": [
-            {
-              "label": "1",
-              "linea": null,
-              "cuota": 1.32
-            },
-            {
-              "label": "X",
-              "linea": null,
-              "cuota": 6
-            },
-            {
-              "label": "2",
-              "linea": null,
-              "cuota": 4.4
-            }
-          ]
-        },
-        {
-          "tipo": "Total de goles",
-          "opciones": [
-            {
-              "label": "Más de",
-              "linea": 6.5,
-              "cuota": 2
-            },
-            {
-              "label": "Menos de",
-              "linea": 6.5,
-              "cuota": 1.68
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 1030147012,
-      "deporte": "Fútbol",
-      "liga": "Batalla eSports (2x6min)",
-      "partido": "Liverpool (v1nniePuh) - Bayern Munchen (flamez)",
-      "inicio_utc": "2026-12-09T12:44:00Z",
-      "mercados": [
-        {
-          "tipo": "Resultado Final",
-          "opciones": [
-            {
-              "label": "1",
-              "linea": null,
-              "cuota": 1.97
-            },
-            {
-              "label": "X",
-              "linea": null,
-              "cuota": 5.4
-            },
-            {
-              "label": "2",
-              "linea": null,
-              "cuota": 2.23
-            }
-          ]
-        },
-        {
-          "tipo": "Total de goles",
-          "opciones": [
-            {
-              "label": "Más de",
-              "linea": 9.5,
-              "cuota": 1.96
-            },
-            {
-              "label": "Menos de",
-              "linea": 9.5,
-              "cuota": 1.71
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 1030072634,
-      "deporte": "Fútbol",
-      "liga": "Premier League sub-22",
-      "partido": "Eastern District SA Sub-22 - Hong Kong Rangers FC Sub-22",
-      "inicio_utc": "2026-12-09T12:45:00Z",
-      "mercados": [
-        {
-          "tipo": "Resultado Final",
-          "opciones": [
-            {
-              "label": "1",
-              "linea": null,
-              "cuota": 3.55
-            },
-            {
-              "label": "X",
-              "linea": null,
-              "cuota": 3.85
-            },
-            {
-              "label": "2",
-              "linea": null,
-              "cuota": 1.68
-            }
-          ]
-        },
-        {
-          "tipo": "Total de goles",
-          "opciones": [
-            {
-              "label": "Más de",
-              "linea": 3.5,
-              "cuota": 2.02
-            },
-            {
-              "label": "Menos de",
-              "linea": 3.5,
-              "cuota": 1.64
             }
           ]
         }
@@ -2959,6 +1650,177 @@
       ]
     },
     {
+      "id": 1030135336,
+      "deporte": "Tenis",
+      "liga": "Trnava",
+      "partido": "Nikolai Barsukov - Calvin Hemery",
+      "inicio_utc": "2026-12-09T12:50:00Z",
+      "mercados": [
+        {
+          "tipo": "Cuotas del partido",
+          "opciones": [
+            {
+              "label": "Calvin Hemery",
+              "linea": null,
+              "cuota": 1.18
+            },
+            {
+              "label": "Nikolai Barsukov",
+              "linea": null,
+              "cuota": 4.7
+            }
+          ]
+        },
+        {
+          "tipo": "Total de juegos",
+          "opciones": [
+            {
+              "label": "Más de",
+              "linea": 20.5,
+              "cuota": 1.82
+            },
+            {
+              "label": "Menos de",
+              "linea": 20.5,
+              "cuota": 1.91
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1030114823,
+      "deporte": "Tenis",
+      "liga": "Trnava",
+      "partido": "Lui Maxted - Tomas Talajka",
+      "inicio_utc": "2026-12-09T12:50:00Z",
+      "mercados": [
+        {
+          "tipo": "Cuotas del partido",
+          "opciones": [
+            {
+              "label": "Lui Maxted",
+              "linea": null,
+              "cuota": 1.03
+            },
+            {
+              "label": "Tomas Talajka",
+              "linea": null,
+              "cuota": 12.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1030147746,
+      "deporte": "Tenis",
+      "liga": "Copenhagen",
+      "partido": "Daniel De Jonge - Carl Emil Overbeck",
+      "inicio_utc": "2026-12-09T12:50:00Z",
+      "mercados": [
+        {
+          "tipo": "Cuotas del partido",
+          "opciones": [
+            {
+              "label": "Daniel De Jonge",
+              "linea": null,
+              "cuota": 3.05
+            },
+            {
+              "label": "Carl Emil Overbeck",
+              "linea": null,
+              "cuota": 1.36
+            }
+          ]
+        },
+        {
+          "tipo": "Hándicap de juegos",
+          "opciones": [
+            {
+              "label": "Daniel De Jonge",
+              "linea": 3.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Carl Emil Overbeck",
+              "linea": -3.5,
+              "cuota": 1.84
+            }
+          ]
+        },
+        {
+          "tipo": "Total de juegos",
+          "opciones": [
+            {
+              "label": "Más de",
+              "linea": 22.5,
+              "cuota": 1.95
+            },
+            {
+              "label": "Menos de",
+              "linea": 22.5,
+              "cuota": 1.78
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1030147254,
+      "deporte": "Tenis",
+      "liga": "Monastir",
+      "partido": "Felix Balshaw - Fausto Tabacco",
+      "inicio_utc": "2026-12-09T12:50:00Z",
+      "mercados": [
+        {
+          "tipo": "Cuotas del partido",
+          "opciones": [
+            {
+              "label": "Fausto Tabacco",
+              "linea": null,
+              "cuota": 3.3
+            },
+            {
+              "label": "Felix Balshaw",
+              "linea": null,
+              "cuota": 1.32
+            }
+          ]
+        },
+        {
+          "tipo": "Hándicap de juegos",
+          "opciones": [
+            {
+              "label": "Felix Balshaw",
+              "linea": -4.5,
+              "cuota": 2.04
+            },
+            {
+              "label": "Fausto Tabacco",
+              "linea": 4.5,
+              "cuota": 1.73
+            }
+          ]
+        },
+        {
+          "tipo": "Total de juegos",
+          "opciones": [
+            {
+              "label": "Más de",
+              "linea": 21.5,
+              "cuota": 1.89
+            },
+            {
+              "label": "Menos de",
+              "linea": 21.5,
+              "cuota": 1.83
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": 1030146798,
       "deporte": "Fútbol",
       "liga": "Esports Battle (2x4min)",
@@ -3047,6 +1909,50 @@
       ]
     },
     {
+      "id": 1030147098,
+      "deporte": "Fútbol",
+      "liga": "Esports Battle (2x4min)",
+      "partido": "Porto (berg) - Vitoria SC (Smetana)",
+      "inicio_utc": "2026-12-09T12:54:00Z",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "1",
+              "linea": null,
+              "cuota": 2.75
+            },
+            {
+              "label": "X",
+              "linea": null,
+              "cuota": 5.6
+            },
+            {
+              "label": "2",
+              "linea": null,
+              "cuota": 1.68
+            }
+          ]
+        },
+        {
+          "tipo": "Total de goles",
+          "opciones": [
+            {
+              "label": "Más de",
+              "linea": 6.5,
+              "cuota": 2.05
+            },
+            {
+              "label": "Menos de",
+              "linea": 6.5,
+              "cuota": 1.66
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": 1030147046,
       "deporte": "Fútbol",
       "liga": "Esports Battle (2x4min)",
@@ -3085,6 +1991,50 @@
               "label": "Menos de",
               "linea": 6.5,
               "cuota": 1.85
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1030155976,
+      "deporte": "Fútbol",
+      "liga": "Esports Battle (2x4min)",
+      "partido": "Aston Villa (Bjela) - Brighton (borees)",
+      "inicio_utc": "2026-12-09T12:58:00Z",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "1",
+              "linea": null,
+              "cuota": 2.6
+            },
+            {
+              "label": "X",
+              "linea": null,
+              "cuota": 4
+            },
+            {
+              "label": "2",
+              "linea": null,
+              "cuota": 1.95
+            }
+          ]
+        },
+        {
+          "tipo": "Total de goles",
+          "opciones": [
+            {
+              "label": "Más de",
+              "linea": 5.5,
+              "cuota": 1.74
+            },
+            {
+              "label": "Menos de",
+              "linea": 5.5,
+              "cuota": 1.94
             }
           ]
         }
@@ -3191,17 +2141,17 @@
             {
               "label": "1",
               "linea": null,
-              "cuota": 1.8
+              "cuota": 1.78
             },
             {
               "label": "X",
               "linea": null,
-              "cuota": 3.75
+              "cuota": 3.85
             },
             {
               "label": "2",
               "linea": null,
-              "cuota": 3.4
+              "cuota": 3.45
             }
           ]
         },
@@ -3216,7 +2166,7 @@
             {
               "label": "Menos de",
               "linea": 3.5,
-              "cuota": 1.97
+              "cuota": 1.96
             }
           ]
         }
@@ -3499,17 +2449,17 @@
             {
               "label": "1",
               "linea": null,
-              "cuota": 4.5
+              "cuota": 4.7
             },
             {
               "label": "X",
               "linea": null,
-              "cuota": 4.3
+              "cuota": 4.4
             },
             {
               "label": "2",
               "linea": null,
-              "cuota": 1.5
+              "cuota": 1.49
             }
           ]
         },
@@ -3519,12 +2469,12 @@
             {
               "label": "Más de",
               "linea": 3.5,
-              "cuota": 1.71
+              "cuota": 1.72
             },
             {
               "label": "Menos de",
               "linea": 3.5,
-              "cuota": 1.91
+              "cuota": 1.89
             }
           ]
         }
@@ -3690,12 +2640,12 @@
             {
               "label": "Absheron Lions",
               "linea": 6.5,
-              "cuota": 1.81
+              "cuota": 1.83
             },
             {
               "label": "Bakken Bears",
               "linea": -6.5,
-              "cuota": 1.9
+              "cuota": 1.87
             }
           ]
         },
@@ -3705,12 +2655,12 @@
             {
               "label": "Más de",
               "linea": 173.5,
-              "cuota": 1.9
+              "cuota": 1.78
             },
             {
               "label": "Menos de",
               "linea": 173.5,
-              "cuota": 1.8
+              "cuota": 1.93
             }
           ]
         }
@@ -3783,78 +2733,6 @@
               "label": "Gabriela Kawano Cho",
               "linea": null,
               "cuota": 5.8
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 1030149123,
-      "deporte": "Tenis",
-      "liga": "Punta Cana",
-      "partido": "Ann Akasha Ceuca - Jule Niemeier",
-      "inicio_utc": "2026-12-09T13:00:00Z",
-      "mercados": [
-        {
-          "tipo": "Cuotas del partido",
-          "opciones": [
-            {
-              "label": "Ann Akasha Ceuca",
-              "linea": null,
-              "cuota": 4.75
-            },
-            {
-              "label": "Jule Niemeier",
-              "linea": null,
-              "cuota": 1.15
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 1030149130,
-      "deporte": "Tenis",
-      "liga": "Punta Cana",
-      "partido": "Maria Herazo Gonzalez - Daria Egorova",
-      "inicio_utc": "2026-12-09T13:00:00Z",
-      "mercados": [
-        {
-          "tipo": "Cuotas del partido",
-          "opciones": [
-            {
-              "label": "Maria Herazo Gonzalez",
-              "linea": null,
-              "cuota": 8.5
-            },
-            {
-              "label": "Daria Egorova",
-              "linea": null,
-              "cuota": 1.05
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 1030149129,
-      "deporte": "Tenis",
-      "liga": "Punta Cana",
-      "partido": "Gaia Maduzzi - Maria Berlanga Bandera",
-      "inicio_utc": "2026-12-09T13:00:00Z",
-      "mercados": [
-        {
-          "tipo": "Cuotas del partido",
-          "opciones": [
-            {
-              "label": "Gaia Maduzzi",
-              "linea": null,
-              "cuota": 1.18
-            },
-            {
-              "label": "Maria Berlanga Bandera",
-              "linea": null,
-              "cuota": 4.2
             }
           ]
         }
@@ -4041,6 +2919,270 @@
               "label": "Menos de",
               "linea": 6.5,
               "cuota": 1.65
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1030147072,
+      "deporte": "Fútbol",
+      "liga": "Esports Battle (2x4min)",
+      "partido": "Braga (saportj) - Porto (berg)",
+      "inicio_utc": "2026-12-09T13:06:00Z",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "1",
+              "linea": null,
+              "cuota": 2.88
+            },
+            {
+              "label": "X",
+              "linea": null,
+              "cuota": 5.6
+            },
+            {
+              "label": "2",
+              "linea": null,
+              "cuota": 1.64
+            }
+          ]
+        },
+        {
+          "tipo": "Total de goles",
+          "opciones": [
+            {
+              "label": "Más de",
+              "linea": 6.5,
+              "cuota": 1.92
+            },
+            {
+              "label": "Menos de",
+              "linea": 6.5,
+              "cuota": 1.75
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1030147081,
+      "deporte": "Fútbol",
+      "liga": "Esports Battle (2x4min)",
+      "partido": "Vitoria SC (Smetana) - Benfica (Loka)",
+      "inicio_utc": "2026-12-09T13:06:00Z",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "1",
+              "linea": null,
+              "cuota": 2.63
+            },
+            {
+              "label": "X",
+              "linea": null,
+              "cuota": 6
+            },
+            {
+              "label": "2",
+              "linea": null,
+              "cuota": 1.7
+            }
+          ]
+        },
+        {
+          "tipo": "Total de goles",
+          "opciones": [
+            {
+              "label": "Más de",
+              "linea": 6.5,
+              "cuota": 1.68
+            },
+            {
+              "label": "Menos de",
+              "linea": 6.5,
+              "cuota": 2.02
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1030146884,
+      "deporte": "Fútbol",
+      "liga": "Esports Battle (2x4min)",
+      "partido": "B Dortmund (mko1919) - Juventus (Wboy)",
+      "inicio_utc": "2026-12-09T13:13:00Z",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "1",
+              "linea": null,
+              "cuota": 3.4
+            },
+            {
+              "label": "X",
+              "linea": null,
+              "cuota": 4.5
+            },
+            {
+              "label": "2",
+              "linea": null,
+              "cuota": 1.61
+            }
+          ]
+        },
+        {
+          "tipo": "Total de goles",
+          "opciones": [
+            {
+              "label": "Más de",
+              "linea": 6.5,
+              "cuota": 1.58
+            },
+            {
+              "label": "Menos de",
+              "linea": 6.5,
+              "cuota": 2.14
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1030146791,
+      "deporte": "Fútbol",
+      "liga": "Esports Battle (2x4min)",
+      "partido": "Athletic Club (v1nn) - Real Madrid (dor1an)",
+      "inicio_utc": "2026-12-09T13:16:00Z",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "1",
+              "linea": null,
+              "cuota": 1.41
+            },
+            {
+              "label": "X",
+              "linea": null,
+              "cuota": 6
+            },
+            {
+              "label": "2",
+              "linea": null,
+              "cuota": 3.65
+            }
+          ]
+        },
+        {
+          "tipo": "Total de goles",
+          "opciones": [
+            {
+              "label": "Más de",
+              "linea": 6.5,
+              "cuota": 2.05
+            },
+            {
+              "label": "Menos de",
+              "linea": 6.5,
+              "cuota": 1.65
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1030146789,
+      "deporte": "Fútbol",
+      "liga": "Esports Battle (2x4min)",
+      "partido": "Atleti (A1ose) - Barcelona (RuBIX)",
+      "inicio_utc": "2026-12-09T13:16:00Z",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "1",
+              "linea": null,
+              "cuota": 1.93
+            },
+            {
+              "label": "X",
+              "linea": null,
+              "cuota": 4.6
+            },
+            {
+              "label": "2",
+              "linea": null,
+              "cuota": 2.45
+            }
+          ]
+        },
+        {
+          "tipo": "Total de goles",
+          "opciones": [
+            {
+              "label": "Más de",
+              "linea": 6.5,
+              "cuota": 2.12
+            },
+            {
+              "label": "Menos de",
+              "linea": 6.5,
+              "cuota": 1.6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1030147094,
+      "deporte": "Fútbol",
+      "liga": "Esports Battle (2x4min)",
+      "partido": "Sporting CP (dirowe) - Vitoria SC (Smetana)",
+      "inicio_utc": "2026-12-09T13:18:00Z",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "1",
+              "linea": null,
+              "cuota": 2.88
+            },
+            {
+              "label": "X",
+              "linea": null,
+              "cuota": 6
+            },
+            {
+              "label": "2",
+              "linea": null,
+              "cuota": 1.61
+            }
+          ]
+        },
+        {
+          "tipo": "Total de goles",
+          "opciones": [
+            {
+              "label": "Más de",
+              "linea": 6.5,
+              "cuota": 1.84
+            },
+            {
+              "label": "Menos de",
+              "linea": 6.5,
+              "cuota": 1.83
             }
           ]
         }
@@ -4267,48 +3409,88 @@
       ]
     },
     {
-      "id": 1030131780,
-      "deporte": "Tenis",
-      "liga": "Portugal",
-      "partido": "Aurora Urso - Mirjana Jovanovic",
-      "inicio_utc": "2026-12-09T13:25:00Z",
+      "id": 1030155982,
+      "deporte": "Fútbol",
+      "liga": "Esports Battle (2x4min)",
+      "partido": "Newcastle (Paka) - Nottm Forest (Maslja)",
+      "inicio_utc": "2026-12-09T13:22:00Z",
       "mercados": [
         {
-          "tipo": "Cuotas del partido",
+          "tipo": "Resultado Final",
           "opciones": [
             {
-              "label": "Aurora Urso",
+              "label": "1",
               "linea": null,
-              "cuota": 4.3
+              "cuota": 2.38
             },
             {
-              "label": "Mirjana Jovanovic",
+              "label": "X",
               "linea": null,
-              "cuota": 1.17
+              "cuota": 3.7
+            },
+            {
+              "label": "2",
+              "linea": null,
+              "cuota": 2.16
+            }
+          ]
+        },
+        {
+          "tipo": "Total de goles",
+          "opciones": [
+            {
+              "label": "Más de",
+              "linea": 5.5,
+              "cuota": 1.56
+            },
+            {
+              "label": "Menos de",
+              "linea": 5.5,
+              "cuota": 2.17
             }
           ]
         }
       ]
     },
     {
-      "id": 1030146685,
-      "deporte": "Tenis",
-      "liga": "Sharm El Sheikh",
-      "partido": "Alyssa Reguer - Victoria Milovanova",
-      "inicio_utc": "2026-12-09T13:26:00Z",
+      "id": 1030155988,
+      "deporte": "Fútbol",
+      "liga": "Esports Battle (2x4min)",
+      "partido": "Man Utd (Jokadinho) - Aston Villa (Bjela)",
+      "inicio_utc": "2026-12-09T13:22:00Z",
       "mercados": [
         {
-          "tipo": "Cuotas del partido",
+          "tipo": "Resultado Final",
           "opciones": [
             {
-              "label": "Alyssa Reguer",
+              "label": "1",
               "linea": null,
-              "cuota": 4
+              "cuota": 2.43
             },
             {
-              "label": "Victoria Milovanova",
+              "label": "X",
               "linea": null,
-              "cuota": 1.2
+              "cuota": 5.6
+            },
+            {
+              "label": "2",
+              "linea": null,
+              "cuota": 1.83
+            }
+          ]
+        },
+        {
+          "tipo": "Total de goles",
+          "opciones": [
+            {
+              "label": "Más de",
+              "linea": 5.5,
+              "cuota": 1.63
+            },
+            {
+              "label": "Menos de",
+              "linea": 5.5,
+              "cuota": 2.1
             }
           ]
         }
@@ -4319,7 +3501,7 @@
       "deporte": "Tenis",
       "liga": "Monastir",
       "partido": "Marko Retelj - Martin Riu",
-      "inicio_utc": "2026-12-09T13:26:00Z",
+      "inicio_utc": "2026-12-09T13:24:00Z",
       "mercados": [
         {
           "tipo": "Cuotas del partido",
@@ -4339,48 +3521,96 @@
       ]
     },
     {
-      "id": 1030146696,
+      "id": 1030131780,
       "deporte": "Tenis",
-      "liga": "Sharm El Sheikh",
-      "partido": "Katarina Kujovic - Alisa Ziatdinova",
-      "inicio_utc": "2026-12-09T13:26:00Z",
+      "liga": "Portugal",
+      "partido": "Aurora Urso - Mirjana Jovanovic",
+      "inicio_utc": "2026-12-09T13:25:00Z",
       "mercados": [
         {
           "tipo": "Cuotas del partido",
           "opciones": [
             {
-              "label": "Katarina Kujovic",
+              "label": "Aurora Urso",
               "linea": null,
-              "cuota": 1.38
+              "cuota": 4.5
             },
             {
-              "label": "Alisa Ziatdinova",
+              "label": "Mirjana Jovanovic",
               "linea": null,
-              "cuota": 2.8
+              "cuota": 1.16
             }
           ]
         }
       ]
     },
     {
-      "id": 1030145452,
+      "id": 1030149123,
       "deporte": "Tenis",
-      "liga": "Sharm El Sheikh",
-      "partido": "Niklas Waldner - Gawad El Feky",
-      "inicio_utc": "2026-12-09T13:28:00Z",
+      "liga": "Punta Cana",
+      "partido": "Ann Akasha Ceuca - Jule Niemeier",
+      "inicio_utc": "2026-12-09T13:30:00Z",
       "mercados": [
         {
           "tipo": "Cuotas del partido",
           "opciones": [
             {
-              "label": "Niklas Waldner",
+              "label": "Ann Akasha Ceuca",
               "linea": null,
-              "cuota": 1.95
+              "cuota": 4.75
             },
             {
-              "label": "Gawad El Feky",
+              "label": "Jule Niemeier",
               "linea": null,
-              "cuota": 1.76
+              "cuota": 1.15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1030149130,
+      "deporte": "Tenis",
+      "liga": "Punta Cana",
+      "partido": "Maria Herazo Gonzalez - Daria Egorova",
+      "inicio_utc": "2026-12-09T13:30:00Z",
+      "mercados": [
+        {
+          "tipo": "Cuotas del partido",
+          "opciones": [
+            {
+              "label": "Maria Herazo Gonzalez",
+              "linea": null,
+              "cuota": 8.5
+            },
+            {
+              "label": "Daria Egorova",
+              "linea": null,
+              "cuota": 1.05
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1030149129,
+      "deporte": "Tenis",
+      "liga": "Punta Cana",
+      "partido": "Gaia Maduzzi - Maria Berlanga Bandera",
+      "inicio_utc": "2026-12-09T13:30:00Z",
+      "mercados": [
+        {
+          "tipo": "Cuotas del partido",
+          "opciones": [
+            {
+              "label": "Gaia Maduzzi",
+              "linea": null,
+              "cuota": 1.18
+            },
+            {
+              "label": "Maria Berlanga Bandera",
+              "linea": null,
+              "cuota": 4.2
             }
           ]
         }
@@ -4651,108 +3881,24 @@
       ]
     },
     {
-      "id": 1030144428,
+      "id": 1030146685,
       "deporte": "Tenis",
-      "liga": "Trnava",
-      "partido": "Ivan Ivanov - Peter Makk",
-      "inicio_utc": "2026-12-09T13:40:00Z",
+      "liga": "Sharm El Sheikh",
+      "partido": "Alyssa Reguer - Victoria Milovanova",
+      "inicio_utc": "2026-12-09T13:32:00Z",
       "mercados": [
         {
           "tipo": "Cuotas del partido",
           "opciones": [
             {
-              "label": "Ivan Ivanov",
+              "label": "Alyssa Reguer",
               "linea": null,
-              "cuota": 1.71
+              "cuota": 4
             },
             {
-              "label": "Peter Makk",
+              "label": "Victoria Milovanova",
               "linea": null,
-              "cuota": 2.08
-            }
-          ]
-        },
-        {
-          "tipo": "Hándicap de juegos",
-          "opciones": [
-            {
-              "label": "Ivan Ivanov",
-              "linea": -1.5,
-              "cuota": 1.86
-            },
-            {
-              "label": "Peter Makk",
-              "linea": 1.5,
-              "cuota": 1.88
-            }
-          ]
-        },
-        {
-          "tipo": "Total de juegos",
-          "opciones": [
-            {
-              "label": "Más de",
-              "linea": 22.5,
-              "cuota": 1.95
-            },
-            {
-              "label": "Menos de",
-              "linea": 22.5,
-              "cuota": 1.78
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 1030145205,
-      "deporte": "Tenis",
-      "liga": "Trnava",
-      "partido": "Petr Brunclik - Michal Krajci",
-      "inicio_utc": "2026-12-09T13:40:00Z",
-      "mercados": [
-        {
-          "tipo": "Cuotas del partido",
-          "opciones": [
-            {
-              "label": "Petr Brunclik",
-              "linea": null,
-              "cuota": 1.32
-            },
-            {
-              "label": "Michal Krajci",
-              "linea": null,
-              "cuota": 3.3
-            }
-          ]
-        },
-        {
-          "tipo": "Hándicap de juegos",
-          "opciones": [
-            {
-              "label": "Petr Brunclik",
-              "linea": -3.5,
-              "cuota": 1.72
-            },
-            {
-              "label": "Michal Krajci",
-              "linea": 3.5,
-              "cuota": 2.05
-            }
-          ]
-        },
-        {
-          "tipo": "Total de juegos",
-          "opciones": [
-            {
-              "label": "Más de",
-              "linea": 22.5,
-              "cuota": 2.06
-            },
-            {
-              "label": "Menos de",
-              "linea": 22.5,
-              "cuota": 1.68
+              "cuota": 1.2
             }
           ]
         }
@@ -5023,6 +4169,54 @@
       ]
     },
     {
+      "id": 1030146696,
+      "deporte": "Tenis",
+      "liga": "Sharm El Sheikh",
+      "partido": "Katarina Kujovic - Alisa Ziatdinova",
+      "inicio_utc": "2026-12-09T13:43:00Z",
+      "mercados": [
+        {
+          "tipo": "Cuotas del partido",
+          "opciones": [
+            {
+              "label": "Katarina Kujovic",
+              "linea": null,
+              "cuota": 1.38
+            },
+            {
+              "label": "Alisa Ziatdinova",
+              "linea": null,
+              "cuota": 2.8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1030145452,
+      "deporte": "Tenis",
+      "liga": "Sharm El Sheikh",
+      "partido": "Niklas Waldner - Gawad El Feky",
+      "inicio_utc": "2026-12-09T13:44:00Z",
+      "mercados": [
+        {
+          "tipo": "Cuotas del partido",
+          "opciones": [
+            {
+              "label": "Niklas Waldner",
+              "linea": null,
+              "cuota": 1.95
+            },
+            {
+              "label": "Gawad El Feky",
+              "linea": null,
+              "cuota": 1.76
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": 1028966555,
       "deporte": "Fútbol",
       "liga": "Liga de Campeones de la AFC 2",
@@ -5035,17 +4229,17 @@
             {
               "label": "1",
               "linea": null,
-              "cuota": 3.3
+              "cuota": 3.9
             },
             {
               "label": "X",
               "linea": null,
-              "cuota": 3.4
+              "cuota": 3.6
             },
             {
               "label": "2",
               "linea": null,
-              "cuota": 1.93
+              "cuota": 1.71
             }
           ]
         },
@@ -5055,12 +4249,12 @@
             {
               "label": "Más de",
               "linea": 2.5,
-              "cuota": 1.77
+              "cuota": 1.73
             },
             {
               "label": "Menos de",
               "linea": 2.5,
-              "cuota": 1.86
+              "cuota": 1.91
             }
           ]
         }
@@ -5079,17 +4273,17 @@
             {
               "label": "1",
               "linea": null,
-              "cuota": 1.94
+              "cuota": 1.82
             },
             {
               "label": "X",
               "linea": null,
-              "cuota": 3
+              "cuota": 3.15
             },
             {
               "label": "2",
               "linea": null,
-              "cuota": 3.65
+              "cuota": 4
             }
           ]
         },
@@ -5099,12 +4293,66 @@
             {
               "label": "Más de",
               "linea": 2.5,
-              "cuota": 2.25
+              "cuota": 2.18
             },
             {
               "label": "Menos de",
               "linea": 2.5,
-              "cuota": 1.52
+              "cuota": 1.55
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1030145205,
+      "deporte": "Tenis",
+      "liga": "Trnava",
+      "partido": "Petr Brunclik - Michal Krajci",
+      "inicio_utc": "2026-12-09T13:50:00Z",
+      "mercados": [
+        {
+          "tipo": "Cuotas del partido",
+          "opciones": [
+            {
+              "label": "Petr Brunclik",
+              "linea": null,
+              "cuota": 1.32
+            },
+            {
+              "label": "Michal Krajci",
+              "linea": null,
+              "cuota": 3.3
+            }
+          ]
+        },
+        {
+          "tipo": "Hándicap de juegos",
+          "opciones": [
+            {
+              "label": "Petr Brunclik",
+              "linea": -3.5,
+              "cuota": 1.72
+            },
+            {
+              "label": "Michal Krajci",
+              "linea": 3.5,
+              "cuota": 2.05
+            }
+          ]
+        },
+        {
+          "tipo": "Total de juegos",
+          "opciones": [
+            {
+              "label": "Más de",
+              "linea": 22.5,
+              "cuota": 2.06
+            },
+            {
+              "label": "Menos de",
+              "linea": 22.5,
+              "cuota": 1.68
             }
           ]
         }
@@ -5475,12 +4723,12 @@
             {
               "label": "1",
               "linea": null,
-              "cuota": 1.79
+              "cuota": 1.77
             },
             {
               "label": "X",
               "linea": null,
-              "cuota": 3.85
+              "cuota": 4
             },
             {
               "label": "2",
@@ -5495,12 +4743,12 @@
             {
               "label": "Más de",
               "linea": 3.5,
-              "cuota": 1.67
+              "cuota": 1.7
             },
             {
               "label": "Menos de",
               "linea": 3.5,
-              "cuota": 1.95
+              "cuota": 1.92
             }
           ]
         }
@@ -5699,48 +4947,54 @@
       ]
     },
     {
-      "id": 1030149125,
+      "id": 1030144428,
       "deporte": "Tenis",
-      "liga": "Punta Cana",
-      "partido": "Carlota Martinez Cirez - Dune Vaissaud",
+      "liga": "Trnava",
+      "partido": "Ivan Ivanov - Peter Makk",
       "inicio_utc": "2026-12-09T14:00:00Z",
       "mercados": [
         {
           "tipo": "Cuotas del partido",
           "opciones": [
             {
-              "label": "Carlota Martinez Cirez",
+              "label": "Ivan Ivanov",
               "linea": null,
-              "cuota": 1.16
+              "cuota": 1.71
             },
             {
-              "label": "Dune Vaissaud",
+              "label": "Peter Makk",
               "linea": null,
-              "cuota": 4.6
+              "cuota": 2.08
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": 1030149132,
-      "deporte": "Tenis",
-      "liga": "Punta Cana",
-      "partido": "Katrina Scott - Valeriya Strakhova",
-      "inicio_utc": "2026-12-09T14:00:00Z",
-      "mercados": [
+        },
         {
-          "tipo": "Cuotas del partido",
+          "tipo": "Hándicap de juegos",
           "opciones": [
             {
-              "label": "Katrina Scott",
-              "linea": null,
-              "cuota": 2.38
+              "label": "Ivan Ivanov",
+              "linea": -1.5,
+              "cuota": 1.86
             },
             {
-              "label": "Valeriya Strakhova",
-              "linea": null,
-              "cuota": 1.52
+              "label": "Peter Makk",
+              "linea": 1.5,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Total de juegos",
+          "opciones": [
+            {
+              "label": "Más de",
+              "linea": 22.5,
+              "cuota": 1.95
+            },
+            {
+              "label": "Menos de",
+              "linea": 22.5,
+              "cuota": 1.78
             }
           ]
         }
@@ -6475,11 +5729,59 @@
       ]
     },
     {
+      "id": 1030149125,
+      "deporte": "Tenis",
+      "liga": "Punta Cana",
+      "partido": "Carlota Martinez Cirez - Dune Vaissaud",
+      "inicio_utc": "2026-12-09T14:30:00Z",
+      "mercados": [
+        {
+          "tipo": "Cuotas del partido",
+          "opciones": [
+            {
+              "label": "Carlota Martinez Cirez",
+              "linea": null,
+              "cuota": 1.16
+            },
+            {
+              "label": "Dune Vaissaud",
+              "linea": null,
+              "cuota": 4.6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1030149132,
+      "deporte": "Tenis",
+      "liga": "Punta Cana",
+      "partido": "Katrina Scott - Valeriya Strakhova",
+      "inicio_utc": "2026-12-09T14:30:00Z",
+      "mercados": [
+        {
+          "tipo": "Cuotas del partido",
+          "opciones": [
+            {
+              "label": "Katrina Scott",
+              "linea": null,
+              "cuota": 2.38
+            },
+            {
+              "label": "Valeriya Strakhova",
+              "linea": null,
+              "cuota": 1.52
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": 1030146693,
       "deporte": "Tenis",
       "liga": "Sharm El Sheikh",
       "partido": "Kiara Nina Kucikova - Anna Sedysheva",
-      "inicio_utc": "2026-12-09T14:26:00Z",
+      "inicio_utc": "2026-12-09T14:35:00Z",
       "mercados": [
         {
           "tipo": "Cuotas del partido",
@@ -6493,30 +5795,6 @@
               "label": "Anna Sedysheva",
               "linea": null,
               "cuota": 1.19
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 1030146691,
-      "deporte": "Tenis",
-      "liga": "Sharm El Sheikh",
-      "partido": "Nellie Taraba Wallberg - Weronika Ewald",
-      "inicio_utc": "2026-12-09T14:26:00Z",
-      "mercados": [
-        {
-          "tipo": "Cuotas del partido",
-          "opciones": [
-            {
-              "label": "Nellie Taraba Wallberg",
-              "linea": null,
-              "cuota": 2.12
-            },
-            {
-              "label": "Weronika Ewald",
-              "linea": null,
-              "cuota": 1.64
             }
           ]
         }
@@ -6737,6 +6015,30 @@
               "label": "Menos de",
               "linea": 6.5,
               "cuota": 1.87
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1030146691,
+      "deporte": "Tenis",
+      "liga": "Sharm El Sheikh",
+      "partido": "Nellie Taraba Wallberg - Weronika Ewald",
+      "inicio_utc": "2026-12-09T14:43:00Z",
+      "mercados": [
+        {
+          "tipo": "Cuotas del partido",
+          "opciones": [
+            {
+              "label": "Nellie Taraba Wallberg",
+              "linea": null,
+              "cuota": 2.12
+            },
+            {
+              "label": "Weronika Ewald",
+              "linea": null,
+              "cuota": 1.64
             }
           ]
         }
@@ -7327,7 +6629,7 @@
             {
               "label": "1",
               "linea": null,
-              "cuota": 2.75
+              "cuota": 2.8
             },
             {
               "label": "X",
@@ -7337,7 +6639,7 @@
             {
               "label": "2",
               "linea": null,
-              "cuota": 2.04
+              "cuota": 2.05
             }
           ]
         },
@@ -7347,7 +6649,7 @@
             {
               "label": "Más de",
               "linea": 3.5,
-              "cuota": 1.97
+              "cuota": 1.98
             },
             {
               "label": "Menos de",
@@ -7376,7 +6678,7 @@
             {
               "label": "X",
               "linea": null,
-              "cuota": 4
+              "cuota": 4.2
             },
             {
               "label": "2",
@@ -7391,12 +6693,12 @@
             {
               "label": "Más de",
               "linea": 3.5,
-              "cuota": 1.63
+              "cuota": 1.61
             },
             {
               "label": "Menos de",
               "linea": 3.5,
-              "cuota": 2.02
+              "cuota": 2.04
             }
           ]
         }
@@ -7839,6 +7141,270 @@
       ]
     },
     {
+      "id": 1030150524,
+      "deporte": "Fútbol",
+      "liga": "Cyber Live Arena (2x4 min)",
+      "partido": "Real Betis (mara) - Villarreal (hat1ko)",
+      "inicio_utc": "2026-12-09T15:21:00Z",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "1",
+              "linea": null,
+              "cuota": 3.25
+            },
+            {
+              "label": "X",
+              "linea": null,
+              "cuota": 5
+            },
+            {
+              "label": "2",
+              "linea": null,
+              "cuota": 1.6
+            }
+          ]
+        },
+        {
+          "tipo": "Total de goles",
+          "opciones": [
+            {
+              "label": "Más de",
+              "linea": 6.5,
+              "cuota": 1.58
+            },
+            {
+              "label": "Menos de",
+              "linea": 6.5,
+              "cuota": 2.12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1030150525,
+      "deporte": "Fútbol",
+      "liga": "Cyber Live Arena (2x4 min)",
+      "partido": "Fc Barcelona (jackson) - Atlético Madrid (Space_17)",
+      "inicio_utc": "2026-12-09T15:21:00Z",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "1",
+              "linea": null,
+              "cuota": 1.71
+            },
+            {
+              "label": "X",
+              "linea": null,
+              "cuota": 5
+            },
+            {
+              "label": "2",
+              "linea": null,
+              "cuota": 2.85
+            }
+          ]
+        },
+        {
+          "tipo": "Total de goles",
+          "opciones": [
+            {
+              "label": "Más de",
+              "linea": 7.5,
+              "cuota": 2.12
+            },
+            {
+              "label": "Menos de",
+              "linea": 7.5,
+              "cuota": 1.58
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1030150446,
+      "deporte": "Fútbol",
+      "liga": "Cyber Live Arena (2x4 min)",
+      "partido": "Aston Villa (femzzi) - Tottenham (TOMMY)",
+      "inicio_utc": "2026-12-09T15:21:00Z",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "1",
+              "linea": null,
+              "cuota": 2.25
+            },
+            {
+              "label": "X",
+              "linea": null,
+              "cuota": 4.7
+            },
+            {
+              "label": "2",
+              "linea": null,
+              "cuota": 2.05
+            }
+          ]
+        },
+        {
+          "tipo": "Total de goles",
+          "opciones": [
+            {
+              "label": "Más de",
+              "linea": 7.5,
+              "cuota": 1.75
+            },
+            {
+              "label": "Menos de",
+              "linea": 7.5,
+              "cuota": 1.89
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1030150445,
+      "deporte": "Fútbol",
+      "liga": "Cyber Live Arena (2x4 min)",
+      "partido": "Borussia Dortmund (fillanchik) - Sporting CP (abr4m_5)",
+      "inicio_utc": "2026-12-09T15:21:00Z",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "1",
+              "linea": null,
+              "cuota": 1.53
+            },
+            {
+              "label": "X",
+              "linea": null,
+              "cuota": 5.1
+            },
+            {
+              "label": "2",
+              "linea": null,
+              "cuota": 3.5
+            }
+          ]
+        },
+        {
+          "tipo": "Total de goles",
+          "opciones": [
+            {
+              "label": "Más de",
+              "linea": 6.5,
+              "cuota": 1.71
+            },
+            {
+              "label": "Menos de",
+              "linea": 6.5,
+              "cuota": 1.95
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1030150602,
+      "deporte": "Fútbol",
+      "liga": "Cyber Live Arena (2x4 min)",
+      "partido": "PSG (Stafford) - RC Lens (d1z)",
+      "inicio_utc": "2026-12-09T15:21:00Z",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "1",
+              "linea": null,
+              "cuota": 3.05
+            },
+            {
+              "label": "X",
+              "linea": null,
+              "cuota": 4.75
+            },
+            {
+              "label": "2",
+              "linea": null,
+              "cuota": 1.67
+            }
+          ]
+        },
+        {
+          "tipo": "Total de goles",
+          "opciones": [
+            {
+              "label": "Más de",
+              "linea": 6.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de",
+              "linea": 6.5,
+              "cuota": 1.75
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1030150603,
+      "deporte": "Fútbol",
+      "liga": "Cyber Live Arena (2x4 min)",
+      "partido": "Stade Rennais FC (Shot) - Angers SCO (zyX)",
+      "inicio_utc": "2026-12-09T15:21:00Z",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "1",
+              "linea": null,
+              "cuota": 3.7
+            },
+            {
+              "label": "X",
+              "linea": null,
+              "cuota": 4.9
+            },
+            {
+              "label": "2",
+              "linea": null,
+              "cuota": 1.47
+            }
+          ]
+        },
+        {
+          "tipo": "Total de goles",
+          "opciones": [
+            {
+              "label": "Más de",
+              "linea": 5.5,
+              "cuota": 1.73
+            },
+            {
+              "label": "Menos de",
+              "linea": 5.5,
+              "cuota": 1.93
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": 1029790658,
       "deporte": "Fútbol",
       "liga": "UEFA Youth League",
@@ -7856,12 +7422,12 @@
             {
               "label": "X",
               "linea": null,
-              "cuota": 3.65
+              "cuota": 3.8
             },
             {
               "label": "2",
               "linea": null,
-              "cuota": 2.06
+              "cuota": 2.04
             }
           ]
         },
@@ -7870,61 +7436,277 @@
           "opciones": [
             {
               "label": "Más de",
-              "linea": 2.5,
-              "cuota": 1.47
+              "linea": 3.5,
+              "cuota": 2.23
             },
             {
               "label": "Menos de",
-              "linea": 2.5,
-              "cuota": 2.33
+              "linea": 3.5,
+              "cuota": 1.52
             }
           ]
         }
       ]
     },
     {
-      "id": 1030149127,
-      "deporte": "Tenis",
-      "liga": "Punta Cana",
-      "partido": "Julia Garcia - Arantxa Rus",
-      "inicio_utc": "2026-12-09T15:30:00Z",
+      "id": 1030150526,
+      "deporte": "Fútbol",
+      "liga": "Cyber Live Arena (2x4 min)",
+      "partido": "Fc Barcelona (jackson) - Villarreal (hat1ko)",
+      "inicio_utc": "2026-12-09T15:32:00Z",
       "mercados": [
         {
-          "tipo": "Cuotas del partido",
+          "tipo": "Resultado Final",
           "opciones": [
             {
-              "label": "Arantxa Rus",
-              "linea": null,
-              "cuota": 1.07
-            },
-            {
-              "label": "Julia Garcia",
-              "linea": null,
-              "cuota": 6.75
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 1030149131,
-      "deporte": "Tenis",
-      "liga": "Punta Cana",
-      "partido": "Nuria Brancaccio - Gabriela Ce",
-      "inicio_utc": "2026-12-09T15:30:00Z",
-      "mercados": [
-        {
-          "tipo": "Cuotas del partido",
-          "opciones": [
-            {
-              "label": "Nuria Brancaccio",
-              "linea": null,
-              "cuota": 1.37
-            },
-            {
-              "label": "Gabriela Ce",
+              "label": "1",
               "linea": null,
               "cuota": 2.85
+            },
+            {
+              "label": "X",
+              "linea": null,
+              "cuota": 4.75
+            },
+            {
+              "label": "2",
+              "linea": null,
+              "cuota": 1.72
+            }
+          ]
+        },
+        {
+          "tipo": "Total de goles",
+          "opciones": [
+            {
+              "label": "Más de",
+              "linea": 6.5,
+              "cuota": 1.66
+            },
+            {
+              "label": "Menos de",
+              "linea": 6.5,
+              "cuota": 2.02
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1030150527,
+      "deporte": "Fútbol",
+      "liga": "Cyber Live Arena (2x4 min)",
+      "partido": "Atlético Madrid (Space_17) - Real Betis (mara)",
+      "inicio_utc": "2026-12-09T15:32:00Z",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "1",
+              "linea": null,
+              "cuota": 2.15
+            },
+            {
+              "label": "X",
+              "linea": null,
+              "cuota": 5
+            },
+            {
+              "label": "2",
+              "linea": null,
+              "cuota": 2.1
+            }
+          ]
+        },
+        {
+          "tipo": "Total de goles",
+          "opciones": [
+            {
+              "label": "Más de",
+              "linea": 7.5,
+              "cuota": 1.58
+            },
+            {
+              "label": "Menos de",
+              "linea": 7.5,
+              "cuota": 2.12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1030150447,
+      "deporte": "Fútbol",
+      "liga": "Cyber Live Arena (2x4 min)",
+      "partido": "Aston Villa (femzzi) - Sporting CP (abr4m_5)",
+      "inicio_utc": "2026-12-09T15:32:00Z",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "1",
+              "linea": null,
+              "cuota": 2.15
+            },
+            {
+              "label": "X",
+              "linea": null,
+              "cuota": 4.9
+            },
+            {
+              "label": "2",
+              "linea": null,
+              "cuota": 2.12
+            }
+          ]
+        },
+        {
+          "tipo": "Total de goles",
+          "opciones": [
+            {
+              "label": "Más de",
+              "linea": 7.5,
+              "cuota": 1.95
+            },
+            {
+              "label": "Menos de",
+              "linea": 7.5,
+              "cuota": 1.7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1030150448,
+      "deporte": "Fútbol",
+      "liga": "Cyber Live Arena (2x4 min)",
+      "partido": "Tottenham (TOMMY) - Borussia Dortmund (fillanchik)",
+      "inicio_utc": "2026-12-09T15:32:00Z",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "1",
+              "linea": null,
+              "cuota": 2.35
+            },
+            {
+              "label": "X",
+              "linea": null,
+              "cuota": 4.6
+            },
+            {
+              "label": "2",
+              "linea": null,
+              "cuota": 1.98
+            }
+          ]
+        },
+        {
+          "tipo": "Total de goles",
+          "opciones": [
+            {
+              "label": "Más de",
+              "linea": 6.5,
+              "cuota": 1.71
+            },
+            {
+              "label": "Menos de",
+              "linea": 6.5,
+              "cuota": 1.94
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1030150604,
+      "deporte": "Fútbol",
+      "liga": "Cyber Live Arena (2x4 min)",
+      "partido": "Stade Rennais FC (Shot) - RC Lens (d1z)",
+      "inicio_utc": "2026-12-09T15:32:00Z",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "1",
+              "linea": null,
+              "cuota": 2.7
+            },
+            {
+              "label": "X",
+              "linea": null,
+              "cuota": 4.25
+            },
+            {
+              "label": "2",
+              "linea": null,
+              "cuota": 1.85
+            }
+          ]
+        },
+        {
+          "tipo": "Total de goles",
+          "opciones": [
+            {
+              "label": "Más de",
+              "linea": 5.5,
+              "cuota": 1.78
+            },
+            {
+              "label": "Menos de",
+              "linea": 5.5,
+              "cuota": 1.86
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1030150605,
+      "deporte": "Fútbol",
+      "liga": "Cyber Live Arena (2x4 min)",
+      "partido": "Angers SCO (zyX) - PSG (Stafford)",
+      "inicio_utc": "2026-12-09T15:32:00Z",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "1",
+              "linea": null,
+              "cuota": 1.46
+            },
+            {
+              "label": "X",
+              "linea": null,
+              "cuota": 5.4
+            },
+            {
+              "label": "2",
+              "linea": null,
+              "cuota": 3.5
+            }
+          ]
+        },
+        {
+          "tipo": "Total de goles",
+          "opciones": [
+            {
+              "label": "Más de",
+              "linea": 7.5,
+              "cuota": 1.58
+            },
+            {
+              "label": "Menos de",
+              "linea": 7.5,
+              "cuota": 2.12
             }
           ]
         }
@@ -8163,17 +7945,17 @@
             {
               "label": "1",
               "linea": null,
-              "cuota": 1.45
+              "cuota": 1.44
             },
             {
               "label": "X",
               "linea": null,
-              "cuota": 4.25
+              "cuota": 4.4
             },
             {
               "label": "2",
               "linea": null,
-              "cuota": 5.2
+              "cuota": 5.3
             }
           ]
         },
@@ -8182,13 +7964,13 @@
           "opciones": [
             {
               "label": "Más de",
-              "linea": 2.5,
-              "cuota": 1.46
+              "linea": 3.5,
+              "cuota": 2.2
             },
             {
               "label": "Menos de",
-              "linea": 2.5,
-              "cuota": 2.35
+              "linea": 3.5,
+              "cuota": 1.52
             }
           ]
         }
@@ -8506,6 +8288,54 @@
               "label": "Menos de",
               "linea": 21.5,
               "cuota": 1.88
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1030149127,
+      "deporte": "Tenis",
+      "liga": "Punta Cana",
+      "partido": "Julia Garcia - Arantxa Rus",
+      "inicio_utc": "2026-12-09T16:00:00Z",
+      "mercados": [
+        {
+          "tipo": "Cuotas del partido",
+          "opciones": [
+            {
+              "label": "Arantxa Rus",
+              "linea": null,
+              "cuota": 1.07
+            },
+            {
+              "label": "Julia Garcia",
+              "linea": null,
+              "cuota": 6.75
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1030149131,
+      "deporte": "Tenis",
+      "liga": "Punta Cana",
+      "partido": "Nuria Brancaccio - Gabriela Ce",
+      "inicio_utc": "2026-12-09T16:00:00Z",
+      "mercados": [
+        {
+          "tipo": "Cuotas del partido",
+          "opciones": [
+            {
+              "label": "Nuria Brancaccio",
+              "linea": null,
+              "cuota": 1.37
+            },
+            {
+              "label": "Gabriela Ce",
+              "linea": null,
+              "cuota": 2.85
             }
           ]
         }
@@ -10417,7 +10247,7 @@
             {
               "label": "1",
               "linea": null,
-              "cuota": 4.9
+              "cuota": 5.1
             },
             {
               "label": "X",
@@ -10427,7 +10257,7 @@
             {
               "label": "2",
               "linea": null,
-              "cuota": 1.68
+              "cuota": 1.66
             }
           ]
         },
@@ -10437,12 +10267,12 @@
             {
               "label": "Más de",
               "linea": 2.5,
-              "cuota": 1.67
+              "cuota": 1.73
             },
             {
               "label": "Menos de",
               "linea": 2.5,
-              "cuota": 2.14
+              "cuota": 2.06
             }
           ]
         }
@@ -10853,12 +10683,12 @@
             {
               "label": "MZT Skopje Aerodrom",
               "linea": null,
-              "cuota": 5.8
+              "cuota": 6.75
             },
             {
               "label": "Würzburg Baskets",
               "linea": null,
-              "cuota": 1.09
+              "cuota": 1.07
             }
           ]
         },
@@ -10867,13 +10697,13 @@
           "opciones": [
             {
               "label": "MZT Skopje Aerodrom",
-              "linea": 11.5,
-              "cuota": 2.07
+              "linea": 14.5,
+              "cuota": 1.87
             },
             {
               "label": "Würzburg Baskets",
-              "linea": -11.5,
-              "cuota": 1.67
+              "linea": -14.5,
+              "cuota": 1.83
             }
           ]
         },
@@ -10882,13 +10712,13 @@
           "opciones": [
             {
               "label": "Más de",
-              "linea": 158.5,
-              "cuota": 1.68
+              "linea": 160.5,
+              "cuota": 1.83
             },
             {
               "label": "Menos de",
-              "linea": 158.5,
-              "cuota": 2.05
+              "linea": 160.5,
+              "cuota": 1.87
             }
           ]
         }
@@ -12779,12 +12609,12 @@
             {
               "label": "1",
               "linea": null,
-              "cuota": 2.48
+              "cuota": 2.5
             },
             {
               "label": "X",
               "linea": null,
-              "cuota": 3.75
+              "cuota": 3.7
             },
             {
               "label": "2",
@@ -12843,12 +12673,12 @@
             {
               "label": "Más de",
               "linea": 2.5,
-              "cuota": 1.62
+              "cuota": 1.66
             },
             {
               "label": "Menos de",
               "linea": 2.5,
-              "cuota": 2.23
+              "cuota": 2.18
             }
           ]
         }
@@ -13737,6 +13567,60 @@
       ]
     },
     {
+      "id": 1029542045,
+      "deporte": "Baloncesto",
+      "liga": "LNB",
+      "partido": "Independiente de Oliva - Argentino de Junín",
+      "inicio_utc": "2026-12-10T00:00:00Z",
+      "mercados": [
+        {
+          "tipo": "Ganador - Prórroga incluida",
+          "opciones": [
+            {
+              "label": "Independiente de Oliva",
+              "linea": null,
+              "cuota": 1.24
+            },
+            {
+              "label": "Argentino de Junín",
+              "linea": null,
+              "cuota": 3.65
+            }
+          ]
+        },
+        {
+          "tipo": "Hándicap de Puntos - Prórroga incluida",
+          "opciones": [
+            {
+              "label": "Independiente de Oliva",
+              "linea": -8.5,
+              "cuota": 1.87
+            },
+            {
+              "label": "Argentino de Junín",
+              "linea": 8.5,
+              "cuota": 1.83
+            }
+          ]
+        },
+        {
+          "tipo": "Total de puntos - Prórroga incluida",
+          "opciones": [
+            {
+              "label": "Más de",
+              "linea": 164.5,
+              "cuota": 1.83
+            },
+            {
+              "label": "Menos de",
+              "linea": 164.5,
+              "cuota": 1.87
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": 1028410008,
       "deporte": "NHL",
       "liga": "NHL",
@@ -13754,12 +13638,12 @@
             {
               "label": "X",
               "linea": null,
-              "cuota": 4.9
+              "cuota": 5
             },
             {
               "label": "2",
               "linea": null,
-              "cuota": 3.9
+              "cuota": 3.85
             }
           ]
         },
@@ -13769,7 +13653,7 @@
             {
               "label": "Más de",
               "linea": 5.5,
-              "cuota": 1.7
+              "cuota": 1.68
             },
             {
               "label": "Menos de",
@@ -13884,6 +13768,60 @@
       ]
     },
     {
+      "id": 1029908340,
+      "deporte": "Baloncesto",
+      "liga": "Liga Nacional",
+      "partido": "Universidad De Concepción - Colegio Los Leones",
+      "inicio_utc": "2026-12-10T00:30:00Z",
+      "mercados": [
+        {
+          "tipo": "Ganador - Prórroga incluida",
+          "opciones": [
+            {
+              "label": "Universidad De Concepción",
+              "linea": null,
+              "cuota": 2.14
+            },
+            {
+              "label": "Colegio Los Leones",
+              "linea": null,
+              "cuota": 1.63
+            }
+          ]
+        },
+        {
+          "tipo": "Hándicap de Puntos - Prórroga incluida",
+          "opciones": [
+            {
+              "label": "Universidad De Concepción",
+              "linea": 3.5,
+              "cuota": 1.71
+            },
+            {
+              "label": "Colegio Los Leones",
+              "linea": -3.5,
+              "cuota": null
+            }
+          ]
+        },
+        {
+          "tipo": "Total de puntos - Prórroga incluida",
+          "opciones": [
+            {
+              "label": "Más de",
+              "linea": 161.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de",
+              "linea": 161.5,
+              "cuota": 1.8
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": 1028410012,
       "deporte": "NHL",
       "liga": "NHL",
@@ -13896,7 +13834,7 @@
             {
               "label": "1",
               "linea": null,
-              "cuota": 1.85
+              "cuota": 1.86
             },
             {
               "label": "X",
@@ -13931,12 +13869,12 @@
             {
               "label": "Dallas Stars",
               "linea": -1.5,
-              "cuota": 2.38
+              "cuota": 2.35
             },
             {
               "label": "Toronto Maple Leafs",
               "linea": 1.5,
-              "cuota": 1.58
+              "cuota": 1.6
             }
           ]
         }
@@ -14237,7 +14175,7 @@
             {
               "label": "2",
               "linea": null,
-              "cuota": 3.9
+              "cuota": 3.95
             }
           ]
         },
@@ -14262,12 +14200,12 @@
             {
               "label": "Los Angeles Kings",
               "linea": -1.5,
-              "cuota": 2.1
+              "cuota": 2.12
             },
             {
               "label": "San José Sharks",
               "linea": 1.5,
-              "cuota": 1.73
+              "cuota": 1.72
             }
           ]
         }
@@ -15170,6 +15108,314 @@
               "label": "Menos de",
               "linea": 2.5,
               "cuota": 1.62
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1028482316,
+      "deporte": "Fútbol",
+      "liga": "2ª División",
+      "partido": "El-Entag El-Harby - Team FC (Cairo)",
+      "inicio_utc": "2026-12-10T12:30:00Z",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "1",
+              "linea": null,
+              "cuota": 1.73
+            },
+            {
+              "label": "X",
+              "linea": null,
+              "cuota": 3.3
+            },
+            {
+              "label": "2",
+              "linea": null,
+              "cuota": 4.1
+            }
+          ]
+        },
+        {
+          "tipo": "Total de goles",
+          "opciones": [
+            {
+              "label": "Más de",
+              "linea": 2.5,
+              "cuota": 1.97
+            },
+            {
+              "label": "Menos de",
+              "linea": 2.5,
+              "cuota": 1.65
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1028482315,
+      "deporte": "Fútbol",
+      "liga": "2ª División",
+      "partido": "Al Nasr (EGY) - Maleyeit Kafr El Zayiat",
+      "inicio_utc": "2026-12-10T12:30:00Z",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "1",
+              "linea": null,
+              "cuota": 2.28
+            },
+            {
+              "label": "X",
+              "linea": null,
+              "cuota": 2.63
+            },
+            {
+              "label": "2",
+              "linea": null,
+              "cuota": 3.25
+            }
+          ]
+        },
+        {
+          "tipo": "Total de goles",
+          "opciones": [
+            {
+              "label": "Más de",
+              "linea": 1.5,
+              "cuota": 1.67
+            },
+            {
+              "label": "Menos de",
+              "linea": 1.5,
+              "cuota": 1.95
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1028482173,
+      "deporte": "Fútbol",
+      "liga": "2ª División",
+      "partido": "Dayrout - Pharco FC",
+      "inicio_utc": "2026-12-10T12:30:00Z",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "1",
+              "linea": null,
+              "cuota": 6.5
+            },
+            {
+              "label": "X",
+              "linea": null,
+              "cuota": 3.6
+            },
+            {
+              "label": "2",
+              "linea": null,
+              "cuota": 1.43
+            }
+          ]
+        },
+        {
+          "tipo": "Total de goles",
+          "opciones": [
+            {
+              "label": "Más de",
+              "linea": 1.5,
+              "cuota": 1.38
+            },
+            {
+              "label": "Menos de",
+              "linea": 1.5,
+              "cuota": 2.55
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1028482172,
+      "deporte": "Fútbol",
+      "liga": "2ª División",
+      "partido": "Haras El Hodood - Tersana",
+      "inicio_utc": "2026-12-10T12:30:00Z",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "1",
+              "linea": null,
+              "cuota": 1.93
+            },
+            {
+              "label": "X",
+              "linea": null,
+              "cuota": 2.8
+            },
+            {
+              "label": "2",
+              "linea": null,
+              "cuota": 3.95
+            }
+          ]
+        },
+        {
+          "tipo": "Total de goles",
+          "opciones": [
+            {
+              "label": "Más de",
+              "linea": 1.5,
+              "cuota": 1.53
+            },
+            {
+              "label": "Menos de",
+              "linea": 1.5,
+              "cuota": 2.2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1030111314,
+      "deporte": "Fútbol",
+      "liga": "2ª División",
+      "partido": "Delta United - Proxy",
+      "inicio_utc": "2026-12-10T12:30:00Z",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "1",
+              "linea": null,
+              "cuota": 2.8
+            },
+            {
+              "label": "X",
+              "linea": null,
+              "cuota": 2.88
+            },
+            {
+              "label": "2",
+              "linea": null,
+              "cuota": 2.33
+            }
+          ]
+        },
+        {
+          "tipo": "Total de goles",
+          "opciones": [
+            {
+              "label": "Más de",
+              "linea": 2.5,
+              "cuota": 2.28
+            },
+            {
+              "label": "Menos de",
+              "linea": 2.5,
+              "cuota": 1.48
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1029808362,
+      "deporte": "Fútbol",
+      "liga": "Liga Profesional Saudí",
+      "partido": "Abha - Al Riyadh",
+      "inicio_utc": "2026-12-10T12:30:00Z",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "1",
+              "linea": null,
+              "cuota": 2.32
+            },
+            {
+              "label": "X",
+              "linea": null,
+              "cuota": 3.25
+            },
+            {
+              "label": "2",
+              "linea": null,
+              "cuota": 2.75
+            }
+          ]
+        },
+        {
+          "tipo": "Total de goles",
+          "opciones": [
+            {
+              "label": "Más de",
+              "linea": 2.5,
+              "cuota": 1.85
+            },
+            {
+              "label": "Menos de",
+              "linea": 2.5,
+              "cuota": 1.89
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1028788642,
+      "deporte": "Fútbol",
+      "liga": "División 2",
+      "partido": "Jerash FC - Al Arabi (KSA)",
+      "inicio_utc": "2026-12-10T12:35:00Z",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "1",
+              "linea": null,
+              "cuota": 1.92
+            },
+            {
+              "label": "X",
+              "linea": null,
+              "cuota": 3.15
+            },
+            {
+              "label": "2",
+              "linea": null,
+              "cuota": 3.6
+            }
+          ]
+        },
+        {
+          "tipo": "Total de goles",
+          "opciones": [
+            {
+              "label": "Más de",
+              "linea": 2.5,
+              "cuota": 1.98
+            },
+            {
+              "label": "Menos de",
+              "linea": 2.5,
+              "cuota": 1.67
             }
           ]
         }
