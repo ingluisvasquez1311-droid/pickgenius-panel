@@ -1,139 +1,38 @@
-name: Actualizar Marcadores ESPN
+name: Actualizar Marcadores (ESPN + LiveScore)
 
 on:
   schedule:
+    # Ejecuta cada 30 minutos automáticamente
     - cron: '*/30 * * * *'
+  # Permite disparar el botón "🚀 Run Workflow (GitHub)" desde @SaluNet_bot
   workflow_dispatch:
 
 permissions:
   contents: write
 
 jobs:
-  fetch-scores:
+  update-scores:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repositorio
         uses: actions/checkout@v4
 
-      - name: Descargar marcadores y Box Scores NBA de ESPN
-        run: |
-          node -e '
-          const fs = require("fs");
-          const rutas = [
-            // Baloncesto y Hockey
-            { ruta: "basketball/nba", etiqueta: "NBA" },
-            { ruta: "basketball/mens-college-basketball", etiqueta: "NCAA" },
-            { ruta: "hockey/nhl", etiqueta: "NHL" },
-            // Fútbol Colombia y Sudamérica
-            { ruta: "soccer/col.1", etiqueta: "Liga BetPlay" },
-            { ruta: "soccer/conmebol.libertadores", etiqueta: "Libertadores" },
-            { ruta: "soccer/conmebol.sudamericana", etiqueta: "Sudamericana" },
-            { ruta: "soccer/arg.1", etiqueta: "Liga Argentina" },
-            { ruta: "soccer/bra.1", etiqueta: "Brasileirao" },
-            // Fútbol Europa
-            { ruta: "soccer/uefa.champions", etiqueta: "Champions" },
-            { ruta: "soccer/uefa.europa", etiqueta: "Europa League" },
-            { ruta: "soccer/uefa.europa.conf", etiqueta: "Conference League" },
-            { ruta: "soccer/eng.1", etiqueta: "Premier League" },
-            { ruta: "soccer/eng.2", etiqueta: "Championship" },
-            { ruta: "soccer/esp.1", etiqueta: "LaLiga" },
-            { ruta: "soccer/ita.1", etiqueta: "Serie A" },
-            { ruta: "soccer/ger.1", etiqueta: "Bundesliga" },
-            { ruta: "soccer/fra.1", etiqueta: "Ligue 1" },
-            { ruta: "soccer/ned.1", etiqueta: "Eredivisie" },
-            { ruta: "soccer/por.1", etiqueta: "Liga Portugal" }
-          ];
+      - name: Configurar Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
 
-          const hoy = new Date();
-          const ayer = new Date(hoy.getTime() - 86400000);
-          const fmt = d => d.toISOString().slice(0, 10).replace(/-/g, "");
-          const fechas = ["", fmt(hoy), fmt(ayer)];
+      - name: Ejecutar extractor dual ESPN + LiveScore
+        run: python actualizar_marcadores.py
 
-          (async () => {
-            const lista = new Set();
-            const nbaTerminados = new Map();
-
-            for (const r of rutas) {
-              for (const f of fechas) {
-                const url = `https://site.api.espn.com/apis/site/v2/sports/${r.ruta}/scoreboard${f ? "?dates=" + f : ""}`;
-                try {
-                  const res = await fetch(url, { headers: { "User-Agent": "Mozilla/5.0" } });
-                  if (!res.ok) continue;
-                  const json = await res.json();
-                  for (const ev of (json.events || [])) {
-                    const comp = ev.competitions?.[0];
-                    if (!comp) continue;
-                    const local = comp.competitors?.find(c => c.homeAway === "home");
-                    const visita = comp.competitors?.find(c => c.homeAway === "away");
-                    if (!local || !visita) continue;
-                    const terminado = Boolean(comp.status?.type?.completed);
-                    const det = comp.status?.type?.shortDetail || comp.status?.type?.name || "";
-                    const fec = (ev.date || "").slice(0, 10);
-                    const linea = `[${r.etiqueta} | ${fec}] ${local.team.displayName} ${local.score} - ${visita.score} ${visita.team.displayName} | Terminado: ${terminado ? "SI" : "NO"} (${det})`;
-                    lista.add(linea);
-
-                    if (r.ruta === "basketball/nba" && terminado && ev.id) {
-                      nbaTerminados.set(ev.id, `${local.team.displayName} vs ${visita.team.displayName} (${fec})`);
-                    }
-                  }
-                } catch (e) {}
-              }
-            }
-
-            // Descargar Box Score oficial de partidos NBA terminados
-            const boxscoresNba = [];
-            for (const [eventId, titulo] of nbaTerminados.entries()) {
-              try {
-                const urlBox = `https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=${eventId}`;
-                const res = await fetch(urlBox, { headers: { "User-Agent": "Mozilla/5.0" } });
-                if (!res.ok) continue;
-                const data = await res.json();
-                const equiposBox = data.boxscore?.players || [];
-                const jugadores = [];
-
-                for (const eq of equiposBox) {
-                  const statBlock = eq.statistics?.[0];
-                  if (!statBlock) continue;
-                  const labels = (statBlock.labels || statBlock.names || []).map(l => String(l).toUpperCase());
-                  const iPts = labels.indexOf("PTS");
-                  const iReb = labels.indexOf("REB");
-                  const iAst = labels.indexOf("AST");
-                  const i3pt = labels.indexOf("3PT");
-
-                  for (const ath of (statBlock.athletes || [])) {
-                    const stats = ath.stats || [];
-                    if (stats.length === 0) continue;
-                    const nombre = ath.athlete?.displayName || "";
-                    const pts = iPts >= 0 ? stats[iPts] : "-";
-                    const reb = iReb >= 0 ? stats[iReb] : "-";
-                    const ast = iAst >= 0 ? stats[iAst] : "-";
-                    const triples = i3pt >= 0 ? String(stats[i3pt]).split("-")[0] : "-";
-                    if (nombre) {
-                      jugadores.push(`${nombre}: ${pts} PTS, ${reb} REB, ${ast} AST, ${triples} 3PT`);
-                    }
-                  }
-                }
-
-                if (jugadores.length > 0) {
-                  boxscoresNba.push(`=== BOX SCORE NBA: ${titulo} ===\n${jugadores.join(" | ")}`);
-                }
-              } catch (e) {}
-            }
-
-            const salida = {
-              actualizado: new Date().toISOString(),
-              partidos: [...lista],
-              boxscores_nba: boxscoresNba
-            };
-            fs.writeFileSync("marcadores.json", JSON.stringify(salida, null, 2));
-            console.log("Partidos guardados:", salida.partidos.length, "| Box Scores NBA:", salida.boxscores_nba.length);
-          })();
-          '
-
-      - name: Publicar marcadores.json
+      - name: Publicar marcadores.json en GitHub Pages
         run: |
           git config user.name "PickGenius Bot"
-          git config user.email "bot@pickgenius.local"
+          git config user.email "actions@github.com"
           git add marcadores.json
-          git diff --staged --quiet || git commit -m "chore: actualizar marcadores y box scores NBA"
-          git push
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: actualizar marcadores.json (ESPN + LiveScore)"
+            git push
+          else
+            echo "Sin cambios nuevos en marcadores.json"
+          fi
