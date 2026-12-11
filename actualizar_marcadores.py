@@ -1,4 +1,4 @@
-name: Actualizar Marcadores (ESPN + LiveScore)
+name: Actualizar Marcadores (ESPN + LiveScore + 365Scores)
 
 on:
   schedule:
@@ -22,7 +22,7 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Ejecutar extractor dual ESPN + LiveScore
+      - name: Ejecutar extractor triple ESPN + LiveScore + 365Scores
         run: python actualizar_marcadores.py
 
       - name: Publicar marcadores.json en GitHub Pages
@@ -31,7 +31,7 @@ jobs:
           git config user.email "actions@github.com"
           git add marcadores.json
           if ! git diff --cached --quiet; then
-            git commit -m "chore: actualizar marcadores.json (ESPN + LiveScore)"
+            git commit -m "chore: actualizar marcadores.json (ESPN + LiveScore + 365Scores)"
             git push
           else
             echo "Sin cambios nuevos en marcadores.json"
