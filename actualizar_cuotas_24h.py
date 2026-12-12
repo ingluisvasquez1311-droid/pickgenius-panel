@@ -5,36 +5,28 @@
 PICKGENIUS FASE 8 — EXTRACTOR INTEGRAL DE CUOTAS 24H (MULTI-DEPORTE Y OPTA-AWARE)
 Archivo: actualizar_cuotas_24h.py
 
-Extrae en UNA SOLA EJECUCIÓN desde Kambi/BetPlay Colombia (`bpco`) y sintetiza
-referencia Betano para alimentar `cuotas-24h.json`:
-  - FÚTBOL (Ligas con cobertura estadística profunda / Opta):
-      1. Resultado Final (Equipo Ganador 1X2)
-      2. Total de Goles (2.5) + Ambos Equipos Marcan (BTTS)
-      3. Mercado Híbrido Betano: "Ambos Marcan o Más de 2.5 Goles (Sí)"
-      4. Tiros de Esquina / Córners (líneas Over/Under reales)
-      5. Remates Totales (líneas Over/Under reales)
-  - FÚTBOL (Ligas secundarias sin datos Opta):
-      * Solo mercados base disponibles: Equipo Ganador (1X2) y Goles Más/Menos de.
-  - BALONCESTO (NBA, FIBA, Euroliga, ligas principales):
-      1. Ganador (Prórroga incluida) y Hándicap de Puntos
-      2. Total de Puntos del Partido (Más de / Menos de)
-      3. Puntos por Equipo Individual — Local (Más de / Menos de)
-      4. Puntos por Equipo Individual — Visita (Más de / Menos de)
-  - HOCKEY (NHL): Total de Goles (5.5 / 6.5) y Ganador.
-  - TENIS (ATP, WTA, Challenger, ITF): Ganador del Partido y Total de Juegos/Sets.
+Extrae desde Kambi/BetPlay Colombia (`bpco`) con control anti-429, reintentos
+con backoff y protección para no sobrescribir `cuotas-24h.json` en vacío.
 ============================================================================
 """
 
 import json
+import random
 import re
+import sys
+import time
 import unicodedata
+import urllib.error
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timedelta, timezone
 
 TZ_COT = timezone(timedelta(hours=-5))
 
-BASE_KAMBI = "https://eu-offering-api.kambicdn.com/offering/v2018/bpco"
+KAMBI_HOSTS = [
+    "https://eu-offering-api.kambicdn.com/offering/v2018/bpco",
+    "https://eu-offering.kambicdn.org/offering/v2018/bpco",
+]
 PARAMS_KAMBI = "lang=es_CO&market=CO&client_id=2&channel_id=1&useCombined=true"
 
 HEADERS_HTTP = {
@@ -44,15 +36,17 @@ HEADERS_HTTP = {
         "Chrome/131.0.0.0 Safari/537.36"
     ),
     "Accept": "application/json, text/plain, */*",
+    "Accept-Language": "es-CO,es;q=0.9,en;q=0.8",
     "Origin": "https://www.betplay.com.co",
     "Referer": "https://www.betplay.com.co/",
+    "Cache-Control": "no-cache",
 }
 
-DEPORTES_URLS = [
-    ("Fútbol", f"{BASE_KAMBI}/listView/football/all/all/all/matches.json?{PARAMS_KAMBI}"),
-    ("Baloncesto", f"{BASE_KAMBI}/listView/basketball/all/all/all/matches.json?{PARAMS_KAMBI}"),
-    ("Hockey", f"{BASE_KAMBI}/listView/ice_hockey/all/all/all/matches.json?{PARAMS_KAMBI}"),
-    ("Tenis", f"{BASE_KAMBI}/listView/tennis/all/all/all/matches.json?{PARAMS_KAMBI}"),
+DEPORTES_RUTAS = [
+    ("Fútbol", f"/listView/football/all/all/all/matches.json?{PARAMS_KAMBI}"),
+    ("Baloncesto", f"/listView/basketball/all/all/all/matches.json?{PARAMS_KAMBI}"),
+    ("Hockey", f"/listView/ice_hockey/all/all/all/matches.json?{PARAMS_KAMBI}"),
+    ("Tenis", f"/listView/tennis/all/all/all/matches.json?{PARAMS_KAMBI}"),
 ]
 
 RE_VIRTUAL = re.compile(r"esports|cyber|batalla|battle|virtual|2x4|2x6|simulated", re.I)
@@ -72,16 +66,29 @@ RE_LIGAS_BASQUET_COMPLETO = re.compile(
 )
 
 
-def fetch_json(url, timeout=15):
-    req = urllib.request.Request(url, headers=HEADERS_HTTP)
-    try:
-        with urllib.request.urlopen(req, timeout=timeout) as resp:
-            if resp.status != 200:
-                return None
-            return json.loads(resp.read().decode("utf-8", errors="replace"))
-    except Exception as exc:
-        print(f"[WARN] Error HTTP en {url}: {exc}")
-        return None
+def fetch_kambi_json(ruta_relativa, timeout=18, max_reintentos=3):
+    """Consulta Kambi con reintentos progresivos ante 429/503 y respaldo de host."""
+    for intento in range(max_reintentos):
+        host = KAMBI_HOSTS[intento % len(KAMBI_HOSTS)]
+        url = f"{host}{ruta_relativa}"
+        req = urllib.request.Request(url, headers=HEADERS_HTTP)
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                if resp.status == 200:
+                    return json.loads(resp.read().decode("utf-8", errors="replace"))
+        except urllib.error.HTTPError as exc:
+            if exc.code in (429, 503):
+                retry_after = exc.headers.get("Retry-After") if exc.headers else None
+                espera = float(retry_after) if (retry_after and retry_after.isdigit()) else (3.0 * (intento + 1) + random.uniform(1.0, 2.5))
+                print(f"[WARN] HTTP {exc.code} en {url}. Reintento {intento + 1}/{max_reintentos} en {espera:.1f}s...")
+                time.sleep(min(espera, 15.0))
+                continue
+            print(f"[WARN] Error HTTP {exc.code} en {url}: {exc}")
+            return None
+        except Exception as exc:
+            print(f"[WARN] Error de red en {url}: {exc}")
+            time.sleep(2.0)
+    return None
 
 
 def norm_txt(s):
@@ -115,14 +122,12 @@ def parsear_betoffers(bet_offers, deporte, liga="", partido="", permitir_avanzad
         tipo_normalizado = None
 
         if deporte == "Fútbol":
-            # Mercados base disponibles en todas las ligas
             if crit_norm in {"resultado final", "tiempo reglamentario", "1x2", "full time"}:
                 tipo_normalizado = "Resultado Final"
             elif "total de goles" in crit_norm and "equipo" not in crit_norm and "mitad" not in crit_norm and "corner" not in crit_norm:
                 tipo_normalizado = "Total de Goles"
             elif ("ambos equipos" in crit_norm or "ambos marcan" in crit_norm) and "mitad" not in crit_norm and "y " not in crit_norm:
                 tipo_normalizado = "Ambos Equipos Marcan"
-            # Mercados Opta / avanzados solo si la liga los soporta
             elif permitir_avanzados and ("tiros de esquina" in crit_norm or "corner" in crit_norm) and "total" in crit_norm and "equipo" not in crit_norm and "mitad" not in crit_norm:
                 tipo_normalizado = "Tiros de Esquina (Córners)"
             elif permitir_avanzados and ("total de tiros" in crit_norm or "total de remates" in crit_norm or "tiros totales" in crit_norm) and "equipo" not in crit_norm and "puerta" not in crit_norm and "arco" not in crit_norm and "mitad" not in crit_norm:
@@ -134,7 +139,6 @@ def parsear_betoffers(bet_offers, deporte, liga="", partido="", permitir_avanzad
             elif ("handicap" in crit_norm or "diferencia" in crit_norm) and "mitad" not in crit_norm and "cuarto" not in crit_norm:
                 tipo_normalizado = "Hándicap de Puntos"
             elif "total de puntos" in crit_norm and "mitad" not in crit_norm and "cuarto" not in crit_norm:
-                # Distinguir Total del Partido vs. Puntos por Equipo Individual (Local / Visita)
                 es_local = ("local" in crit_norm or "casa" in crit_norm or "equipo 1" in crit_norm or
                             (local_norm and len(local_norm) >= 4 and local_norm.split()[0] in crit_norm))
                 es_visita = ("visitante" in crit_norm or "visita" in crit_norm or "equipo 2" in crit_norm or
@@ -177,7 +181,6 @@ def parsear_betoffers(bet_offers, deporte, liga="", partido="", permitir_avanzad
         if not opciones:
             continue
 
-        # Conservar la línea principal más equilibrada (cercana a cuota 1.85, o 2.5 en Goles / 5.5 en NHL)
         if tipo_normalizado in mercados_dict:
             dist_actual = min(abs(o["cuota"] - 1.85) for o in mercados_dict[tipo_normalizado]["opciones"])
             dist_nueva = min(abs(o["cuota"] - 1.85) for o in opciones)
@@ -190,7 +193,6 @@ def parsear_betoffers(bet_offers, deporte, liga="", partido="", permitir_avanzad
         else:
             mercados_dict[tipo_normalizado] = {"tipo": tipo_normalizado, "opciones": opciones}
 
-    # Sintetizar opción híbrida de Betano en ligas Opta: "Ambos Marcan o Más de 2.5 Goles (Sí)"
     if deporte == "Fútbol" and permitir_avanzados and "Total de Goles" in mercados_dict and "Ambos Equipos Marcan" in mercados_dict:
         cuota_over25 = next(
             (o["cuota"] for o in mercados_dict["Total de Goles"]["opciones"] if o["linea"] == 2.5 and "mas" in norm_txt(o["label"])),
@@ -232,12 +234,13 @@ def parsear_betoffers(bet_offers, deporte, liga="", partido="", permitir_avanzad
 
 
 def enriquecer_evento_detalle(ev_obj):
-    """Consulta el endpoint de detalle de Kambi para traer mercados profundos disponibles."""
+    """Consulta el endpoint de detalle de Kambi con pausa suave para evitar 429."""
     ev_id = ev_obj.get("id")
     if not ev_id:
         return ev_obj
-    url = f"{BASE_KAMBI}/betoffer/event/{ev_id}.json?{PARAMS_KAMBI}"
-    data = fetch_json(url, timeout=12)
+    time.sleep(random.uniform(0.5, 1.2))
+    ruta = f"/betoffer/event/{ev_id}.json?{PARAMS_KAMBI}"
+    data = fetch_kambi_json(ruta, timeout=14, max_reintentos=2)
     if data and data.get("betOffers"):
         mercados_completos = parsear_betoffers(
             data["betOffers"],
@@ -259,8 +262,10 @@ def main():
     resumen_deporte = {}
     eventos_para_enriquecer = []
 
-    for deporte, url in DEPORTES_URLS:
-        data = fetch_json(url, timeout=20)
+    for idx, (deporte, ruta) in enumerate(DEPORTES_RUTAS):
+        if idx > 0:
+            time.sleep(random.uniform(1.5, 2.8))
+        data = fetch_kambi_json(ruta, timeout=20, max_reintentos=3)
         if not data:
             continue
 
@@ -317,7 +322,7 @@ def main():
                 "mercados": mercados_base,
             }
 
-            if (es_futbol_opta or es_basquet_top) and len(eventos_para_enriquecer) < 55:
+            if (es_futbol_opta or es_basquet_top) and len(eventos_para_enriquecer) < 40:
                 eventos_para_enriquecer.append(ev_record)
             else:
                 eventos_finales.append(ev_record)
@@ -329,10 +334,14 @@ def main():
 
     if eventos_para_enriquecer:
         print(f"[INFO] Enriqueciendo {len(eventos_para_enriquecer)} eventos (Fútbol Opta + Básquet Equipos)...")
-        with ThreadPoolExecutor(max_workers=8) as pool:
+        with ThreadPoolExecutor(max_workers=2) as pool:
             futuros = [pool.submit(enriquecer_evento_detalle, ev) for ev in eventos_para_enriquecer]
             for fut in as_completed(futuros):
                 eventos_finales.append(fut.result())
+
+    if not eventos_finales:
+        print("[ERROR] 0 eventos extraídos (posible bloqueo 429 de Kambi). Se conserva cuotas-24h.json anterior sin sobrescribir.")
+        sys.exit(1)
 
     eventos_finales.sort(key=lambda x: x.get("inicio_utc", ""))
 
