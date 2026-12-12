@@ -1,7 +1,2716 @@
 {
-  "actualizado_utc": "2026-12-12T01:21:53Z",
-  "actualizado_cot": "2026-12-11 20:21:53 COT",
-  "total_eventos": 0,
-  "resumen_por_deporte": {},
-  "eventos": []
+  "actualizado_utc": "2026-12-12T01:41:00Z",
+  "actualizado_cot": "2026-12-11 20:41:00 COT",
+  "total_eventos": 61,
+  "resumen_por_deporte": {
+    "Baloncesto": 22,
+    "Hockey": 14,
+    "Fútbol": 25
+  },
+  "eventos": [
+    {
+      "id": "401892908",
+      "inicio_utc": "2026-12-12T03:00:00Z",
+      "deporte": "Hockey",
+      "liga": "NHL",
+      "partido": "San Jose Sharks vs Los Angeles Kings",
+      "nivel_cobertura": "NHL_CONTROLADO",
+      "mercados": [
+        {
+          "tipo": "Total de Goles",
+          "opciones": [
+            {
+              "label": "Más de 6.5",
+              "linea": 6.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 6.5",
+              "linea": 6.5,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401882771",
+      "inicio_utc": "2026-12-12T13:00:00Z",
+      "deporte": "Fútbol",
+      "liga": "La Liga",
+      "partido": "Levante vs Alavés",
+      "nivel_cobertura": "OPTA_COMPLETO",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "Empate",
+              "linea": null,
+              "cuota": 3.35
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Goles",
+          "opciones": [
+            {
+              "label": "Más de 2.5",
+              "linea": 2.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 2.5",
+              "linea": 2.5,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401874820",
+      "inicio_utc": "2026-12-12T14:00:00Z",
+      "deporte": "Fútbol",
+      "liga": "Serie A",
+      "partido": "Cagliari vs Venezia",
+      "nivel_cobertura": "OPTA_COMPLETO",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "Empate",
+              "linea": null,
+              "cuota": 3.15
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Goles",
+          "opciones": [
+            {
+              "label": "Más de 2.5",
+              "linea": 2.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 2.5",
+              "linea": 2.5,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401884709",
+      "inicio_utc": "2026-12-12T14:30:00Z",
+      "deporte": "Fútbol",
+      "liga": "Bundesliga",
+      "partido": "Borussia Dortmund vs FC Augsburg",
+      "nivel_cobertura": "OPTA_COMPLETO",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "Empate",
+              "linea": null,
+              "cuota": 4.6
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Goles",
+          "opciones": [
+            {
+              "label": "Más de 3.5",
+              "linea": 3.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 3.5",
+              "linea": 3.5,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401884703",
+      "inicio_utc": "2026-12-12T14:30:00Z",
+      "deporte": "Fútbol",
+      "liga": "Bundesliga",
+      "partido": "FC Cologne vs RB Leipzig",
+      "nivel_cobertura": "OPTA_COMPLETO",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "Empate",
+              "linea": null,
+              "cuota": 4.0
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Goles",
+          "opciones": [
+            {
+              "label": "Más de 3.5",
+              "linea": 3.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 3.5",
+              "linea": 3.5,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401884701",
+      "inicio_utc": "2026-12-12T14:30:00Z",
+      "deporte": "Fútbol",
+      "liga": "Bundesliga",
+      "partido": "SC Paderborn 07 vs SV Elversberg",
+      "nivel_cobertura": "OPTA_COMPLETO",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "Empate",
+              "linea": null,
+              "cuota": 3.65
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Goles",
+          "opciones": [
+            {
+              "label": "Más de 3.5",
+              "linea": 3.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 3.5",
+              "linea": 3.5,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401884708",
+      "inicio_utc": "2026-12-12T14:30:00Z",
+      "deporte": "Fútbol",
+      "liga": "Bundesliga",
+      "partido": "VfB Stuttgart vs 1. FC Union Berlin",
+      "nivel_cobertura": "OPTA_COMPLETO",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "Empate",
+              "linea": null,
+              "cuota": 5.0
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Goles",
+          "opciones": [
+            {
+              "label": "Más de 3.5",
+              "linea": 3.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 3.5",
+              "linea": 3.5,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401879206",
+      "inicio_utc": "2026-12-12T15:00:00Z",
+      "deporte": "Fútbol",
+      "liga": "Premier League",
+      "partido": "Fulham vs Brentford",
+      "nivel_cobertura": "OPTA_COMPLETO",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "Empate",
+              "linea": null,
+              "cuota": 3.5
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Goles",
+          "opciones": [
+            {
+              "label": "Más de 2.5",
+              "linea": 2.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 2.5",
+              "linea": 2.5,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401878744",
+      "inicio_utc": "2026-12-12T15:00:00Z",
+      "deporte": "Fútbol",
+      "liga": "Premier League",
+      "partido": "Ipswich Town vs Newcastle United",
+      "nivel_cobertura": "OPTA_COMPLETO",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "Empate",
+              "linea": null,
+              "cuota": 3.6
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Goles",
+          "opciones": [
+            {
+              "label": "Más de 2.5",
+              "linea": 2.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 2.5",
+              "linea": 2.5,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401878743",
+      "inicio_utc": "2026-12-12T15:00:00Z",
+      "deporte": "Fútbol",
+      "liga": "Premier League",
+      "partido": "Liverpool vs Leeds United",
+      "nivel_cobertura": "OPTA_COMPLETO",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "Empate",
+              "linea": null,
+              "cuota": 3.75
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Goles",
+          "opciones": [
+            {
+              "label": "Más de 2.5",
+              "linea": 2.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 2.5",
+              "linea": 2.5,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401882767",
+      "inicio_utc": "2026-12-12T15:15:00Z",
+      "deporte": "Fútbol",
+      "liga": "La Liga",
+      "partido": "Villarreal vs Rayo Vallecano",
+      "nivel_cobertura": "OPTA_COMPLETO",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "Empate",
+              "linea": null,
+              "cuota": 4.3
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Goles",
+          "opciones": [
+            {
+              "label": "Más de 3.5",
+              "linea": 3.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 3.5",
+              "linea": 3.5,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401875516",
+      "inicio_utc": "2026-12-12T15:30:00Z",
+      "deporte": "Fútbol",
+      "liga": "Eredivisie",
+      "partido": "FC Utrecht vs Fortuna Sittard",
+      "nivel_cobertura": "OPTA_COMPLETO",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "Empate",
+              "linea": null,
+              "cuota": 4.1
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Goles",
+          "opciones": [
+            {
+              "label": "Más de 3.5",
+              "linea": 3.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 3.5",
+              "linea": 3.5,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401876370",
+      "inicio_utc": "2026-12-12T16:15:00Z",
+      "deporte": "Fútbol",
+      "liga": "Ligue 1",
+      "partido": "Paris Saint-Germain vs Paris FC",
+      "nivel_cobertura": "OPTA_COMPLETO",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "Empate",
+              "linea": null,
+              "cuota": 5.0
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Goles",
+          "opciones": [
+            {
+              "label": "Más de 3.5",
+              "linea": 3.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 3.5",
+              "linea": 3.5,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401920313",
+      "inicio_utc": "2026-12-12T17:00:00Z",
+      "deporte": "Baloncesto",
+      "liga": "NCAA",
+      "partido": "Florida Gators vs Georgia Tech Yellow Jackets",
+      "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "mercados": [
+        {
+          "tipo": "Total de Puntos",
+          "opciones": [
+            {
+              "label": "Más de 155.5",
+              "linea": 155.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 155.5",
+              "linea": 155.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Hándicap de Puntos",
+          "opciones": [
+            {
+              "label": "Florida Gators (-23.5)",
+              "linea": -23.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Georgia Tech Yellow Jackets (+23.5)",
+              "linea": 23.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Local (Florida Gators)",
+          "opciones": [
+            {
+              "label": "Más de 89.5",
+              "linea": 89.5,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 89.5",
+              "linea": 89.5,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Visita (Georgia Tech Yellow Jackets)",
+          "opciones": [
+            {
+              "label": "Más de 66.0",
+              "linea": 66.0,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 66.0",
+              "linea": 66.0,
+              "cuota": 1.88
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401916293",
+      "inicio_utc": "2026-12-12T17:00:00Z",
+      "deporte": "Baloncesto",
+      "liga": "NCAA",
+      "partido": "Indiana Hoosiers vs UCF Knights",
+      "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "mercados": [
+        {
+          "tipo": "Total de Puntos",
+          "opciones": [
+            {
+              "label": "Más de 156.5",
+              "linea": 156.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 156.5",
+              "linea": 156.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Hándicap de Puntos",
+          "opciones": [
+            {
+              "label": "Indiana Hoosiers (-13.5)",
+              "linea": -13.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "UCF Knights (+13.5)",
+              "linea": 13.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Local (Indiana Hoosiers)",
+          "opciones": [
+            {
+              "label": "Más de 85.0",
+              "linea": 85.0,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 85.0",
+              "linea": 85.0,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Visita (UCF Knights)",
+          "opciones": [
+            {
+              "label": "Más de 71.5",
+              "linea": 71.5,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 71.5",
+              "linea": 71.5,
+              "cuota": 1.88
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401874982",
+      "inicio_utc": "2026-12-12T17:00:00Z",
+      "deporte": "Fútbol",
+      "liga": "Serie A",
+      "partido": "Lecce vs Sassuolo",
+      "nivel_cobertura": "OPTA_COMPLETO",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "Empate",
+              "linea": null,
+              "cuota": 3.3
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Goles",
+          "opciones": [
+            {
+              "label": "Más de 2.5",
+              "linea": 2.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 2.5",
+              "linea": 2.5,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401878742",
+      "inicio_utc": "2026-12-12T17:30:00Z",
+      "deporte": "Fútbol",
+      "liga": "Premier League",
+      "partido": "Manchester City vs Chelsea",
+      "nivel_cobertura": "OPTA_COMPLETO",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "Empate",
+              "linea": null,
+              "cuota": 4.4
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Goles",
+          "opciones": [
+            {
+              "label": "Más de 3.5",
+              "linea": 3.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 3.5",
+              "linea": 3.5,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401882770",
+      "inicio_utc": "2026-12-12T17:30:00Z",
+      "deporte": "Fútbol",
+      "liga": "La Liga",
+      "partido": "Málaga vs Barcelona",
+      "nivel_cobertura": "OPTA_COMPLETO",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "Empate",
+              "linea": null,
+              "cuota": 11.0
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Goles",
+          "opciones": [
+            {
+              "label": "Más de 4.5",
+              "linea": 4.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 4.5",
+              "linea": 4.5,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401884705",
+      "inicio_utc": "2026-12-12T17:30:00Z",
+      "deporte": "Fútbol",
+      "liga": "Bundesliga",
+      "partido": "Borussia Mönchengladbach vs Eintracht Frankfurt",
+      "nivel_cobertura": "OPTA_COMPLETO",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "Empate",
+              "linea": null,
+              "cuota": 3.8
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Goles",
+          "opciones": [
+            {
+              "label": "Más de 3.5",
+              "linea": 3.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 3.5",
+              "linea": 3.5,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401875513",
+      "inicio_utc": "2026-12-12T17:45:00Z",
+      "deporte": "Fútbol",
+      "liga": "Eredivisie",
+      "partido": "Heerenveen vs Go Ahead Eagles",
+      "nivel_cobertura": "OPTA_COMPLETO",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "Empate",
+              "linea": null,
+              "cuota": 4.4
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Goles",
+          "opciones": [
+            {
+              "label": "Más de 3.5",
+              "linea": 3.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 3.5",
+              "linea": 3.5,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401892909",
+      "inicio_utc": "2026-12-12T18:00:00Z",
+      "deporte": "Hockey",
+      "liga": "NHL",
+      "partido": "Boston Bruins vs New Jersey Devils",
+      "nivel_cobertura": "NHL_CONTROLADO",
+      "mercados": [
+        {
+          "tipo": "Total de Goles",
+          "opciones": [
+            {
+              "label": "Más de 6.5",
+              "linea": 6.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 6.5",
+              "linea": 6.5,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401892910",
+      "inicio_utc": "2026-12-12T18:00:00Z",
+      "deporte": "Hockey",
+      "liga": "NHL",
+      "partido": "Columbus Blue Jackets vs Montreal Canadiens",
+      "nivel_cobertura": "NHL_CONTROLADO",
+      "mercados": [
+        {
+          "tipo": "Total de Goles",
+          "opciones": [
+            {
+              "label": "Más de 6.5",
+              "linea": 6.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 6.5",
+              "linea": 6.5,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401921888",
+      "inicio_utc": "2026-12-12T19:00:00Z",
+      "deporte": "Baloncesto",
+      "liga": "NCAA",
+      "partido": "Illinois Fighting Illini vs Penn State Nittany Lions",
+      "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "mercados": [
+        {
+          "tipo": "Total de Puntos",
+          "opciones": [
+            {
+              "label": "Más de 173.5",
+              "linea": 173.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 173.5",
+              "linea": 173.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Hándicap de Puntos",
+          "opciones": [
+            {
+              "label": "Illinois Fighting Illini (-29.5)",
+              "linea": -29.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Penn State Nittany Lions (+29.5)",
+              "linea": 29.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Local (Illinois Fighting Illini)",
+          "opciones": [
+            {
+              "label": "Más de 101.5",
+              "linea": 101.5,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 101.5",
+              "linea": 101.5,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Visita (Penn State Nittany Lions)",
+          "opciones": [
+            {
+              "label": "Más de 72.0",
+              "linea": 72.0,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 72.0",
+              "linea": 72.0,
+              "cuota": 1.88
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401924813",
+      "inicio_utc": "2026-12-12T19:00:00Z",
+      "deporte": "Baloncesto",
+      "liga": "NCAA",
+      "partido": "Michigan State Spartans vs Merrimack Warriors",
+      "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "mercados": [
+        {
+          "tipo": "Total de Puntos",
+          "opciones": [
+            {
+              "label": "Más de 133.5",
+              "linea": 133.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 133.5",
+              "linea": 133.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Hándicap de Puntos",
+          "opciones": [
+            {
+              "label": "Michigan State Spartans (-28.5)",
+              "linea": -28.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Merrimack Warriors (+28.5)",
+              "linea": 28.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Local (Michigan State Spartans)",
+          "opciones": [
+            {
+              "label": "Más de 81.0",
+              "linea": 81.0,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 81.0",
+              "linea": 81.0,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Visita (Merrimack Warriors)",
+          "opciones": [
+            {
+              "label": "Más de 52.5",
+              "linea": 52.5,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 52.5",
+              "linea": 52.5,
+              "cuota": 1.88
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401917908",
+      "inicio_utc": "2026-12-12T19:00:00Z",
+      "deporte": "Baloncesto",
+      "liga": "NCAA",
+      "partido": "Vanderbilt Commodores vs West Georgia Wolves",
+      "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "mercados": [
+        {
+          "tipo": "Total de Puntos",
+          "opciones": [
+            {
+              "label": "Más de 157.5",
+              "linea": 157.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 157.5",
+              "linea": 157.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Hándicap de Puntos",
+          "opciones": [
+            {
+              "label": "Vanderbilt Commodores (-42.5)",
+              "linea": -42.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "West Georgia Wolves (+42.5)",
+              "linea": 42.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Local (Vanderbilt Commodores)",
+          "opciones": [
+            {
+              "label": "Más de 100.0",
+              "linea": 100.0,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 100.0",
+              "linea": 100.0,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Visita (West Georgia Wolves)",
+          "opciones": [
+            {
+              "label": "Más de 57.5",
+              "linea": 57.5,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 57.5",
+              "linea": 57.5,
+              "cuota": 1.88
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401917986",
+      "inicio_utc": "2026-12-12T19:00:00Z",
+      "deporte": "Baloncesto",
+      "liga": "NCAA",
+      "partido": "Ole Miss Rebels vs UL Monroe Warhawks",
+      "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "mercados": [
+        {
+          "tipo": "Total de Puntos",
+          "opciones": [
+            {
+              "label": "Más de 151.5",
+              "linea": 151.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 151.5",
+              "linea": 151.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Hándicap de Puntos",
+          "opciones": [
+            {
+              "label": "Ole Miss Rebels (-30.5)",
+              "linea": -30.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "UL Monroe Warhawks (+30.5)",
+              "linea": 30.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Local (Ole Miss Rebels)",
+          "opciones": [
+            {
+              "label": "Más de 91.0",
+              "linea": 91.0,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 91.0",
+              "linea": 91.0,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Visita (UL Monroe Warhawks)",
+          "opciones": [
+            {
+              "label": "Más de 60.5",
+              "linea": 60.5,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 60.5",
+              "linea": 60.5,
+              "cuota": 1.88
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401909746",
+      "inicio_utc": "2026-12-12T19:30:00Z",
+      "deporte": "Baloncesto",
+      "liga": "NCAA",
+      "partido": "Arizona Wildcats vs Tennessee Tech Golden Eagles",
+      "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "mercados": [
+        {
+          "tipo": "Total de Puntos",
+          "opciones": [
+            {
+              "label": "Más de 172.5",
+              "linea": 172.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 172.5",
+              "linea": 172.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Hándicap de Puntos",
+          "opciones": [
+            {
+              "label": "Arizona Wildcats (-24.5)",
+              "linea": -24.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Tennessee Tech Golden Eagles (+24.5)",
+              "linea": 24.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Local (Arizona Wildcats)",
+          "opciones": [
+            {
+              "label": "Más de 98.5",
+              "linea": 98.5,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 98.5",
+              "linea": 98.5,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Visita (Tennessee Tech Golden Eagles)",
+          "opciones": [
+            {
+              "label": "Más de 74.0",
+              "linea": 74.0,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 74.0",
+              "linea": 74.0,
+              "cuota": 1.88
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401874821",
+      "inicio_utc": "2026-12-12T19:45:00Z",
+      "deporte": "Fútbol",
+      "liga": "Serie A",
+      "partido": "Como vs Bologna",
+      "nivel_cobertura": "OPTA_COMPLETO",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "Empate",
+              "linea": null,
+              "cuota": 3.8
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Goles",
+          "opciones": [
+            {
+              "label": "Más de 2.5",
+              "linea": 2.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 2.5",
+              "linea": 2.5,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401876376",
+      "inicio_utc": "2026-12-12T19:45:00Z",
+      "deporte": "Fútbol",
+      "liga": "Ligue 1",
+      "partido": "Angers vs Strasbourg",
+      "nivel_cobertura": "OPTA_COMPLETO",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "Empate",
+              "linea": null,
+              "cuota": 3.75
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Goles",
+          "opciones": [
+            {
+              "label": "Más de 2.5",
+              "linea": 2.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 2.5",
+              "linea": 2.5,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401876374",
+      "inicio_utc": "2026-12-12T19:45:00Z",
+      "deporte": "Fútbol",
+      "liga": "Ligue 1",
+      "partido": "Brest vs Troyes",
+      "nivel_cobertura": "OPTA_COMPLETO",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "Empate",
+              "linea": null,
+              "cuota": 3.9
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Goles",
+          "opciones": [
+            {
+              "label": "Más de 2.5",
+              "linea": 2.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 2.5",
+              "linea": 2.5,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401876373",
+      "inicio_utc": "2026-12-12T19:45:00Z",
+      "deporte": "Fútbol",
+      "liga": "Ligue 1",
+      "partido": "Le Havre AC vs Le Mans",
+      "nivel_cobertura": "OPTA_COMPLETO",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "Empate",
+              "linea": null,
+              "cuota": 3.3
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Goles",
+          "opciones": [
+            {
+              "label": "Más de 2.5",
+              "linea": 2.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 2.5",
+              "linea": 2.5,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401876371",
+      "inicio_utc": "2026-12-12T19:45:00Z",
+      "deporte": "Fútbol",
+      "liga": "Ligue 1",
+      "partido": "Nice vs Lens",
+      "nivel_cobertura": "OPTA_COMPLETO",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "Empate",
+              "linea": null,
+              "cuota": 3.65
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Goles",
+          "opciones": [
+            {
+              "label": "Más de 2.5",
+              "linea": 2.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 2.5",
+              "linea": 2.5,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401882775",
+      "inicio_utc": "2026-12-12T20:00:00Z",
+      "deporte": "Fútbol",
+      "liga": "La Liga",
+      "partido": "Real Betis vs Racing Santander",
+      "nivel_cobertura": "OPTA_COMPLETO",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "Empate",
+              "linea": null,
+              "cuota": 5.0
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Goles",
+          "opciones": [
+            {
+              "label": "Más de 3.5",
+              "linea": 3.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 3.5",
+              "linea": 3.5,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401875515",
+      "inicio_utc": "2026-12-12T20:00:00Z",
+      "deporte": "Fútbol",
+      "liga": "Eredivisie",
+      "partido": "PEC Zwolle vs Excelsior",
+      "nivel_cobertura": "OPTA_COMPLETO",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "Empate",
+              "linea": null,
+              "cuota": 3.5
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Goles",
+          "opciones": [
+            {
+              "label": "Más de 2.5",
+              "linea": 2.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 2.5",
+              "linea": 2.5,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401906765",
+      "inicio_utc": "2026-12-12T20:30:00Z",
+      "deporte": "Baloncesto",
+      "liga": "NCAA",
+      "partido": "Alabama Crimson Tide vs St. John's Red Storm",
+      "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "mercados": [
+        {
+          "tipo": "Total de Puntos",
+          "opciones": [
+            {
+              "label": "Más de 173.5",
+              "linea": 173.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 173.5",
+              "linea": 173.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Hándicap de Puntos",
+          "opciones": [
+            {
+              "label": "Alabama Crimson Tide (+4.5)",
+              "linea": 4.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "St. John's Red Storm (-4.5)",
+              "linea": -4.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Local (Alabama Crimson Tide)",
+          "opciones": [
+            {
+              "label": "Más de 84.5",
+              "linea": 84.5,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 84.5",
+              "linea": 84.5,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Visita (St. John's Red Storm)",
+          "opciones": [
+            {
+              "label": "Más de 89.0",
+              "linea": 89.0,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 89.0",
+              "linea": 89.0,
+              "cuota": 1.88
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401892911",
+      "inicio_utc": "2026-12-12T20:30:00Z",
+      "deporte": "Hockey",
+      "liga": "NHL",
+      "partido": "Tampa Bay Lightning vs Pittsburgh Penguins",
+      "nivel_cobertura": "NHL_CONTROLADO",
+      "mercados": [
+        {
+          "tipo": "Total de Goles",
+          "opciones": [
+            {
+              "label": "Más de 6.5",
+              "linea": 6.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 6.5",
+              "linea": 6.5,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401892912",
+      "inicio_utc": "2026-12-12T20:30:00Z",
+      "deporte": "Hockey",
+      "liga": "NHL",
+      "partido": "Minnesota Wild vs Winnipeg Jets",
+      "nivel_cobertura": "NHL_CONTROLADO",
+      "mercados": [
+        {
+          "tipo": "Total de Goles",
+          "opciones": [
+            {
+              "label": "Más de 6.5",
+              "linea": 6.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 6.5",
+              "linea": 6.5,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401918952",
+      "inicio_utc": "2026-12-12T21:00:00Z",
+      "deporte": "Baloncesto",
+      "liga": "NCAA",
+      "partido": "Kentucky Wildcats vs Louisville Cardinals",
+      "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "mercados": [
+        {
+          "tipo": "Total de Puntos",
+          "opciones": [
+            {
+              "label": "Más de 153.5",
+              "linea": 153.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 153.5",
+              "linea": 153.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Hándicap de Puntos",
+          "opciones": [
+            {
+              "label": "Kentucky Wildcats (+1.5)",
+              "linea": 1.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Louisville Cardinals (-1.5)",
+              "linea": -1.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Local (Kentucky Wildcats)",
+          "opciones": [
+            {
+              "label": "Más de 76.0",
+              "linea": 76.0,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 76.0",
+              "linea": 76.0,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Visita (Louisville Cardinals)",
+          "opciones": [
+            {
+              "label": "Más de 77.5",
+              "linea": 77.5,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 77.5",
+              "linea": 77.5,
+              "cuota": 1.88
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401920162",
+      "inicio_utc": "2026-12-12T21:30:00Z",
+      "deporte": "Baloncesto",
+      "liga": "NCAA",
+      "partido": "BYU Cougars vs Cal State Fullerton Titans",
+      "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "mercados": [
+        {
+          "tipo": "Total de Puntos",
+          "opciones": [
+            {
+              "label": "Más de 171.5",
+              "linea": 171.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 171.5",
+              "linea": 171.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Hándicap de Puntos",
+          "opciones": [
+            {
+              "label": "BYU Cougars (-22.5)",
+              "linea": -22.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Cal State Fullerton Titans (+22.5)",
+              "linea": 22.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Local (BYU Cougars)",
+          "opciones": [
+            {
+              "label": "Más de 97.0",
+              "linea": 97.0,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 97.0",
+              "linea": 97.0,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Visita (Cal State Fullerton Titans)",
+          "opciones": [
+            {
+              "label": "Más de 74.5",
+              "linea": 74.5,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 74.5",
+              "linea": 74.5,
+              "cuota": 1.88
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401910090",
+      "inicio_utc": "2026-12-12T22:00:00Z",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "partido": "Memphis Grizzlies vs Milwaukee Bucks",
+      "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "mercados": [
+        {
+          "tipo": "Total de Puntos",
+          "opciones": [
+            {
+              "label": "Más de 226.5",
+              "linea": 226.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 226.5",
+              "linea": 226.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Hándicap de Puntos",
+          "opciones": [
+            {
+              "label": "Memphis Grizzlies (-8.5)",
+              "linea": -8.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Milwaukee Bucks (+8.5)",
+              "linea": 8.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Local (Memphis Grizzlies)",
+          "opciones": [
+            {
+              "label": "Más de 117.5",
+              "linea": 117.5,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 117.5",
+              "linea": 117.5,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Visita (Milwaukee Bucks)",
+          "opciones": [
+            {
+              "label": "Más de 109.0",
+              "linea": 109.0,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 109.0",
+              "linea": 109.0,
+              "cuota": 1.88
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401938808",
+      "inicio_utc": "2026-12-12T22:00:00Z",
+      "deporte": "Fútbol",
+      "liga": "Liga Argentina",
+      "partido": "Rosario Central vs River Plate",
+      "nivel_cobertura": "OPTA_COMPLETO",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "Empate",
+              "linea": null,
+              "cuota": 3.15
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Goles",
+          "opciones": [
+            {
+              "label": "Más de 2.5",
+              "linea": 2.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 2.5",
+              "linea": 2.5,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401906872",
+      "inicio_utc": "2026-12-12T22:30:00Z",
+      "deporte": "Baloncesto",
+      "liga": "NCAA",
+      "partido": "Texas Longhorns vs Miami Hurricanes",
+      "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "mercados": [
+        {
+          "tipo": "Total de Puntos",
+          "opciones": [
+            {
+              "label": "Más de 152.5",
+              "linea": 152.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 152.5",
+              "linea": 152.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Hándicap de Puntos",
+          "opciones": [
+            {
+              "label": "Texas Longhorns (-1.5)",
+              "linea": -1.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Miami Hurricanes (+1.5)",
+              "linea": 1.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Local (Texas Longhorns)",
+          "opciones": [
+            {
+              "label": "Más de 77.0",
+              "linea": 77.0,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 77.0",
+              "linea": 77.0,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Visita (Miami Hurricanes)",
+          "opciones": [
+            {
+              "label": "Más de 75.5",
+              "linea": 75.5,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 75.5",
+              "linea": 75.5,
+              "cuota": 1.88
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401910091",
+      "inicio_utc": "2026-12-13T00:00:00Z",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "partido": "Washington Wizards vs Charlotte Hornets",
+      "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "mercados": [
+        {
+          "tipo": "Total de Puntos",
+          "opciones": [
+            {
+              "label": "Más de 216.5",
+              "linea": 216.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 216.5",
+              "linea": 216.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Hándicap de Puntos",
+          "opciones": [
+            {
+              "label": "Washington Wizards (-1.5)",
+              "linea": -1.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Charlotte Hornets (+1.5)",
+              "linea": 1.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Local (Washington Wizards)",
+          "opciones": [
+            {
+              "label": "Más de 109.0",
+              "linea": 109.0,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 109.0",
+              "linea": 109.0,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Visita (Charlotte Hornets)",
+          "opciones": [
+            {
+              "label": "Más de 107.5",
+              "linea": 107.5,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 107.5",
+              "linea": 107.5,
+              "cuota": 1.88
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401921690",
+      "inicio_utc": "2026-12-13T00:00:00Z",
+      "deporte": "Baloncesto",
+      "liga": "NCAA",
+      "partido": "Nebraska Cornhuskers vs Missouri Tigers",
+      "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "mercados": [
+        {
+          "tipo": "Total de Puntos",
+          "opciones": [
+            {
+              "label": "Más de 150.5",
+              "linea": 150.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 150.5",
+              "linea": 150.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Hándicap de Puntos",
+          "opciones": [
+            {
+              "label": "Nebraska Cornhuskers (-4.5)",
+              "linea": -4.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Missouri Tigers (+4.5)",
+              "linea": 4.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Local (Nebraska Cornhuskers)",
+          "opciones": [
+            {
+              "label": "Más de 77.5",
+              "linea": 77.5,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 77.5",
+              "linea": 77.5,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Visita (Missouri Tigers)",
+          "opciones": [
+            {
+              "label": "Más de 73.0",
+              "linea": 73.0,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 73.0",
+              "linea": 73.0,
+              "cuota": 1.88
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401892913",
+      "inicio_utc": "2026-12-13T00:00:00Z",
+      "deporte": "Hockey",
+      "liga": "NHL",
+      "partido": "Buffalo Sabres vs Anaheim Ducks",
+      "nivel_cobertura": "NHL_CONTROLADO",
+      "mercados": [
+        {
+          "tipo": "Total de Goles",
+          "opciones": [
+            {
+              "label": "Más de 6.5",
+              "linea": 6.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 6.5",
+              "linea": 6.5,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401892914",
+      "inicio_utc": "2026-12-13T00:00:00Z",
+      "deporte": "Hockey",
+      "liga": "NHL",
+      "partido": "Toronto Maple Leafs vs Vegas Golden Knights",
+      "nivel_cobertura": "NHL_CONTROLADO",
+      "mercados": [
+        {
+          "tipo": "Total de Goles",
+          "opciones": [
+            {
+              "label": "Más de 6.5",
+              "linea": 6.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 6.5",
+              "linea": 6.5,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401892915",
+      "inicio_utc": "2026-12-13T00:00:00Z",
+      "deporte": "Hockey",
+      "liga": "NHL",
+      "partido": "Ottawa Senators vs Edmonton Oilers",
+      "nivel_cobertura": "NHL_CONTROLADO",
+      "mercados": [
+        {
+          "tipo": "Total de Goles",
+          "opciones": [
+            {
+              "label": "Más de 5.5",
+              "linea": 5.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 5.5",
+              "linea": 5.5,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401892916",
+      "inicio_utc": "2026-12-13T00:00:00Z",
+      "deporte": "Hockey",
+      "liga": "NHL",
+      "partido": "Detroit Red Wings vs Florida Panthers",
+      "nivel_cobertura": "NHL_CONTROLADO",
+      "mercados": [
+        {
+          "tipo": "Total de Goles",
+          "opciones": [
+            {
+              "label": "Más de 5.5",
+              "linea": 5.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 5.5",
+              "linea": 5.5,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401892917",
+      "inicio_utc": "2026-12-13T00:00:00Z",
+      "deporte": "Hockey",
+      "liga": "NHL",
+      "partido": "Chicago Blackhawks vs Utah Mammoth",
+      "nivel_cobertura": "NHL_CONTROLADO",
+      "mercados": [
+        {
+          "tipo": "Total de Goles",
+          "opciones": [
+            {
+              "label": "Más de 6.5",
+              "linea": 6.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 6.5",
+              "linea": 6.5,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401910092",
+      "inicio_utc": "2026-12-13T00:30:00Z",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "partido": "Philadelphia 76ers vs Orlando Magic",
+      "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "mercados": [
+        {
+          "tipo": "Total de Puntos",
+          "opciones": [
+            {
+              "label": "Más de 215.5",
+              "linea": 215.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 215.5",
+              "linea": 215.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Hándicap de Puntos",
+          "opciones": [
+            {
+              "label": "Philadelphia 76ers (-3.5)",
+              "linea": -3.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Orlando Magic (+3.5)",
+              "linea": 3.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Local (Philadelphia 76ers)",
+          "opciones": [
+            {
+              "label": "Más de 109.5",
+              "linea": 109.5,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 109.5",
+              "linea": 109.5,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Visita (Orlando Magic)",
+          "opciones": [
+            {
+              "label": "Más de 106.0",
+              "linea": 106.0,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 106.0",
+              "linea": 106.0,
+              "cuota": 1.88
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401910093",
+      "inicio_utc": "2026-12-13T01:00:00Z",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "partido": "Cleveland Cavaliers vs Golden State Warriors",
+      "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "mercados": [
+        {
+          "tipo": "Total de Puntos",
+          "opciones": [
+            {
+              "label": "Más de 234.5",
+              "linea": 234.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 234.5",
+              "linea": 234.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Hándicap de Puntos",
+          "opciones": [
+            {
+              "label": "Cleveland Cavaliers (-3.5)",
+              "linea": -3.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Golden State Warriors (+3.5)",
+              "linea": 3.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Local (Cleveland Cavaliers)",
+          "opciones": [
+            {
+              "label": "Más de 119.0",
+              "linea": 119.0,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 119.0",
+              "linea": 119.0,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Visita (Golden State Warriors)",
+          "opciones": [
+            {
+              "label": "Más de 115.5",
+              "linea": 115.5,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 115.5",
+              "linea": 115.5,
+              "cuota": 1.88
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401909792",
+      "inicio_utc": "2026-12-13T01:00:00Z",
+      "deporte": "Baloncesto",
+      "liga": "NCAA",
+      "partido": "UConn Huskies vs Kansas Jayhawks",
+      "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "mercados": [
+        {
+          "tipo": "Total de Puntos",
+          "opciones": [
+            {
+              "label": "Más de 148.5",
+              "linea": 148.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 148.5",
+              "linea": 148.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Hándicap de Puntos",
+          "opciones": [
+            {
+              "label": "UConn Huskies (-3.5)",
+              "linea": -3.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Kansas Jayhawks (+3.5)",
+              "linea": 3.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Local (UConn Huskies)",
+          "opciones": [
+            {
+              "label": "Más de 76.0",
+              "linea": 76.0,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 76.0",
+              "linea": 76.0,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Visita (Kansas Jayhawks)",
+          "opciones": [
+            {
+              "label": "Más de 72.5",
+              "linea": 72.5,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 72.5",
+              "linea": 72.5,
+              "cuota": 1.88
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401892918",
+      "inicio_utc": "2026-12-13T01:00:00Z",
+      "deporte": "Hockey",
+      "liga": "NHL",
+      "partido": "Dallas Stars vs St. Louis Blues",
+      "nivel_cobertura": "NHL_CONTROLADO",
+      "mercados": [
+        {
+          "tipo": "Total de Goles",
+          "opciones": [
+            {
+              "label": "Más de 5.5",
+              "linea": 5.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 5.5",
+              "linea": 5.5,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401910094",
+      "inicio_utc": "2026-12-13T01:30:00Z",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "partido": "Miami Heat vs New York Knicks",
+      "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "mercados": [
+        {
+          "tipo": "Total de Puntos",
+          "opciones": [
+            {
+              "label": "Más de 225.5",
+              "linea": 225.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 225.5",
+              "linea": 225.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Hándicap de Puntos",
+          "opciones": [
+            {
+              "label": "Miami Heat (-2.5)",
+              "linea": -2.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "New York Knicks (+2.5)",
+              "linea": 2.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Local (Miami Heat)",
+          "opciones": [
+            {
+              "label": "Más de 114.0",
+              "linea": 114.0,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 114.0",
+              "linea": 114.0,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Visita (New York Knicks)",
+          "opciones": [
+            {
+              "label": "Más de 111.5",
+              "linea": 111.5,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 111.5",
+              "linea": 111.5,
+              "cuota": 1.88
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401910095",
+      "inicio_utc": "2026-12-13T02:00:00Z",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "partido": "Phoenix Suns vs Minnesota Timberwolves",
+      "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "mercados": [
+        {
+          "tipo": "Total de Puntos",
+          "opciones": [
+            {
+              "label": "Más de 219.5",
+              "linea": 219.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 219.5",
+              "linea": 219.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Hándicap de Puntos",
+          "opciones": [
+            {
+              "label": "Phoenix Suns (+2.5)",
+              "linea": 2.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Minnesota Timberwolves (-2.5)",
+              "linea": -2.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Local (Phoenix Suns)",
+          "opciones": [
+            {
+              "label": "Más de 108.5",
+              "linea": 108.5,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 108.5",
+              "linea": 108.5,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Visita (Minnesota Timberwolves)",
+          "opciones": [
+            {
+              "label": "Más de 111.0",
+              "linea": 111.0,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 111.0",
+              "linea": 111.0,
+              "cuota": 1.88
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401892919",
+      "inicio_utc": "2026-12-13T02:00:00Z",
+      "deporte": "Hockey",
+      "liga": "NHL",
+      "partido": "Colorado Avalanche vs Washington Capitals",
+      "nivel_cobertura": "NHL_CONTROLADO",
+      "mercados": [
+        {
+          "tipo": "Total de Goles",
+          "opciones": [
+            {
+              "label": "Más de 6.5",
+              "linea": 6.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 6.5",
+              "linea": 6.5,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401910096",
+      "inicio_utc": "2026-12-13T02:30:00Z",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "partido": "Utah Jazz vs Denver Nuggets",
+      "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "mercados": [
+        {
+          "tipo": "Total de Puntos",
+          "opciones": [
+            {
+              "label": "Más de 231.5",
+              "linea": 231.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 231.5",
+              "linea": 231.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Hándicap de Puntos",
+          "opciones": [
+            {
+              "label": "Utah Jazz (+6.5)",
+              "linea": 6.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Denver Nuggets (-6.5)",
+              "linea": -6.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Local (Utah Jazz)",
+          "opciones": [
+            {
+              "label": "Más de 112.5",
+              "linea": 112.5,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 112.5",
+              "linea": 112.5,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Visita (Denver Nuggets)",
+          "opciones": [
+            {
+              "label": "Más de 119.0",
+              "linea": 119.0,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 119.0",
+              "linea": 119.0,
+              "cuota": 1.88
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401910097",
+      "inicio_utc": "2026-12-13T03:00:00Z",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "partido": "Portland Trail Blazers vs Atlanta Hawks",
+      "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "mercados": [
+        {
+          "tipo": "Total de Puntos",
+          "opciones": [
+            {
+              "label": "Más de 225.5",
+              "linea": 225.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 225.5",
+              "linea": 225.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Hándicap de Puntos",
+          "opciones": [
+            {
+              "label": "Portland Trail Blazers (-1.5)",
+              "linea": -1.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Atlanta Hawks (+1.5)",
+              "linea": 1.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Local (Portland Trail Blazers)",
+          "opciones": [
+            {
+              "label": "Más de 113.5",
+              "linea": 113.5,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 113.5",
+              "linea": 113.5,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Visita (Atlanta Hawks)",
+          "opciones": [
+            {
+              "label": "Más de 112.0",
+              "linea": 112.0,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 112.0",
+              "linea": 112.0,
+              "cuota": 1.88
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401925714",
+      "inicio_utc": "2026-12-13T03:00:00Z",
+      "deporte": "Baloncesto",
+      "liga": "NCAA",
+      "partido": "Utah State Aggies vs Winthrop Eagles",
+      "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "mercados": []
+    },
+    {
+      "id": "401892920",
+      "inicio_utc": "2026-12-13T03:00:00Z",
+      "deporte": "Hockey",
+      "liga": "NHL",
+      "partido": "Los Angeles Kings vs Vancouver Canucks",
+      "nivel_cobertura": "NHL_CONTROLADO",
+      "mercados": [
+        {
+          "tipo": "Total de Goles",
+          "opciones": [
+            {
+              "label": "Más de 6.5",
+              "linea": 6.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 6.5",
+              "linea": 6.5,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401892921",
+      "inicio_utc": "2026-12-13T03:00:00Z",
+      "deporte": "Hockey",
+      "liga": "NHL",
+      "partido": "Seattle Kraken vs Nashville Predators",
+      "nivel_cobertura": "NHL_CONTROLADO",
+      "mercados": [
+        {
+          "tipo": "Total de Goles",
+          "opciones": [
+            {
+              "label": "Más de 6.5",
+              "linea": 6.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 6.5",
+              "linea": 6.5,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
