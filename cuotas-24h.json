@@ -1,38 +1,13 @@
 {
-  "actualizado_utc": "2026-12-12T01:41:00Z",
-  "actualizado_cot": "2026-12-11 20:41:00 COT",
-  "total_eventos": 61,
+  "actualizado_utc": "2026-12-12T09:29:06Z",
+  "actualizado_cot": "2026-12-12 04:29:06 COT",
+  "total_eventos": 63,
   "resumen_por_deporte": {
     "Baloncesto": 22,
-    "Hockey": 14,
-    "Fútbol": 25
+    "Hockey": 13,
+    "Fútbol": 28
   },
   "eventos": [
-    {
-      "id": "401892908",
-      "inicio_utc": "2026-12-12T03:00:00Z",
-      "deporte": "Hockey",
-      "liga": "NHL",
-      "partido": "San Jose Sharks vs Los Angeles Kings",
-      "nivel_cobertura": "NHL_CONTROLADO",
-      "mercados": [
-        {
-          "tipo": "Total de Goles",
-          "opciones": [
-            {
-              "label": "Más de 6.5",
-              "linea": 6.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Menos de 6.5",
-              "linea": 6.5,
-              "cuota": 1.9
-            }
-          ]
-        }
-      ]
-    },
     {
       "id": "401882771",
       "inicio_utc": "2026-12-12T13:00:00Z",
@@ -47,7 +22,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 3.35
+              "cuota": 3.5
             }
           ]
         },
@@ -82,7 +57,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 3.15
+              "cuota": 3.1
             }
           ]
         },
@@ -117,7 +92,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 4.6
+              "cuota": 4.4
             }
           ]
         },
@@ -292,7 +267,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 3.6
+              "cuota": 3.55
             }
           ]
         },
@@ -362,7 +337,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 4.3
+              "cuota": 4.4
             }
           ]
         },
@@ -405,13 +380,13 @@
           "tipo": "Total de Goles",
           "opciones": [
             {
-              "label": "Más de 3.5",
-              "linea": 3.5,
+              "label": "Más de 2.5",
+              "linea": 2.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 3.5",
-              "linea": 3.5,
+              "label": "Menos de 2.5",
+              "linea": 2.5,
               "cuota": 1.9
             }
           ]
@@ -432,7 +407,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 5.0
+              "cuota": 4.8
             }
           ]
         },
@@ -465,13 +440,13 @@
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 155.5",
-              "linea": 155.5,
+              "label": "Más de 156.5",
+              "linea": 156.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 155.5",
-              "linea": 155.5,
+              "label": "Menos de 156.5",
+              "linea": 156.5,
               "cuota": 1.9
             }
           ]
@@ -495,13 +470,13 @@
           "tipo": "Puntos Equipo Local (Florida Gators)",
           "opciones": [
             {
-              "label": "Más de 89.5",
-              "linea": 89.5,
+              "label": "Más de 90.0",
+              "linea": 90.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 89.5",
-              "linea": 89.5,
+              "label": "Menos de 90.0",
+              "linea": 90.0,
               "cuota": 1.88
             }
           ]
@@ -510,13 +485,13 @@
           "tipo": "Puntos Equipo Visita (Georgia Tech Yellow Jackets)",
           "opciones": [
             {
-              "label": "Más de 66.0",
-              "linea": 66.0,
+              "label": "Más de 66.5",
+              "linea": 66.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 66.0",
-              "linea": 66.0,
+              "label": "Menos de 66.5",
+              "linea": 66.5,
               "cuota": 1.88
             }
           ]
@@ -535,13 +510,13 @@
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 156.5",
-              "linea": 156.5,
+              "label": "Más de 157.5",
+              "linea": 157.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 156.5",
-              "linea": 156.5,
+              "label": "Menos de 157.5",
+              "linea": 157.5,
               "cuota": 1.9
             }
           ]
@@ -550,13 +525,13 @@
           "tipo": "Hándicap de Puntos",
           "opciones": [
             {
-              "label": "Indiana Hoosiers (-13.5)",
-              "linea": -13.5,
+              "label": "Indiana Hoosiers (-12.5)",
+              "linea": -12.5,
               "cuota": 1.9
             },
             {
-              "label": "UCF Knights (+13.5)",
-              "linea": 13.5,
+              "label": "UCF Knights (+12.5)",
+              "linea": 12.5,
               "cuota": 1.9
             }
           ]
@@ -580,13 +555,13 @@
           "tipo": "Puntos Equipo Visita (UCF Knights)",
           "opciones": [
             {
-              "label": "Más de 71.5",
-              "linea": 71.5,
+              "label": "Más de 72.5",
+              "linea": 72.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 71.5",
-              "linea": 71.5,
+              "label": "Menos de 72.5",
+              "linea": 72.5,
               "cuota": 1.88
             }
           ]
@@ -607,7 +582,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 3.3
+              "cuota": 3.25
             }
           ]
         },
@@ -642,7 +617,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 4.4
+              "cuota": 4.5
             }
           ]
         },
@@ -677,7 +652,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 11.0
+              "cuota": 8.5
             }
           ]
         },
@@ -830,13 +805,13 @@
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 173.5",
-              "linea": 173.5,
+              "label": "Más de 175.5",
+              "linea": 175.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 173.5",
-              "linea": 173.5,
+              "label": "Menos de 175.5",
+              "linea": 175.5,
               "cuota": 1.9
             }
           ]
@@ -845,13 +820,13 @@
           "tipo": "Hándicap de Puntos",
           "opciones": [
             {
-              "label": "Illinois Fighting Illini (-29.5)",
-              "linea": -29.5,
+              "label": "Illinois Fighting Illini (-30.5)",
+              "linea": -30.5,
               "cuota": 1.9
             },
             {
-              "label": "Penn State Nittany Lions (+29.5)",
-              "linea": 29.5,
+              "label": "Penn State Nittany Lions (+30.5)",
+              "linea": 30.5,
               "cuota": 1.9
             }
           ]
@@ -860,13 +835,13 @@
           "tipo": "Puntos Equipo Local (Illinois Fighting Illini)",
           "opciones": [
             {
-              "label": "Más de 101.5",
-              "linea": 101.5,
+              "label": "Más de 103.0",
+              "linea": 103.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 101.5",
-              "linea": 101.5,
+              "label": "Menos de 103.0",
+              "linea": 103.0,
               "cuota": 1.88
             }
           ]
@@ -875,13 +850,13 @@
           "tipo": "Puntos Equipo Visita (Penn State Nittany Lions)",
           "opciones": [
             {
-              "label": "Más de 72.0",
-              "linea": 72.0,
+              "label": "Más de 72.5",
+              "linea": 72.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 72.0",
-              "linea": 72.0,
+              "label": "Menos de 72.5",
+              "linea": 72.5,
               "cuota": 1.88
             }
           ]
@@ -1040,13 +1015,13 @@
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 151.5",
-              "linea": 151.5,
+              "label": "Más de 150.5",
+              "linea": 150.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 151.5",
-              "linea": 151.5,
+              "label": "Menos de 150.5",
+              "linea": 150.5,
               "cuota": 1.9
             }
           ]
@@ -1070,13 +1045,13 @@
           "tipo": "Puntos Equipo Local (Ole Miss Rebels)",
           "opciones": [
             {
-              "label": "Más de 91.0",
-              "linea": 91.0,
+              "label": "Más de 90.5",
+              "linea": 90.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 91.0",
-              "linea": 91.0,
+              "label": "Menos de 90.5",
+              "linea": 90.5,
               "cuota": 1.88
             }
           ]
@@ -1085,13 +1060,13 @@
           "tipo": "Puntos Equipo Visita (UL Monroe Warhawks)",
           "opciones": [
             {
-              "label": "Más de 60.5",
-              "linea": 60.5,
+              "label": "Más de 60.0",
+              "linea": 60.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 60.5",
-              "linea": 60.5,
+              "label": "Menos de 60.0",
+              "linea": 60.0,
               "cuota": 1.88
             }
           ]
@@ -1110,13 +1085,13 @@
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 172.5",
-              "linea": 172.5,
+              "label": "Más de 174.5",
+              "linea": 174.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 172.5",
-              "linea": 172.5,
+              "label": "Menos de 174.5",
+              "linea": 174.5,
               "cuota": 1.9
             }
           ]
@@ -1140,13 +1115,13 @@
           "tipo": "Puntos Equipo Local (Arizona Wildcats)",
           "opciones": [
             {
-              "label": "Más de 98.5",
-              "linea": 98.5,
+              "label": "Más de 99.5",
+              "linea": 99.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 98.5",
-              "linea": 98.5,
+              "label": "Menos de 99.5",
+              "linea": 99.5,
               "cuota": 1.88
             }
           ]
@@ -1155,13 +1130,13 @@
           "tipo": "Puntos Equipo Visita (Tennessee Tech Golden Eagles)",
           "opciones": [
             {
-              "label": "Más de 74.0",
-              "linea": 74.0,
+              "label": "Más de 75.0",
+              "linea": 75.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 74.0",
-              "linea": 74.0,
+              "label": "Menos de 75.0",
+              "linea": 75.0,
               "cuota": 1.88
             }
           ]
@@ -1182,7 +1157,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 3.8
+              "cuota": 3.9
             }
           ]
         },
@@ -1357,7 +1332,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 5.0
+              "cuota": 5.25
             }
           ]
         },
@@ -1392,7 +1367,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 3.5
+              "cuota": 3.45
             }
           ]
         },
@@ -1425,13 +1400,13 @@
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 173.5",
-              "linea": 173.5,
+              "label": "Más de 174.5",
+              "linea": 174.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 173.5",
-              "linea": 173.5,
+              "label": "Menos de 174.5",
+              "linea": 174.5,
               "cuota": 1.9
             }
           ]
@@ -1440,13 +1415,13 @@
           "tipo": "Hándicap de Puntos",
           "opciones": [
             {
-              "label": "Alabama Crimson Tide (+4.5)",
-              "linea": 4.5,
+              "label": "Alabama Crimson Tide (+3.5)",
+              "linea": 3.5,
               "cuota": 1.9
             },
             {
-              "label": "St. John's Red Storm (-4.5)",
-              "linea": -4.5,
+              "label": "St. John's Red Storm (-3.5)",
+              "linea": -3.5,
               "cuota": 1.9
             }
           ]
@@ -1455,13 +1430,13 @@
           "tipo": "Puntos Equipo Local (Alabama Crimson Tide)",
           "opciones": [
             {
-              "label": "Más de 84.5",
-              "linea": 84.5,
+              "label": "Más de 85.5",
+              "linea": 85.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 84.5",
-              "linea": 84.5,
+              "label": "Menos de 85.5",
+              "linea": 85.5,
               "cuota": 1.88
             }
           ]
@@ -1545,13 +1520,13 @@
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 153.5",
-              "linea": 153.5,
+              "label": "Más de 152.5",
+              "linea": 152.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 153.5",
-              "linea": 153.5,
+              "label": "Menos de 152.5",
+              "linea": 152.5,
               "cuota": 1.9
             }
           ]
@@ -1560,13 +1535,13 @@
           "tipo": "Hándicap de Puntos",
           "opciones": [
             {
-              "label": "Kentucky Wildcats (+1.5)",
-              "linea": 1.5,
+              "label": "Kentucky Wildcats (+2.5)",
+              "linea": 2.5,
               "cuota": 1.9
             },
             {
-              "label": "Louisville Cardinals (-1.5)",
-              "linea": -1.5,
+              "label": "Louisville Cardinals (-2.5)",
+              "linea": -2.5,
               "cuota": 1.9
             }
           ]
@@ -1575,13 +1550,13 @@
           "tipo": "Puntos Equipo Local (Kentucky Wildcats)",
           "opciones": [
             {
-              "label": "Más de 76.0",
-              "linea": 76.0,
+              "label": "Más de 75.0",
+              "linea": 75.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 76.0",
-              "linea": 76.0,
+              "label": "Menos de 75.0",
+              "linea": 75.0,
               "cuota": 1.88
             }
           ]
@@ -1615,13 +1590,13 @@
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 171.5",
-              "linea": 171.5,
+              "label": "Más de 172.5",
+              "linea": 172.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 171.5",
-              "linea": 171.5,
+              "label": "Menos de 172.5",
+              "linea": 172.5,
               "cuota": 1.9
             }
           ]
@@ -1630,13 +1605,13 @@
           "tipo": "Hándicap de Puntos",
           "opciones": [
             {
-              "label": "BYU Cougars (-22.5)",
-              "linea": -22.5,
+              "label": "BYU Cougars (-21.5)",
+              "linea": -21.5,
               "cuota": 1.9
             },
             {
-              "label": "Cal State Fullerton Titans (+22.5)",
-              "linea": 22.5,
+              "label": "Cal State Fullerton Titans (+21.5)",
+              "linea": 21.5,
               "cuota": 1.9
             }
           ]
@@ -1660,13 +1635,13 @@
           "tipo": "Puntos Equipo Visita (Cal State Fullerton Titans)",
           "opciones": [
             {
-              "label": "Más de 74.5",
-              "linea": 74.5,
+              "label": "Más de 75.5",
+              "linea": 75.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 74.5",
-              "linea": 74.5,
+              "label": "Menos de 75.5",
+              "linea": 75.5,
               "cuota": 1.88
             }
           ]
@@ -1700,13 +1675,13 @@
           "tipo": "Hándicap de Puntos",
           "opciones": [
             {
-              "label": "Memphis Grizzlies (-8.5)",
-              "linea": -8.5,
+              "label": "Memphis Grizzlies (-9.5)",
+              "linea": -9.5,
               "cuota": 1.9
             },
             {
-              "label": "Milwaukee Bucks (+8.5)",
-              "linea": 8.5,
+              "label": "Milwaukee Bucks (+9.5)",
+              "linea": 9.5,
               "cuota": 1.9
             }
           ]
@@ -1715,13 +1690,13 @@
           "tipo": "Puntos Equipo Local (Memphis Grizzlies)",
           "opciones": [
             {
-              "label": "Más de 117.5",
-              "linea": 117.5,
+              "label": "Más de 118.0",
+              "linea": 118.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 117.5",
-              "linea": 117.5,
+              "label": "Menos de 118.0",
+              "linea": 118.0,
               "cuota": 1.88
             }
           ]
@@ -1730,13 +1705,13 @@
           "tipo": "Puntos Equipo Visita (Milwaukee Bucks)",
           "opciones": [
             {
-              "label": "Más de 109.0",
-              "linea": 109.0,
+              "label": "Más de 108.5",
+              "linea": 108.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 109.0",
-              "linea": 109.0,
+              "label": "Menos de 108.5",
+              "linea": 108.5,
               "cuota": 1.88
             }
           ]
@@ -1757,7 +1732,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 3.15
+              "cuota": 3.1
             }
           ]
         },
@@ -1790,13 +1765,13 @@
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 152.5",
-              "linea": 152.5,
+              "label": "Más de 153.5",
+              "linea": 153.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 152.5",
-              "linea": 152.5,
+              "label": "Menos de 153.5",
+              "linea": 153.5,
               "cuota": 1.9
             }
           ]
@@ -1820,13 +1795,13 @@
           "tipo": "Puntos Equipo Local (Texas Longhorns)",
           "opciones": [
             {
-              "label": "Más de 77.0",
-              "linea": 77.0,
+              "label": "Más de 77.5",
+              "linea": 77.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 77.0",
-              "linea": 77.0,
+              "label": "Menos de 77.5",
+              "linea": 77.5,
               "cuota": 1.88
             }
           ]
@@ -1835,13 +1810,13 @@
           "tipo": "Puntos Equipo Visita (Miami Hurricanes)",
           "opciones": [
             {
-              "label": "Más de 75.5",
-              "linea": 75.5,
+              "label": "Más de 76.0",
+              "linea": 76.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 75.5",
-              "linea": 75.5,
+              "label": "Menos de 76.0",
+              "linea": 76.0,
               "cuota": 1.88
             }
           ]
@@ -1860,13 +1835,13 @@
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 216.5",
-              "linea": 216.5,
+              "label": "Más de 217.5",
+              "linea": 217.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 216.5",
-              "linea": 216.5,
+              "label": "Menos de 217.5",
+              "linea": 217.5,
               "cuota": 1.9
             }
           ]
@@ -1890,13 +1865,13 @@
           "tipo": "Puntos Equipo Local (Washington Wizards)",
           "opciones": [
             {
-              "label": "Más de 109.0",
-              "linea": 109.0,
+              "label": "Más de 109.5",
+              "linea": 109.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 109.0",
-              "linea": 109.0,
+              "label": "Menos de 109.5",
+              "linea": 109.5,
               "cuota": 1.88
             }
           ]
@@ -1905,13 +1880,13 @@
           "tipo": "Puntos Equipo Visita (Charlotte Hornets)",
           "opciones": [
             {
-              "label": "Más de 107.5",
-              "linea": 107.5,
+              "label": "Más de 108.0",
+              "linea": 108.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 107.5",
-              "linea": 107.5,
+              "label": "Menos de 108.0",
+              "linea": 108.0,
               "cuota": 1.88
             }
           ]
@@ -1930,13 +1905,13 @@
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 150.5",
-              "linea": 150.5,
+              "label": "Más de 149.5",
+              "linea": 149.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 150.5",
-              "linea": 150.5,
+              "label": "Menos de 149.5",
+              "linea": 149.5,
               "cuota": 1.9
             }
           ]
@@ -1945,13 +1920,13 @@
           "tipo": "Hándicap de Puntos",
           "opciones": [
             {
-              "label": "Nebraska Cornhuskers (-4.5)",
-              "linea": -4.5,
+              "label": "Nebraska Cornhuskers (-5.5)",
+              "linea": -5.5,
               "cuota": 1.9
             },
             {
-              "label": "Missouri Tigers (+4.5)",
-              "linea": 4.5,
+              "label": "Missouri Tigers (+5.5)",
+              "linea": 5.5,
               "cuota": 1.9
             }
           ]
@@ -1975,13 +1950,13 @@
           "tipo": "Puntos Equipo Visita (Missouri Tigers)",
           "opciones": [
             {
-              "label": "Más de 73.0",
-              "linea": 73.0,
+              "label": "Más de 72.0",
+              "linea": 72.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 73.0",
-              "linea": 73.0,
+              "label": "Menos de 72.0",
+              "linea": 72.0,
               "cuota": 1.88
             }
           ]
@@ -2195,13 +2170,13 @@
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 234.5",
-              "linea": 234.5,
+              "label": "Más de 233.5",
+              "linea": 233.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 234.5",
-              "linea": 234.5,
+              "label": "Menos de 233.5",
+              "linea": 233.5,
               "cuota": 1.9
             }
           ]
@@ -2225,13 +2200,13 @@
           "tipo": "Puntos Equipo Local (Cleveland Cavaliers)",
           "opciones": [
             {
-              "label": "Más de 119.0",
-              "linea": 119.0,
+              "label": "Más de 118.5",
+              "linea": 118.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 119.0",
-              "linea": 119.0,
+              "label": "Menos de 118.5",
+              "linea": 118.5,
               "cuota": 1.88
             }
           ]
@@ -2240,13 +2215,13 @@
           "tipo": "Puntos Equipo Visita (Golden State Warriors)",
           "opciones": [
             {
-              "label": "Más de 115.5",
-              "linea": 115.5,
+              "label": "Más de 115.0",
+              "linea": 115.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 115.5",
-              "linea": 115.5,
+              "label": "Menos de 115.0",
+              "linea": 115.0,
               "cuota": 1.88
             }
           ]
@@ -2360,13 +2335,13 @@
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 225.5",
-              "linea": 225.5,
+              "label": "Más de 224.5",
+              "linea": 224.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 225.5",
-              "linea": 225.5,
+              "label": "Menos de 224.5",
+              "linea": 224.5,
               "cuota": 1.9
             }
           ]
@@ -2390,13 +2365,13 @@
           "tipo": "Puntos Equipo Local (Miami Heat)",
           "opciones": [
             {
-              "label": "Más de 114.0",
-              "linea": 114.0,
+              "label": "Más de 113.5",
+              "linea": 113.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 114.0",
-              "linea": 114.0,
+              "label": "Menos de 113.5",
+              "linea": 113.5,
               "cuota": 1.88
             }
           ]
@@ -2405,13 +2380,13 @@
           "tipo": "Puntos Equipo Visita (New York Knicks)",
           "opciones": [
             {
-              "label": "Más de 111.5",
-              "linea": 111.5,
+              "label": "Más de 111.0",
+              "linea": 111.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 111.5",
-              "linea": 111.5,
+              "label": "Menos de 111.0",
+              "linea": 111.0,
               "cuota": 1.88
             }
           ]
@@ -2430,13 +2405,13 @@
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 219.5",
-              "linea": 219.5,
+              "label": "Más de 215.5",
+              "linea": 215.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 219.5",
-              "linea": 219.5,
+              "label": "Menos de 215.5",
+              "linea": 215.5,
               "cuota": 1.9
             }
           ]
@@ -2460,13 +2435,13 @@
           "tipo": "Puntos Equipo Local (Phoenix Suns)",
           "opciones": [
             {
-              "label": "Más de 108.5",
-              "linea": 108.5,
+              "label": "Más de 106.5",
+              "linea": 106.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 108.5",
-              "linea": 108.5,
+              "label": "Menos de 106.5",
+              "linea": 106.5,
               "cuota": 1.88
             }
           ]
@@ -2475,13 +2450,13 @@
           "tipo": "Puntos Equipo Visita (Minnesota Timberwolves)",
           "opciones": [
             {
-              "label": "Más de 111.0",
-              "linea": 111.0,
+              "label": "Más de 109.0",
+              "linea": 109.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 111.0",
-              "linea": 111.0,
+              "label": "Menos de 109.0",
+              "linea": 109.0,
               "cuota": 1.88
             }
           ]
@@ -2525,13 +2500,13 @@
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 231.5",
-              "linea": 231.5,
+              "label": "Más de 236.5",
+              "linea": 236.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 231.5",
-              "linea": 231.5,
+              "label": "Menos de 236.5",
+              "linea": 236.5,
               "cuota": 1.9
             }
           ]
@@ -2540,13 +2515,13 @@
           "tipo": "Hándicap de Puntos",
           "opciones": [
             {
-              "label": "Utah Jazz (+6.5)",
-              "linea": 6.5,
+              "label": "Utah Jazz (+5.5)",
+              "linea": 5.5,
               "cuota": 1.9
             },
             {
-              "label": "Denver Nuggets (-6.5)",
-              "linea": -6.5,
+              "label": "Denver Nuggets (-5.5)",
+              "linea": -5.5,
               "cuota": 1.9
             }
           ]
@@ -2555,13 +2530,13 @@
           "tipo": "Puntos Equipo Local (Utah Jazz)",
           "opciones": [
             {
-              "label": "Más de 112.5",
-              "linea": 112.5,
+              "label": "Más de 115.5",
+              "linea": 115.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 112.5",
-              "linea": 112.5,
+              "label": "Menos de 115.5",
+              "linea": 115.5,
               "cuota": 1.88
             }
           ]
@@ -2570,13 +2545,13 @@
           "tipo": "Puntos Equipo Visita (Denver Nuggets)",
           "opciones": [
             {
-              "label": "Más de 119.0",
-              "linea": 119.0,
+              "label": "Más de 121.0",
+              "linea": 121.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 119.0",
-              "linea": 119.0,
+              "label": "Menos de 121.0",
+              "linea": 121.0,
               "cuota": 1.88
             }
           ]
@@ -2595,13 +2570,13 @@
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 225.5",
-              "linea": 225.5,
+              "label": "Más de 228.5",
+              "linea": 228.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 225.5",
-              "linea": 225.5,
+              "label": "Menos de 228.5",
+              "linea": 228.5,
               "cuota": 1.9
             }
           ]
@@ -2625,13 +2600,13 @@
           "tipo": "Puntos Equipo Local (Portland Trail Blazers)",
           "opciones": [
             {
-              "label": "Más de 113.5",
-              "linea": 113.5,
+              "label": "Más de 115.0",
+              "linea": 115.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 113.5",
-              "linea": 113.5,
+              "label": "Menos de 115.0",
+              "linea": 115.0,
               "cuota": 1.88
             }
           ]
@@ -2640,13 +2615,13 @@
           "tipo": "Puntos Equipo Visita (Atlanta Hawks)",
           "opciones": [
             {
-              "label": "Más de 112.0",
-              "linea": 112.0,
+              "label": "Más de 113.5",
+              "linea": 113.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 112.0",
-              "linea": 112.0,
+              "label": "Menos de 113.5",
+              "linea": 113.5,
               "cuota": 1.88
             }
           ]
@@ -2660,7 +2635,68 @@
       "liga": "NCAA",
       "partido": "Utah State Aggies vs Winthrop Eagles",
       "nivel_cobertura": "BALONCESTO_COMPLETO",
-      "mercados": []
+      "mercados": [
+        {
+          "tipo": "Total de Puntos",
+          "opciones": [
+            {
+              "label": "Más de 172.5",
+              "linea": 172.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 172.5",
+              "linea": 172.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Hándicap de Puntos",
+          "opciones": [
+            {
+              "label": "Utah State Aggies (-31.5)",
+              "linea": -31.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Winthrop Eagles (+31.5)",
+              "linea": 31.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Local (Utah State Aggies)",
+          "opciones": [
+            {
+              "label": "Más de 102.0",
+              "linea": 102.0,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 102.0",
+              "linea": 102.0,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Visita (Winthrop Eagles)",
+          "opciones": [
+            {
+              "label": "Más de 70.5",
+              "linea": 70.5,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 70.5",
+              "linea": 70.5,
+              "cuota": 1.88
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "401892920",
@@ -2706,6 +2742,111 @@
             {
               "label": "Menos de 6.5",
               "linea": 6.5,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401875514",
+      "inicio_utc": "2026-12-13T11:15:00Z",
+      "deporte": "Fútbol",
+      "liga": "Eredivisie",
+      "partido": "PSV Eindhoven vs Telstar",
+      "nivel_cobertura": "OPTA_COMPLETO",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "Empate",
+              "linea": null,
+              "cuota": 10.5
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Goles",
+          "opciones": [
+            {
+              "label": "Más de 4.5",
+              "linea": 4.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 4.5",
+              "linea": 4.5,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401875007",
+      "inicio_utc": "2026-12-13T11:30:00Z",
+      "deporte": "Fútbol",
+      "liga": "Serie A",
+      "partido": "Lazio vs AS Roma",
+      "nivel_cobertura": "OPTA_COMPLETO",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "Empate",
+              "linea": null,
+              "cuota": 3.5
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Goles",
+          "opciones": [
+            {
+              "label": "Más de 2.5",
+              "linea": 2.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 2.5",
+              "linea": 2.5,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401882776",
+      "inicio_utc": "2026-12-13T13:00:00Z",
+      "deporte": "Fútbol",
+      "liga": "La Liga",
+      "partido": "Atlético Madrid vs Valencia",
+      "nivel_cobertura": "OPTA_COMPLETO",
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "Empate",
+              "linea": null,
+              "cuota": 5.5
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Goles",
+          "opciones": [
+            {
+              "label": "Más de 2.5",
+              "linea": 2.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 2.5",
+              "linea": 2.5,
               "cuota": 1.9
             }
           ]
