@@ -1,8 +1,56 @@
-def construir_prompt_estrategico(candidato: dict, contexto_banca: dict, historial_propio: dict | None = None) -> str:
+import os
+import json
+import urllib.request
+import urllib.error
+
+GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "").strip()
+GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
+
+# Ligas menores sin cobertura Opta (se priorizan Goles, BTTS y Córners si abren)
+LIGAS_SIN_OPTA = ("aruba", "curazao", "curacao", "surinam", "nicaragua", "belice", "haiti")
+
+# Torneos con sesgo defensivo comprobado en auditoría
+TORNEOS_DEFENSIVOS = ("nba cup", "in-season", "playoffs", "final", "semifinal", "copa")
+
+
+def pre_auditoria_dura(candidato: dict) -> tuple[bool, str]:
+    """Filtro determinista previo a la IA: protege la banca antes de gastar tokens."""
+    liga = str(candidato.get("liga", "")).lower()
+    mercado = str(candidato.get("mercado", "")).lower()
+    cuota = float(candidato.get("cuota", 0) or 0)
+    edge = float(candidato.get("edge_pct", 0) or 0)
+
+    if cuota < 1.75:
+        return False, f"Cuota {cuota} por debajo del mínimo operativo (1.75)."
+    if edge < 5.0:
+        return False, f"Edge insuficiente ({edge:.1f}% < 5.0%)."
+
+    # Regla estricta NHL: solo Total de goles Más de 5.5 o Puntos 1+ (prohibido tiros a portería)
+    if "nhl" in liga or "hockey" in liga:
+        es_gol_55 = ("5.5" in mercado) and ("más" in mercado or "mas" in mercado or "over" in mercado)
+        es_puntos = ("puntos 1+" in mercado) or ("1+ punto" in mercado)
+        if not (es_gol_55 or es_puntos):
+            return False, "Bloqueo NHL: solo Total de goles Más de 5.5 o Puntos 1+."
+
+    # Regla Premier League Under 2.5
+    if any(k in liga for k in ("premier", "inglaterra", "epl")) and ("menos de 2.5" in mercado or "under 2.5" in mercado):
+        return False, "Bloqueo Premier League: prohibido Menos de 2.5 goles."
+
+    return True, "OK"
+
+
+def construir_prompt_estrategico(
+    candidato: dict,
+    contexto_banca: dict,
+    historial_propio: dict | None = None
+) -> str:
     liga = str(candidato.get("liga", ""))
     liga_low = liga.lower()
     es_sin_opta = any(x in liga_low for x in LIGAS_SIN_OPTA)
-    es_torneo_defensivo = any(x in liga_low or x in str(candidato.get("partido", "")).lower() for x in TORNEOS_DEFENSIVOS)
+    es_torneo_defensivo = any(
+        x in liga_low or x in str(candidato.get("partido", "")).lower()
+        for x in TORNEOS_DEFENSIVOS
+    )
 
     perfil_liga = (
         "LIGA SIN OPTA (priorizar Goles, Ambos Marcan/BTTS o Córners si abren; evitar props complejos; stake máx 0.25u)."
@@ -26,7 +74,7 @@ def construir_prompt_estrategico(candidato: dict, contexto_banca: dict, historia
     )
 
     return f"""
-Eres el Auditor Cuantitativo y Estratégico de PickGenius. Tu única misión es PROTEGER LA BANCA EN COP y aprobar únicamente selecciones de ALTO VALOR REAL. Si hay duda, varianza excesiva, historial propio negativo o línea trampa, RECHAZA o baja el factor_stake a 0.5.
+Eres el Auditor Cuantitativo y Estratégico de PickGenius. Tu única misión es PROTEGER LA BANCA EN COP y aprobar únicamente selecciones de ALTO VALOR REAL. Si hay duda, varianza excesiva, historial propio negativo o línea trampa, RECHAZA o reduce factor_stake a 0.5.
 
 REGLAS OPERATIVAS INNEGOCIABLES:
 - Moneda: COP (Pesos Colombianos). Banca 40% bóveda / 60% rotación.
@@ -58,3 +106,65 @@ Responde ÚNICAMENTE con un objeto JSON válido (sin markdown ni texto extra) co
   "razonamiento": "Máximo 2 frases concretas explicando el valor táctico, torneo/clasificación, historial propio y por qué se aprueba o descarta."
 }}
 """.strip()
+
+
+def auditar_con_ia(
+    candidato: dict,
+    contexto_banca: dict,
+    historial_propio: dict | None = None
+) -> dict:
+    """Ejecuta pre-auditoría dura y luego razonamiento estratégico con Gemini."""
+    ok_dura, motivo_dura = pre_auditoria_dura(candidato)
+    if not ok_dura:
+        return {
+            "veredicto": "RECHAZAR",
+            "factor_stake": 0.0,
+            "riesgo_tactico": "ALTO",
+            "mercado_alternativo": "Ninguno",
+            "razonamiento": motivo_dura,
+        }
+
+    if not GEMINI_API_KEY:
+        return {
+            "veredicto": "RECHAZAR",
+            "factor_stake": 0.0,
+            "riesgo_tactico": "ALTO",
+            "mercado_alternativo": "Ninguno",
+            "razonamiento": "Falta GEMINI_API_KEY en GitHub Secrets; se bloquea por seguridad.",
+        }
+
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent?key={GEMINI_API_KEY}"
+    payload = {
+        "contents": [{
+            "parts": [{"text": construir_prompt_estrategico(candidato, contexto_banca, historial_propio)}]
+        }],
+        "generationConfig": {
+            "temperature": 0.15,
+            "responseMimeType": "application/json",
+        },
+    }
+
+    req = urllib.request.Request(
+        url,
+        data=json.dumps(payload).encode("utf-8"),
+        headers={"Content-Type": "application/json"},
+        method="POST",
+    )
+
+    try:
+        with urllib.request.urlopen(req, timeout=25) as resp:
+            body = json.loads(resp.read().decode("utf-8"))
+            raw_text = body["candidates"][0]["content"]["parts"][0]["text"]
+            resultado = json.loads(raw_text)
+
+            factor = float(resultado.get("factor_stake", 0.0))
+            resultado["factor_stake"] = max(0.0, min(1.0, factor))
+            return resultado
+    except (urllib.error.URLError, KeyError, json.JSONDecodeError, ValueError) as exc:
+        return {
+            "veredicto": "RECHAZAR",
+            "factor_stake": 0.0,
+            "riesgo_tactico": "ALTO",
+            "mercado_alternativo": "Ninguno",
+            "razonamiento": f"Fallo en auditoría IA ({exc}); se descarta para proteger la banca.",
+        }
