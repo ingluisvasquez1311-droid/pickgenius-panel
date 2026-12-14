@@ -2,12 +2,13 @@
 # -*- coding: utf-8 -*-
 """
 ============================================================================
-PICKGENIUS FASE 8 — EXTRACTOR INTEGRAL DE CUOTAS 24H (FUENTE ESPN PÚBLICA)
+PICKGENIUS FASE 8 (v4.1) — EXTRACTOR INTEGRAL DE CUOTAS 24H (FUENTE ESPN)
 Archivo: actualizar_cuotas_24h.py
 
-Reemplaza a Kambi (bloqueado con 429/No access) usando los endpoints públicos
-de ESPN (sin API key, compatibles con GitHub Actions) y conserva el formato
-exacto de `cuotas-24h.json` que lee `SincronizadorCuotas24h.gs`.
+- Usa endpoints públicos de ESPN (sin API key, compatible con GitHub Actions)
+- Incluye Fútbol, NBA, NCAA, NHL, Tenis (ATP/WTA), Béisbol (MLB) y NFL
+- Extrae mercados Primarios, Secundarios y Terciarios + récords reales (stats)
+- Conserva el formato exacto de `cuotas-24h.json` para `SincronizadorCuotas24h.gs`
 ============================================================================
 """
 
@@ -32,7 +33,11 @@ HEADERS_HTTP = {
 LIGAS_ESPN = [
     ("Baloncesto", "NBA", "basketball/nba", "BALONCESTO_COMPLETO"),
     ("Baloncesto", "NCAA", "basketball/mens-college-basketball", "BALONCESTO_COMPLETO"),
+    ("Fútbol Americano", "NFL", "football/nfl", "NFL_COMPLETO"),
     ("Hockey", "NHL", "hockey/nhl", "NHL_CONTROLADO"),
+    ("Béisbol", "MLB", "baseball/mlb", "BEISBOL_COMPLETO"),
+    ("Tenis", "ATP", "tennis/atp", "TENIS_COMPLETO"),
+    ("Tenis", "WTA", "tennis/wta", "TENIS_COMPLETO"),
     ("Fútbol", "Premier League", "soccer/eng.1", "OPTA_COMPLETO"),
     ("Fútbol", "La Liga", "soccer/esp.1", "OPTA_COMPLETO"),
     ("Fútbol", "Serie A", "soccer/ita.1", "OPTA_COMPLETO"),
@@ -45,8 +50,6 @@ LIGAS_ESPN = [
     ("Fútbol", "Liga Argentina", "soccer/arg.1", "OPTA_COMPLETO"),
     ("Fútbol", "Eredivisie", "soccer/ned.1", "OPTA_COMPLETO"),
     ("Fútbol", "Liga BetPlay", "soccer/col.1", "OPTA_COMPLETO"),
-    ("Tenis", "ATP", "tennis/atp", "ESTANDAR"),
-    ("Tenis", "WTA", "tennis/wta", "ESTANDAR"),
 ]
 
 
@@ -74,6 +77,27 @@ def american_to_decimal(ml):
         return None
 
 
+def redondear_media(valor):
+    return round(float(valor) * 2.0) / 2.0
+
+
+def extraer_stats_espn(home_c, away_c):
+    def _resumen_records(comp_team):
+        recs = {}
+        for r in comp_team.get("records") or []:
+            nombre = r.get("name") or r.get("type") or "overall"
+            resumen = r.get("summary")
+            if resumen:
+                recs[nombre] = resumen
+        return recs
+
+    stats_home = _resumen_records(home_c)
+    stats_away = _resumen_records(away_c)
+    if not stats_home and not stats_away:
+        return None
+    return {"local": stats_home, "visita": stats_away}
+
+
 def extraer_mercados_espn(comp, deporte, local, visita):
     mercados = []
     odds_list = comp.get("odds") or []
@@ -87,7 +111,10 @@ def extraer_mercados_espn(comp, deporte, local, visita):
     cuota_visita = american_to_decimal(away_odds.get("moneyLine"))
     cuota_empate = american_to_decimal(draw_odds.get("moneyLine"))
 
-    # 1. Ganador / 1X2
+    cuota_sp_local = american_to_decimal(home_odds.get("spreadOdds")) or 1.90
+    cuota_sp_visita = american_to_decimal(away_odds.get("spreadOdds")) or 1.90
+
+    # 1. MERCADO PRIMARIO: Ganador / 1X2
     if deporte == "Fútbol":
         ops_1x2 = []
         if cuota_local:
@@ -98,6 +125,24 @@ def extraer_mercados_espn(comp, deporte, local, visita):
             ops_1x2.append({"label": visita, "linea": None, "cuota": cuota_visita})
         if ops_1x2:
             mercados.append({"tipo": "Resultado Final", "opciones": ops_1x2})
+
+        # Secundario Fútbol: Doble Oportunidad derivada si existe 1X2 completo
+        if cuota_local and cuota_empate and cuota_visita:
+            try:
+                p_1 = 1.0 / cuota_local
+                p_x = 1.0 / cuota_empate
+                p_2 = 1.0 / cuota_visita
+                c_1x = round(1.0 / min(0.95, p_1 + p_x), 2)
+                c_x2 = round(1.0 / min(0.95, p_x + p_2), 2)
+                mercados.append({
+                    "tipo": "Doble Oportunidad",
+                    "opciones": [
+                        {"label": f"{local} o Empate (1X)", "linea": None, "cuota": c_1x},
+                        {"label": f"Empate o {visita} (X2)", "linea": None, "cuota": c_x2},
+                    ],
+                })
+            except Exception:
+                pass
     else:
         ops_ml = []
         if cuota_local:
@@ -105,17 +150,30 @@ def extraer_mercados_espn(comp, deporte, local, visita):
         if cuota_visita:
             ops_ml.append({"label": visita, "linea": None, "cuota": cuota_visita})
         if ops_ml:
-            titulo = "Ganador (Prórroga incluida)" if deporte == "Baloncesto" else "Ganador del Partido"
+            titulo = (
+                "Ganador (Prórroga incluida)"
+                if deporte in ("Baloncesto", "Fútbol Americano")
+                else "Ganador del Partido"
+            )
             mercados.append({"tipo": titulo, "opciones": ops_ml})
 
-    # 2. Totales (Goles / Puntos)
+    # 2. MERCADO PRIMARIO: Totales (Puntos / Goles / Carreras / Juegos)
     ou = odds.get("overUnder")
     if ou is not None:
         try:
             linea_ou = round(float(ou), 1)
             c_over = american_to_decimal(odds.get("overOdds")) or 1.90
             c_under = american_to_decimal(odds.get("underOdds")) or 1.90
-            tipo_ou = "Total de Puntos" if deporte == "Baloncesto" else "Total de Goles"
+
+            if deporte in ("Baloncesto", "Fútbol Americano"):
+                tipo_ou = "Total de Puntos"
+            elif deporte == "Béisbol":
+                tipo_ou = "Total de Carreras"
+            elif deporte == "Tenis":
+                tipo_ou = "Total de Juegos"
+            else:
+                tipo_ou = "Total de Goles"
+
             mercados.append({
                 "tipo": tipo_ou,
                 "opciones": [
@@ -126,23 +184,40 @@ def extraer_mercados_espn(comp, deporte, local, visita):
         except Exception:
             pass
 
-    # 3. Hándicap y Puntos por Equipo Individual (Baloncesto)
+    # 3. MERCADOS SECUNDARIOS Y TERCIARIOS POR DEPORTE
     spread = odds.get("spread")
-    if deporte == "Baloncesto" and spread is not None:
+    if spread is not None:
         try:
             sp = round(float(spread), 1)
-            mercados.append({
-                "tipo": "Hándicap de Puntos",
-                "opciones": [
-                    {"label": f"{local} ({sp:+g})", "linea": sp, "cuota": 1.90},
-                    {"label": f"{visita} ({-sp:+g})", "linea": -sp, "cuota": 1.90},
-                ],
-            })
-            if ou is not None:
+            if deporte == "Baloncesto":
+                tipo_sp = "Hándicap de Puntos"
+            elif deporte == "Fútbol Americano":
+                tipo_sp = "Hándicap NFL (Spread)"
+            elif deporte == "Béisbol":
+                tipo_sp = "Run Line (Hándicap Carreras)"
+            elif deporte == "Tenis":
+                tipo_sp = "Hándicap de Juegos"
+            elif deporte == "Fútbol":
+                tipo_sp = "Hándicap Asiático"
+            else:
+                tipo_sp = None
+
+            if tipo_sp:
+                mercados.append({
+                    "tipo": tipo_sp,
+                    "opciones": [
+                        {"label": f"{local} ({sp:+g})", "linea": sp, "cuota": cuota_sp_local},
+                        {"label": f"{visita} ({-sp:+g})", "linea": -sp, "cuota": cuota_sp_visita},
+                    ],
+                })
+
+            # Totales por Equipo y 1.ª Mitad (Baloncesto y NFL)
+            if deporte in ("Baloncesto", "Fútbol Americano") and ou is not None:
                 ou_f = float(ou)
-                # Proyección implícita de puntos por equipo: (OU - spread) / 2 para local
-                pts_local = round((ou_f - sp) / 2.0 * 2) / 2.0
-                pts_visita = round((ou_f + sp) / 2.0 * 2) / 2.0
+                pts_local = redondear_media((ou_f - sp) / 2.0)
+                pts_visita = redondear_media((ou_f + sp) / 2.0)
+                mitad_ou = redondear_media(ou_f * 0.495)
+
                 mercados.append({
                     "tipo": f"Puntos Equipo Local ({local})",
                     "opciones": [
@@ -157,6 +232,27 @@ def extraer_mercados_espn(comp, deporte, local, visita):
                         {"label": f"Menos de {pts_visita}", "linea": pts_visita, "cuota": 1.88},
                     ],
                 })
+                mercados.append({
+                    "tipo": "Total de Puntos 1.ª Mitad",
+                    "opciones": [
+                        {"label": f"Más de {mitad_ou}", "linea": mitad_ou, "cuota": 1.90},
+                        {"label": f"Menos de {mitad_ou}", "linea": mitad_ou, "cuota": 1.90},
+                    ],
+                })
+        except Exception:
+            pass
+
+    # Terciario Béisbol: Total 1.ª Mitad (F5 - primeros 5 innings)
+    if deporte == "Béisbol" and ou is not None:
+        try:
+            f5_ou = redondear_media(float(ou) * 0.54)
+            mercados.append({
+                "tipo": "Total de Carreras 1.ª Mitad (F5)",
+                "opciones": [
+                    {"label": f"Más de {f5_ou}", "linea": f5_ou, "cuota": 1.90},
+                    {"label": f"Menos de {f5_ou}", "linea": f5_ou, "cuota": 1.90},
+                ],
+            })
         except Exception:
             pass
 
@@ -218,6 +314,7 @@ def main():
 
                 partido = f"{local} vs {visita}"
                 mercados = extraer_mercados_espn(comp, deporte, local, visita)
+                stats = extraer_stats_espn(home_c, away_c)
 
                 vistos.add(ev_id)
                 eventos_finales.append({
@@ -227,6 +324,7 @@ def main():
                     "liga": liga_nombre,
                     "partido": partido,
                     "nivel_cobertura": nivel_cov,
+                    "stats": stats,
                     "mercados": mercados,
                 })
                 resumen_deporte[deporte] = resumen_deporte.get(deporte, 0) + 1
