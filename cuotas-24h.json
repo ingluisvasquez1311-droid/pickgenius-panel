@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2026-12-14T23:12:03Z",
-  "actualizado_cot": "2026-12-14 18:12:03 COT",
+  "actualizado_utc": "2026-12-14T23:46:31Z",
+  "actualizado_cot": "2026-12-14 18:46:31 COT",
   "total_eventos": 46,
   "resumen_por_deporte": {
     "Baloncesto": 30,
@@ -129,13 +129,13 @@
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 213.5",
-              "linea": 213.5,
+              "label": "Más de 212.5",
+              "linea": 212.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 213.5",
-              "linea": 213.5,
+              "label": "Menos de 212.5",
+              "linea": 212.5,
               "cuota": 1.9
             }
           ]
@@ -144,13 +144,13 @@
           "tipo": "Hándicap de Puntos",
           "opciones": [
             {
-              "label": "Detroit Pistons (-9.5)",
-              "linea": -9.5,
+              "label": "Detroit Pistons (-8.5)",
+              "linea": -8.5,
               "cuota": 1.9
             },
             {
-              "label": "Brooklyn Nets (+9.5)",
-              "linea": 9.5,
+              "label": "Brooklyn Nets (+8.5)",
+              "linea": 8.5,
               "cuota": 1.9
             }
           ]
@@ -159,13 +159,13 @@
           "tipo": "Puntos Equipo Local (Detroit Pistons)",
           "opciones": [
             {
-              "label": "Más de 111.5",
-              "linea": 111.5,
+              "label": "Más de 110.5",
+              "linea": 110.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 111.5",
-              "linea": 111.5,
+              "label": "Menos de 110.5",
+              "linea": 110.5,
               "cuota": 1.88
             }
           ]
@@ -189,13 +189,13 @@
           "tipo": "Total de Puntos 1.ª Mitad",
           "opciones": [
             {
-              "label": "Más de 105.5",
-              "linea": 105.5,
+              "label": "Más de 105.0",
+              "linea": 105.0,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 105.5",
-              "linea": 105.5,
+              "label": "Menos de 105.0",
+              "linea": 105.0,
               "cuota": 1.9
             }
           ]
@@ -241,13 +241,13 @@
           "tipo": "Hándicap de Puntos",
           "opciones": [
             {
-              "label": "Orlando Magic (+1.5)",
-              "linea": 1.5,
+              "label": "Orlando Magic (+2.5)",
+              "linea": 2.5,
               "cuota": 1.9
             },
             {
-              "label": "Philadelphia 76ers (-1.5)",
-              "linea": -1.5,
+              "label": "Philadelphia 76ers (-2.5)",
+              "linea": -2.5,
               "cuota": 1.9
             }
           ]
@@ -256,13 +256,13 @@
           "tipo": "Puntos Equipo Local (Orlando Magic)",
           "opciones": [
             {
-              "label": "Más de 104.5",
-              "linea": 104.5,
+              "label": "Más de 104.0",
+              "linea": 104.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 104.5",
-              "linea": 104.5,
+              "label": "Menos de 104.0",
+              "linea": 104.0,
               "cuota": 1.88
             }
           ]
@@ -271,13 +271,13 @@
           "tipo": "Puntos Equipo Visita (Philadelphia 76ers)",
           "opciones": [
             {
-              "label": "Más de 106.0",
-              "linea": 106.0,
+              "label": "Más de 106.5",
+              "linea": 106.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 106.0",
-              "linea": 106.0,
+              "label": "Menos de 106.5",
+              "linea": 106.5,
               "cuota": 1.88
             }
           ]
@@ -325,13 +325,13 @@
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 137.5",
-              "linea": 137.5,
+              "label": "Más de 138.5",
+              "linea": 138.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 137.5",
-              "linea": 137.5,
+              "label": "Menos de 138.5",
+              "linea": 138.5,
               "cuota": 1.9
             }
           ]
@@ -355,13 +355,13 @@
           "tipo": "Puntos Equipo Local (Howard Bison)",
           "opciones": [
             {
-              "label": "Más de 68.0",
-              "linea": 68.0,
+              "label": "Más de 68.5",
+              "linea": 68.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 68.0",
-              "linea": 68.0,
+              "label": "Menos de 68.5",
+              "linea": 68.5,
               "cuota": 1.88
             }
           ]
@@ -370,13 +370,13 @@
           "tipo": "Puntos Equipo Visita (Towson Tigers)",
           "opciones": [
             {
-              "label": "Más de 69.5",
-              "linea": 69.5,
+              "label": "Más de 70.0",
+              "linea": 70.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 69.5",
-              "linea": 69.5,
+              "label": "Menos de 70.0",
+              "linea": 70.0,
               "cuota": 1.88
             }
           ]
@@ -385,13 +385,13 @@
           "tipo": "Total de Puntos 1.ª Mitad",
           "opciones": [
             {
-              "label": "Más de 68.0",
-              "linea": 68.0,
+              "label": "Más de 68.5",
+              "linea": 68.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 68.0",
-              "linea": 68.0,
+              "label": "Menos de 68.5",
+              "linea": 68.5,
               "cuota": 1.9
             }
           ]
@@ -672,13 +672,13 @@
           "tipo": "Hándicap de Puntos",
           "opciones": [
             {
-              "label": "Boston Celtics (-8.5)",
-              "linea": -8.5,
+              "label": "Boston Celtics (-7.5)",
+              "linea": -7.5,
               "cuota": 1.9
             },
             {
-              "label": "Washington Wizards (+8.5)",
-              "linea": 8.5,
+              "label": "Washington Wizards (+7.5)",
+              "linea": 7.5,
               "cuota": 1.9
             }
           ]
@@ -687,13 +687,13 @@
           "tipo": "Puntos Equipo Local (Boston Celtics)",
           "opciones": [
             {
-              "label": "Más de 110.5",
-              "linea": 110.5,
+              "label": "Más de 110.0",
+              "linea": 110.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 110.5",
-              "linea": 110.5,
+              "label": "Menos de 110.0",
+              "linea": 110.0,
               "cuota": 1.88
             }
           ]
@@ -702,13 +702,13 @@
           "tipo": "Puntos Equipo Visita (Washington Wizards)",
           "opciones": [
             {
-              "label": "Más de 102.0",
-              "linea": 102.0,
+              "label": "Más de 102.5",
+              "linea": 102.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 102.0",
-              "linea": 102.0,
+              "label": "Menos de 102.5",
+              "linea": 102.5,
               "cuota": 1.88
             }
           ]
@@ -1332,13 +1332,13 @@
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 214.5",
-              "linea": 214.5,
+              "label": "Más de 216.5",
+              "linea": 216.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 214.5",
-              "linea": 214.5,
+              "label": "Menos de 216.5",
+              "linea": 216.5,
               "cuota": 1.9
             }
           ]
@@ -1362,13 +1362,13 @@
           "tipo": "Puntos Equipo Local (Houston Rockets)",
           "opciones": [
             {
-              "label": "Más de 108.5",
-              "linea": 108.5,
+              "label": "Más de 109.5",
+              "linea": 109.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 108.5",
-              "linea": 108.5,
+              "label": "Menos de 109.5",
+              "linea": 109.5,
               "cuota": 1.88
             }
           ]
@@ -1377,13 +1377,13 @@
           "tipo": "Puntos Equipo Visita (New York Knicks)",
           "opciones": [
             {
-              "label": "Más de 106.0",
-              "linea": 106.0,
+              "label": "Más de 107.0",
+              "linea": 107.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 106.0",
-              "linea": 106.0,
+              "label": "Menos de 107.0",
+              "linea": 107.0,
               "cuota": 1.88
             }
           ]
@@ -1392,13 +1392,13 @@
           "tipo": "Total de Puntos 1.ª Mitad",
           "opciones": [
             {
-              "label": "Más de 106.0",
-              "linea": 106.0,
+              "label": "Más de 107.0",
+              "linea": 107.0,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 106.0",
-              "linea": 106.0,
+              "label": "Menos de 107.0",
+              "linea": 107.0,
               "cuota": 1.9
             }
           ]
@@ -1823,13 +1823,13 @@
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 154.5",
-              "linea": 154.5,
+              "label": "Más de 153.5",
+              "linea": 153.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 154.5",
-              "linea": 154.5,
+              "label": "Menos de 153.5",
+              "linea": 153.5,
               "cuota": 1.9
             }
           ]
@@ -1853,13 +1853,13 @@
           "tipo": "Puntos Equipo Local (McNeese Cowboys)",
           "opciones": [
             {
-              "label": "Más de 75.5",
-              "linea": 75.5,
+              "label": "Más de 75.0",
+              "linea": 75.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 75.5",
-              "linea": 75.5,
+              "label": "Menos de 75.0",
+              "linea": 75.0,
               "cuota": 1.88
             }
           ]
@@ -1868,13 +1868,13 @@
           "tipo": "Puntos Equipo Visita (Santa Clara Broncos)",
           "opciones": [
             {
-              "label": "Más de 79.0",
-              "linea": 79.0,
+              "label": "Más de 78.5",
+              "linea": 78.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 79.0",
-              "linea": 79.0,
+              "label": "Menos de 78.5",
+              "linea": 78.5,
               "cuota": 1.88
             }
           ]
@@ -1883,13 +1883,13 @@
           "tipo": "Total de Puntos 1.ª Mitad",
           "opciones": [
             {
-              "label": "Más de 76.5",
-              "linea": 76.5,
+              "label": "Más de 76.0",
+              "linea": 76.0,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 76.5",
-              "linea": 76.5,
+              "label": "Menos de 76.0",
+              "linea": 76.0,
               "cuota": 1.9
             }
           ]
@@ -2504,13 +2504,13 @@
           "tipo": "Hándicap de Puntos",
           "opciones": [
             {
-              "label": "UConn Huskies (-41.5)",
-              "linea": -41.5,
+              "label": "UConn Huskies (-42.5)",
+              "linea": -42.5,
               "cuota": 1.9
             },
             {
-              "label": "Delaware State Hornets (+41.5)",
-              "linea": 41.5,
+              "label": "Delaware State Hornets (+42.5)",
+              "linea": 42.5,
               "cuota": 1.9
             }
           ]
@@ -2519,13 +2519,13 @@
           "tipo": "Puntos Equipo Local (UConn Huskies)",
           "opciones": [
             {
-              "label": "Más de 90.5",
-              "linea": 90.5,
+              "label": "Más de 91.0",
+              "linea": 91.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 90.5",
-              "linea": 90.5,
+              "label": "Menos de 91.0",
+              "linea": 91.0,
               "cuota": 1.88
             }
           ]
@@ -2534,13 +2534,13 @@
           "tipo": "Puntos Equipo Visita (Delaware State Hornets)",
           "opciones": [
             {
-              "label": "Más de 49.0",
-              "linea": 49.0,
+              "label": "Más de 48.5",
+              "linea": 48.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 49.0",
-              "linea": 49.0,
+              "label": "Menos de 48.5",
+              "linea": 48.5,
               "cuota": 1.88
             }
           ]
@@ -3140,13 +3140,13 @@
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 170.5",
-              "linea": 170.5,
+              "label": "Más de 169.5",
+              "linea": 169.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 170.5",
-              "linea": 170.5,
+              "label": "Menos de 169.5",
+              "linea": 169.5,
               "cuota": 1.9
             }
           ]
@@ -3170,13 +3170,13 @@
           "tipo": "Puntos Equipo Local (BYU Cougars)",
           "opciones": [
             {
-              "label": "Más de 102.5",
-              "linea": 102.5,
+              "label": "Más de 102.0",
+              "linea": 102.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 102.5",
-              "linea": 102.5,
+              "label": "Menos de 102.0",
+              "linea": 102.0,
               "cuota": 1.88
             }
           ]
@@ -3185,13 +3185,13 @@
           "tipo": "Puntos Equipo Visita (Weber State Wildcats)",
           "opciones": [
             {
-              "label": "Más de 68.0",
-              "linea": 68.0,
+              "label": "Más de 67.5",
+              "linea": 67.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 68.0",
-              "linea": 68.0,
+              "label": "Menos de 67.5",
+              "linea": 67.5,
               "cuota": 1.88
             }
           ]
@@ -3200,13 +3200,13 @@
           "tipo": "Total de Puntos 1.ª Mitad",
           "opciones": [
             {
-              "label": "Más de 84.5",
-              "linea": 84.5,
+              "label": "Más de 84.0",
+              "linea": 84.0,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 84.5",
-              "linea": 84.5,
+              "label": "Menos de 84.0",
+              "linea": 84.0,
               "cuota": 1.9
             }
           ]
