@@ -32,6 +32,7 @@ jobs:
           git add cuotas-24h.json
           if ! git diff --cached --quiet; then
             git commit -m "chore: actualizar cuotas-24h.json (4 pilares + Betano ref)"
+            git pull --rebase origin main
             git push
           else
             echo "Sin cambios nuevos en cuotas-24h.json"
