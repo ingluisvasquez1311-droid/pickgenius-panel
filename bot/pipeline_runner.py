@@ -6,9 +6,57 @@ from pro_intelligence_v4 import (
 )
 
 try:
-    from strategic_auditor import auditar_con_ia
+    from strategic_auditor import auditar_con_ia, LIGAS_SIN_OPTA
 except ImportError:
-    from bot.strategic_auditor import auditar_con_ia
+    from bot.strategic_auditor import auditar_con_ia, LIGAS_SIN_OPTA
+
+
+def prioridad_mercado_score(candidato: dict) -> int:
+    """Ordena candidatos por prioridad táctica antes de consumir el cupo libre diario."""
+    liga = str(candidato.get("liga", "")).lower()
+    mercado = str(candidato.get("mercado", "")).lower()
+    es_sin_opta = any(x in liga for x in LIGAS_SIN_OPTA)
+
+    if not es_sin_opta and any(k in mercado for k in ("remate", "tiro")):
+        return 100
+    if not es_sin_opta and any(k in mercado for k in ("córner", "corner", "esquina")):
+        return 90
+    if any(k in mercado for k in ("rebote", "asistencia", "pra", "combo")):
+        return 90
+    if "nhl" in liga or "hockey" in liga:
+        return 80
+    if any(k in mercado for k in ("puntos", "total de puntos")):
+        return 75
+    if es_sin_opta and any(k in mercado for k in ("gol", "ambos", "btts", "córner", "corner")):
+        return 70
+    return 50
+
+
+def extraer_historial_candidato(candidato: dict, payload: dict) -> dict:
+    """Cruza liga y mercado del candidato con el rendimiento real de Boletos_Auditados."""
+    liga_c = str(candidato.get("liga", "")).strip().lower()
+    mercado_c = str(candidato.get("mercado", "")).strip().lower()
+
+    stat_liga = next(
+        (l for l in payload.get("leagues", []) if str(l.get("liga", "")).strip().lower() == liga_c),
+        {}
+    )
+    stat_merc = next(
+        (m for m in payload.get("markets", []) if str(m.get("mercado", "")).strip().lower() in mercado_c),
+        {}
+    )
+    clv = payload.get("clv", {})
+
+    return {
+        "liga_boletos": stat_liga.get("boletos", 0),
+        "liga_wr": stat_liga.get("win_rate", 0),
+        "liga_roi": stat_liga.get("roi", 0),
+        "mercado_boletos": stat_merc.get("boletos", 0),
+        "mercado_wr": stat_merc.get("win_rate", 0),
+        "mercado_roi": stat_merc.get("roi", 0),
+        "clv_promedio": clv.get("promedioPct", 0),
+        "clv_beat": clv.get("beatPct", 0),
+    }
 
 
 def enviar_tarjeta_decision_telegram(candidato: dict, auditoria: dict, stake_final_cop: int) -> bool:
@@ -61,21 +109,58 @@ def enviar_tarjeta_decision_telegram(candidato: dict, auditoria: dict, stake_fin
 
 
 def calcular_calibracion(historial, margen_default=0.055):
-    """Calcula el Brier Score del historial liquidado (Ganado=1, Perdido=0)."""
+    """Calcula Brier Score global y buckets reales por rango de cuota."""
     validos = [h for h in historial if float(h.get("cuota", 0)) > 1.0]
     n = len(validos)
     if n == 0:
         return {"n": 0, "brier_score": 0.0, "nota": "Sin muestra suficiente", "buckets": []}
 
+    rangos = [
+        ("1.50-1.74", 1.50, 1.7499),
+        ("1.75-1.85", 1.75, 1.8599),
+        ("1.86-1.99", 1.86, 1.9999),
+        ("2.00+", 2.00, 99.0),
+    ]
+    buckets_map = {
+        nombre: {"rango": nombre, "n": 0, "sum_p": 0.0, "ganados": 0, "retorno_u": 0.0}
+        for nombre, _, _ in rangos
+    }
+
     brier_sum = 0.0
     for h in validos:
-        p_est = (1.0 / float(h["cuota"])) / (1.0 + float(margen_default))
+        cuota = float(h["cuota"])
+        p_est = (1.0 / cuota) / (1.0 + float(margen_default))
         y = int(h.get("resultado", 0))
         brier_sum += (p_est - y) ** 2
 
+        for nombre, lo, hi in rangos:
+            if lo <= cuota <= hi:
+                b = buckets_map[nombre]
+                b["n"] += 1
+                b["sum_p"] += p_est
+                b["ganados"] += y
+                b["retorno_u"] += (cuota - 1.0) if y == 1 else -1.0
+                break
+
+    buckets = []
+    for nombre, _, _ in rangos:
+        b = buckets_map[nombre]
+        if b["n"] > 0:
+            esp = round((b["sum_p"] / b["n"]) * 100, 1)
+            real = round((b["ganados"] / b["n"]) * 100, 1)
+            roi_u = round((b["retorno_u"] / b["n"]) * 100, 1)
+            buckets.append({
+                "rango": nombre,
+                "n": b["n"],
+                "esperado_pct": esp,
+                "real_pct": real,
+                "diff_pct": round(real - esp, 1),
+                "roi_pct": roi_u
+            })
+
     brier = round(brier_sum / n, 4)
     nota = "Excelente" if brier < 0.20 else ("Aceptable" if brier < 0.25 else "Revisar calibración")
-    return {"n": n, "brier_score": brier, "nota": nota, "buckets": []}
+    return {"n": n, "brier_score": brier, "nota": nota, "buckets": buckets}
 
 
 def ejecutar_pipeline_pro():
@@ -89,13 +174,13 @@ def ejecutar_pipeline_pro():
     ).json()
 
     candidatos = cand_resp.get("candidatos", [])
-    enviados_tg = 0
+    candidatos.sort(key=prioridad_mercado_score, reverse=True)
 
+    enviados_tg = 0
     for c in candidatos:
         res = evaluar_candidato_pro(c, reglas, payload)
 
         if res.get("aprobado"):
-            # Extraer Edge en porcentaje de forma segura (soporta 0.065 o 6.5)
             raw_edge = float(res.get("edge_pct", res.get("edge", 0.0)) or 0.0)
             edge_pct = round(raw_edge * 100, 2) if 0 < raw_edge < 1 else round(raw_edge, 2)
 
@@ -106,9 +191,10 @@ def ejecutar_pipeline_pro():
                 "unidad1u": payload.get("banca", {}).get("unidad1u", 0),
                 "cupoLibre": payload.get("exposicion", {}).get("cupoLibre", 0),
             }
+            historial_propio = extraer_historial_candidato(c, payload)
 
-            # Capa 2: Auditoría Estratégica con Gemini
-            auditoria = auditar_con_ia(c, contexto_banca)
+            # Capa 2: Auditoría Estratégica con Gemini + Memoria de ROI Histórico
+            auditoria = auditar_con_ia(c, contexto_banca, historial_propio)
             veredicto = str(auditoria.get("veredicto", "RECHAZAR")).upper()
             razonamiento = str(auditoria.get("razonamiento", "")).strip()
 
@@ -128,7 +214,6 @@ def ejecutar_pipeline_pro():
                         enviados_tg += 1
                         estado_cand = "Aprobado_IA"
                         motivo = f"Listo (${stake_final:,} COP) | {razonamiento}"
-                        # Reservar cupo en memoria para no sobre-exponer en la misma corrida
                         payload["exposicion"]["cupoLibre"] = max(
                             0, payload["exposicion"]["cupoLibre"] - stake_final
                         )
@@ -147,7 +232,7 @@ def ejecutar_pipeline_pro():
             "motivo": motivo
         }, timeout=20)
 
-    # 2. Actualizar Calibracion_Quant (Brier Score)
+    # 2. Actualizar Calibracion_Quant (Brier Score + Buckets por rango de cuota)
     hist_resp = requests.get(
         APPS_SCRIPT_WEBHOOK,
         params={"key": SYNC_API_KEY, "action": "historial"},
@@ -172,7 +257,7 @@ def ejecutar_pipeline_pro():
 
     print(
         f"Pipeline Pro F9 OK | Candidatos: {len(candidatos)} | "
-        f"Tarjetas IA enviadas: {enviados_tg} | Calibración N={cal['n']}"
+        f"Tarjetas IA enviadas: {enviados_tg} | Calibración N={cal['n']} | Buckets={len(cal['buckets'])}"
     )
 
 
