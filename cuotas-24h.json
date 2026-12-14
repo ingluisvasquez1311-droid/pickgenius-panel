@@ -1,266 +1,13 @@
 {
-  "actualizado_utc": "2026-12-14T06:24:16Z",
-  "actualizado_cot": "2026-12-14 01:24:16 COT",
-  "total_eventos": 36,
+  "actualizado_utc": "2026-12-14T23:05:56Z",
+  "actualizado_cot": "2026-12-14 18:05:56 COT",
+  "total_eventos": 46,
   "resumen_por_deporte": {
-    "Baloncesto": 27,
-    "Hockey": 5,
-    "Fútbol": 4
+    "Baloncesto": 30,
+    "Fútbol Americano": 1,
+    "Hockey": 15
   },
   "eventos": [
-    {
-      "id": "401922235",
-      "inicio_utc": "2026-12-14T16:00:00Z",
-      "deporte": "Baloncesto",
-      "liga": "NCAA",
-      "partido": "Sacred Heart Pioneers vs Queens University Royals",
-      "nivel_cobertura": "BALONCESTO_COMPLETO",
-      "mercados": [
-        {
-          "tipo": "Total de Puntos",
-          "opciones": [
-            {
-              "label": "Más de 166.5",
-              "linea": 166.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Menos de 166.5",
-              "linea": 166.5,
-              "cuota": 1.9
-            }
-          ]
-        },
-        {
-          "tipo": "Hándicap de Puntos",
-          "opciones": [
-            {
-              "label": "Sacred Heart Pioneers (+5.5)",
-              "linea": 5.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Queens University Royals (-5.5)",
-              "linea": -5.5,
-              "cuota": 1.9
-            }
-          ]
-        },
-        {
-          "tipo": "Puntos Equipo Local (Sacred Heart Pioneers)",
-          "opciones": [
-            {
-              "label": "Más de 80.5",
-              "linea": 80.5,
-              "cuota": 1.88
-            },
-            {
-              "label": "Menos de 80.5",
-              "linea": 80.5,
-              "cuota": 1.88
-            }
-          ]
-        },
-        {
-          "tipo": "Puntos Equipo Visita (Queens University Royals)",
-          "opciones": [
-            {
-              "label": "Más de 86.0",
-              "linea": 86.0,
-              "cuota": 1.88
-            },
-            {
-              "label": "Menos de 86.0",
-              "linea": 86.0,
-              "cuota": 1.88
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "401927869",
-      "inicio_utc": "2026-12-14T17:00:00Z",
-      "deporte": "Baloncesto",
-      "liga": "NCAA",
-      "partido": "Northern Arizona Lumberjacks vs Justice Lions",
-      "nivel_cobertura": "BALONCESTO_COMPLETO",
-      "mercados": []
-    },
-    {
-      "id": "401919833",
-      "inicio_utc": "2026-12-14T17:00:00Z",
-      "deporte": "Baloncesto",
-      "liga": "NCAA",
-      "partido": "Mercyhurst Lakers vs Mount Aloysius Mounties",
-      "nivel_cobertura": "BALONCESTO_COMPLETO",
-      "mercados": []
-    },
-    {
-      "id": "401875032",
-      "inicio_utc": "2026-12-14T17:30:00Z",
-      "deporte": "Fútbol",
-      "liga": "Serie A",
-      "partido": "Atalanta vs Genoa",
-      "nivel_cobertura": "OPTA_COMPLETO",
-      "mercados": [
-        {
-          "tipo": "Resultado Final",
-          "opciones": [
-            {
-              "label": "Empate",
-              "linea": null,
-              "cuota": 3.75
-            }
-          ]
-        },
-        {
-          "tipo": "Total de Goles",
-          "opciones": [
-            {
-              "label": "Más de 2.5",
-              "linea": 2.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Menos de 2.5",
-              "linea": 2.5,
-              "cuota": 1.9
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "401892926",
-      "inicio_utc": "2026-12-14T19:00:00Z",
-      "deporte": "Hockey",
-      "liga": "NHL",
-      "partido": "Ottawa Senators vs Buffalo Sabres",
-      "nivel_cobertura": "NHL_CONTROLADO",
-      "mercados": [
-        {
-          "tipo": "Total de Goles",
-          "opciones": [
-            {
-              "label": "Más de 5.5",
-              "linea": 5.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Menos de 5.5",
-              "linea": 5.5,
-              "cuota": 1.9
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "401874783",
-      "inicio_utc": "2026-12-14T19:45:00Z",
-      "deporte": "Fútbol",
-      "liga": "Serie A",
-      "partido": "Juventus vs Monza",
-      "nivel_cobertura": "OPTA_COMPLETO",
-      "mercados": [
-        {
-          "tipo": "Resultado Final",
-          "opciones": [
-            {
-              "label": "Empate",
-              "linea": null,
-              "cuota": 4.8
-            }
-          ]
-        },
-        {
-          "tipo": "Total de Goles",
-          "opciones": [
-            {
-              "label": "Más de 2.5",
-              "linea": 2.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Menos de 2.5",
-              "linea": 2.5,
-              "cuota": 1.9
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "401879205",
-      "inicio_utc": "2026-12-14T20:00:00Z",
-      "deporte": "Fútbol",
-      "liga": "Premier League",
-      "partido": "Hull City vs Tottenham Hotspur",
-      "nivel_cobertura": "OPTA_COMPLETO",
-      "mercados": [
-        {
-          "tipo": "Resultado Final",
-          "opciones": [
-            {
-              "label": "Empate",
-              "linea": null,
-              "cuota": 3.6
-            }
-          ]
-        },
-        {
-          "tipo": "Total de Goles",
-          "opciones": [
-            {
-              "label": "Más de 2.5",
-              "linea": 2.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Menos de 2.5",
-              "linea": 2.5,
-              "cuota": 1.9
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "401882772",
-      "inicio_utc": "2026-12-14T20:00:00Z",
-      "deporte": "Fútbol",
-      "liga": "La Liga",
-      "partido": "Espanyol vs Celta Vigo",
-      "nivel_cobertura": "OPTA_COMPLETO",
-      "mercados": [
-        {
-          "tipo": "Resultado Final",
-          "opciones": [
-            {
-              "label": "Empate",
-              "linea": null,
-              "cuota": 3.15
-            }
-          ]
-        },
-        {
-          "tipo": "Total de Goles",
-          "opciones": [
-            {
-              "label": "Más de 2.5",
-              "linea": 2.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Menos de 2.5",
-              "linea": 2.5,
-              "cuota": 1.9
-            }
-          ]
-        }
-      ]
-    },
     {
       "id": "401910104",
       "inicio_utc": "2026-12-15T00:00:00Z",
@@ -268,18 +15,30 @@
       "liga": "NBA",
       "partido": "Charlotte Hornets vs Toronto Raptors",
       "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "stats": {
+        "local": {
+          "overall": "6-17",
+          "Home": "4-8",
+          "Road": "2-9"
+        },
+        "visita": {
+          "overall": "10-14",
+          "Home": "5-7",
+          "Road": "5-7"
+        }
+      },
       "mercados": [
         {
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 210.5",
-              "linea": 210.5,
+              "label": "Más de 211.5",
+              "linea": 211.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 210.5",
-              "linea": 210.5,
+              "label": "Menos de 211.5",
+              "linea": 211.5,
               "cuota": 1.9
             }
           ]
@@ -303,13 +62,13 @@
           "tipo": "Puntos Equipo Local (Charlotte Hornets)",
           "opciones": [
             {
-              "label": "Más de 104.5",
-              "linea": 104.5,
+              "label": "Más de 105.0",
+              "linea": 105.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 104.5",
-              "linea": 104.5,
+              "label": "Menos de 105.0",
+              "linea": 105.0,
               "cuota": 1.88
             }
           ]
@@ -318,14 +77,29 @@
           "tipo": "Puntos Equipo Visita (Toronto Raptors)",
           "opciones": [
             {
-              "label": "Más de 106.0",
-              "linea": 106.0,
+              "label": "Más de 106.5",
+              "linea": 106.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 106.0",
-              "linea": 106.0,
+              "label": "Menos de 106.5",
+              "linea": 106.5,
               "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Puntos 1.ª Mitad",
+          "opciones": [
+            {
+              "label": "Más de 104.5",
+              "linea": 104.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 104.5",
+              "linea": 104.5,
+              "cuota": 1.9
             }
           ]
         }
@@ -338,18 +112,30 @@
       "liga": "NBA",
       "partido": "Detroit Pistons vs Brooklyn Nets",
       "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "stats": {
+        "local": {
+          "overall": "15-9",
+          "Home": "6-5",
+          "Road": "9-4"
+        },
+        "visita": {
+          "overall": "8-16",
+          "Home": "2-8",
+          "Road": "6-8"
+        }
+      },
       "mercados": [
         {
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 212.5",
-              "linea": 212.5,
+              "label": "Más de 213.5",
+              "linea": 213.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 212.5",
-              "linea": 212.5,
+              "label": "Menos de 213.5",
+              "linea": 213.5,
               "cuota": 1.9
             }
           ]
@@ -358,13 +144,13 @@
           "tipo": "Hándicap de Puntos",
           "opciones": [
             {
-              "label": "Detroit Pistons (-8.5)",
-              "linea": -8.5,
+              "label": "Detroit Pistons (-9.5)",
+              "linea": -9.5,
               "cuota": 1.9
             },
             {
-              "label": "Brooklyn Nets (+8.5)",
-              "linea": 8.5,
+              "label": "Brooklyn Nets (+9.5)",
+              "linea": 9.5,
               "cuota": 1.9
             }
           ]
@@ -373,13 +159,13 @@
           "tipo": "Puntos Equipo Local (Detroit Pistons)",
           "opciones": [
             {
-              "label": "Más de 110.5",
-              "linea": 110.5,
+              "label": "Más de 111.5",
+              "linea": 111.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 110.5",
-              "linea": 110.5,
+              "label": "Menos de 111.5",
+              "linea": 111.5,
               "cuota": 1.88
             }
           ]
@@ -398,6 +184,21 @@
               "cuota": 1.88
             }
           ]
+        },
+        {
+          "tipo": "Total de Puntos 1.ª Mitad",
+          "opciones": [
+            {
+              "label": "Más de 105.5",
+              "linea": 105.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 105.5",
+              "linea": 105.5,
+              "cuota": 1.9
+            }
+          ]
         }
       ]
     },
@@ -408,6 +209,18 @@
       "liga": "NBA",
       "partido": "Orlando Magic vs Philadelphia 76ers",
       "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "stats": {
+        "local": {
+          "overall": "12-11",
+          "Home": "1-7",
+          "Road": "11-4"
+        },
+        "visita": {
+          "overall": "18-8",
+          "Home": "10-5",
+          "Road": "8-3"
+        }
+      },
       "mercados": [
         {
           "tipo": "Total de Puntos",
@@ -428,13 +241,13 @@
           "tipo": "Hándicap de Puntos",
           "opciones": [
             {
-              "label": "Orlando Magic (+2.5)",
-              "linea": 2.5,
+              "label": "Orlando Magic (+1.5)",
+              "linea": 1.5,
               "cuota": 1.9
             },
             {
-              "label": "Philadelphia 76ers (-2.5)",
-              "linea": -2.5,
+              "label": "Philadelphia 76ers (-1.5)",
+              "linea": -1.5,
               "cuota": 1.9
             }
           ]
@@ -443,13 +256,13 @@
           "tipo": "Puntos Equipo Local (Orlando Magic)",
           "opciones": [
             {
-              "label": "Más de 104.0",
-              "linea": 104.0,
+              "label": "Más de 104.5",
+              "linea": 104.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 104.0",
-              "linea": 104.0,
+              "label": "Menos de 104.5",
+              "linea": 104.5,
               "cuota": 1.88
             }
           ]
@@ -458,14 +271,29 @@
           "tipo": "Puntos Equipo Visita (Philadelphia 76ers)",
           "opciones": [
             {
-              "label": "Más de 106.5",
-              "linea": 106.5,
+              "label": "Más de 106.0",
+              "linea": 106.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 106.5",
-              "linea": 106.5,
+              "label": "Menos de 106.0",
+              "linea": 106.0,
               "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Puntos 1.ª Mitad",
+          "opciones": [
+            {
+              "label": "Más de 104.0",
+              "linea": 104.0,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 104.0",
+              "linea": 104.0,
+              "cuota": 1.9
             }
           ]
         }
@@ -478,6 +306,20 @@
       "liga": "NCAA",
       "partido": "Howard Bison vs Towson Tigers",
       "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "stats": {
+        "local": {
+          "overall": "6-5",
+          "Home": "3-1",
+          "Road": "2-3",
+          "vs. Conf.": "0-0"
+        },
+        "visita": {
+          "overall": "6-4",
+          "Home": "4-1",
+          "Road": "1-3",
+          "vs. Conf.": "0-0"
+        }
+      },
       "mercados": [
         {
           "tipo": "Total de Puntos",
@@ -538,6 +380,21 @@
               "cuota": 1.88
             }
           ]
+        },
+        {
+          "tipo": "Total de Puntos 1.ª Mitad",
+          "opciones": [
+            {
+              "label": "Más de 68.0",
+              "linea": 68.0,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 68.0",
+              "linea": 68.0,
+              "cuota": 1.9
+            }
+          ]
         }
       ]
     },
@@ -548,18 +405,32 @@
       "liga": "NCAA",
       "partido": "UT Martin Skyhawks vs Northwestern State Demons",
       "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "stats": {
+        "local": {
+          "overall": "8-4",
+          "Home": "3-0",
+          "Road": "3-3",
+          "vs. Conf.": "0-0"
+        },
+        "visita": {
+          "overall": "4-6",
+          "Home": "3-1",
+          "Road": "1-5",
+          "vs. Conf.": "1-0"
+        }
+      },
       "mercados": [
         {
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 130.5",
-              "linea": 130.5,
+              "label": "Más de 131.5",
+              "linea": 131.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 130.5",
-              "linea": 130.5,
+              "label": "Menos de 131.5",
+              "linea": 131.5,
               "cuota": 1.9
             }
           ]
@@ -583,13 +454,13 @@
           "tipo": "Puntos Equipo Local (UT Martin Skyhawks)",
           "opciones": [
             {
-              "label": "Más de 70.0",
-              "linea": 70.0,
+              "label": "Más de 70.5",
+              "linea": 70.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 70.0",
-              "linea": 70.0,
+              "label": "Menos de 70.5",
+              "linea": 70.5,
               "cuota": 1.88
             }
           ]
@@ -598,14 +469,29 @@
           "tipo": "Puntos Equipo Visita (Northwestern State Demons)",
           "opciones": [
             {
-              "label": "Más de 60.5",
-              "linea": 60.5,
+              "label": "Más de 61.0",
+              "linea": 61.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 60.5",
-              "linea": 60.5,
+              "label": "Menos de 61.0",
+              "linea": 61.0,
               "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Puntos 1.ª Mitad",
+          "opciones": [
+            {
+              "label": "Más de 65.0",
+              "linea": 65.0,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 65.0",
+              "linea": 65.0,
+              "cuota": 1.9
             }
           ]
         }
@@ -618,18 +504,32 @@
       "liga": "NCAA",
       "partido": "Cincinnati Bearcats vs Stetson Hatters",
       "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "stats": {
+        "local": {
+          "overall": "9-1",
+          "Home": "6-1",
+          "Road": "1-0",
+          "vs. Conf.": "0-0"
+        },
+        "visita": {
+          "overall": "3-7",
+          "Home": "3-0",
+          "Road": "0-7",
+          "vs. Conf.": "0-0"
+        }
+      },
       "mercados": [
         {
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 147.5",
-              "linea": 147.5,
+              "label": "Más de 146.5",
+              "linea": 146.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 147.5",
-              "linea": 147.5,
+              "label": "Menos de 146.5",
+              "linea": 146.5,
               "cuota": 1.9
             }
           ]
@@ -638,13 +538,13 @@
           "tipo": "Hándicap de Puntos",
           "opciones": [
             {
-              "label": "Cincinnati Bearcats (-30.5)",
-              "linea": -30.5,
+              "label": "Cincinnati Bearcats (-29.5)",
+              "linea": -29.5,
               "cuota": 1.9
             },
             {
-              "label": "Stetson Hatters (+30.5)",
-              "linea": 30.5,
+              "label": "Stetson Hatters (+29.5)",
+              "linea": 29.5,
               "cuota": 1.9
             }
           ]
@@ -653,13 +553,13 @@
           "tipo": "Puntos Equipo Local (Cincinnati Bearcats)",
           "opciones": [
             {
-              "label": "Más de 89.0",
-              "linea": 89.0,
+              "label": "Más de 88.0",
+              "linea": 88.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 89.0",
-              "linea": 89.0,
+              "label": "Menos de 88.0",
+              "linea": 88.0,
               "cuota": 1.88
             }
           ]
@@ -678,6 +578,21 @@
               "cuota": 1.88
             }
           ]
+        },
+        {
+          "tipo": "Total de Puntos 1.ª Mitad",
+          "opciones": [
+            {
+              "label": "Más de 72.5",
+              "linea": 72.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 72.5",
+              "linea": 72.5,
+              "cuota": 1.9
+            }
+          ]
         }
       ]
     },
@@ -688,6 +603,18 @@
       "liga": "NHL",
       "partido": "Philadelphia Flyers vs Florida Panthers",
       "nivel_cobertura": "NHL_CONTROLADO",
+      "stats": {
+        "local": {
+          "overall": "11-17-6",
+          "Home": "6-7-3",
+          "Road": "5-10-3"
+        },
+        "visita": {
+          "overall": "20-10-3",
+          "Home": "9-4-0",
+          "Road": "11-6-3"
+        }
+      },
       "mercados": [
         {
           "tipo": "Total de Goles",
@@ -713,18 +640,30 @@
       "liga": "NBA",
       "partido": "Boston Celtics vs Washington Wizards",
       "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "stats": {
+        "local": {
+          "overall": "17-8",
+          "Home": "7-2",
+          "Road": "10-6"
+        },
+        "visita": {
+          "overall": "9-16",
+          "Home": "4-8",
+          "Road": "5-8"
+        }
+      },
       "mercados": [
         {
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 213.5",
-              "linea": 213.5,
+              "label": "Más de 212.5",
+              "linea": 212.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 213.5",
-              "linea": 213.5,
+              "label": "Menos de 212.5",
+              "linea": 212.5,
               "cuota": 1.9
             }
           ]
@@ -733,13 +672,13 @@
           "tipo": "Hándicap de Puntos",
           "opciones": [
             {
-              "label": "Boston Celtics (-10.5)",
-              "linea": -10.5,
+              "label": "Boston Celtics (-8.5)",
+              "linea": -8.5,
               "cuota": 1.9
             },
             {
-              "label": "Washington Wizards (+10.5)",
-              "linea": 10.5,
+              "label": "Washington Wizards (+8.5)",
+              "linea": 8.5,
               "cuota": 1.9
             }
           ]
@@ -748,13 +687,13 @@
           "tipo": "Puntos Equipo Local (Boston Celtics)",
           "opciones": [
             {
-              "label": "Más de 112.0",
-              "linea": 112.0,
+              "label": "Más de 110.5",
+              "linea": 110.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 112.0",
-              "linea": 112.0,
+              "label": "Menos de 110.5",
+              "linea": 110.5,
               "cuota": 1.88
             }
           ]
@@ -763,14 +702,29 @@
           "tipo": "Puntos Equipo Visita (Washington Wizards)",
           "opciones": [
             {
-              "label": "Más de 101.5",
-              "linea": 101.5,
+              "label": "Más de 102.0",
+              "linea": 102.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 101.5",
-              "linea": 101.5,
+              "label": "Menos de 102.0",
+              "linea": 102.0,
               "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Puntos 1.ª Mitad",
+          "opciones": [
+            {
+              "label": "Más de 105.0",
+              "linea": 105.0,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 105.0",
+              "linea": 105.0,
+              "cuota": 1.9
             }
           ]
         }
@@ -783,18 +737,32 @@
       "liga": "NCAA",
       "partido": "Belmont Bruins vs Charleston Cougars",
       "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "stats": {
+        "local": {
+          "overall": "7-4",
+          "Home": "5-0",
+          "Road": "1-2",
+          "vs. Conf.": "0-0"
+        },
+        "visita": {
+          "overall": "7-4",
+          "Home": "5-1",
+          "Road": "1-2",
+          "vs. Conf.": "0-0"
+        }
+      },
       "mercados": [
         {
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 154.5",
-              "linea": 154.5,
+              "label": "Más de 152.5",
+              "linea": 152.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 154.5",
-              "linea": 154.5,
+              "label": "Menos de 152.5",
+              "linea": 152.5,
               "cuota": 1.9
             }
           ]
@@ -818,13 +786,13 @@
           "tipo": "Puntos Equipo Local (Belmont Bruins)",
           "opciones": [
             {
-              "label": "Más de 76.5",
-              "linea": 76.5,
+              "label": "Más de 75.5",
+              "linea": 75.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 76.5",
-              "linea": 76.5,
+              "label": "Menos de 75.5",
+              "linea": 75.5,
               "cuota": 1.88
             }
           ]
@@ -833,14 +801,29 @@
           "tipo": "Puntos Equipo Visita (Charleston Cougars)",
           "opciones": [
             {
-              "label": "Más de 78.0",
-              "linea": 78.0,
+              "label": "Más de 77.0",
+              "linea": 77.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 78.0",
-              "linea": 78.0,
+              "label": "Menos de 77.0",
+              "linea": 77.0,
               "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Puntos 1.ª Mitad",
+          "opciones": [
+            {
+              "label": "Más de 75.5",
+              "linea": 75.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 75.5",
+              "linea": 75.5,
+              "cuota": 1.9
             }
           ]
         }
@@ -853,6 +836,15 @@
       "liga": "NCAA",
       "partido": "Wichita State Shockers vs Cameron Aggies",
       "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "stats": {
+        "local": {
+          "overall": "9-2",
+          "Home": "7-0",
+          "Road": "2-0",
+          "vs. Conf.": "0-0"
+        },
+        "visita": {}
+      },
       "mercados": []
     },
     {
@@ -862,6 +854,18 @@
       "liga": "NHL",
       "partido": "Montreal Canadiens vs Edmonton Oilers",
       "nivel_cobertura": "NHL_CONTROLADO",
+      "stats": {
+        "local": {
+          "overall": "16-12-6",
+          "Home": "6-8-4",
+          "Road": "10-4-2"
+        },
+        "visita": {
+          "overall": "24-7-4",
+          "Home": "9-5-2",
+          "Road": "15-2-2"
+        }
+      },
       "mercados": [
         {
           "tipo": "Total de Goles",
@@ -887,18 +891,30 @@
       "liga": "NBA",
       "partido": "Chicago Bulls vs Miami Heat",
       "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "stats": {
+        "local": {
+          "overall": "10-14",
+          "Home": "5-8",
+          "Road": "5-6"
+        },
+        "visita": {
+          "overall": "16-8",
+          "Home": "10-3",
+          "Road": "6-5"
+        }
+      },
       "mercados": [
         {
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 234.5",
-              "linea": 234.5,
+              "label": "Más de 233.5",
+              "linea": 233.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 234.5",
-              "linea": 234.5,
+              "label": "Menos de 233.5",
+              "linea": 233.5,
               "cuota": 1.9
             }
           ]
@@ -907,13 +923,13 @@
           "tipo": "Hándicap de Puntos",
           "opciones": [
             {
-              "label": "Chicago Bulls (+7.5)",
-              "linea": 7.5,
+              "label": "Chicago Bulls (+8.5)",
+              "linea": 8.5,
               "cuota": 1.9
             },
             {
-              "label": "Miami Heat (-7.5)",
-              "linea": -7.5,
+              "label": "Miami Heat (-8.5)",
+              "linea": -8.5,
               "cuota": 1.9
             }
           ]
@@ -922,13 +938,13 @@
           "tipo": "Puntos Equipo Local (Chicago Bulls)",
           "opciones": [
             {
-              "label": "Más de 113.5",
-              "linea": 113.5,
+              "label": "Más de 112.5",
+              "linea": 112.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 113.5",
-              "linea": 113.5,
+              "label": "Menos de 112.5",
+              "linea": 112.5,
               "cuota": 1.88
             }
           ]
@@ -947,6 +963,21 @@
               "cuota": 1.88
             }
           ]
+        },
+        {
+          "tipo": "Total de Puntos 1.ª Mitad",
+          "opciones": [
+            {
+              "label": "Más de 115.5",
+              "linea": 115.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 115.5",
+              "linea": 115.5,
+              "cuota": 1.9
+            }
+          ]
         }
       ]
     },
@@ -957,18 +988,30 @@
       "liga": "NBA",
       "partido": "Dallas Mavericks vs Milwaukee Bucks",
       "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "stats": {
+        "local": {
+          "overall": "13-10",
+          "Home": "8-5",
+          "Road": "5-5"
+        },
+        "visita": {
+          "overall": "5-21",
+          "Home": "4-10",
+          "Road": "1-11"
+        }
+      },
       "mercados": [
         {
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 231.5",
-              "linea": 231.5,
+              "label": "Más de 232.5",
+              "linea": 232.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 231.5",
-              "linea": 231.5,
+              "label": "Menos de 232.5",
+              "linea": 232.5,
               "cuota": 1.9
             }
           ]
@@ -992,89 +1035,19 @@
           "tipo": "Puntos Equipo Local (Dallas Mavericks)",
           "opciones": [
             {
-              "label": "Más de 119.5",
-              "linea": 119.5,
+              "label": "Más de 120.0",
+              "linea": 120.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 119.5",
-              "linea": 119.5,
+              "label": "Menos de 120.0",
+              "linea": 120.0,
               "cuota": 1.88
             }
           ]
         },
         {
           "tipo": "Puntos Equipo Visita (Milwaukee Bucks)",
-          "opciones": [
-            {
-              "label": "Más de 112.0",
-              "linea": 112.0,
-              "cuota": 1.88
-            },
-            {
-              "label": "Menos de 112.0",
-              "linea": 112.0,
-              "cuota": 1.88
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "401910110",
-      "inicio_utc": "2026-12-15T01:00:00Z",
-      "deporte": "Baloncesto",
-      "liga": "NBA",
-      "partido": "Memphis Grizzlies vs Golden State Warriors",
-      "nivel_cobertura": "BALONCESTO_COMPLETO",
-      "mercados": [
-        {
-          "tipo": "Total de Puntos",
-          "opciones": [
-            {
-              "label": "Más de 223.5",
-              "linea": 223.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Menos de 223.5",
-              "linea": 223.5,
-              "cuota": 1.9
-            }
-          ]
-        },
-        {
-          "tipo": "Hándicap de Puntos",
-          "opciones": [
-            {
-              "label": "Memphis Grizzlies (+1.5)",
-              "linea": 1.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Golden State Warriors (-1.5)",
-              "linea": -1.5,
-              "cuota": 1.9
-            }
-          ]
-        },
-        {
-          "tipo": "Puntos Equipo Local (Memphis Grizzlies)",
-          "opciones": [
-            {
-              "label": "Más de 111.0",
-              "linea": 111.0,
-              "cuota": 1.88
-            },
-            {
-              "label": "Menos de 111.0",
-              "linea": 111.0,
-              "cuota": 1.88
-            }
-          ]
-        },
-        {
-          "tipo": "Puntos Equipo Visita (Golden State Warriors)",
           "opciones": [
             {
               "label": "Más de 112.5",
@@ -1087,6 +1060,118 @@
               "cuota": 1.88
             }
           ]
+        },
+        {
+          "tipo": "Total de Puntos 1.ª Mitad",
+          "opciones": [
+            {
+              "label": "Más de 115.0",
+              "linea": 115.0,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 115.0",
+              "linea": 115.0,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401910110",
+      "inicio_utc": "2026-12-15T01:00:00Z",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "partido": "Memphis Grizzlies vs Golden State Warriors",
+      "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "stats": {
+        "local": {
+          "overall": "17-9",
+          "Home": "6-6",
+          "Road": "11-3"
+        },
+        "visita": {
+          "overall": "14-10",
+          "Home": "10-2",
+          "Road": "4-8"
+        }
+      },
+      "mercados": [
+        {
+          "tipo": "Total de Puntos",
+          "opciones": [
+            {
+              "label": "Más de 224.5",
+              "linea": 224.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 224.5",
+              "linea": 224.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Hándicap de Puntos",
+          "opciones": [
+            {
+              "label": "Memphis Grizzlies (-1.5)",
+              "linea": -1.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Golden State Warriors (+1.5)",
+              "linea": 1.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Local (Memphis Grizzlies)",
+          "opciones": [
+            {
+              "label": "Más de 113.0",
+              "linea": 113.0,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 113.0",
+              "linea": 113.0,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Visita (Golden State Warriors)",
+          "opciones": [
+            {
+              "label": "Más de 111.5",
+              "linea": 111.5,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 111.5",
+              "linea": 111.5,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Puntos 1.ª Mitad",
+          "opciones": [
+            {
+              "label": "Más de 111.0",
+              "linea": 111.0,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 111.0",
+              "linea": 111.0,
+              "cuota": 1.9
+            }
+          ]
         }
       ]
     },
@@ -1097,6 +1182,15 @@
       "liga": "NCAA",
       "partido": "Southern Miss Golden Eagles vs Tuskegee Golden Tigers",
       "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "stats": {
+        "local": {
+          "overall": "5-7",
+          "Home": "2-3",
+          "Road": "1-4",
+          "vs. Conf.": "0-0"
+        },
+        "visita": {}
+      },
       "mercados": []
     },
     {
@@ -1106,7 +1200,113 @@
       "liga": "NCAA",
       "partido": "South Dakota State Jackrabbits vs Buena Vista Beavers",
       "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "stats": {
+        "local": {
+          "overall": "8-4",
+          "Home": "5-1",
+          "Road": "2-1",
+          "vs. Conf.": "0-0"
+        },
+        "visita": {}
+      },
       "mercados": []
+    },
+    {
+      "id": "401873123",
+      "inicio_utc": "2026-12-15T01:15:00Z",
+      "deporte": "Fútbol Americano",
+      "liga": "NFL",
+      "partido": "Jacksonville Jaguars vs Pittsburgh Steelers",
+      "nivel_cobertura": "NFL_COMPLETO",
+      "stats": {
+        "local": {
+          "overall": "8-4",
+          "Home": "5-1",
+          "Road": "3-3"
+        },
+        "visita": {
+          "overall": "8-4",
+          "Home": "6-0",
+          "Road": "2-4"
+        }
+      },
+      "mercados": [
+        {
+          "tipo": "Total de Puntos",
+          "opciones": [
+            {
+              "label": "Más de 37.5",
+              "linea": 37.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 37.5",
+              "linea": 37.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Hándicap NFL (Spread)",
+          "opciones": [
+            {
+              "label": "Jacksonville Jaguars (-5.5)",
+              "linea": -5.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Pittsburgh Steelers (+5.5)",
+              "linea": 5.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Local (Jacksonville Jaguars)",
+          "opciones": [
+            {
+              "label": "Más de 21.5",
+              "linea": 21.5,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 21.5",
+              "linea": 21.5,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Visita (Pittsburgh Steelers)",
+          "opciones": [
+            {
+              "label": "Más de 16.0",
+              "linea": 16.0,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 16.0",
+              "linea": 16.0,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Puntos 1.ª Mitad",
+          "opciones": [
+            {
+              "label": "Más de 18.5",
+              "linea": 18.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 18.5",
+              "linea": 18.5,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "401910111",
@@ -1115,18 +1315,30 @@
       "liga": "NBA",
       "partido": "Houston Rockets vs New York Knicks",
       "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "stats": {
+        "local": {
+          "overall": "19-6",
+          "Home": "13-1",
+          "Road": "6-5"
+        },
+        "visita": {
+          "overall": "13-12",
+          "Home": "7-6",
+          "Road": "6-6"
+        }
+      },
       "mercados": [
         {
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 212.5",
-              "linea": 212.5,
+              "label": "Más de 214.5",
+              "linea": 214.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 212.5",
-              "linea": 212.5,
+              "label": "Menos de 214.5",
+              "linea": 214.5,
               "cuota": 1.9
             }
           ]
@@ -1135,13 +1347,13 @@
           "tipo": "Hándicap de Puntos",
           "opciones": [
             {
-              "label": "Houston Rockets (-4.5)",
-              "linea": -4.5,
+              "label": "Houston Rockets (-2.5)",
+              "linea": -2.5,
               "cuota": 1.9
             },
             {
-              "label": "New York Knicks (+4.5)",
-              "linea": 4.5,
+              "label": "New York Knicks (+2.5)",
+              "linea": 2.5,
               "cuota": 1.9
             }
           ]
@@ -1165,14 +1377,29 @@
           "tipo": "Puntos Equipo Visita (New York Knicks)",
           "opciones": [
             {
-              "label": "Más de 104.0",
-              "linea": 104.0,
+              "label": "Más de 106.0",
+              "linea": 106.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 104.0",
-              "linea": 104.0,
+              "label": "Menos de 106.0",
+              "linea": 106.0,
               "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Puntos 1.ª Mitad",
+          "opciones": [
+            {
+              "label": "Más de 106.0",
+              "linea": 106.0,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 106.0",
+              "linea": 106.0,
+              "cuota": 1.9
             }
           ]
         }
@@ -1185,18 +1412,32 @@
       "liga": "NCAA",
       "partido": "Wyoming Cowboys vs Winthrop Eagles",
       "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "stats": {
+        "local": {
+          "overall": "8-3",
+          "Home": "6-0",
+          "Road": "1-2",
+          "vs. Conf.": "0-0"
+        },
+        "visita": {
+          "overall": "3-9",
+          "Home": "2-3",
+          "Road": "1-5",
+          "vs. Conf.": "0-0"
+        }
+      },
       "mercados": [
         {
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 160.5",
-              "linea": 160.5,
+              "label": "Más de 162.5",
+              "linea": 162.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 160.5",
-              "linea": 160.5,
+              "label": "Menos de 162.5",
+              "linea": 162.5,
               "cuota": 1.9
             }
           ]
@@ -1220,13 +1461,13 @@
           "tipo": "Puntos Equipo Local (Wyoming Cowboys)",
           "opciones": [
             {
-              "label": "Más de 91.0",
-              "linea": 91.0,
+              "label": "Más de 92.0",
+              "linea": 92.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 91.0",
-              "linea": 91.0,
+              "label": "Menos de 92.0",
+              "linea": 92.0,
               "cuota": 1.88
             }
           ]
@@ -1235,14 +1476,29 @@
           "tipo": "Puntos Equipo Visita (Winthrop Eagles)",
           "opciones": [
             {
-              "label": "Más de 69.5",
-              "linea": 69.5,
+              "label": "Más de 70.5",
+              "linea": 70.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 69.5",
-              "linea": 69.5,
+              "label": "Menos de 70.5",
+              "linea": 70.5,
               "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Puntos 1.ª Mitad",
+          "opciones": [
+            {
+              "label": "Más de 80.5",
+              "linea": 80.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 80.5",
+              "linea": 80.5,
+              "cuota": 1.9
             }
           ]
         }
@@ -1255,6 +1511,18 @@
       "liga": "NBA",
       "partido": "Phoenix Suns vs Atlanta Hawks",
       "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "stats": {
+        "local": {
+          "overall": "10-14",
+          "Home": "6-8",
+          "Road": "4-6"
+        },
+        "visita": {
+          "overall": "15-9",
+          "Home": "6-5",
+          "Road": "9-4"
+        }
+      },
       "mercados": [
         {
           "tipo": "Total de Puntos",
@@ -1275,13 +1543,13 @@
           "tipo": "Hándicap de Puntos",
           "opciones": [
             {
-              "label": "Phoenix Suns (-2.5)",
-              "linea": -2.5,
+              "label": "Phoenix Suns (-1.5)",
+              "linea": -1.5,
               "cuota": 1.9
             },
             {
-              "label": "Atlanta Hawks (+2.5)",
-              "linea": 2.5,
+              "label": "Atlanta Hawks (+1.5)",
+              "linea": 1.5,
               "cuota": 1.9
             }
           ]
@@ -1290,13 +1558,13 @@
           "tipo": "Puntos Equipo Local (Phoenix Suns)",
           "opciones": [
             {
-              "label": "Más de 112.5",
-              "linea": 112.5,
+              "label": "Más de 112.0",
+              "linea": 112.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 112.5",
-              "linea": 112.5,
+              "label": "Menos de 112.0",
+              "linea": 112.0,
               "cuota": 1.88
             }
           ]
@@ -1305,14 +1573,29 @@
           "tipo": "Puntos Equipo Visita (Atlanta Hawks)",
           "opciones": [
             {
+              "label": "Más de 110.5",
+              "linea": 110.5,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 110.5",
+              "linea": 110.5,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Puntos 1.ª Mitad",
+          "opciones": [
+            {
               "label": "Más de 110.0",
               "linea": 110.0,
-              "cuota": 1.88
+              "cuota": 1.9
             },
             {
               "label": "Menos de 110.0",
               "linea": 110.0,
-              "cuota": 1.88
+              "cuota": 1.9
             }
           ]
         }
@@ -1325,18 +1608,30 @@
       "liga": "NBA",
       "partido": "Utah Jazz vs Minnesota Timberwolves",
       "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "stats": {
+        "local": {
+          "overall": "7-19",
+          "Home": "3-11",
+          "Road": "4-8"
+        },
+        "visita": {
+          "overall": "19-7",
+          "Home": "10-4",
+          "Road": "9-3"
+        }
+      },
       "mercados": [
         {
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 224.5",
-              "linea": 224.5,
+              "label": "Más de 228.5",
+              "linea": 228.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 224.5",
-              "linea": 224.5,
+              "label": "Menos de 228.5",
+              "linea": 228.5,
               "cuota": 1.9
             }
           ]
@@ -1345,13 +1640,13 @@
           "tipo": "Hándicap de Puntos",
           "opciones": [
             {
-              "label": "Utah Jazz (+4.5)",
-              "linea": 4.5,
+              "label": "Utah Jazz (+5.5)",
+              "linea": 5.5,
               "cuota": 1.9
             },
             {
-              "label": "Minnesota Timberwolves (-4.5)",
-              "linea": -4.5,
+              "label": "Minnesota Timberwolves (-5.5)",
+              "linea": -5.5,
               "cuota": 1.9
             }
           ]
@@ -1360,13 +1655,13 @@
           "tipo": "Puntos Equipo Local (Utah Jazz)",
           "opciones": [
             {
-              "label": "Más de 110.0",
-              "linea": 110.0,
+              "label": "Más de 111.5",
+              "linea": 111.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 110.0",
-              "linea": 110.0,
+              "label": "Menos de 111.5",
+              "linea": 111.5,
               "cuota": 1.88
             }
           ]
@@ -1375,14 +1670,29 @@
           "tipo": "Puntos Equipo Visita (Minnesota Timberwolves)",
           "opciones": [
             {
-              "label": "Más de 114.5",
-              "linea": 114.5,
+              "label": "Más de 117.0",
+              "linea": 117.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 114.5",
-              "linea": 114.5,
+              "label": "Menos de 117.0",
+              "linea": 117.0,
               "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Puntos 1.ª Mitad",
+          "opciones": [
+            {
+              "label": "Más de 113.0",
+              "linea": 113.0,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 113.0",
+              "linea": 113.0,
+              "cuota": 1.9
             }
           ]
         }
@@ -1395,18 +1705,32 @@
       "liga": "NCAA",
       "partido": "Utah Tech Trailblazers vs Denver Pioneers",
       "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "stats": {
+        "local": {
+          "overall": "5-6",
+          "Home": "5-0",
+          "Road": "0-5",
+          "vs. Conf.": "2-0"
+        },
+        "visita": {
+          "overall": "4-8",
+          "Home": "1-1",
+          "Road": "3-6",
+          "vs. Conf.": "0-0"
+        }
+      },
       "mercados": [
         {
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 146.5",
-              "linea": 146.5,
+              "label": "Más de 147.5",
+              "linea": 147.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 146.5",
-              "linea": 146.5,
+              "label": "Menos de 147.5",
+              "linea": 147.5,
               "cuota": 1.9
             }
           ]
@@ -1430,13 +1754,13 @@
           "tipo": "Puntos Equipo Local (Utah Tech Trailblazers)",
           "opciones": [
             {
-              "label": "Más de 74.0",
-              "linea": 74.0,
+              "label": "Más de 74.5",
+              "linea": 74.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 74.0",
-              "linea": 74.0,
+              "label": "Menos de 74.5",
+              "linea": 74.5,
               "cuota": 1.88
             }
           ]
@@ -1445,14 +1769,29 @@
           "tipo": "Puntos Equipo Visita (Denver Pioneers)",
           "opciones": [
             {
-              "label": "Más de 72.5",
-              "linea": 72.5,
+              "label": "Más de 73.0",
+              "linea": 73.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 72.5",
-              "linea": 72.5,
+              "label": "Menos de 73.0",
+              "linea": 73.0,
               "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Puntos 1.ª Mitad",
+          "opciones": [
+            {
+              "label": "Más de 73.0",
+              "linea": 73.0,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 73.0",
+              "linea": 73.0,
+              "cuota": 1.9
             }
           ]
         }
@@ -1465,18 +1804,32 @@
       "liga": "NCAA",
       "partido": "McNeese Cowboys vs Santa Clara Broncos",
       "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "stats": {
+        "local": {
+          "overall": "8-2",
+          "Home": "5-0",
+          "Road": "1-2",
+          "vs. Conf.": "2-0"
+        },
+        "visita": {
+          "overall": "8-4",
+          "Home": "6-1",
+          "Road": "1-1",
+          "vs. Conf.": "0-0"
+        }
+      },
       "mercados": [
         {
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 153.5",
-              "linea": 153.5,
+              "label": "Más de 154.5",
+              "linea": 154.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 153.5",
-              "linea": 153.5,
+              "label": "Menos de 154.5",
+              "linea": 154.5,
               "cuota": 1.9
             }
           ]
@@ -1485,13 +1838,13 @@
           "tipo": "Hándicap de Puntos",
           "opciones": [
             {
-              "label": "McNeese Cowboys (+4.5)",
-              "linea": 4.5,
+              "label": "McNeese Cowboys (+3.5)",
+              "linea": 3.5,
               "cuota": 1.9
             },
             {
-              "label": "Santa Clara Broncos (-4.5)",
-              "linea": -4.5,
+              "label": "Santa Clara Broncos (-3.5)",
+              "linea": -3.5,
               "cuota": 1.9
             }
           ]
@@ -1500,13 +1853,13 @@
           "tipo": "Puntos Equipo Local (McNeese Cowboys)",
           "opciones": [
             {
-              "label": "Más de 74.5",
-              "linea": 74.5,
+              "label": "Más de 75.5",
+              "linea": 75.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 74.5",
-              "linea": 74.5,
+              "label": "Menos de 75.5",
+              "linea": 75.5,
               "cuota": 1.88
             }
           ]
@@ -1525,6 +1878,21 @@
               "cuota": 1.88
             }
           ]
+        },
+        {
+          "tipo": "Total de Puntos 1.ª Mitad",
+          "opciones": [
+            {
+              "label": "Más de 76.5",
+              "linea": 76.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 76.5",
+              "linea": 76.5,
+              "cuota": 1.9
+            }
+          ]
         }
       ]
     },
@@ -1535,18 +1903,32 @@
       "liga": "NCAA",
       "partido": "UC Davis Aggies vs California Baptist Lancers",
       "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "stats": {
+        "local": {
+          "overall": "6-4",
+          "Home": "2-3",
+          "Road": "2-0",
+          "vs. Conf.": "0-0"
+        },
+        "visita": {
+          "overall": "5-5",
+          "Home": "1-3",
+          "Road": "3-1",
+          "vs. Conf.": "2-0"
+        }
+      },
       "mercados": [
         {
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 142.5",
-              "linea": 142.5,
+              "label": "Más de 143.5",
+              "linea": 143.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 142.5",
-              "linea": 142.5,
+              "label": "Menos de 143.5",
+              "linea": 143.5,
               "cuota": 1.9
             }
           ]
@@ -1555,13 +1937,13 @@
           "tipo": "Hándicap de Puntos",
           "opciones": [
             {
-              "label": "UC Davis Aggies (-3.5)",
-              "linea": -3.5,
+              "label": "UC Davis Aggies (-2.5)",
+              "linea": -2.5,
               "cuota": 1.9
             },
             {
-              "label": "California Baptist Lancers (+3.5)",
-              "linea": 3.5,
+              "label": "California Baptist Lancers (+2.5)",
+              "linea": 2.5,
               "cuota": 1.9
             }
           ]
@@ -1585,14 +1967,29 @@
           "tipo": "Puntos Equipo Visita (California Baptist Lancers)",
           "opciones": [
             {
-              "label": "Más de 69.5",
-              "linea": 69.5,
+              "label": "Más de 70.5",
+              "linea": 70.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 69.5",
-              "linea": 69.5,
+              "label": "Menos de 70.5",
+              "linea": 70.5,
               "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Puntos 1.ª Mitad",
+          "opciones": [
+            {
+              "label": "Más de 71.0",
+              "linea": 71.0,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 71.0",
+              "linea": 71.0,
+              "cuota": 1.9
             }
           ]
         }
@@ -1605,6 +2002,18 @@
       "liga": "NHL",
       "partido": "Colorado Avalanche vs Utah Mammoth",
       "nivel_cobertura": "NHL_CONTROLADO",
+      "stats": {
+        "local": {
+          "overall": "20-9-3",
+          "Home": "10-2-2",
+          "Road": "10-7-1"
+        },
+        "visita": {
+          "overall": "18-13-3",
+          "Home": "9-3-2",
+          "Road": "9-10-1"
+        }
+      },
       "mercados": [
         {
           "tipo": "Total de Goles",
@@ -1630,18 +2039,30 @@
       "liga": "NBA",
       "partido": "Los Angeles Lakers vs New Orleans Pelicans",
       "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "stats": {
+        "local": {
+          "overall": "18-6",
+          "Home": "8-3",
+          "Road": "10-3"
+        },
+        "visita": {
+          "overall": "8-18",
+          "Home": "4-10",
+          "Road": "4-8"
+        }
+      },
       "mercados": [
         {
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 228.5",
-              "linea": 228.5,
+              "label": "Más de 225.5",
+              "linea": 225.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 228.5",
-              "linea": 228.5,
+              "label": "Menos de 225.5",
+              "linea": 225.5,
               "cuota": 1.9
             }
           ]
@@ -1650,13 +2071,13 @@
           "tipo": "Hándicap de Puntos",
           "opciones": [
             {
-              "label": "Los Angeles Lakers (-6.5)",
-              "linea": -6.5,
+              "label": "Los Angeles Lakers (-7.5)",
+              "linea": -7.5,
               "cuota": 1.9
             },
             {
-              "label": "New Orleans Pelicans (+6.5)",
-              "linea": 6.5,
+              "label": "New Orleans Pelicans (+7.5)",
+              "linea": 7.5,
               "cuota": 1.9
             }
           ]
@@ -1665,13 +2086,13 @@
           "tipo": "Puntos Equipo Local (Los Angeles Lakers)",
           "opciones": [
             {
-              "label": "Más de 117.5",
-              "linea": 117.5,
+              "label": "Más de 116.5",
+              "linea": 116.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 117.5",
-              "linea": 117.5,
+              "label": "Menos de 116.5",
+              "linea": 116.5,
               "cuota": 1.88
             }
           ]
@@ -1680,14 +2101,29 @@
           "tipo": "Puntos Equipo Visita (New Orleans Pelicans)",
           "opciones": [
             {
-              "label": "Más de 111.0",
-              "linea": 111.0,
+              "label": "Más de 109.0",
+              "linea": 109.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 111.0",
-              "linea": 111.0,
+              "label": "Menos de 109.0",
+              "linea": 109.0,
               "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Puntos 1.ª Mitad",
+          "opciones": [
+            {
+              "label": "Más de 111.5",
+              "linea": 111.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 111.5",
+              "linea": 111.5,
+              "cuota": 1.9
             }
           ]
         }
@@ -1700,18 +2136,32 @@
       "liga": "NCAA",
       "partido": "Oregon State Beavers vs Arizona State Sun Devils",
       "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "stats": {
+        "local": {
+          "overall": "11-0",
+          "Home": "8-0",
+          "Road": "0-0",
+          "vs. Conf.": "0-0"
+        },
+        "visita": {
+          "overall": "8-2",
+          "Home": "7-0",
+          "Road": "0-0",
+          "vs. Conf.": "0-0"
+        }
+      },
       "mercados": [
         {
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 154.5",
-              "linea": 154.5,
+              "label": "Más de 156.5",
+              "linea": 156.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 154.5",
-              "linea": 154.5,
+              "label": "Menos de 156.5",
+              "linea": 156.5,
               "cuota": 1.9
             }
           ]
@@ -1720,13 +2170,13 @@
           "tipo": "Hándicap de Puntos",
           "opciones": [
             {
-              "label": "Oregon State Beavers (-1.5)",
-              "linea": -1.5,
+              "label": "Oregon State Beavers (+1.5)",
+              "linea": 1.5,
               "cuota": 1.9
             },
             {
-              "label": "Arizona State Sun Devils (+1.5)",
-              "linea": 1.5,
+              "label": "Arizona State Sun Devils (-1.5)",
+              "linea": -1.5,
               "cuota": 1.9
             }
           ]
@@ -1735,13 +2185,13 @@
           "tipo": "Puntos Equipo Local (Oregon State Beavers)",
           "opciones": [
             {
-              "label": "Más de 78.0",
-              "linea": 78.0,
+              "label": "Más de 77.5",
+              "linea": 77.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 78.0",
-              "linea": 78.0,
+              "label": "Menos de 77.5",
+              "linea": 77.5,
               "cuota": 1.88
             }
           ]
@@ -1750,14 +2200,29 @@
           "tipo": "Puntos Equipo Visita (Arizona State Sun Devils)",
           "opciones": [
             {
-              "label": "Más de 76.5",
-              "linea": 76.5,
+              "label": "Más de 79.0",
+              "linea": 79.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 76.5",
-              "linea": 76.5,
+              "label": "Menos de 79.0",
+              "linea": 79.0,
               "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Puntos 1.ª Mitad",
+          "opciones": [
+            {
+              "label": "Más de 77.5",
+              "linea": 77.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 77.5",
+              "linea": 77.5,
+              "cuota": 1.9
             }
           ]
         }
@@ -1770,18 +2235,32 @@
       "liga": "NCAA",
       "partido": "Stanford Cardinal vs Northern Colorado Bears",
       "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "stats": {
+        "local": {
+          "overall": "7-4",
+          "Home": "7-0",
+          "Road": "0-2",
+          "vs. Conf.": "0-0"
+        },
+        "visita": {
+          "overall": "6-5",
+          "Home": "5-0",
+          "Road": "0-3",
+          "vs. Conf.": "2-0"
+        }
+      },
       "mercados": [
         {
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 140.5",
-              "linea": 140.5,
+              "label": "Más de 142.5",
+              "linea": 142.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 140.5",
-              "linea": 140.5,
+              "label": "Menos de 142.5",
+              "linea": 142.5,
               "cuota": 1.9
             }
           ]
@@ -1790,13 +2269,13 @@
           "tipo": "Hándicap de Puntos",
           "opciones": [
             {
-              "label": "Stanford Cardinal (-22.5)",
-              "linea": -22.5,
+              "label": "Stanford Cardinal (-21.5)",
+              "linea": -21.5,
               "cuota": 1.9
             },
             {
-              "label": "Northern Colorado Bears (+22.5)",
-              "linea": 22.5,
+              "label": "Northern Colorado Bears (+21.5)",
+              "linea": 21.5,
               "cuota": 1.9
             }
           ]
@@ -1805,13 +2284,13 @@
           "tipo": "Puntos Equipo Local (Stanford Cardinal)",
           "opciones": [
             {
-              "label": "Más de 81.5",
-              "linea": 81.5,
+              "label": "Más de 82.0",
+              "linea": 82.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 81.5",
-              "linea": 81.5,
+              "label": "Menos de 82.0",
+              "linea": 82.0,
               "cuota": 1.88
             }
           ]
@@ -1820,14 +2299,29 @@
           "tipo": "Puntos Equipo Visita (Northern Colorado Bears)",
           "opciones": [
             {
-              "label": "Más de 59.0",
-              "linea": 59.0,
+              "label": "Más de 60.5",
+              "linea": 60.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 59.0",
-              "linea": 59.0,
+              "label": "Menos de 60.5",
+              "linea": 60.5,
               "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Puntos 1.ª Mitad",
+          "opciones": [
+            {
+              "label": "Más de 70.5",
+              "linea": 70.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 70.5",
+              "linea": 70.5,
+              "cuota": 1.9
             }
           ]
         }
@@ -1840,6 +2334,941 @@
       "liga": "NHL",
       "partido": "San Jose Sharks vs Vancouver Canucks",
       "nivel_cobertura": "NHL_CONTROLADO",
+      "stats": {
+        "local": {
+          "overall": "15-18-3",
+          "Home": "9-7-1",
+          "Road": "6-11-2"
+        },
+        "visita": {
+          "overall": "7-26-2",
+          "Home": "2-14-0",
+          "Road": "5-12-2"
+        }
+      },
+      "mercados": [
+        {
+          "tipo": "Total de Goles",
+          "opciones": [
+            {
+              "label": "Más de 6.5",
+              "linea": 6.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 6.5",
+              "linea": 6.5,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401909570",
+      "inicio_utc": "2026-12-16T00:00:00Z",
+      "deporte": "Baloncesto",
+      "liga": "NCAA",
+      "partido": "Duke Blue Devils vs Campbell Fighting Camels",
+      "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "stats": {
+        "local": {
+          "overall": "8-2",
+          "Home": "4-1",
+          "Road": "1-0",
+          "vs. Conf.": "0-0"
+        },
+        "visita": {
+          "overall": "5-6",
+          "Home": "2-0",
+          "Road": "3-6",
+          "vs. Conf.": "0-0"
+        }
+      },
+      "mercados": [
+        {
+          "tipo": "Total de Puntos",
+          "opciones": [
+            {
+              "label": "Más de 150.5",
+              "linea": 150.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 150.5",
+              "linea": 150.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Hándicap de Puntos",
+          "opciones": [
+            {
+              "label": "Duke Blue Devils (-35.5)",
+              "linea": -35.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Campbell Fighting Camels (+35.5)",
+              "linea": 35.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Local (Duke Blue Devils)",
+          "opciones": [
+            {
+              "label": "Más de 93.0",
+              "linea": 93.0,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 93.0",
+              "linea": 93.0,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Visita (Campbell Fighting Camels)",
+          "opciones": [
+            {
+              "label": "Más de 57.5",
+              "linea": 57.5,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 57.5",
+              "linea": 57.5,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Puntos 1.ª Mitad",
+          "opciones": [
+            {
+              "label": "Más de 74.5",
+              "linea": 74.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 74.5",
+              "linea": 74.5,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401920689",
+      "inicio_utc": "2026-12-16T00:00:00Z",
+      "deporte": "Baloncesto",
+      "liga": "NCAA",
+      "partido": "UConn Huskies vs Delaware State Hornets",
+      "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "stats": {
+        "local": {
+          "overall": "7-3",
+          "Home": "6-0",
+          "Road": "0-1",
+          "vs. Conf.": "0-0"
+        },
+        "visita": {
+          "overall": "5-7",
+          "Home": "5-2",
+          "Road": "0-5",
+          "vs. Conf.": "0-0"
+        }
+      },
+      "mercados": [
+        {
+          "tipo": "Total de Puntos",
+          "opciones": [
+            {
+              "label": "Más de 139.5",
+              "linea": 139.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 139.5",
+              "linea": 139.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Hándicap de Puntos",
+          "opciones": [
+            {
+              "label": "UConn Huskies (-41.5)",
+              "linea": -41.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Delaware State Hornets (+41.5)",
+              "linea": 41.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Local (UConn Huskies)",
+          "opciones": [
+            {
+              "label": "Más de 90.5",
+              "linea": 90.5,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 90.5",
+              "linea": 90.5,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Visita (Delaware State Hornets)",
+          "opciones": [
+            {
+              "label": "Más de 49.0",
+              "linea": 49.0,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 49.0",
+              "linea": 49.0,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Puntos 1.ª Mitad",
+          "opciones": [
+            {
+              "label": "Más de 69.0",
+              "linea": 69.0,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 69.0",
+              "linea": 69.0,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401920754",
+      "inicio_utc": "2026-12-16T00:00:00Z",
+      "deporte": "Baloncesto",
+      "liga": "NCAA",
+      "partido": "Ole Miss Rebels vs Youngstown State Penguins",
+      "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "stats": {
+        "local": {
+          "overall": "9-1",
+          "Home": "5-0",
+          "Road": "1-0",
+          "vs. Conf.": "0-0"
+        },
+        "visita": {
+          "overall": "6-5",
+          "Home": "3-1",
+          "Road": "3-4",
+          "vs. Conf.": "2-0"
+        }
+      },
+      "mercados": [
+        {
+          "tipo": "Total de Puntos",
+          "opciones": [
+            {
+              "label": "Más de 146.5",
+              "linea": 146.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 146.5",
+              "linea": 146.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Hándicap de Puntos",
+          "opciones": [
+            {
+              "label": "Ole Miss Rebels (-28.5)",
+              "linea": -28.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Youngstown State Penguins (+28.5)",
+              "linea": 28.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Local (Ole Miss Rebels)",
+          "opciones": [
+            {
+              "label": "Más de 87.5",
+              "linea": 87.5,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 87.5",
+              "linea": 87.5,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Visita (Youngstown State Penguins)",
+          "opciones": [
+            {
+              "label": "Más de 59.0",
+              "linea": 59.0,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 59.0",
+              "linea": 59.0,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Puntos 1.ª Mitad",
+          "opciones": [
+            {
+              "label": "Más de 72.5",
+              "linea": 72.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 72.5",
+              "linea": 72.5,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401892931",
+      "inicio_utc": "2026-12-16T00:00:00Z",
+      "deporte": "Hockey",
+      "liga": "NHL",
+      "partido": "Boston Bruins vs Florida Panthers",
+      "nivel_cobertura": "NHL_CONTROLADO",
+      "stats": {
+        "local": {
+          "overall": "18-13-1",
+          "Home": "11-8-0",
+          "Road": "7-5-1"
+        },
+        "visita": {
+          "overall": "20-10-3",
+          "Home": "9-4-0",
+          "Road": "11-6-3"
+        }
+      },
+      "mercados": [
+        {
+          "tipo": "Total de Goles",
+          "opciones": [
+            {
+              "label": "Más de 6.5",
+              "linea": 6.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 6.5",
+              "linea": 6.5,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401892932",
+      "inicio_utc": "2026-12-16T00:00:00Z",
+      "deporte": "Hockey",
+      "liga": "NHL",
+      "partido": "Buffalo Sabres vs Calgary Flames",
+      "nivel_cobertura": "NHL_CONTROLADO",
+      "stats": {
+        "local": {
+          "overall": "15-13-5",
+          "Home": "6-8-0",
+          "Road": "9-5-5"
+        },
+        "visita": {
+          "overall": "14-18-2",
+          "Home": "7-8-1",
+          "Road": "7-10-1"
+        }
+      },
+      "mercados": [
+        {
+          "tipo": "Total de Goles",
+          "opciones": [
+            {
+              "label": "Más de 6.5",
+              "linea": 6.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 6.5",
+              "linea": 6.5,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401892934",
+      "inicio_utc": "2026-12-16T00:00:00Z",
+      "deporte": "Hockey",
+      "liga": "NHL",
+      "partido": "New Jersey Devils vs New York Rangers",
+      "nivel_cobertura": "NHL_CONTROLADO",
+      "stats": {
+        "local": {
+          "overall": "25-8-0",
+          "Home": "14-3-0",
+          "Road": "11-5-0"
+        },
+        "visita": {
+          "overall": "17-14-2",
+          "Home": "12-5-1",
+          "Road": "5-9-1"
+        }
+      },
+      "mercados": [
+        {
+          "tipo": "Total de Goles",
+          "opciones": [
+            {
+              "label": "Más de 6.5",
+              "linea": 6.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 6.5",
+              "linea": 6.5,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401892935",
+      "inicio_utc": "2026-12-16T00:00:00Z",
+      "deporte": "Hockey",
+      "liga": "NHL",
+      "partido": "Pittsburgh Penguins vs Tampa Bay Lightning",
+      "nivel_cobertura": "NHL_CONTROLADO",
+      "stats": {
+        "local": {
+          "overall": "13-18-2",
+          "Home": "7-8-1",
+          "Road": "6-10-1"
+        },
+        "visita": {
+          "overall": "18-10-4",
+          "Home": "10-5-2",
+          "Road": "8-5-2"
+        }
+      },
+      "mercados": [
+        {
+          "tipo": "Total de Goles",
+          "opciones": [
+            {
+              "label": "Más de 6.5",
+              "linea": 6.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 6.5",
+              "linea": 6.5,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401892936",
+      "inicio_utc": "2026-12-16T00:00:00Z",
+      "deporte": "Hockey",
+      "liga": "NHL",
+      "partido": "Columbus Blue Jackets vs Carolina Hurricanes",
+      "nivel_cobertura": "NHL_CONTROLADO",
+      "stats": {
+        "local": {
+          "overall": "14-16-1",
+          "Home": "7-8-1",
+          "Road": "7-8-0"
+        },
+        "visita": {
+          "overall": "25-4-3",
+          "Home": "13-2-2",
+          "Road": "12-2-1"
+        }
+      },
+      "mercados": [
+        {
+          "tipo": "Total de Goles",
+          "opciones": [
+            {
+              "label": "Más de 6.5",
+              "linea": 6.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 6.5",
+              "linea": 6.5,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401921137",
+      "inicio_utc": "2026-12-16T00:30:00Z",
+      "deporte": "Baloncesto",
+      "liga": "NCAA",
+      "partido": "Texas Tech Red Raiders vs Incarnate Word Cardinals",
+      "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "stats": {
+        "local": {
+          "overall": "8-2",
+          "Home": "6-0",
+          "Road": "0-0",
+          "vs. Conf.": "0-0"
+        },
+        "visita": {
+          "overall": "1-10",
+          "Home": "1-1",
+          "Road": "0-9",
+          "vs. Conf.": "0-2"
+        }
+      },
+      "mercados": [
+        {
+          "tipo": "Total de Puntos",
+          "opciones": [
+            {
+              "label": "Más de 138.5",
+              "linea": 138.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 138.5",
+              "linea": 138.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Hándicap de Puntos",
+          "opciones": [
+            {
+              "label": "Texas Tech Red Raiders (-35.5)",
+              "linea": -35.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Incarnate Word Cardinals (+35.5)",
+              "linea": 35.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Local (Texas Tech Red Raiders)",
+          "opciones": [
+            {
+              "label": "Más de 87.0",
+              "linea": 87.0,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 87.0",
+              "linea": 87.0,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Visita (Incarnate Word Cardinals)",
+          "opciones": [
+            {
+              "label": "Más de 51.5",
+              "linea": 51.5,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 51.5",
+              "linea": 51.5,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Puntos 1.ª Mitad",
+          "opciones": [
+            {
+              "label": "Más de 68.5",
+              "linea": 68.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 68.5",
+              "linea": 68.5,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401892933",
+      "inicio_utc": "2026-12-16T00:30:00Z",
+      "deporte": "Hockey",
+      "liga": "NHL",
+      "partido": "Detroit Red Wings vs Los Angeles Kings",
+      "nivel_cobertura": "NHL_CONTROLADO",
+      "stats": {
+        "local": {
+          "overall": "10-17-5",
+          "Home": "5-10-3",
+          "Road": "5-7-2"
+        },
+        "visita": {
+          "overall": "13-15-2",
+          "Home": "6-10-0",
+          "Road": "7-5-2"
+        }
+      },
+      "mercados": [
+        {
+          "tipo": "Total de Goles",
+          "opciones": [
+            {
+              "label": "Más de 5.5",
+              "linea": 5.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 5.5",
+              "linea": 5.5,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401910115",
+      "inicio_utc": "2026-12-16T01:00:00Z",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "partido": "Cleveland Cavaliers vs San Antonio Spurs",
+      "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "stats": {
+        "local": {
+          "overall": "10-15",
+          "Home": "7-7",
+          "Road": "3-8"
+        },
+        "visita": {
+          "overall": "21-5",
+          "Home": "11-3",
+          "Road": "10-2"
+        }
+      },
+      "mercados": []
+    },
+    {
+      "id": "401892937",
+      "inicio_utc": "2026-12-16T01:00:00Z",
+      "deporte": "Hockey",
+      "liga": "NHL",
+      "partido": "St. Louis Blues vs Winnipeg Jets",
+      "nivel_cobertura": "NHL_CONTROLADO",
+      "stats": {
+        "local": {
+          "overall": "17-14-3",
+          "Home": "12-6-1",
+          "Road": "5-8-2"
+        },
+        "visita": {
+          "overall": "16-14-5",
+          "Home": "9-6-2",
+          "Road": "7-8-3"
+        }
+      },
+      "mercados": [
+        {
+          "tipo": "Total de Goles",
+          "opciones": [
+            {
+              "label": "Más de 6.5",
+              "linea": 6.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 6.5",
+              "linea": 6.5,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401892938",
+      "inicio_utc": "2026-12-16T01:00:00Z",
+      "deporte": "Hockey",
+      "liga": "NHL",
+      "partido": "Nashville Predators vs Seattle Kraken",
+      "nivel_cobertura": "NHL_CONTROLADO",
+      "stats": {
+        "local": {
+          "overall": "17-9-7",
+          "Home": "8-5-3",
+          "Road": "9-4-4"
+        },
+        "visita": {
+          "overall": "14-13-4",
+          "Home": "9-7-2",
+          "Road": "5-6-2"
+        }
+      },
+      "mercados": [
+        {
+          "tipo": "Total de Goles",
+          "opciones": [
+            {
+              "label": "Más de 6.5",
+              "linea": 6.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 6.5",
+              "linea": 6.5,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401892939",
+      "inicio_utc": "2026-12-16T01:00:00Z",
+      "deporte": "Hockey",
+      "liga": "NHL",
+      "partido": "Minnesota Wild vs Toronto Maple Leafs",
+      "nivel_cobertura": "NHL_CONTROLADO",
+      "stats": {
+        "local": {
+          "overall": "22-7-6",
+          "Home": "8-2-3",
+          "Road": "14-5-3"
+        },
+        "visita": {
+          "overall": "12-17-5",
+          "Home": "6-12-2",
+          "Road": "6-5-3"
+        }
+      },
+      "mercados": [
+        {
+          "tipo": "Total de Goles",
+          "opciones": [
+            {
+              "label": "Más de 6.5",
+              "linea": 6.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 6.5",
+              "linea": 6.5,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401921744",
+      "inicio_utc": "2026-12-16T02:00:00Z",
+      "deporte": "Baloncesto",
+      "liga": "NCAA",
+      "partido": "BYU Cougars vs Weber State Wildcats",
+      "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "stats": {
+        "local": {
+          "overall": "9-2",
+          "Home": "5-1",
+          "Road": "0-0",
+          "vs. Conf.": "0-0"
+        },
+        "visita": {
+          "overall": "4-7",
+          "Home": "3-2",
+          "Road": "1-5",
+          "vs. Conf.": "1-1"
+        }
+      },
+      "mercados": [
+        {
+          "tipo": "Total de Puntos",
+          "opciones": [
+            {
+              "label": "Más de 170.5",
+              "linea": 170.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 170.5",
+              "linea": 170.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Hándicap de Puntos",
+          "opciones": [
+            {
+              "label": "BYU Cougars (-34.5)",
+              "linea": -34.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Weber State Wildcats (+34.5)",
+              "linea": 34.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Local (BYU Cougars)",
+          "opciones": [
+            {
+              "label": "Más de 102.5",
+              "linea": 102.5,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 102.5",
+              "linea": 102.5,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Visita (Weber State Wildcats)",
+          "opciones": [
+            {
+              "label": "Más de 68.0",
+              "linea": 68.0,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 68.0",
+              "linea": 68.0,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Puntos 1.ª Mitad",
+          "opciones": [
+            {
+              "label": "Más de 84.5",
+              "linea": 84.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 84.5",
+              "linea": 84.5,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401892940",
+      "inicio_utc": "2026-12-16T02:00:00Z",
+      "deporte": "Hockey",
+      "liga": "NHL",
+      "partido": "Utah Mammoth vs New York Islanders",
+      "nivel_cobertura": "NHL_CONTROLADO",
+      "stats": {
+        "local": {
+          "overall": "18-13-3",
+          "Home": "9-3-2",
+          "Road": "9-10-1"
+        },
+        "visita": {
+          "overall": "14-11-7",
+          "Home": "6-8-3",
+          "Road": "8-3-4"
+        }
+      },
+      "mercados": [
+        {
+          "tipo": "Total de Goles",
+          "opciones": [
+            {
+              "label": "Más de 6.5",
+              "linea": 6.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 6.5",
+              "linea": 6.5,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401892941",
+      "inicio_utc": "2026-12-16T02:30:00Z",
+      "deporte": "Hockey",
+      "liga": "NHL",
+      "partido": "Dallas Stars vs Washington Capitals",
+      "nivel_cobertura": "NHL_CONTROLADO",
+      "stats": {
+        "local": {
+          "overall": "20-9-2",
+          "Home": "12-6-0",
+          "Road": "8-3-2"
+        },
+        "visita": {
+          "overall": "17-13-0",
+          "Home": "9-7-0",
+          "Road": "8-6-0"
+        }
+      },
       "mercados": [
         {
           "tipo": "Total de Goles",
