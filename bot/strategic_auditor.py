@@ -1,145 +1,274 @@
 import os
-import json
-import urllib.request
-import urllib.error
+import requests
+from pro_intelligence_v4 import (
+    APPS_SCRIPT_WEBHOOK, SYNC_API_KEY,
+    obtener_contexto_v4, evaluar_candidato_pro
+)
 
-GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "").strip()
-GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
-
-# Ligas menores sin cobertura Opta (se priorizan Goles, BTTS y Córners si abren)
-LIGAS_SIN_OPTA = ("aruba", "curazao", "curacao", "surinam", "nicaragua", "belice", "haiti")
-
-# Torneos con sesgo defensivo comprobado en auditoría
-TORNEOS_DEFENSIVOS = ("nba cup", "in-season", "playoffs", "final", "semifinal", "copa")
+try:
+    from strategic_auditor import auditar_con_ia, LIGAS_SIN_OPTA
+except ImportError:
+    from bot.strategic_auditor import auditar_con_ia, LIGAS_SIN_OPTA
 
 
-def pre_auditoria_dura(candidato: dict) -> tuple[bool, str]:
-    """Filtro determinista previo a la IA: protege la banca antes de gastar tokens."""
+def prioridad_mercado_score(candidato: dict) -> int:
+    """
+    Asigna prioridad táctica antes de consumir el cupo diario (20% rotación):
+    100: Fútbol Opta Remates (totales, equipo, jugador)
+     90: Fútbol Opta Córners / NBA Props (Rebotes, Asistencias, Combos PRA)
+     80: NHL Whitelist (Más de 5.5 goles / Puntos 1+) / Baloncesto Puntos equipo
+     70: Ligas sin Opta (Goles / BTTS / Córners)
+     50: Otros mercados estándar
+    """
     liga = str(candidato.get("liga", "")).lower()
     mercado = str(candidato.get("mercado", "")).lower()
-    cuota = float(candidato.get("cuota", 0) or 0)
-    edge = float(candidato.get("edge_pct", 0) or 0)
+    es_sin_opta = any(x in liga for x in LIGAS_SIN_OPTA)
 
-    if cuota < 1.75:
-        return False, f"Cuota {cuota} por debajo del mínimo operativo (1.75)."
-    if edge < 5.0:
-        return False, f"Edge insuficiente ({edge:.1f}% < 5.0%)."
-
-    # Regla estricta NHL
+    if not es_sin_opta and any(k in mercado for k in ("remate", "tiro")):
+        return 100
+    if not es_sin_opta and any(k in mercado for k in ("córner", "corner", "esquina")):
+        return 90
+    if any(k in mercado for k in ("rebote", "asistencia", "pra", "combo")):
+        return 90
     if "nhl" in liga or "hockey" in liga:
-        es_gol_55 = ("5.5" in mercado) and ("más" in mercado or "mas" in mercado or "over" in mercado)
-        es_puntos = ("puntos 1+" in mercado) or ("1+ punto" in mercado)
-        if not (es_gol_55 or es_puntos):
-            return False, "Bloqueo NHL: solo Total de goles Más de 5.5 o Puntos 1+."
-
-    # Regla Premier League Under 2.5
-    if any(k in liga for k in ("premier", "inglaterra", "epl")) and ("menos de 2.5" in mercado or "under 2.5" in mercado):
-        return False, "Bloqueo Premier League: prohibido Menos de 2.5 goles."
-
-    return True, "OK"
+        return 80
+    if any(k in mercado for k in ("puntos", "total de puntos")):
+        return 75
+    if es_sin_opta and any(k in mercado for k in ("gol", "ambos", "btts", "córner", "corner")):
+        return 70
+    return 50
 
 
-def construir_prompt_estrategico(candidato: dict, contexto_banca: dict) -> str:
-    liga = str(candidato.get("liga", ""))
-    liga_low = liga.lower()
-    es_sin_opta = any(x in liga_low for x in LIGAS_SIN_OPTA)
-    es_torneo_defensivo = any(x in liga_low or x in str(candidato.get("partido", "")).lower() for x in TORNEOS_DEFENSIVOS)
+def extraer_historial_candidato(candidato: dict, payload: dict) -> dict:
+    """Cruza liga y mercado del candidato con el rendimiento real de Boletos_Auditados."""
+    liga_c = str(candidato.get("liga", "")).strip().lower()
+    mercado_c = str(candidato.get("mercado", "")).strip().lower()
 
-    perfil_liga = (
-        "LIGA SIN OPTA (priorizar Goles, Ambos Marcan/BTTS o Córners si abren; evitar props complejos; stake máx 0.25u)."
-        if es_sin_opta
-        else "LIGA CON COBERTURA ESTADÍSTICA (en fútbol priorizar Remates totales/equipo/jugadores en racha y Córners; en baloncesto priorizar Puntos, Rebotes, Asistencias, Combos PRA y Puntos por equipo)."
+    stat_liga = next(
+        (l for l in payload.get("leagues", []) if str(l.get("liga", "")).strip().lower() == liga_c),
+        {}
     )
-
-    alerta_torneo = (
-        "ALERTA DE TORNEO DEFENSIVO (ej. NBA Cup / Eliminatoria): el ritmo suele ser más lento y defensivo que en temporada regular. Penaliza Overs de puntos totales y favorece Unders o props de volumen (rebotes/asistencias)."
-        if es_torneo_defensivo
-        else "Jornada regular estándar: evaluar motivación por tabla de clasificación, fatiga (back-to-back) y racha reciente."
+    stat_merc = next(
+        (m for m in payload.get("markets", []) if str(m.get("mercado", "")).strip().lower() in mercado_c),
+        {}
     )
+    clv = payload.get("clv", {})
 
-    return f"""
-Eres el Auditor Cuantitativo y Estratégico de PickGenius. Tu única misión es PROTEGER LA BANCA EN COP y aprobar únicamente selecciones de ALTO VALOR REAL. Si hay duda, varianza excesiva o línea trampa, RECHAZA.
-
-REGLAS OPERATIVAS INNEGOCIABLES:
-- Moneda: COP (Pesos Colombianos). Banca 40% bóveda / 60% rotación.
-- {perfil_liga}
-- {alerta_torneo}
-- NHL: estrictamente Total de goles Más de 5.5 o Puntos 1+ (prohibido tiros a portería).
-- Prioridad Fútbol: los mercados de Remates (totales, equipo, jugador en racha) y Córners prevalecen sobre resultados 1X2.
-
-CANDIDATO A AUDITAR:
-- Partido: {candidato.get('partido')}
-- Liga / Torneo: {liga}
-- Mercado: {candidato.get('mercado')}
-- Cuota: {candidato.get('cuota')}
-- Edge Matemático (NB + Devigging): {candidato.get('edge_pct')}%
-- Stake Base Sugerido (COP): {candidato.get('stake_cop')}
-- Unidad 1.0u Actual (COP): {contexto_banca.get('unidad1u')}
-- Cupo Libre Exposición Hoy (COP): {contexto_banca.get('cupoLibre')}
-
-Responde ÚNICAMENTE con un objeto JSON válido (sin markdown ni texto extra) con esta estructura exacta:
-{{
-  "veredicto": "APROBAR" | "AJUSTAR_STAKE" | "RECHAZAR",
-  "factor_stake": 1.0,
-  "riesgo_tactico": "BAJO" | "MEDIO" | "ALTO",
-  "mercado_alternativo": "Opcional: ej. Remates equipo / Rebotes / Ninguno",
-  "razonamiento": "Máximo 2 frases concretas explicando el valor táctico, torneo/clasificación y por qué se aprueba o descarta."
-}}
-""".strip()
-
-
-def auditar_con_ia(candidato: dict, contexto_banca: dict) -> dict:
-    """Ejecuta pre-auditoría dura y luego razonamiento estratégico con Gemini."""
-    ok_dura, motivo_dura = pre_auditoria_dura(candidato)
-    if not ok_dura:
-        return {
-            "veredicto": "RECHAZAR",
-            "factor_stake": 0.0,
-            "riesgo_tactico": "ALTO",
-            "mercado_alternativo": "Ninguno",
-            "razonamiento": motivo_dura,
-        }
-
-    if not GEMINI_API_KEY:
-        return {
-            "veredicto": "RECHAZAR",
-            "factor_stake": 0.0,
-            "riesgo_tactico": "ALTO",
-            "mercado_alternativo": "Ninguno",
-            "razonamiento": "Falta GEMINI_API_KEY en GitHub Secrets; se bloquea por seguridad.",
-        }
-
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent?key={GEMINI_API_KEY}"
-    payload = {
-        "contents": [{"parts": [{"text": construir_prompt_estrategico(candidato, contexto_banca)}]}],
-        "generationConfig": {
-            "temperature": 0.15,
-            "responseMimeType": "application/json",
-        },
+    return {
+        "liga_boletos": stat_liga.get("boletos", 0),
+        "liga_wr": stat_liga.get("win_rate", 0),
+        "liga_roi": stat_liga.get("roi", 0),
+        "mercado_boletos": stat_merc.get("boletos", 0),
+        "mercado_wr": stat_merc.get("win_rate", 0),
+        "mercado_roi": stat_merc.get("roi", 0),
+        "clv_promedio": clv.get("promedioPct", 0),
+        "clv_beat": clv.get("beatPct", 0),
     }
 
-    req = urllib.request.Request(
-        url,
-        data=json.dumps(payload).encode("utf-8"),
-        headers={"Content-Type": "application/json"},
-        method="POST",
+
+def enviar_tarjeta_decision_telegram(candidato: dict, auditoria: dict, stake_final_cop: int) -> bool:
+    """Envía la tarjeta estratégica a Telegram con botones de 1 clic (f9_ok / f9_no)."""
+    token = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
+    chat_id = os.getenv("TELEGRAM_CHAT_ID", "").strip()
+    if not token or not chat_id:
+        print("⚠️ Faltan TELEGRAM_BOT_TOKEN o TELEGRAM_CHAT_ID; no se envió tarjeta.")
+        return False
+
+    fila = candidato.get("fila", 0)
+    riesgo = str(auditoria.get("riesgo_tactico", "MEDIO")).upper()
+    badge_riesgo = "🟢" if riesgo == "BAJO" else ("🟡" if riesgo == "MEDIO" else "🔴")
+    alt = str(auditoria.get("mercado_alternativo", "Ninguno")).strip()
+    linea_alt = f"\n• Sugerencia Alt.: <i>{alt}</i>" if alt and alt.lower() != "ninguno" else ""
+    edge_pct = float(candidato.get("edge_pct", 0.0))
+
+    texto = (
+        f"🧠 <b>PICKGENIUS PRO F9 — AUDITORÍA ESTRATÉGICA (Fila {fila})</b>\n\n"
+        f"• <b>{candidato.get('partido')}</b> ({candidato.get('liga')})\n"
+        f"• Mercado: <code>{candidato.get('mercado')}</code>\n"
+        f"• Cuota: <code>{candidato.get('cuota')}</code> | Edge: <b>+{edge_pct:.1f}%</b>\n"
+        f"• Stake Auditado: <b>${stake_final_cop:,} COP</b> | Riesgo: {badge_riesgo} <b>{riesgo}</b>{linea_alt}\n\n"
+        f"📋 <b>Razonamiento IA:</b>\n<i>{auditoria.get('razonamiento', '')}</i>"
     )
 
-    try:
-        with urllib.request.urlopen(req, timeout=25) as resp:
-            body = json.loads(resp.read().decode("utf-8"))
-            raw_text = body["candidates"][0]["content"]["parts"][0]["text"]
-            resultado = json.loads(raw_text)
+    reply_markup = {
+        "inline_keyboard": [[
+            {"text": f"✅ Registrar (${stake_final_cop:,} COP)", "callback_data": f"f9_ok|{fila}|{stake_final_cop}"},
+            {"text": "❌ Descartar", "callback_data": f"f9_no|{fila}|0"}
+        ]]
+    }
 
-            # Sanitización de factor_stake (nunca permitir que la IA suba el stake por encima de 1.0x)
-            factor = float(resultado.get("factor_stake", 0.0))
-            resultado["factor_stake"] = max(0.0, min(1.0, factor))
-            return resultado
-    except (urllib.error.URLError, KeyError, json.JSONDecodeError, ValueError) as exc:
-        return {
-            "veredicto": "RECHAZAR",
-            "factor_stake": 0.0,
-            "riesgo_tactico": "ALTO",
-            "mercado_alternativo": "Ninguno",
-            "razonamiento": f"Fallo en auditoría IA ({exc}); se descarta para proteger la banca.",
-        }
+    url = f"https://api.telegram.org/bot{token}/sendMessage"
+    try:
+        resp = requests.post(
+            url,
+            json={
+                "chat_id": chat_id,
+                "text": texto,
+                "parse_mode": "HTML",
+                "reply_markup": reply_markup
+            },
+            timeout=15
+        )
+        return resp.status_code == 200
+    except requests.RequestException as exc:
+        print(f"⚠️ Error enviando tarjeta a Telegram: {exc}")
+        return False
+
+
+def calcular_calibracion(historial, margen_default=0.055):
+    """Calcula Brier Score global y buckets reales por rango de cuota."""
+    validos = [h for h in historial if float(h.get("cuota", 0)) > 1.0]
+    n = len(validos)
+    if n == 0:
+        return {"n": 0, "brier_score": 0.0, "nota": "Sin muestra suficiente", "buckets": []}
+
+    rangos = [
+        ("1.50-1.74", 1.50, 1.7499),
+        ("1.75-1.85", 1.75, 1.8599),
+        ("1.86-1.99", 1.86, 1.9999),
+        ("2.00+", 2.00, 99.0),
+    ]
+    buckets_map = {
+        nombre: {"rango": nombre, "n": 0, "sum_p": 0.0, "ganados": 0, "retorno_u": 0.0}
+        for nombre, _, _ in rangos
+    }
+
+    brier_sum = 0.0
+    for h in validos:
+        cuota = float(h["cuota"])
+        p_est = (1.0 / cuota) / (1.0 + float(margen_default))
+        y = int(h.get("resultado", 0))
+        brier_sum += (p_est - y) ** 2
+
+        for nombre, lo, hi in rangos:
+            if lo <= cuota <= hi:
+                b = buckets_map[nombre]
+                b["n"] += 1
+                b["sum_p"] += p_est
+                b["ganados"] += y
+                b["retorno_u"] += (cuota - 1.0) if y == 1 else -1.0
+                break
+
+    buckets = []
+    for nombre, _, _ in rangos:
+        b = buckets_map[nombre]
+        if b["n"] > 0:
+            esp = round((b["sum_p"] / b["n"]) * 100, 1)
+            real = round((b["ganados"] / b["n"]) * 100, 1)
+            roi_u = round((b["retorno_u"] / b["n"]) * 100, 1)
+            buckets.append({
+                "rango": nombre,
+                "n": b["n"],
+                "esperado_pct": esp,
+                "real_pct": real,
+                "diff_pct": round(real - esp, 1),
+                "roi_pct": roi_u
+            })
+
+    brier = round(brier_sum / n, 4)
+    nota = "Excelente" if brier < 0.20 else ("Aceptable" if brier < 0.25 else "Revisar calibración")
+    return {"n": n, "brier_score": brier, "nota": nota, "buckets": buckets}
+
+
+def ejecutar_pipeline_pro():
+    reglas, payload = obtener_contexto_v4()
+
+    # 1. Leer candidatos pendientes desde Propuestas_24h
+    cand_resp = requests.get(
+        APPS_SCRIPT_WEBHOOK,
+        params={"key": SYNC_API_KEY, "action": "candidatos"},
+        timeout=25
+    ).json()
+
+    candidatos = cand_resp.get("candidatos", [])
+
+    # Ordenar por prioridad táctica de mercado (Remates/Córners/Props primero)
+    candidatos.sort(key=prioridad_mercado_score, reverse=True)
+
+    enviados_tg = 0
+    for c in candidatos:
+        res = evaluar_candidato_pro(c, reglas, payload)
+
+        if res.get("aprobado"):
+            raw_edge = float(res.get("edge_pct", res.get("edge", 0.0)) or 0.0)
+            edge_pct = round(raw_edge * 100, 2) if 0 < raw_edge < 1 else round(raw_edge, 2)
+
+            c["edge_pct"] = edge_pct
+            c["stake_cop"] = int(res.get("stake_cop", 0))
+
+            contexto_banca = {
+                "unidad1u": payload.get("banca", {}).get("unidad1u", 0),
+                "cupoLibre": payload.get("exposicion", {}).get("cupoLibre", 0),
+            }
+            historial_propio = extraer_historial_candidato(c, payload)
+
+            # Capa 2: Auditoría Estratégica con Gemini + Memoria de ROI Histórico
+            auditoria = auditar_con_ia(c, contexto_banca, historial_propio)
+            veredicto = str(auditoria.get("veredicto", "RECHAZAR")).upper()
+            razonamiento = str(auditoria.get("razonamiento", "")).strip()
+
+            if veredicto == "RECHAZAR":
+                estado_cand = "Rechazado_IA"
+                motivo = f"IA ({auditoria.get('riesgo_tactico', 'ALTO')}): {razonamiento}"
+            else:
+                factor = float(auditoria.get("factor_stake", 1.0))
+                stake_final = int(round(c["stake_cop"] * factor))
+
+                if stake_final <= 0 or stake_final > contexto_banca["cupoLibre"]:
+                    estado_cand = "Rechazado_IA"
+                    motivo = f"Stake ajustado inválido (${stake_final:,} COP) o supera cupo libre."
+                else:
+                    enviado = enviar_tarjeta_decision_telegram(c, auditoria, stake_final)
+                    if enviado:
+                        enviados_tg += 1
+                        estado_cand = "Aprobado_IA"
+                        motivo = f"Listo (${stake_final:,} COP) | {razonamiento}"
+                        payload["exposicion"]["cupoLibre"] = max(
+                            0, payload["exposicion"]["cupoLibre"] - stake_final
+                        )
+                    else:
+                        estado_cand = "Error_TG"
+                        motivo = "Aprobado por IA, pero falló el envío de tarjeta a Telegram."
+        else:
+            estado_cand, motivo = "Rechazado", res.get("motivo", "No supera filtro cuantitativo")
+
+        requests.post(APPS_SCRIPT_WEBHOOK, json={
+            "source": "github_pickgenius",
+            "api_key": SYNC_API_KEY,
+            "action": "marcar_candidato",
+            "fila": c["fila"],
+            "estado": estado_cand,
+            "motivo": motivo
+        }, timeout=20)
+
+    # 2. Actualizar Calibracion_Quant (Brier Score + Buckets por rango de cuota)
+    hist_resp = requests.get(
+        APPS_SCRIPT_WEBHOOK,
+        params={"key": SYNC_API_KEY, "action": "historial"},
+        timeout=25
+    ).json()
+    cal = calcular_calibracion(hist_resp.get("historial", []), reglas["margen_casa_default"])
+    if cal["n"] > 0:
+        requests.post(APPS_SCRIPT_WEBHOOK, json={
+            "source": "github_pickgenius",
+            "api_key": SYNC_API_KEY,
+            "action": "guardar_calibracion",
+            "calibracion": cal
+        }, timeout=20)
+
+    # 3. Reporte diario opcional
+    if os.getenv("ENVIAR_REPORTE_DIARIO") == "true":
+        requests.post(APPS_SCRIPT_WEBHOOK, json={
+            "source": "github_pickgenius",
+            "api_key": SYNC_API_KEY,
+            "action": "reporte_diario"
+        }, timeout=20)
+
+    print(
+        f"Pipeline Pro F9 OK | Candidatos: {len(candidatos)} | "
+        f"Tarjetas IA enviadas: {enviados_tg} | Calibración N={cal['n']} | Buckets={len(cal['buckets'])}"
+    )
+
+
+if __name__ == "__main__":
+    ejecutar_pipeline_pro()
