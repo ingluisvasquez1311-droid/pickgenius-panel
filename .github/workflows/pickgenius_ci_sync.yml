@@ -27,12 +27,13 @@ jobs:
           PYTHONPATH: .
         run: pytest -q
 
-      - name: Ejecutar Motor Pro F9 y sincronizar con Sheets v4.0
+      - name: Ejecutar Motor Pro F9 + Auditor Estratégico IA
         env:
           APPS_SCRIPT_WEBHOOK: ${{ secrets.APPS_SCRIPT_WEBHOOK }}
           SYNC_API_KEY: ${{ secrets.SYNC_API_KEY }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          PYTHONPATH: bot
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: 'gemini-2.5-flash'
+          PYTHONPATH: '.:./bot'
         run: python bot/pipeline_runner.py
-        
