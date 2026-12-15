@@ -1,7 +1,10 @@
 from bot.pro_intelligence_v4 import (
     evaluar_candidato_pro,
-    calcular_factor_enfriamiento
+    calcular_factor_enfriamiento,
+    calcular_stake_kelly_v4,
+    _norm_liga,
 )
+from bot.pipeline_runner import marca_partido
 
 REGLAS_V4 = {
     "cuota_minima": 1.75,
@@ -10,14 +13,21 @@ REGLAS_V4 = {
     "dispersion_remates": 0.18,
     "dispersion_corners": 0.22,
     "margen_casa_default": 0.055,
-    "topes_unidades_por_liga": {"laliga": 0.25, "curazao": 0.25, "nhl": 0.50, "nba": 0.50, "default": 1.00}
+    "topes_unidades_por_liga": {
+        "laliga": 0.25,
+        "curazao": 0.25,
+        "esports": 0.25,
+        "nhl": 0.50,
+        "nba": 0.50,
+        "default": 0.50,
+    },
 }
 
 PAYLOAD_V4 = {
     "banca": {"bancaTotal": 225720, "rotacion60": 135432, "unidad1u": 3386},
     "exposicion": {"cupoLibre": 27086},
     "riesgo": {"stopLossActivo": False},
-    "recientes": [{"estado": "Ganado"}, {"estado": "Perdido"}]
+    "recientes": [{"estado": "Ganado"}, {"estado": "Perdido"}],
 }
 
 
@@ -46,4 +56,27 @@ def test_evaluacion_pro_corners_aprobada_con_kelly():
         "cuota_opuesta": 1.85, "lambda_real": 5.8, "posesion_pct": 52.0
     }
     res = evaluar_candidato_pro(cand, REGLAS_V4, PAYLOAD_V4)
-    assert res["aprobado"] and 847 <= res["stake_cop"] <= 3386
+    assert res["aprobado"] and 846 <= res["stake_cop"] <= 1693
+
+
+def test_tope_laliga_con_espacio_es_025u():
+    stake, _ = calcular_stake_kelly_v4(0.9, 2.0, "La Liga", REGLAS_V4, PAYLOAD_V4, 1.0)
+    assert stake == round(PAYLOAD_V4["banca"]["unidad1u"] * 0.25)
+
+
+def test_tope_por_defecto_es_05u():
+    stake, _ = calcular_stake_kelly_v4(0.9, 2.0, "Eredivisie", REGLAS_V4, PAYLOAD_V4, 1.0)
+    assert stake == round(PAYLOAD_V4["banca"]["unidad1u"] * 0.5)
+
+
+def test_tope_esports_es_025u():
+    stake, _ = calcular_stake_kelly_v4(0.9, 2.0, "Esports - eSoccer Battle", REGLAS_V4, PAYLOAD_V4, 1.0)
+    assert stake == round(PAYLOAD_V4["banca"]["unidad1u"] * 0.25)
+
+
+def test_norm_liga_ignora_espacios_y_acentos():
+    assert _norm_liga("La Liga") == _norm_liga("LaLiga") and _norm_liga("Curaçao") == "curacao"
+
+
+def test_marca_partido_estable():
+    assert marca_partido("  Boston Celtics vs Washington Wizards ") == "c5311e"
