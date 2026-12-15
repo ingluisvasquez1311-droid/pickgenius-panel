@@ -24,7 +24,7 @@ jobs:
 
       - name: Ejecutar pruebas unitarias (Fase 9)
         env:
-          PYTHONPATH: .
+          PYTHONPATH: '.:./bot'
         run: pytest -q
 
       - name: Ejecutar Motor Pro F9 + Auditor Estratégico IA
