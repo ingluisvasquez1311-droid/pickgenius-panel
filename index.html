@@ -461,7 +461,7 @@
   </div>
 
   <script>
-    const DEFAULT_API_URL = 'https://script.google.com/macros/s/AKfycby58yhOXTO70hDALz_QQbCHEj2kmDO6DkBWbhzajwdeADiOKicG5atc8Wi6Mh4GbK3E/exec';
+    const DEFAULT_API_URL = '/api/estado';
     const SYNC_INTERVAL_SECONDS = 300; // 5 minutos exactos
 
     let currentData = null;
@@ -472,8 +472,15 @@
     let secondsRemaining = SYNC_INTERVAL_SECONDS;
     let isFetching = false;
 
-    function getApiUrl() {
-      return localStorage.getItem('pickgenius_api_url') || DEFAULT_API_URL;
+    function getApiUrl() { return DEFAULT_API_URL; }
+
+    function obtenerClavePanel() {
+      let p = sessionStorage.getItem('pickgenius_pass');
+      if (!p) {
+        p = window.prompt('Clave del panel:') || '';
+        if (p) sessionStorage.setItem('pickgenius_pass', p);
+      }
+      return p;
     }
 
     function toggleConfig() {
@@ -539,7 +546,11 @@
 
       try {
         const url = getApiUrl() + (getApiUrl().includes('?') ? '&' : '?') + 't=' + Date.now();
-        const res = await fetch(url, { method: 'GET' });
+        const res = await fetch(url, { method: 'GET', headers: { 'x-panel-pass': obtenerClavePanel() } });
+        if (res.status === 401) {
+          sessionStorage.removeItem('pickgenius_pass');
+          throw new Error('Clave del panel incorrecta');
+        }
         if (!res.ok) throw new Error('HTTP ' + res.status);
         const data = await res.json();
         if (!data.ok) throw new Error(data.error || 'Respuesta inválida');
