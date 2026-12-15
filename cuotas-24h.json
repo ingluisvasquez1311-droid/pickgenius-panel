@@ -1,9 +1,12 @@
 {
-  "actualizado_utc": "2026-12-14T23:46:31Z",
-  "actualizado_cot": "2026-12-14 18:46:31 COT",
-  "total_eventos": 46,
+  "actualizado_utc": "2026-12-15T00:11:43Z",
+  "actualizado_cot": "2026-12-14 19:11:43 COT",
+  "version_extractor": "v5.0-F9",
+  "total_eventos": 47,
+  "eventos_con_metricas_f9": 43,
+  "eventos_con_lesiones": 28,
   "resumen_por_deporte": {
-    "Baloncesto": 30,
+    "Baloncesto": 31,
     "Fútbol Americano": 1,
     "Hockey": 15
   },
@@ -27,6 +30,36 @@
           "Road": "5-7"
         }
       },
+      "metricas_f9": {
+        "local": {
+          "gp": null,
+          "pf": 102.39,
+          "pa": 109.91,
+          "diff": -7.5,
+          "win_pct": 0.261
+        },
+        "visita": {
+          "gp": null,
+          "pf": 113.25,
+          "pa": 112.0,
+          "diff": 1.3,
+          "win_pct": 0.417
+        },
+        "proyeccion_local": 107.19,
+        "proyeccion_visita": 111.58,
+        "proyeccion_total": 218.77,
+        "margen_esperado_local": -4.39
+      },
+      "lesiones": {
+        "local": [
+          "Kon Knueppel (G, Out)"
+        ],
+        "visita": [
+          "Collin Murray-Boyles (F, Out)",
+          "RJ Barrett (F, Out)",
+          "Trayce Jackson-Davis (F, Out)"
+        ]
+      },
       "mercados": [
         {
           "tipo": "Total de Puntos",
@@ -47,34 +80,19 @@
           "tipo": "Hándicap de Puntos",
           "opciones": [
             {
-              "label": "Charlotte Hornets (+1.5)",
-              "linea": 1.5,
+              "label": "Charlotte Hornets (-1.5)",
+              "linea": -1.5,
               "cuota": 1.9
             },
             {
-              "label": "Toronto Raptors (-1.5)",
-              "linea": -1.5,
+              "label": "Toronto Raptors (+1.5)",
+              "linea": 1.5,
               "cuota": 1.9
             }
           ]
         },
         {
           "tipo": "Puntos Equipo Local (Charlotte Hornets)",
-          "opciones": [
-            {
-              "label": "Más de 105.0",
-              "linea": 105.0,
-              "cuota": 1.88
-            },
-            {
-              "label": "Menos de 105.0",
-              "linea": 105.0,
-              "cuota": 1.88
-            }
-          ]
-        },
-        {
-          "tipo": "Puntos Equipo Visita (Toronto Raptors)",
           "opciones": [
             {
               "label": "Más de 106.5",
@@ -84,6 +102,21 @@
             {
               "label": "Menos de 106.5",
               "linea": 106.5,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Visita (Toronto Raptors)",
+          "opciones": [
+            {
+              "label": "Más de 105.0",
+              "linea": 105.0,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 105.0",
+              "linea": 105.0,
               "cuota": 1.88
             }
           ]
@@ -124,83 +157,41 @@
           "Road": "6-8"
         }
       },
-      "mercados": [
-        {
-          "tipo": "Total de Puntos",
-          "opciones": [
-            {
-              "label": "Más de 212.5",
-              "linea": 212.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Menos de 212.5",
-              "linea": 212.5,
-              "cuota": 1.9
-            }
-          ]
+      "metricas_f9": {
+        "local": {
+          "gp": null,
+          "pf": 110.92,
+          "pa": 106.21,
+          "diff": 4.7,
+          "win_pct": 0.625
         },
-        {
-          "tipo": "Hándicap de Puntos",
-          "opciones": [
-            {
-              "label": "Detroit Pistons (-8.5)",
-              "linea": -8.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Brooklyn Nets (+8.5)",
-              "linea": 8.5,
-              "cuota": 1.9
-            }
-          ]
+        "visita": {
+          "gp": null,
+          "pf": 111.04,
+          "pa": 116.79,
+          "diff": -5.8,
+          "win_pct": 0.333
         },
-        {
-          "tipo": "Puntos Equipo Local (Detroit Pistons)",
-          "opciones": [
-            {
-              "label": "Más de 110.5",
-              "linea": 110.5,
-              "cuota": 1.88
-            },
-            {
-              "label": "Menos de 110.5",
-              "linea": 110.5,
-              "cuota": 1.88
-            }
-          ]
-        },
-        {
-          "tipo": "Puntos Equipo Visita (Brooklyn Nets)",
-          "opciones": [
-            {
-              "label": "Más de 102.0",
-              "linea": 102.0,
-              "cuota": 1.88
-            },
-            {
-              "label": "Menos de 102.0",
-              "linea": 102.0,
-              "cuota": 1.88
-            }
-          ]
-        },
-        {
-          "tipo": "Total de Puntos 1.ª Mitad",
-          "opciones": [
-            {
-              "label": "Más de 105.0",
-              "linea": 105.0,
-              "cuota": 1.9
-            },
-            {
-              "label": "Menos de 105.0",
-              "linea": 105.0,
-              "cuota": 1.9
-            }
-          ]
-        }
-      ]
+        "proyeccion_local": 113.86,
+        "proyeccion_visita": 108.62,
+        "proyeccion_total": 222.48,
+        "margen_esperado_local": 5.24
+      },
+      "lesiones": {
+        "local": [
+          "Jalen Duren (C, Out)",
+          "Javonte Green (G, Out)",
+          "Paul Reed (F, Out)",
+          "Cade Cunningham (G, Out)",
+          "Taurean Prince (F, Out)"
+        ],
+        "visita": [
+          "Trey Murphy III (F, Out)",
+          "Moritz Wagner (C, Out)",
+          "Nolan Traore (G, Out)"
+        ]
+      },
+      "mercados": []
     },
     {
       "id": "401910106",
@@ -221,83 +212,41 @@
           "Road": "8-3"
         }
       },
-      "mercados": [
-        {
-          "tipo": "Total de Puntos",
-          "opciones": [
-            {
-              "label": "Más de 210.5",
-              "linea": 210.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Menos de 210.5",
-              "linea": 210.5,
-              "cuota": 1.9
-            }
-          ]
+      "metricas_f9": {
+        "local": {
+          "gp": null,
+          "pf": 108.3,
+          "pa": 109.09,
+          "diff": -0.8,
+          "win_pct": 0.522
         },
-        {
-          "tipo": "Hándicap de Puntos",
-          "opciones": [
-            {
-              "label": "Orlando Magic (+2.5)",
-              "linea": 2.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Philadelphia 76ers (-2.5)",
-              "linea": -2.5,
-              "cuota": 1.9
-            }
-          ]
+        "visita": {
+          "gp": null,
+          "pf": 111.65,
+          "pa": 111.5,
+          "diff": 0.2,
+          "win_pct": 0.692
         },
-        {
-          "tipo": "Puntos Equipo Local (Orlando Magic)",
-          "opciones": [
-            {
-              "label": "Más de 104.0",
-              "linea": 104.0,
-              "cuota": 1.88
-            },
-            {
-              "label": "Menos de 104.0",
-              "linea": 104.0,
-              "cuota": 1.88
-            }
-          ]
-        },
-        {
-          "tipo": "Puntos Equipo Visita (Philadelphia 76ers)",
-          "opciones": [
-            {
-              "label": "Más de 106.5",
-              "linea": 106.5,
-              "cuota": 1.88
-            },
-            {
-              "label": "Menos de 106.5",
-              "linea": 106.5,
-              "cuota": 1.88
-            }
-          ]
-        },
-        {
-          "tipo": "Total de Puntos 1.ª Mitad",
-          "opciones": [
-            {
-              "label": "Más de 104.0",
-              "linea": 104.0,
-              "cuota": 1.9
-            },
-            {
-              "label": "Menos de 104.0",
-              "linea": 104.0,
-              "cuota": 1.9
-            }
-          ]
-        }
-      ]
+        "proyeccion_local": 109.9,
+        "proyeccion_visita": 110.37,
+        "proyeccion_total": 220.27,
+        "margen_esperado_local": -0.47
+      },
+      "lesiones": {
+        "local": [
+          "Franz Wagner (F, Out)",
+          "Izaiyah Nelson (F, Out)",
+          "Noah Penda (F, Out)",
+          "Jonathan Isaac (F, Out)",
+          "Paolo Banchero (F, Out)"
+        ],
+        "visita": [
+          "Jaylen Brown (G, Out)",
+          "Dean Wade (F, Out)",
+          "Ariel Hukporti (C, Out)"
+        ]
+      },
+      "mercados": []
     },
     {
       "id": "401926860",
@@ -320,83 +269,28 @@
           "vs. Conf.": "0-0"
         }
       },
-      "mercados": [
-        {
-          "tipo": "Total de Puntos",
-          "opciones": [
-            {
-              "label": "Más de 138.5",
-              "linea": 138.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Menos de 138.5",
-              "linea": 138.5,
-              "cuota": 1.9
-            }
-          ]
+      "metricas_f9": {
+        "local": {
+          "gp": null,
+          "pf": 0.0,
+          "pa": 0.0,
+          "diff": 0.0,
+          "win_pct": 0.0
         },
-        {
-          "tipo": "Hándicap de Puntos",
-          "opciones": [
-            {
-              "label": "Howard Bison (+1.5)",
-              "linea": 1.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Towson Tigers (-1.5)",
-              "linea": -1.5,
-              "cuota": 1.9
-            }
-          ]
+        "visita": {
+          "gp": null,
+          "pf": 0.0,
+          "pa": 0.0,
+          "diff": 0.0,
+          "win_pct": 0.0
         },
-        {
-          "tipo": "Puntos Equipo Local (Howard Bison)",
-          "opciones": [
-            {
-              "label": "Más de 68.5",
-              "linea": 68.5,
-              "cuota": 1.88
-            },
-            {
-              "label": "Menos de 68.5",
-              "linea": 68.5,
-              "cuota": 1.88
-            }
-          ]
-        },
-        {
-          "tipo": "Puntos Equipo Visita (Towson Tigers)",
-          "opciones": [
-            {
-              "label": "Más de 70.0",
-              "linea": 70.0,
-              "cuota": 1.88
-            },
-            {
-              "label": "Menos de 70.0",
-              "linea": 70.0,
-              "cuota": 1.88
-            }
-          ]
-        },
-        {
-          "tipo": "Total de Puntos 1.ª Mitad",
-          "opciones": [
-            {
-              "label": "Más de 68.5",
-              "linea": 68.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Menos de 68.5",
-              "linea": 68.5,
-              "cuota": 1.9
-            }
-          ]
-        }
-      ]
+        "proyeccion_local": 0.0,
+        "proyeccion_visita": 0.0,
+        "proyeccion_total": 0.0,
+        "margen_esperado_local": 0.0
+      },
+      "lesiones": null,
+      "mercados": []
     },
     {
       "id": "401926737",
@@ -419,83 +313,28 @@
           "vs. Conf.": "1-0"
         }
       },
-      "mercados": [
-        {
-          "tipo": "Total de Puntos",
-          "opciones": [
-            {
-              "label": "Más de 131.5",
-              "linea": 131.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Menos de 131.5",
-              "linea": 131.5,
-              "cuota": 1.9
-            }
-          ]
+      "metricas_f9": {
+        "local": {
+          "gp": null,
+          "pf": 0.0,
+          "pa": 0.0,
+          "diff": 0.0,
+          "win_pct": 0.0
         },
-        {
-          "tipo": "Hándicap de Puntos",
-          "opciones": [
-            {
-              "label": "UT Martin Skyhawks (-9.5)",
-              "linea": -9.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Northwestern State Demons (+9.5)",
-              "linea": 9.5,
-              "cuota": 1.9
-            }
-          ]
+        "visita": {
+          "gp": null,
+          "pf": 70.0,
+          "pa": 69.0,
+          "diff": 1.0,
+          "win_pct": 1.0
         },
-        {
-          "tipo": "Puntos Equipo Local (UT Martin Skyhawks)",
-          "opciones": [
-            {
-              "label": "Más de 70.5",
-              "linea": 70.5,
-              "cuota": 1.88
-            },
-            {
-              "label": "Menos de 70.5",
-              "linea": 70.5,
-              "cuota": 1.88
-            }
-          ]
-        },
-        {
-          "tipo": "Puntos Equipo Visita (Northwestern State Demons)",
-          "opciones": [
-            {
-              "label": "Más de 61.0",
-              "linea": 61.0,
-              "cuota": 1.88
-            },
-            {
-              "label": "Menos de 61.0",
-              "linea": 61.0,
-              "cuota": 1.88
-            }
-          ]
-        },
-        {
-          "tipo": "Total de Puntos 1.ª Mitad",
-          "opciones": [
-            {
-              "label": "Más de 65.0",
-              "linea": 65.0,
-              "cuota": 1.9
-            },
-            {
-              "label": "Menos de 65.0",
-              "linea": 65.0,
-              "cuota": 1.9
-            }
-          ]
-        }
-      ]
+        "proyeccion_local": 34.5,
+        "proyeccion_visita": 35.0,
+        "proyeccion_total": 69.5,
+        "margen_esperado_local": -0.5
+      },
+      "lesiones": null,
+      "mercados": []
     },
     {
       "id": "401921750",
@@ -518,83 +357,28 @@
           "vs. Conf.": "0-0"
         }
       },
-      "mercados": [
-        {
-          "tipo": "Total de Puntos",
-          "opciones": [
-            {
-              "label": "Más de 146.5",
-              "linea": 146.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Menos de 146.5",
-              "linea": 146.5,
-              "cuota": 1.9
-            }
-          ]
+      "metricas_f9": {
+        "local": {
+          "gp": null,
+          "pf": 0.0,
+          "pa": 0.0,
+          "diff": 0.0,
+          "win_pct": 0.0
         },
-        {
-          "tipo": "Hándicap de Puntos",
-          "opciones": [
-            {
-              "label": "Cincinnati Bearcats (-29.5)",
-              "linea": -29.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Stetson Hatters (+29.5)",
-              "linea": 29.5,
-              "cuota": 1.9
-            }
-          ]
+        "visita": {
+          "gp": null,
+          "pf": 0.0,
+          "pa": 0.0,
+          "diff": 0.0,
+          "win_pct": 0.0
         },
-        {
-          "tipo": "Puntos Equipo Local (Cincinnati Bearcats)",
-          "opciones": [
-            {
-              "label": "Más de 88.0",
-              "linea": 88.0,
-              "cuota": 1.88
-            },
-            {
-              "label": "Menos de 88.0",
-              "linea": 88.0,
-              "cuota": 1.88
-            }
-          ]
-        },
-        {
-          "tipo": "Puntos Equipo Visita (Stetson Hatters)",
-          "opciones": [
-            {
-              "label": "Más de 58.5",
-              "linea": 58.5,
-              "cuota": 1.88
-            },
-            {
-              "label": "Menos de 58.5",
-              "linea": 58.5,
-              "cuota": 1.88
-            }
-          ]
-        },
-        {
-          "tipo": "Total de Puntos 1.ª Mitad",
-          "opciones": [
-            {
-              "label": "Más de 72.5",
-              "linea": 72.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Menos de 72.5",
-              "linea": 72.5,
-              "cuota": 1.9
-            }
-          ]
-        }
-      ]
+        "proyeccion_local": 0.0,
+        "proyeccion_visita": 0.0,
+        "proyeccion_total": 0.0,
+        "margen_esperado_local": 0.0
+      },
+      "lesiones": null,
+      "mercados": []
     },
     {
       "id": "401892927",
@@ -615,23 +399,38 @@
           "Road": "11-6-3"
         }
       },
-      "mercados": [
-        {
-          "tipo": "Total de Goles",
-          "opciones": [
-            {
-              "label": "Más de 5.5",
-              "linea": 5.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Menos de 5.5",
-              "linea": 5.5,
-              "cuota": 1.9
-            }
-          ]
-        }
-      ]
+      "metricas_f9": {
+        "local": {
+          "gp": 34,
+          "pf": 2.59,
+          "pa": 3.26,
+          "diff": -0.7,
+          "win_pct": 0.324
+        },
+        "visita": {
+          "gp": 33,
+          "pf": 3.3,
+          "pa": 2.82,
+          "diff": 0.5,
+          "win_pct": 0.606
+        },
+        "proyeccion_local": 2.71,
+        "proyeccion_visita": 3.28,
+        "proyeccion_total": 5.99,
+        "margen_esperado_local": -0.57
+      },
+      "lesiones": {
+        "local": [
+          "Porter Martone (RW, Out)",
+          "Dan Vladar (G, Injured Reserve)",
+          "Nikita Grebenkin (RW, Injured Reserve)"
+        ],
+        "visita": [
+          "Matthew Tkachuk (LW, Out)",
+          "Jonah Gadjovich (LW, Injured Reserve)"
+        ]
+      },
+      "mercados": []
     },
     {
       "id": "401910107",
@@ -651,6 +450,38 @@
           "Home": "4-8",
           "Road": "5-8"
         }
+      },
+      "metricas_f9": {
+        "local": {
+          "gp": null,
+          "pf": 111.44,
+          "pa": 102.8,
+          "diff": 8.6,
+          "win_pct": 0.68
+        },
+        "visita": {
+          "gp": null,
+          "pf": 109.12,
+          "pa": 115.08,
+          "diff": -6.0,
+          "win_pct": 0.36
+        },
+        "proyeccion_local": 113.26,
+        "proyeccion_visita": 105.96,
+        "proyeccion_total": 219.22,
+        "margen_esperado_local": 7.3
+      },
+      "lesiones": {
+        "local": [
+          "Mitchell Robinson (C, Out)",
+          "Payton Pritchard (G, Out)",
+          "Jayson Tatum (F, Out)"
+        ],
+        "visita": [
+          "Tristan Vukcevic (F, Out)",
+          "Justin Champagnie (F, Out)",
+          "Jamir Watkins (G, Out)"
+        ]
       },
       "mercados": [
         {
@@ -751,6 +582,27 @@
           "vs. Conf.": "0-0"
         }
       },
+      "metricas_f9": {
+        "local": {
+          "gp": null,
+          "pf": 0.0,
+          "pa": 0.0,
+          "diff": 0.0,
+          "win_pct": 0.0
+        },
+        "visita": {
+          "gp": null,
+          "pf": 0.0,
+          "pa": 0.0,
+          "diff": 0.0,
+          "win_pct": 0.0
+        },
+        "proyeccion_local": 0.0,
+        "proyeccion_visita": 0.0,
+        "proyeccion_total": 0.0,
+        "margen_esperado_local": 0.0
+      },
+      "lesiones": null,
       "mercados": [
         {
           "tipo": "Total de Puntos",
@@ -845,6 +697,8 @@
         },
         "visita": {}
       },
+      "metricas_f9": null,
+      "lesiones": null,
       "mercados": []
     },
     {
@@ -866,18 +720,51 @@
           "Road": "15-2-2"
         }
       },
+      "metricas_f9": {
+        "local": {
+          "gp": 34,
+          "pf": 2.85,
+          "pa": 3.03,
+          "diff": -0.1,
+          "win_pct": 0.471
+        },
+        "visita": {
+          "gp": 35,
+          "pf": 3.69,
+          "pa": 2.74,
+          "diff": 1.0,
+          "win_pct": 0.686
+        },
+        "proyeccion_local": 2.79,
+        "proyeccion_visita": 3.36,
+        "proyeccion_total": 6.15,
+        "margen_esperado_local": -0.57
+      },
+      "lesiones": {
+        "local": [
+          "Ivan Demidov (RW, Day-To-Day)",
+          "Kaiden Guhle (D, Injured Reserve)",
+          "Chris Kreider (LW, Injured Reserve)"
+        ],
+        "visita": [
+          "Mattias Janmark (C, Injured Reserve)",
+          "Zach Hyman (LW, Injured Reserve)",
+          "Filip Hallander (C, Injured Reserve)",
+          "Frederik Andersen (G, Injured Reserve)"
+        ]
+      },
       "mercados": [
         {
           "tipo": "Total de Goles",
           "opciones": [
             {
-              "label": "Más de 6.5",
-              "linea": 6.5,
+              "label": "Más de 5.5",
+              "linea": 5.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 6.5",
-              "linea": 6.5,
+              "label": "Menos de 5.5",
+              "linea": 5.5,
               "cuota": 1.9
             }
           ]
@@ -902,6 +789,33 @@
           "Home": "10-3",
           "Road": "6-5"
         }
+      },
+      "metricas_f9": {
+        "local": {
+          "gp": null,
+          "pf": 114.25,
+          "pa": 119.67,
+          "diff": -5.4,
+          "win_pct": 0.417
+        },
+        "visita": {
+          "gp": null,
+          "pf": 118.75,
+          "pa": 116.33,
+          "diff": 2.5,
+          "win_pct": 0.667
+        },
+        "proyeccion_local": 115.29,
+        "proyeccion_visita": 119.21,
+        "proyeccion_total": 234.5,
+        "margen_esperado_local": -3.92
+      },
+      "lesiones": {
+        "local": [
+          "Leonard Miller (F, Out)",
+          "Caleb Wilson (F, Out)"
+        ],
+        "visita": []
       },
       "mercados": [
         {
@@ -1000,6 +914,40 @@
           "Road": "1-11"
         }
       },
+      "metricas_f9": {
+        "local": {
+          "gp": null,
+          "pf": 112.7,
+          "pa": 111.96,
+          "diff": 0.7,
+          "win_pct": 0.565
+        },
+        "visita": {
+          "gp": null,
+          "pf": 110.23,
+          "pa": 120.69,
+          "diff": -10.5,
+          "win_pct": 0.192
+        },
+        "proyeccion_local": 116.69,
+        "proyeccion_visita": 111.09,
+        "proyeccion_total": 227.78,
+        "margen_esperado_local": 5.6
+      },
+      "lesiones": {
+        "local": [
+          "Kyrie Irving (G, Out)",
+          "Sergio de Larrea (F, Out)",
+          "Jett Howard (G, Day-To-Day)",
+          "Dereck Lively II (C, Out)",
+          "Tarik Biberovic (F, Out)"
+        ],
+        "visita": [
+          "Kyle Kuzma (F, Out)",
+          "Jaime Jaquez Jr. (F, Out)",
+          "Myles Turner (C, Out)"
+        ]
+      },
       "mercados": [
         {
           "tipo": "Total de Puntos",
@@ -1097,6 +1045,41 @@
           "Road": "4-8"
         }
       },
+      "metricas_f9": {
+        "local": {
+          "gp": null,
+          "pf": 115.58,
+          "pa": 108.27,
+          "diff": 7.3,
+          "win_pct": 0.654
+        },
+        "visita": {
+          "gp": null,
+          "pf": 112.79,
+          "pa": 112.08,
+          "diff": 0.7,
+          "win_pct": 0.583
+        },
+        "proyeccion_local": 113.83,
+        "proyeccion_visita": 110.53,
+        "proyeccion_total": 224.36,
+        "margen_esperado_local": 3.3
+      },
+      "lesiones": {
+        "local": [
+          "Karim Lopez (F, Out)",
+          "Ty Jerome (G, Out)",
+          "Cameron Boozer (F, Out)",
+          "GG Jackson (F, Out)",
+          "Richie Saunders (G, Out)"
+        ],
+        "visita": [
+          "Draymond Green (F, Day-To-Day)",
+          "Moses Moody (G, Out)",
+          "Jimmy Butler III (F, Out)",
+          "Kristaps Porzingis (C, Out)"
+        ]
+      },
       "mercados": [
         {
           "tipo": "Total de Puntos",
@@ -1117,34 +1100,19 @@
           "tipo": "Hándicap de Puntos",
           "opciones": [
             {
-              "label": "Memphis Grizzlies (-1.5)",
-              "linea": -1.5,
+              "label": "Memphis Grizzlies (+1.5)",
+              "linea": 1.5,
               "cuota": 1.9
             },
             {
-              "label": "Golden State Warriors (+1.5)",
-              "linea": 1.5,
+              "label": "Golden State Warriors (-1.5)",
+              "linea": -1.5,
               "cuota": 1.9
             }
           ]
         },
         {
           "tipo": "Puntos Equipo Local (Memphis Grizzlies)",
-          "opciones": [
-            {
-              "label": "Más de 113.0",
-              "linea": 113.0,
-              "cuota": 1.88
-            },
-            {
-              "label": "Menos de 113.0",
-              "linea": 113.0,
-              "cuota": 1.88
-            }
-          ]
-        },
-        {
-          "tipo": "Puntos Equipo Visita (Golden State Warriors)",
           "opciones": [
             {
               "label": "Más de 111.5",
@@ -1154,6 +1122,21 @@
             {
               "label": "Menos de 111.5",
               "linea": 111.5,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Visita (Golden State Warriors)",
+          "opciones": [
+            {
+              "label": "Más de 113.0",
+              "linea": 113.0,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 113.0",
+              "linea": 113.0,
               "cuota": 1.88
             }
           ]
@@ -1191,6 +1174,8 @@
         },
         "visita": {}
       },
+      "metricas_f9": null,
+      "lesiones": null,
       "mercados": []
     },
     {
@@ -1209,6 +1194,8 @@
         },
         "visita": {}
       },
+      "metricas_f9": null,
+      "lesiones": null,
       "mercados": []
     },
     {
@@ -1229,6 +1216,23 @@
           "Home": "6-0",
           "Road": "2-4"
         }
+      },
+      "metricas_f9": null,
+      "lesiones": {
+        "local": [
+          "Chris Rodriguez Jr. (RB, Out)",
+          "CJ Williams (WR, Out)",
+          "Albert Regis (DT, Out)",
+          "Bryan Thomas Jr. (DE, Out)",
+          "Parker Washington (WR, Out)"
+        ],
+        "visita": [
+          "Gabriel Rubio (DE, Out)",
+          "Jack Sawyer (LB, Out)",
+          "Kaden Wetjen (WR, Out)",
+          "Brandin Echols (CB, Out)",
+          "Eli Heidenreich (RB, Out)"
+        ]
       },
       "mercados": [
         {
@@ -1326,6 +1330,37 @@
           "Home": "7-6",
           "Road": "6-6"
         }
+      },
+      "metricas_f9": {
+        "local": {
+          "gp": null,
+          "pf": 118.28,
+          "pa": 109.52,
+          "diff": 8.8,
+          "win_pct": 0.76
+        },
+        "visita": {
+          "gp": null,
+          "pf": 109.2,
+          "pa": 106.24,
+          "diff": 3.0,
+          "win_pct": 0.52
+        },
+        "proyeccion_local": 112.26,
+        "proyeccion_visita": 109.36,
+        "proyeccion_total": 221.62,
+        "margen_esperado_local": 2.9
+      },
+      "lesiones": {
+        "local": [
+          "Fred VanVleet (G, Out)",
+          "Alperen Sengun (C, Day-To-Day)"
+        ],
+        "visita": [
+          "Miles McBride (G, Out)",
+          "Andre Drummond (C, Day-To-Day)",
+          "Jordan Clarkson (G, Out)"
+        ]
       },
       "mercados": [
         {
@@ -1426,6 +1461,27 @@
           "vs. Conf.": "0-0"
         }
       },
+      "metricas_f9": {
+        "local": {
+          "gp": null,
+          "pf": 0.0,
+          "pa": 0.0,
+          "diff": 0.0,
+          "win_pct": 0.0
+        },
+        "visita": {
+          "gp": null,
+          "pf": 0.0,
+          "pa": 0.0,
+          "diff": 0.0,
+          "win_pct": 0.0
+        },
+        "proyeccion_local": 0.0,
+        "proyeccion_visita": 0.0,
+        "proyeccion_total": 0.0,
+        "margen_esperado_local": 0.0
+      },
+      "lesiones": null,
       "mercados": [
         {
           "tipo": "Total de Puntos",
@@ -1446,13 +1502,13 @@
           "tipo": "Hándicap de Puntos",
           "opciones": [
             {
-              "label": "Wyoming Cowboys (-21.5)",
-              "linea": -21.5,
+              "label": "Wyoming Cowboys (-22.5)",
+              "linea": -22.5,
               "cuota": 1.9
             },
             {
-              "label": "Winthrop Eagles (+21.5)",
-              "linea": 21.5,
+              "label": "Winthrop Eagles (+22.5)",
+              "linea": 22.5,
               "cuota": 1.9
             }
           ]
@@ -1461,13 +1517,13 @@
           "tipo": "Puntos Equipo Local (Wyoming Cowboys)",
           "opciones": [
             {
-              "label": "Más de 92.0",
-              "linea": 92.0,
+              "label": "Más de 92.5",
+              "linea": 92.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 92.0",
-              "linea": 92.0,
+              "label": "Menos de 92.5",
+              "linea": 92.5,
               "cuota": 1.88
             }
           ]
@@ -1476,13 +1532,13 @@
           "tipo": "Puntos Equipo Visita (Winthrop Eagles)",
           "opciones": [
             {
-              "label": "Más de 70.5",
-              "linea": 70.5,
+              "label": "Más de 70.0",
+              "linea": 70.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 70.5",
-              "linea": 70.5,
+              "label": "Menos de 70.0",
+              "linea": 70.0,
               "cuota": 1.88
             }
           ]
@@ -1522,6 +1578,40 @@
           "Home": "6-5",
           "Road": "9-4"
         }
+      },
+      "metricas_f9": {
+        "local": {
+          "gp": null,
+          "pf": 112.17,
+          "pa": 115.04,
+          "diff": -2.8,
+          "win_pct": 0.417
+        },
+        "visita": {
+          "gp": null,
+          "pf": 114.46,
+          "pa": 111.67,
+          "diff": 2.8,
+          "win_pct": 0.625
+        },
+        "proyeccion_local": 111.92,
+        "proyeccion_visita": 114.75,
+        "proyeccion_total": 226.67,
+        "margen_esperado_local": -2.83
+      },
+      "lesiones": {
+        "local": [
+          "Luke Kennard (G, Out)",
+          "Khaman Maluach (C, Day-To-Day)",
+          "Mark Williams (C, Out)"
+        ],
+        "visita": [
+          "Jalen Johnson (F, Out)",
+          "Luguentz Dort (G, Out)",
+          "Mouhamed Gueye (F, Out)",
+          "Asa Newell (F, Out)",
+          "CJ McCollum (G, Out)"
+        ]
       },
       "mercados": [
         {
@@ -1620,18 +1710,51 @@
           "Road": "9-3"
         }
       },
+      "metricas_f9": {
+        "local": {
+          "gp": null,
+          "pf": 110.38,
+          "pa": 115.77,
+          "diff": -5.4,
+          "win_pct": 0.269
+        },
+        "visita": {
+          "gp": null,
+          "pf": 115.85,
+          "pa": 106.92,
+          "diff": 8.9,
+          "win_pct": 0.731
+        },
+        "proyeccion_local": 108.65,
+        "proyeccion_visita": 115.81,
+        "proyeccion_total": 224.46,
+        "margen_esperado_local": -7.16
+      },
+      "lesiones": {
+        "local": [
+          "Jaren Jackson Jr. (F, Out)",
+          "Josh Green (G, Out)"
+        ],
+        "visita": [
+          "Jaylen Clark (G, Out)",
+          "Terrence Shannon Jr. (G, Out)",
+          "LaMelo Ball (G, Out)",
+          "Joan Beringer (F, Day-To-Day)",
+          "Donte DiVincenzo (G, Out)"
+        ]
+      },
       "mercados": [
         {
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 228.5",
-              "linea": 228.5,
+              "label": "Más de 229.5",
+              "linea": 229.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 228.5",
-              "linea": 228.5,
+              "label": "Menos de 229.5",
+              "linea": 229.5,
               "cuota": 1.9
             }
           ]
@@ -1655,13 +1778,13 @@
           "tipo": "Puntos Equipo Local (Utah Jazz)",
           "opciones": [
             {
-              "label": "Más de 111.5",
-              "linea": 111.5,
+              "label": "Más de 112.0",
+              "linea": 112.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 111.5",
-              "linea": 111.5,
+              "label": "Menos de 112.0",
+              "linea": 112.0,
               "cuota": 1.88
             }
           ]
@@ -1670,13 +1793,13 @@
           "tipo": "Puntos Equipo Visita (Minnesota Timberwolves)",
           "opciones": [
             {
-              "label": "Más de 117.0",
-              "linea": 117.0,
+              "label": "Más de 117.5",
+              "linea": 117.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 117.0",
-              "linea": 117.0,
+              "label": "Menos de 117.5",
+              "linea": 117.5,
               "cuota": 1.88
             }
           ]
@@ -1685,13 +1808,13 @@
           "tipo": "Total de Puntos 1.ª Mitad",
           "opciones": [
             {
-              "label": "Más de 113.0",
-              "linea": 113.0,
+              "label": "Más de 113.5",
+              "linea": 113.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 113.0",
-              "linea": 113.0,
+              "label": "Menos de 113.5",
+              "linea": 113.5,
               "cuota": 1.9
             }
           ]
@@ -1719,6 +1842,27 @@
           "vs. Conf.": "0-0"
         }
       },
+      "metricas_f9": {
+        "local": {
+          "gp": null,
+          "pf": 83.0,
+          "pa": 75.5,
+          "diff": 7.5,
+          "win_pct": 1.0
+        },
+        "visita": {
+          "gp": null,
+          "pf": 0.0,
+          "pa": 0.0,
+          "diff": 0.0,
+          "win_pct": 0.0
+        },
+        "proyeccion_local": 41.5,
+        "proyeccion_visita": 37.75,
+        "proyeccion_total": 79.25,
+        "margen_esperado_local": 3.75
+      },
+      "lesiones": null,
       "mercados": [
         {
           "tipo": "Total de Puntos",
@@ -1818,6 +1962,27 @@
           "vs. Conf.": "0-0"
         }
       },
+      "metricas_f9": {
+        "local": {
+          "gp": null,
+          "pf": 81.0,
+          "pa": 68.0,
+          "diff": 13.0,
+          "win_pct": 1.0
+        },
+        "visita": {
+          "gp": null,
+          "pf": 0.0,
+          "pa": 0.0,
+          "diff": 0.0,
+          "win_pct": 0.0
+        },
+        "proyeccion_local": 40.5,
+        "proyeccion_visita": 34.0,
+        "proyeccion_total": 74.5,
+        "margen_esperado_local": 6.5
+      },
+      "lesiones": null,
       "mercados": [
         {
           "tipo": "Total de Puntos",
@@ -1917,6 +2082,27 @@
           "vs. Conf.": "2-0"
         }
       },
+      "metricas_f9": {
+        "local": {
+          "gp": null,
+          "pf": 0.0,
+          "pa": 0.0,
+          "diff": 0.0,
+          "win_pct": 0.0
+        },
+        "visita": {
+          "gp": null,
+          "pf": 78.0,
+          "pa": 69.5,
+          "diff": 8.5,
+          "win_pct": 1.0
+        },
+        "proyeccion_local": 34.75,
+        "proyeccion_visita": 39.0,
+        "proyeccion_total": 73.75,
+        "margen_esperado_local": -4.25
+      },
+      "lesiones": null,
       "mercados": [
         {
           "tipo": "Total de Puntos",
@@ -2014,6 +2200,38 @@
           "Road": "9-10-1"
         }
       },
+      "metricas_f9": {
+        "local": {
+          "gp": 32,
+          "pf": 3.88,
+          "pa": 2.75,
+          "diff": 1.1,
+          "win_pct": 0.625
+        },
+        "visita": {
+          "gp": 34,
+          "pf": 3.38,
+          "pa": 3.44,
+          "diff": 0.0,
+          "win_pct": 0.529
+        },
+        "proyeccion_local": 3.66,
+        "proyeccion_visita": 3.06,
+        "proyeccion_total": 6.72,
+        "margen_esperado_local": 0.6
+      },
+      "lesiones": {
+        "local": [
+          "Nathan MacKinnon (C, Injured Reserve)",
+          "Josh Manson (D, Injured Reserve)",
+          "Mackenzie Blackwood (G, Out)"
+        ],
+        "visita": [
+          "Mikhail Sergachev (D, Injured Reserve)",
+          "Michael Carcone (LW, Injured Reserve)",
+          "Maveric Lamoureux (D, Injured Reserve)"
+        ]
+      },
       "mercados": [
         {
           "tipo": "Total de Goles",
@@ -2050,6 +2268,36 @@
           "Home": "4-10",
           "Road": "4-8"
         }
+      },
+      "metricas_f9": {
+        "local": {
+          "gp": null,
+          "pf": 117.42,
+          "pa": 112.04,
+          "diff": 5.4,
+          "win_pct": 0.75
+        },
+        "visita": {
+          "gp": null,
+          "pf": 114.73,
+          "pa": 120.35,
+          "diff": -5.6,
+          "win_pct": 0.308
+        },
+        "proyeccion_local": 118.88,
+        "proyeccion_visita": 113.39,
+        "proyeccion_total": 232.27,
+        "margen_esperado_local": 5.49
+      },
+      "lesiones": {
+        "local": [
+          "Bronny James (G, Out)",
+          "Luka Doncic (G, Out)"
+        ],
+        "visita": [
+          "Bennedict Mathurin (G, Out)",
+          "Karlo Matkovic (F, Out)"
+        ]
       },
       "mercados": [
         {
@@ -2150,6 +2398,27 @@
           "vs. Conf.": "0-0"
         }
       },
+      "metricas_f9": {
+        "local": {
+          "gp": null,
+          "pf": 0.0,
+          "pa": 0.0,
+          "diff": 0.0,
+          "win_pct": 0.0
+        },
+        "visita": {
+          "gp": null,
+          "pf": 0.0,
+          "pa": 0.0,
+          "diff": 0.0,
+          "win_pct": 0.0
+        },
+        "proyeccion_local": 0.0,
+        "proyeccion_visita": 0.0,
+        "proyeccion_total": 0.0,
+        "margen_esperado_local": 0.0
+      },
+      "lesiones": null,
       "mercados": [
         {
           "tipo": "Total de Puntos",
@@ -2249,6 +2518,27 @@
           "vs. Conf.": "2-0"
         }
       },
+      "metricas_f9": {
+        "local": {
+          "gp": null,
+          "pf": 0.0,
+          "pa": 0.0,
+          "diff": 0.0,
+          "win_pct": 0.0
+        },
+        "visita": {
+          "gp": null,
+          "pf": 79.0,
+          "pa": 73.5,
+          "diff": 5.5,
+          "win_pct": 1.0
+        },
+        "proyeccion_local": 36.75,
+        "proyeccion_visita": 39.5,
+        "proyeccion_total": 76.25,
+        "margen_esperado_local": -2.75
+      },
+      "lesiones": null,
       "mercados": [
         {
           "tipo": "Total de Puntos",
@@ -2346,6 +2636,40 @@
           "Road": "5-12-2"
         }
       },
+      "metricas_f9": {
+        "local": {
+          "gp": 36,
+          "pf": 2.81,
+          "pa": 3.89,
+          "diff": -1.1,
+          "win_pct": 0.417
+        },
+        "visita": {
+          "gp": 35,
+          "pf": 2.63,
+          "pa": 4.37,
+          "diff": -1.8,
+          "win_pct": 0.2
+        },
+        "proyeccion_local": 3.59,
+        "proyeccion_visita": 3.26,
+        "proyeccion_total": 6.85,
+        "margen_esperado_local": 0.33
+      },
+      "lesiones": {
+        "local": [
+          "Igor Chernyshov (LW, Injured Reserve)",
+          "Tyler Toffoli (C, Out)",
+          "Quentin Musty (LW, Injured Reserve)"
+        ],
+        "visita": [
+          "Jake DeBrusk (LW, Injured Reserve)",
+          "Zeev Buium (D, Injured Reserve)",
+          "Filip Chytil (C, Injured Reserve)",
+          "Guillaume Brisebois (D, Injured Reserve)",
+          "Mackenzie MacEachern (LW, Injured Reserve)"
+        ]
+      },
       "mercados": [
         {
           "tipo": "Total de Goles",
@@ -2385,6 +2709,27 @@
           "vs. Conf.": "0-0"
         }
       },
+      "metricas_f9": {
+        "local": {
+          "gp": null,
+          "pf": 0.0,
+          "pa": 0.0,
+          "diff": 0.0,
+          "win_pct": 0.0
+        },
+        "visita": {
+          "gp": null,
+          "pf": 0.0,
+          "pa": 0.0,
+          "diff": 0.0,
+          "win_pct": 0.0
+        },
+        "proyeccion_local": 0.0,
+        "proyeccion_visita": 0.0,
+        "proyeccion_total": 0.0,
+        "margen_esperado_local": 0.0
+      },
+      "lesiones": null,
       "mercados": [
         {
           "tipo": "Total de Puntos",
@@ -2484,6 +2829,27 @@
           "vs. Conf.": "0-0"
         }
       },
+      "metricas_f9": {
+        "local": {
+          "gp": null,
+          "pf": 0.0,
+          "pa": 0.0,
+          "diff": 0.0,
+          "win_pct": 0.0
+        },
+        "visita": {
+          "gp": null,
+          "pf": 0.0,
+          "pa": 0.0,
+          "diff": 0.0,
+          "win_pct": 0.0
+        },
+        "proyeccion_local": 0.0,
+        "proyeccion_visita": 0.0,
+        "proyeccion_total": 0.0,
+        "margen_esperado_local": 0.0
+      },
+      "lesiones": null,
       "mercados": [
         {
           "tipo": "Total de Puntos",
@@ -2504,13 +2870,13 @@
           "tipo": "Hándicap de Puntos",
           "opciones": [
             {
-              "label": "UConn Huskies (-42.5)",
-              "linea": -42.5,
+              "label": "UConn Huskies (-43.5)",
+              "linea": -43.5,
               "cuota": 1.9
             },
             {
-              "label": "Delaware State Hornets (+42.5)",
-              "linea": 42.5,
+              "label": "Delaware State Hornets (+43.5)",
+              "linea": 43.5,
               "cuota": 1.9
             }
           ]
@@ -2519,13 +2885,13 @@
           "tipo": "Puntos Equipo Local (UConn Huskies)",
           "opciones": [
             {
-              "label": "Más de 91.0",
-              "linea": 91.0,
+              "label": "Más de 91.5",
+              "linea": 91.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 91.0",
-              "linea": 91.0,
+              "label": "Menos de 91.5",
+              "linea": 91.5,
               "cuota": 1.88
             }
           ]
@@ -2534,13 +2900,13 @@
           "tipo": "Puntos Equipo Visita (Delaware State Hornets)",
           "opciones": [
             {
-              "label": "Más de 48.5",
-              "linea": 48.5,
+              "label": "Más de 48.0",
+              "linea": 48.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 48.5",
-              "linea": 48.5,
+              "label": "Menos de 48.0",
+              "linea": 48.0,
               "cuota": 1.88
             }
           ]
@@ -2583,6 +2949,27 @@
           "vs. Conf.": "2-0"
         }
       },
+      "metricas_f9": {
+        "local": {
+          "gp": null,
+          "pf": 0.0,
+          "pa": 0.0,
+          "diff": 0.0,
+          "win_pct": 0.0
+        },
+        "visita": {
+          "gp": null,
+          "pf": 78.0,
+          "pa": 67.0,
+          "diff": 11.0,
+          "win_pct": 1.0
+        },
+        "proyeccion_local": 33.5,
+        "proyeccion_visita": 39.0,
+        "proyeccion_total": 72.5,
+        "margen_esperado_local": -5.5
+      },
+      "lesiones": null,
       "mercados": [
         {
           "tipo": "Total de Puntos",
@@ -2680,6 +3067,38 @@
           "Road": "11-6-3"
         }
       },
+      "metricas_f9": {
+        "local": {
+          "gp": 32,
+          "pf": 3.47,
+          "pa": 3.03,
+          "diff": 0.5,
+          "win_pct": 0.562
+        },
+        "visita": {
+          "gp": 33,
+          "pf": 3.3,
+          "pa": 2.82,
+          "diff": 0.5,
+          "win_pct": 0.606
+        },
+        "proyeccion_local": 3.15,
+        "proyeccion_visita": 3.17,
+        "proyeccion_total": 6.32,
+        "margen_esperado_local": -0.02
+      },
+      "lesiones": {
+        "local": [
+          "Hampus Lindholm (D, Day-To-Day)",
+          "Nikita Zadorov (D, Injured Reserve)",
+          "David Pastrnak (RW, Injured Reserve)",
+          "Elias Lindholm (C, Injured Reserve)"
+        ],
+        "visita": [
+          "Matthew Tkachuk (LW, Out)",
+          "Jonah Gadjovich (LW, Injured Reserve)"
+        ]
+      },
       "mercados": [
         {
           "tipo": "Total de Goles",
@@ -2716,6 +3135,38 @@
           "Home": "7-8-1",
           "Road": "7-10-1"
         }
+      },
+      "metricas_f9": {
+        "local": {
+          "gp": 33,
+          "pf": 3.15,
+          "pa": 3.33,
+          "diff": -0.1,
+          "win_pct": 0.455
+        },
+        "visita": {
+          "gp": 34,
+          "pf": 2.5,
+          "pa": 3.56,
+          "diff": -1.1,
+          "win_pct": 0.412
+        },
+        "proyeccion_local": 3.35,
+        "proyeccion_visita": 2.92,
+        "proyeccion_total": 6.27,
+        "margen_esperado_local": 0.43
+      },
+      "lesiones": {
+        "local": [
+          "Mattias Samuelsson (D, Injured Reserve)",
+          "Noah Ostlund (C, Injured Reserve)",
+          "Matt Grzelcyk (D, Injured Reserve)"
+        ],
+        "visita": [
+          "Jonathan Huberdeau (LW, Injured Reserve)",
+          "Brennan Othmann (LW, Injured Reserve)",
+          "Kevin Bahl (D, Injured Reserve)"
+        ]
       },
       "mercados": [
         {
@@ -2754,6 +3205,42 @@
           "Road": "5-9-1"
         }
       },
+      "metricas_f9": {
+        "local": {
+          "gp": 33,
+          "pf": 4.21,
+          "pa": 2.85,
+          "diff": 1.4,
+          "win_pct": 0.758
+        },
+        "visita": {
+          "gp": 33,
+          "pf": 2.85,
+          "pa": 3.09,
+          "diff": -0.3,
+          "win_pct": 0.515
+        },
+        "proyeccion_local": 3.65,
+        "proyeccion_visita": 2.85,
+        "proyeccion_total": 6.5,
+        "margen_esperado_local": 0.8
+      },
+      "lesiones": {
+        "local": [
+          "Evan Rodrigues (C, Day-To-Day)",
+          "Brett Pesce (D, Injured Reserve)",
+          "Cody Glass (C, Injured Reserve)",
+          "Jesper Bratt (LW, Injured Reserve)",
+          "Johnathan Kovacevic (D, Injured Reserve)"
+        ],
+        "visita": [
+          "Eeli Tolvanen (RW, Injured Reserve)",
+          "Pavel Dorofeyev (RW, Injured Reserve)",
+          "Gabe Perreault (RW, Injured Reserve)",
+          "Oliver Bjorkstrand (RW, Injured Reserve)",
+          "Alberts Smits (D, Injured Reserve)"
+        ]
+      },
       "mercados": [
         {
           "tipo": "Total de Goles",
@@ -2790,6 +3277,41 @@
           "Home": "10-5-2",
           "Road": "8-5-2"
         }
+      },
+      "metricas_f9": {
+        "local": {
+          "gp": 33,
+          "pf": 3.0,
+          "pa": 3.45,
+          "diff": -0.5,
+          "win_pct": 0.394
+        },
+        "visita": {
+          "gp": 32,
+          "pf": 3.19,
+          "pa": 2.97,
+          "diff": 0.2,
+          "win_pct": 0.562
+        },
+        "proyeccion_local": 2.99,
+        "proyeccion_visita": 3.32,
+        "proyeccion_total": 6.31,
+        "margen_esperado_local": -0.33
+      },
+      "lesiones": {
+        "local": [
+          "Trevor van Riemsdyk (D, Injured Reserve)",
+          "Elmer Soderblom (LW, Injured Reserve)",
+          "Egor Chinakhov (RW, Injured Reserve)",
+          "Ryan Graves (D, Injured Reserve)"
+        ],
+        "visita": [
+          "Nikita Kucherov (RW, Day-To-Day)",
+          "Anthony Cirelli (C, Day-To-Day)",
+          "Sam O'Reilly (RW, Injured Reserve)",
+          "Emil Lilleberg (D, Injured Reserve)",
+          "Brandon Hagel (LW, Injured Reserve)"
+        ]
       },
       "mercados": [
         {
@@ -2828,6 +3350,27 @@
           "Road": "12-2-1"
         }
       },
+      "metricas_f9": {
+        "local": {
+          "gp": 31,
+          "pf": 2.61,
+          "pa": 3.06,
+          "diff": -0.5,
+          "win_pct": 0.452
+        },
+        "visita": {
+          "gp": 32,
+          "pf": 4.06,
+          "pa": 2.09,
+          "diff": 2.0,
+          "win_pct": 0.781
+        },
+        "proyeccion_local": 2.35,
+        "proyeccion_visita": 3.56,
+        "proyeccion_total": 5.91,
+        "margen_esperado_local": -1.21
+      },
+      "lesiones": null,
       "mercados": [
         {
           "tipo": "Total de Goles",
@@ -2867,6 +3410,27 @@
           "vs. Conf.": "0-2"
         }
       },
+      "metricas_f9": {
+        "local": {
+          "gp": null,
+          "pf": 0.0,
+          "pa": 0.0,
+          "diff": 0.0,
+          "win_pct": 0.0
+        },
+        "visita": {
+          "gp": null,
+          "pf": 63.5,
+          "pa": 69.0,
+          "diff": -5.5,
+          "win_pct": 0.0
+        },
+        "proyeccion_local": 34.5,
+        "proyeccion_visita": 31.75,
+        "proyeccion_total": 66.25,
+        "margen_esperado_local": 2.75
+      },
+      "lesiones": null,
       "mercados": [
         {
           "tipo": "Total de Puntos",
@@ -2964,6 +3528,37 @@
           "Road": "7-5-2"
         }
       },
+      "metricas_f9": {
+        "local": {
+          "gp": 32,
+          "pf": 2.56,
+          "pa": 3.28,
+          "diff": -0.7,
+          "win_pct": 0.312
+        },
+        "visita": {
+          "gp": 30,
+          "pf": 3.03,
+          "pa": 3.27,
+          "diff": -0.3,
+          "win_pct": 0.433
+        },
+        "proyeccion_local": 2.92,
+        "proyeccion_visita": 3.15,
+        "proyeccion_total": 6.07,
+        "margen_esperado_local": -0.23
+      },
+      "lesiones": {
+        "local": [
+          "John Gibson (G, Day-To-Day)",
+          "Michael Rasmussen (C, Out)",
+          "Mason Appleton (C, Injured Reserve)",
+          "Sam Montembeault (G, Injured Reserve)"
+        ],
+        "visita": [
+          "Quinton Byfield (RW, Day-To-Day)"
+        ]
+      },
       "mercados": [
         {
           "tipo": "Total de Goles",
@@ -3001,6 +3596,38 @@
           "Road": "10-2"
         }
       },
+      "metricas_f9": {
+        "local": {
+          "gp": null,
+          "pf": 114.88,
+          "pa": 117.92,
+          "diff": -3.0,
+          "win_pct": 0.4
+        },
+        "visita": {
+          "gp": null,
+          "pf": 117.19,
+          "pa": 106.73,
+          "diff": 10.5,
+          "win_pct": 0.808
+        },
+        "proyeccion_local": 110.81,
+        "proyeccion_visita": 117.56,
+        "proyeccion_total": 228.37,
+        "margen_esperado_local": -6.75
+      },
+      "lesiones": {
+        "local": [
+          "Nae'Qwan Tomlin (F, Out)"
+        ],
+        "visita": [
+          "Dylan Harper (G, Day-To-Day)",
+          "Luke Kornet (C, Out)",
+          "Jayden Quaintance (F, Out)",
+          "De'Aaron Fox (G, Out)",
+          "Keldon Johnson (F, Out)"
+        ]
+      },
       "mercados": []
     },
     {
@@ -3021,6 +3648,38 @@
           "Home": "9-6-2",
           "Road": "7-8-3"
         }
+      },
+      "metricas_f9": {
+        "local": {
+          "gp": 34,
+          "pf": 3.29,
+          "pa": 3.35,
+          "diff": -0.1,
+          "win_pct": 0.5
+        },
+        "visita": {
+          "gp": 35,
+          "pf": 3.11,
+          "pa": 3.23,
+          "diff": -0.1,
+          "win_pct": 0.457
+        },
+        "proyeccion_local": 3.26,
+        "proyeccion_visita": 3.23,
+        "proyeccion_total": 6.49,
+        "margen_esperado_local": 0.03
+      },
+      "lesiones": {
+        "local": [
+          "Tyler Tucker (D, Injured Reserve)",
+          "Dillon Dube (C, Injured Reserve)",
+          "Torey Krug (D, Injured Reserve)"
+        ],
+        "visita": [
+          "Alex Iafallo (LW, Day-To-Day)",
+          "Dylan DeMelo (D, Injured Reserve)",
+          "Nick Bjugstad (C, Injured Reserve)"
+        ]
       },
       "mercados": [
         {
@@ -3059,6 +3718,34 @@
           "Road": "5-6-2"
         }
       },
+      "metricas_f9": {
+        "local": {
+          "gp": 33,
+          "pf": 3.27,
+          "pa": 2.94,
+          "diff": 0.4,
+          "win_pct": 0.515
+        },
+        "visita": {
+          "gp": 31,
+          "pf": 3.26,
+          "pa": 3.61,
+          "diff": -0.3,
+          "win_pct": 0.452
+        },
+        "proyeccion_local": 3.44,
+        "proyeccion_visita": 3.1,
+        "proyeccion_total": 6.54,
+        "margen_esperado_local": 0.34
+      },
+      "lesiones": {
+        "local": [],
+        "visita": [
+          "Mackie Samoskevich (RW, Injured Reserve)",
+          "Berkly Catton (C, Injured Reserve)",
+          "Jared McCann (LW, Injured Reserve)"
+        ]
+      },
       "mercados": [
         {
           "tipo": "Total de Goles",
@@ -3095,6 +3782,39 @@
           "Home": "6-12-2",
           "Road": "6-5-3"
         }
+      },
+      "metricas_f9": {
+        "local": {
+          "gp": 35,
+          "pf": 3.51,
+          "pa": 2.57,
+          "diff": 0.9,
+          "win_pct": 0.629
+        },
+        "visita": {
+          "gp": 34,
+          "pf": 2.97,
+          "pa": 3.35,
+          "diff": -0.4,
+          "win_pct": 0.353
+        },
+        "proyeccion_local": 3.43,
+        "proyeccion_visita": 2.77,
+        "proyeccion_total": 6.2,
+        "margen_esperado_local": 0.66
+      },
+      "lesiones": {
+        "local": [
+          "Yakov Trenin (C, Injured Reserve)",
+          "Kirill Kaprizov (LW, Injured Reserve)"
+        ],
+        "visita": [
+          "Oliver Ekman-Larsson (D, Injured Reserve)",
+          "Chris Tanev (D, Injured Reserve)",
+          "Miles Wood (LW, Injured Reserve)",
+          "Marshall Rifai (D, Injured Reserve)",
+          "Max Domi (C, Injured Reserve)"
+        ]
       },
       "mercados": [
         {
@@ -3135,6 +3855,27 @@
           "vs. Conf.": "1-1"
         }
       },
+      "metricas_f9": {
+        "local": {
+          "gp": null,
+          "pf": 0.0,
+          "pa": 0.0,
+          "diff": 0.0,
+          "win_pct": 0.0
+        },
+        "visita": {
+          "gp": null,
+          "pf": 77.5,
+          "pa": 79.5,
+          "diff": -2.0,
+          "win_pct": 0.5
+        },
+        "proyeccion_local": 39.75,
+        "proyeccion_visita": 38.75,
+        "proyeccion_total": 78.5,
+        "margen_esperado_local": 1.0
+      },
+      "lesiones": null,
       "mercados": [
         {
           "tipo": "Total de Puntos",
@@ -3232,6 +3973,39 @@
           "Road": "8-3-4"
         }
       },
+      "metricas_f9": {
+        "local": {
+          "gp": 34,
+          "pf": 3.38,
+          "pa": 3.44,
+          "diff": 0.0,
+          "win_pct": 0.529
+        },
+        "visita": {
+          "gp": 32,
+          "pf": 2.88,
+          "pa": 2.88,
+          "diff": 0.0,
+          "win_pct": 0.438
+        },
+        "proyeccion_local": 3.13,
+        "proyeccion_visita": 3.16,
+        "proyeccion_total": 6.29,
+        "margen_esperado_local": -0.03
+      },
+      "lesiones": {
+        "local": [
+          "Mikhail Sergachev (D, Injured Reserve)",
+          "Michael Carcone (LW, Injured Reserve)",
+          "Maveric Lamoureux (D, Injured Reserve)"
+        ],
+        "visita": [
+          "Ryan Pulock (D, Out)",
+          "Anthony Duclair (LW, Injured Reserve)",
+          "Kyle Palmieri (C, Injured Reserve)",
+          "Alexander Romanov (D, Injured Reserve)"
+        ]
+      },
       "mercados": [
         {
           "tipo": "Total de Goles",
@@ -3269,6 +4043,38 @@
           "Road": "8-6-0"
         }
       },
+      "metricas_f9": {
+        "local": {
+          "gp": 31,
+          "pf": 3.19,
+          "pa": 2.58,
+          "diff": 0.6,
+          "win_pct": 0.645
+        },
+        "visita": {
+          "gp": 30,
+          "pf": 3.73,
+          "pa": 3.4,
+          "diff": 0.3,
+          "win_pct": 0.567
+        },
+        "proyeccion_local": 3.29,
+        "proyeccion_visita": 3.16,
+        "proyeccion_total": 6.45,
+        "margen_esperado_local": 0.13
+      },
+      "lesiones": {
+        "local": [
+          "Tyler Myers (D, Out)",
+          "Radek Faksa (C, Injured Reserve)",
+          "Matt Duchene (C, Injured Reserve)",
+          "Lian Bichsel (D, Injured Reserve)"
+        ],
+        "visita": [
+          "Jakob Chychrun (D, Injured Reserve)",
+          "Jordan Kyrou (RW, Injured Reserve)"
+        ]
+      },
       "mercados": [
         {
           "tipo": "Total de Goles",
@@ -3286,6 +4092,58 @@
           ]
         }
       ]
+    },
+    {
+      "id": "401910116",
+      "inicio_utc": "2026-12-16T04:00:00Z",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "partido": "Portland Trail Blazers vs Denver Nuggets",
+      "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "stats": {
+        "local": {
+          "overall": "15-10",
+          "Home": "7-5",
+          "Road": "8-5"
+        },
+        "visita": {
+          "overall": "13-10",
+          "Home": "5-4",
+          "Road": "7-6"
+        }
+      },
+      "metricas_f9": {
+        "local": {
+          "gp": null,
+          "pf": 113.96,
+          "pa": 110.56,
+          "diff": 3.4,
+          "win_pct": 0.6
+        },
+        "visita": {
+          "gp": null,
+          "pf": 115.3,
+          "pa": 116.13,
+          "diff": -0.8,
+          "win_pct": 0.565
+        },
+        "proyeccion_local": 115.04,
+        "proyeccion_visita": 112.93,
+        "proyeccion_total": 227.97,
+        "margen_esperado_local": 2.11
+      },
+      "lesiones": {
+        "local": [
+          "Damian Lillard (G, Out)",
+          "Jrue Holiday (G, Out)",
+          "Vit Krejci (G, Out)",
+          "Shaedon Sharpe (G, Out)"
+        ],
+        "visita": [
+          "Spencer Jones (F, Out)"
+        ]
+      },
+      "mercados": []
     }
   ]
 }
