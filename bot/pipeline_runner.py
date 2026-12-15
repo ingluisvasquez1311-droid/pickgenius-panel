@@ -1,3 +1,4 @@
+import hashlib
 import json
 import os
 import requests
@@ -10,6 +11,11 @@ try:
     from strategic_auditor import auditar_con_ia, LIGAS_SIN_OPTA
 except ImportError:
     from bot.strategic_auditor import auditar_con_ia, LIGAS_SIN_OPTA
+
+
+def marca_partido(partido: str) -> str:
+    """Huella corta del partido: evita que un botón viejo actúe sobre otra fila."""
+    return hashlib.md5(str(partido).strip().lower().encode("utf-8")).hexdigest()[:6]
 
 
 def cargar_mapa_f9(ruta_json: str = "cuotas-24h.json") -> dict:
@@ -119,10 +125,11 @@ def enviar_tarjeta_decision_telegram(candidato: dict, auditoria: dict, stake_fin
         f"📋 <b>Razonamiento IA:</b>\n<i>{auditoria.get('razonamiento', '')}</i>"
     )
 
+    marca = marca_partido(candidato.get("partido"))
     reply_markup = {
         "inline_keyboard": [[
-            {"text": f"✅ Registrar (${stake_final_cop:,} COP)", "callback_data": f"f9_ok|{fila}|{stake_final_cop}"},
-            {"text": "❌ Descartar", "callback_data": f"f9_no|{fila}|0"}
+            {"text": f"✅ Registrar (${stake_final_cop:,} COP)", "callback_data": f"f9_ok|{fila}|{stake_final_cop}|{marca}"},
+            {"text": "❌ Descartar", "callback_data": f"f9_no|{fila}|0|{marca}"}
         ]]
     }
 
