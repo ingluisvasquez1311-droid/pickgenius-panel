@@ -2,12 +2,14 @@
 # -*- coding: utf-8 -*-
 """
 ============================================================================
-PICKGENIUS FASE 8 (v4.1) — EXTRACTOR INTEGRAL DE CUOTAS 24H (FUENTE ESPN)
+PICKGENIUS FASE 9 (v5.0) — EXTRACTOR INTEGRAL DE CUOTAS 24H + MÉTRICAS F9
 Archivo: actualizar_cuotas_24h.py
 
-- Usa endpoints públicos de ESPN (sin API key, compatible con GitHub Actions)
+- Endpoints públicos de ESPN (sin API key, compatible con GitHub Actions)
 - Incluye Fútbol, NBA, NCAA, NHL, Tenis (ATP/WTA), Béisbol (MLB) y NFL
 - Extrae mercados Primarios, Secundarios y Terciarios + récords reales (stats)
+- FASE 9: Agrega Escudo Anti-Lesiones (Out/Doubtful) y promedios reales
+  (PF, PA, proyección matemática) para calibrar Motor Pro F9 y Gemini
 - Conserva el formato exacto de `cuotas-24h.json` para `SincronizadorCuotas24h.gs`
 ============================================================================
 """
@@ -52,6 +54,16 @@ LIGAS_ESPN = [
     ("Fútbol", "Liga BetPlay", "soccer/col.1", "OPTA_COMPLETO"),
 ]
 
+# Ligas con endpoint público estable de lesiones en ESPN
+LIGAS_CON_LESIONES = {
+    "basketball/nba",
+    "football/nfl",
+    "hockey/nhl",
+    "baseball/mlb",
+}
+
+ESTADOS_LESION_CRITICOS = {"out", "doubtful", "injured reserve", "suspension", "day-to-day"}
+
 
 def fetch_json(url, timeout=15):
     req = urllib.request.Request(url, headers=HEADERS_HTTP)
@@ -79,6 +91,140 @@ def american_to_decimal(ml):
 
 def redondear_media(valor):
     return round(float(valor) * 2.0) / 2.0
+
+
+def obtener_lesiones_liga(ruta_espn):
+    """Extrae bajas clave (Out / Doubtful / IR) por equipo desde ESPN."""
+    if ruta_espn not in LIGAS_CON_LESIONES:
+        return {}
+
+    url = f"https://site.api.espn.com/apis/site/v2/sports/{ruta_espn}/injuries"
+    data = fetch_json(url, timeout=12)
+    if not data:
+        return {}
+
+    mapa_lesiones = {}
+    for bloque in data.get("injuries") or []:
+        team_id = str(bloque.get("id") or "").strip()
+        team_name = str(bloque.get("displayName") or "").strip().lower()
+        bajas = []
+
+        for item in bloque.get("injuries") or []:
+            status = str(item.get("status") or "").strip()
+            if status.lower() not in ESTADOS_LESION_CRITICOS:
+                continue
+            atleta = (item.get("athlete") or {}).get("displayName") or ""
+            pos = ((item.get("athlete") or {}).get("position") or {}).get("abbreviation") or ""
+            if atleta:
+                etiqueta = f"{atleta} ({pos}, {status})" if pos else f"{atleta} ({status})"
+                bajas.append(etiqueta)
+
+        if bajas:
+            # Máximo 5 bajas relevantes por equipo para no inflar el JSON
+            resumen = bajas[:5]
+            if team_id:
+                mapa_lesiones[f"id:{team_id}"] = resumen
+            if team_name:
+                mapa_lesiones[f"name:{team_name}"] = resumen
+
+    return mapa_lesiones
+
+
+def _extraer_entries_standings(nodo, acumulado):
+    """Recorre recursivamente la estructura de standings de ESPN."""
+    if not isinstance(nodo, dict):
+        return
+    standings = nodo.get("standings")
+    if isinstance(standings, dict) and isinstance(standings.get("entries"), list):
+        acumulado.extend(standings["entries"])
+    for child in nodo.get("children") or []:
+        _extraer_entries_standings(child, acumulado)
+
+
+def obtener_metricas_liga(ruta_espn):
+    """Extrae promedios reales (PF, PA, Diff, Win%) desde los standings de ESPN."""
+    if ruta_espn.startswith("tennis/"):
+        return {}
+
+    url = f"https://site.api.espn.com/apis/v2/sports/{ruta_espn}/standings"
+    data = fetch_json(url, timeout=12)
+    if not data:
+        return {}
+
+    entries = []
+    _extraer_entries_standings(data, entries)
+    mapa_metricas = {}
+
+    for entry in entries:
+        team = entry.get("team") or {}
+        team_id = str(team.get("id") or "").strip()
+        team_name = str(team.get("displayName") or "").strip().lower()
+        stats_map = {}
+
+        for st in entry.get("stats") or []:
+            clave = st.get("name")
+            val = st.get("value")
+            if clave and val is not None:
+                try:
+                    stats_map[clave] = float(val)
+                except (ValueError, TypeError):
+                    pass
+
+        gp = stats_map.get("gamesPlayed") or stats_map.get("games") or 0.0
+        avg_pf = stats_map.get("avgPointsFor")
+        avg_pa = stats_map.get("avgPointsAgainst")
+
+        # Si la liga reporta totales acumulados (ej. Fútbol/NHL), derivar promedio por partido
+        if avg_pf is None and gp > 0 and "pointsFor" in stats_map:
+            avg_pf = stats_map["pointsFor"] / gp
+        if avg_pa is None and gp > 0 and "pointsAgainst" in stats_map:
+            avg_pa = stats_map["pointsAgainst"] / gp
+
+        win_pct = stats_map.get("winPercent")
+        if win_pct is None and gp > 0 and "wins" in stats_map:
+            win_pct = stats_map["wins"] / gp
+
+        diff = stats_map.get("differential")
+        if diff is None and avg_pf is not None and avg_pa is not None:
+            diff = avg_pf - avg_pa
+
+        if avg_pf is not None and avg_pa is not None:
+            perfil = {
+                "gp": int(gp) if gp else None,
+                "pf": round(avg_pf, 2),
+                "pa": round(avg_pa, 2),
+                "diff": round(diff, 2) if diff is not None else round(avg_pf - avg_pa, 2),
+                "win_pct": round(win_pct, 3) if win_pct is not None else None,
+            }
+            if team_id:
+                mapa_metricas[f"id:{team_id}"] = perfil
+            if team_name:
+                mapa_metricas[f"name:{team_name}"] = perfil
+
+    return mapa_metricas
+
+
+def construir_metricas_f9(home_id, home_name, away_id, away_name, mapa_metricas):
+    """Calcula proyecciones reales de puntos/goles y margen esperado para Motor F9."""
+    m_local = mapa_metricas.get(f"id:{home_id}") or mapa_metricas.get(f"name:{home_name.lower()}")
+    m_visita = mapa_metricas.get(f"id:{away_id}") or mapa_metricas.get(f"name:{away_name.lower()}")
+
+    if not m_local or not m_visita:
+        return None
+
+    proy_local = round((m_local["pf"] + m_visita["pa"]) / 2.0, 2)
+    proy_visita = round((m_visita["pf"] + m_local["pa"]) / 2.0, 2)
+    proy_total = round(proy_local + proy_visita, 2)
+    margen_local = round(proy_local - proy_visita, 2)
+
+    return {
+        "local": m_local,
+        "visita": m_visita,
+        "proyeccion_local": proy_local,
+        "proyeccion_visita": proy_visita,
+        "proyeccion_total": proy_total,
+        "margen_esperado_local": margen_local,
+    }
 
 
 def extraer_stats_espn(home_c, away_c):
@@ -272,8 +418,14 @@ def main():
     eventos_finales = []
     vistos = set()
     resumen_deporte = {}
+    con_metricas = 0
+    con_lesiones = 0
 
     for deporte, liga_nombre, ruta_espn, nivel_cov in LIGAS_ESPN:
+        # 1 sola consulta por liga para métricas F9 y lesiones
+        mapa_metricas = obtener_metricas_liga(ruta_espn)
+        mapa_lesiones = obtener_lesiones_liga(ruta_espn)
+
         for fecha_str in fechas:
             url = f"https://site.api.espn.com/apis/site/v2/sports/{ruta_espn}/scoreboard?dates={fecha_str}&limit=100"
             data = fetch_json(url, timeout=15)
@@ -307,14 +459,30 @@ def main():
                 home_c = next((c for c in competitors if c.get("homeAway") == "home"), competitors[0])
                 away_c = next((c for c in competitors if c.get("homeAway") == "away"), competitors[1])
 
-                local = (home_c.get("team") or home_c.get("athlete") or {}).get("displayName", "").strip()
-                visita = (away_c.get("team") or away_c.get("athlete") or {}).get("displayName", "").strip()
+                home_obj = home_c.get("team") or home_c.get("athlete") or {}
+                away_obj = away_c.get("team") or away_c.get("athlete") or {}
+
+                local = (home_obj.get("displayName") or "").strip()
+                visita = (away_obj.get("displayName") or "").strip()
+                home_id = str(home_obj.get("id") or "").strip()
+                away_id = str(away_obj.get("id") or "").strip()
+
                 if not local or not visita:
                     continue
 
                 partido = f"{local} vs {visita}"
                 mercados = extraer_mercados_espn(comp, deporte, local, visita)
                 stats = extraer_stats_espn(home_c, away_c)
+                metricas_f9 = construir_metricas_f9(home_id, local, away_id, visita, mapa_metricas)
+
+                les_local = mapa_lesiones.get(f"id:{home_id}") or mapa_lesiones.get(f"name:{local.lower()}") or []
+                les_visita = mapa_lesiones.get(f"id:{away_id}") or mapa_lesiones.get(f"name:{visita.lower()}") or []
+                lesiones = {"local": les_local, "visita": les_visita} if (les_local or les_visita) else None
+
+                if metricas_f9:
+                    con_metricas += 1
+                if lesiones:
+                    con_lesiones += 1
 
                 vistos.add(ev_id)
                 eventos_finales.append({
@@ -325,6 +493,8 @@ def main():
                     "partido": partido,
                     "nivel_cobertura": nivel_cov,
                     "stats": stats,
+                    "metricas_f9": metricas_f9,
+                    "lesiones": lesiones,
                     "mercados": mercados,
                 })
                 resumen_deporte[deporte] = resumen_deporte.get(deporte, 0) + 1
@@ -340,7 +510,10 @@ def main():
     salida = {
         "actualizado_utc": ahora_utc.strftime("%Y-%m-%dT%H:%M:%SZ"),
         "actualizado_cot": ahora_cot.strftime("%Y-%m-%d %H:%M:%S COT"),
+        "version_extractor": "v5.0-F9",
         "total_eventos": len(eventos_finales),
+        "eventos_con_metricas_f9": con_metricas,
+        "eventos_con_lesiones": con_lesiones,
         "resumen_por_deporte": resumen_deporte,
         "eventos": eventos_finales,
     }
@@ -348,7 +521,10 @@ def main():
     with open("cuotas-24h.json", "w", encoding="utf-8") as f:
         json.dump(salida, f, ensure_ascii=False, indent=2)
 
-    print(f"[OK] cuotas-24h.json generado desde ESPN: {len(eventos_finales)} eventos ({resumen_deporte}).")
+    print(
+        f"[OK] cuotas-24h.json v5.0-F9 generado: {len(eventos_finales)} eventos "
+        f"| Con métricas F9: {con_metricas} | Con lesiones: {con_lesiones} | {resumen_deporte}"
+    )
 
 
 if __name__ == "__main__":
