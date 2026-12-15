@@ -1,114 +1,16 @@
 {
-  "actualizado_utc": "2026-12-15T05:26:00Z",
-  "actualizado_cot": "2026-12-15 00:26:00 COT",
+  "actualizado_utc": "2026-12-15T11:03:30Z",
+  "actualizado_cot": "2026-12-15 06:03:30 COT",
   "version_extractor": "v5.2-F10",
-  "total_eventos": 47,
-  "eventos_con_metricas_f9": 14,
+  "total_eventos": 53,
+  "eventos_con_metricas_f9": 13,
   "eventos_con_lesiones": 12,
   "resumen_por_deporte": {
     "Baloncesto": 11,
     "Hockey": 11,
-    "Fútbol": 25
+    "Fútbol": 31
   },
   "eventos": [
-    {
-      "id": "401892157",
-      "inicio_utc": "2026-12-15T08:30:00Z",
-      "deporte": "Fútbol",
-      "liga": "A-League Australia",
-      "partido": "Adelaide United FC vs Brisbane Roar FC",
-      "nivel_cobertura": "ESTANDAR",
-      "stats": {
-        "local": {
-          "All Splits": "0-1-5"
-        },
-        "visita": {
-          "All Splits": "3-2-0"
-        }
-      },
-      "metricas_f9": {
-        "local": {
-          "gp": 6,
-          "pf": 1.0,
-          "pa": 2.5,
-          "diff": -1.5,
-          "win_pct": 0.0
-        },
-        "visita": {
-          "gp": 5,
-          "pf": 1.2,
-          "pa": 0.6,
-          "diff": 0.6,
-          "win_pct": 0.6
-        },
-        "proyeccion_local": 0.8,
-        "proyeccion_visita": 1.85,
-        "proyeccion_total": 2.65,
-        "margen_esperado_local": -1.05
-      },
-      "lesiones": null,
-      "mercados": [
-        {
-          "tipo": "Resultado Final",
-          "opciones": [
-            {
-              "label": "Empate",
-              "linea": null,
-              "cuota": 3.65
-            }
-          ]
-        },
-        {
-          "tipo": "Total de Goles",
-          "opciones": [
-            {
-              "label": "Más de 2.5",
-              "linea": 2.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Menos de 2.5",
-              "linea": 2.5,
-              "cuota": 1.9
-            }
-          ]
-        },
-        {
-          "tipo": "Total de Goles Alternativo",
-          "opciones": [
-            {
-              "label": "Más de 2.0",
-              "linea": 2.0,
-              "cuota": 1.55
-            },
-            {
-              "label": "Menos de 3.5",
-              "linea": 3.5,
-              "cuota": 1.52
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "401930671",
-      "inicio_utc": "2026-12-15T10:30:00Z",
-      "deporte": "Fútbol",
-      "liga": "Regular Season",
-      "partido": "Chanmari FC vs Gokulam Kerala FC",
-      "nivel_cobertura": "ESTANDAR",
-      "stats": {
-        "local": {
-          "All Splits": "3-1-1"
-        },
-        "visita": {
-          "All Splits": "3-0-2"
-        }
-      },
-      "metricas_f9": null,
-      "lesiones": null,
-      "mercados": []
-    },
     {
       "id": "401930670",
       "inicio_utc": "2026-12-15T13:00:00Z",
@@ -152,7 +54,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 5.75
+              "cuota": 5.25
             }
           ]
         },
@@ -222,7 +124,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 5.5
+              "cuota": 4.9
             }
           ]
         },
@@ -230,14 +132,29 @@
           "tipo": "Total de Goles",
           "opciones": [
             {
-              "label": "Más de 3.5",
-              "linea": 3.5,
+              "label": "Más de 2.5",
+              "linea": 2.5,
               "cuota": 1.9
+            },
+            {
+              "label": "Menos de 2.5",
+              "linea": 2.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Goles Alternativo",
+          "opciones": [
+            {
+              "label": "Más de 2.0",
+              "linea": 2.0,
+              "cuota": 1.55
             },
             {
               "label": "Menos de 3.5",
               "linea": 3.5,
-              "cuota": 1.9
+              "cuota": 1.52
             }
           ]
         }
@@ -267,7 +184,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 2.95
+              "cuota": 2.9
             }
           ]
         },
@@ -312,7 +229,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 3.05
+              "cuota": 3.1
             }
           ]
         },
@@ -357,7 +274,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 3.55
+              "cuota": 3.8
             }
           ]
         },
@@ -417,7 +334,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 2.95
+              "cuota": 3.05
             }
           ]
         },
@@ -534,7 +451,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 3.6
+              "cuota": 3.5
             }
           ]
         },
@@ -587,7 +504,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 5.25
+              "cuota": 5.0
             }
           ]
         },
@@ -692,7 +609,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 3.7
+              "cuota": 3.65
             }
           ]
         },
@@ -872,7 +789,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 3.55
+              "cuota": 3.7
             }
           ]
         },
@@ -985,7 +902,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 9.5
+              "cuota": 9.0
             }
           ]
         },
@@ -1023,7 +940,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 5.25
+              "cuota": 5.5
             }
           ]
         },
@@ -1061,7 +978,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 4.7
+              "cuota": 4.4
             }
           ]
         },
@@ -1114,7 +1031,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 12.0
+              "cuota": 11.0
             }
           ]
         },
@@ -1152,7 +1069,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 4.0
+              "cuota": 4.1
             }
           ]
         },
@@ -3126,6 +3043,341 @@
               "label": "Menos de 114.5",
               "linea": 114.5,
               "cuota": 1.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401877526",
+      "inicio_utc": "2026-12-16T10:00:00Z",
+      "deporte": "Fútbol",
+      "liga": "Regular Season",
+      "partido": "Gamba Osaka vs Kashiwa Reysol",
+      "nivel_cobertura": "ESTANDAR",
+      "stats": {
+        "local": {
+          "All Splits": "4-7-7"
+        },
+        "visita": {
+          "All Splits": "12-2-4"
+        }
+      },
+      "metricas_f9": null,
+      "lesiones": null,
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "Empate",
+              "linea": null,
+              "cuota": 3.8
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Goles",
+          "opciones": [
+            {
+              "label": "Más de 2.5",
+              "linea": 2.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 2.5",
+              "linea": 2.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Goles Alternativo",
+          "opciones": [
+            {
+              "label": "Más de 2.0",
+              "linea": 2.0,
+              "cuota": 1.55
+            },
+            {
+              "label": "Menos de 3.5",
+              "linea": 3.5,
+              "cuota": 1.52
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401877544",
+      "inicio_utc": "2026-12-16T10:00:00Z",
+      "deporte": "Fútbol",
+      "liga": "Regular Season",
+      "partido": "Kashima Antlers vs Machida Zelvia",
+      "nivel_cobertura": "ESTANDAR",
+      "stats": {
+        "local": {
+          "All Splits": "7-4-7"
+        },
+        "visita": {
+          "All Splits": "10-7-1"
+        }
+      },
+      "metricas_f9": null,
+      "lesiones": null,
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "Empate",
+              "linea": null,
+              "cuota": 3.3
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Goles",
+          "opciones": [
+            {
+              "label": "Más de 2.5",
+              "linea": 2.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 2.5",
+              "linea": 2.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Goles Alternativo",
+          "opciones": [
+            {
+              "label": "Más de 2.0",
+              "linea": 2.0,
+              "cuota": 1.55
+            },
+            {
+              "label": "Menos de 3.5",
+              "linea": 3.5,
+              "cuota": 1.52
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401925387",
+      "inicio_utc": "2026-12-16T11:30:00Z",
+      "deporte": "Fútbol",
+      "liga": "Regular Season",
+      "partido": "Chennaiyin FC vs Inter Kashi",
+      "nivel_cobertura": "ESTANDAR",
+      "stats": {
+        "local": {
+          "All Splits": "4-3-2"
+        },
+        "visita": {
+          "All Splits": "0-2-6"
+        }
+      },
+      "metricas_f9": null,
+      "lesiones": null,
+      "mercados": []
+    },
+    {
+      "id": "401901986",
+      "inicio_utc": "2026-12-16T13:30:00Z",
+      "deporte": "Fútbol",
+      "liga": "2026 27 South African Premiership",
+      "partido": "Richards Bay FC vs Orlando Pirates",
+      "nivel_cobertura": "ESTANDAR",
+      "stats": {
+        "local": {
+          "All Splits": "1-4-6"
+        },
+        "visita": {
+          "All Splits": "9-1-0"
+        }
+      },
+      "metricas_f9": null,
+      "lesiones": null,
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "Empate",
+              "linea": null,
+              "cuota": 4.0
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Goles",
+          "opciones": [
+            {
+              "label": "Más de 2.5",
+              "linea": 2.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 2.5",
+              "linea": 2.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Goles Alternativo",
+          "opciones": [
+            {
+              "label": "Más de 2.0",
+              "linea": 2.0,
+              "cuota": 1.55
+            },
+            {
+              "label": "Menos de 3.5",
+              "linea": 3.5,
+              "cuota": 1.52
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401931836",
+      "inicio_utc": "2026-12-16T14:00:00Z",
+      "deporte": "Fútbol",
+      "liga": "5Th Round",
+      "partido": "Vianense vs Mafra",
+      "nivel_cobertura": "ESTANDAR",
+      "stats": null,
+      "metricas_f9": null,
+      "lesiones": null,
+      "mercados": []
+    },
+    {
+      "id": "401925386",
+      "inicio_utc": "2026-12-16T14:00:00Z",
+      "deporte": "Fútbol",
+      "liga": "Regular Season",
+      "partido": "Odisha FC vs Sporting Club Delhi",
+      "nivel_cobertura": "ESTANDAR",
+      "stats": {
+        "local": {
+          "All Splits": "0-2-4"
+        },
+        "visita": {
+          "All Splits": "2-4-2"
+        }
+      },
+      "metricas_f9": null,
+      "lesiones": null,
+      "mercados": []
+    },
+    {
+      "id": "401900853",
+      "inicio_utc": "2026-12-16T14:30:00Z",
+      "deporte": "Fútbol",
+      "liga": "2026 27 Saudi Pro League",
+      "partido": "Al Fateh vs Al Kholood",
+      "nivel_cobertura": "ESTANDAR",
+      "stats": {
+        "local": {
+          "All Splits": "2-3-10"
+        },
+        "visita": {
+          "All Splits": "5-5-5"
+        }
+      },
+      "metricas_f9": null,
+      "lesiones": null,
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "Empate",
+              "linea": null,
+              "cuota": 3.75
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Goles",
+          "opciones": [
+            {
+              "label": "Más de 3.5",
+              "linea": 3.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 3.5",
+              "linea": 3.5,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401900847",
+      "inicio_utc": "2026-12-16T14:45:00Z",
+      "deporte": "Fútbol",
+      "liga": "2026 27 Saudi Pro League",
+      "partido": "Al Shabab vs Neom SC",
+      "nivel_cobertura": "ESTANDAR",
+      "stats": {
+        "local": {
+          "All Splits": "5-5-4"
+        },
+        "visita": {
+          "All Splits": "7-2-6"
+        }
+      },
+      "metricas_f9": null,
+      "lesiones": null,
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "Empate",
+              "linea": null,
+              "cuota": 3.65
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Goles",
+          "opciones": [
+            {
+              "label": "Más de 2.5",
+              "linea": 2.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 2.5",
+              "linea": 2.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Goles Alternativo",
+          "opciones": [
+            {
+              "label": "Más de 2.0",
+              "linea": 2.0,
+              "cuota": 1.55
+            },
+            {
+              "label": "Menos de 3.5",
+              "linea": 3.5,
+              "cuota": 1.52
             }
           ]
         }
