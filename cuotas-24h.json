@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2026-12-15T03:32:54Z",
-  "actualizado_cot": "2026-12-14 22:32:54 COT",
+  "actualizado_utc": "2026-12-15T04:05:29Z",
+  "actualizado_cot": "2026-12-14 23:05:29 COT",
   "version_extractor": "v5.0-F9",
   "total_eventos": 18,
   "eventos_con_metricas_f9": 18,
@@ -770,13 +770,13 @@
           "tipo": "Hándicap de Puntos",
           "opciones": [
             {
-              "label": "Texas Tech Red Raiders (-35.5)",
-              "linea": -35.5,
+              "label": "Texas Tech Red Raiders (-34.5)",
+              "linea": -34.5,
               "cuota": 1.9
             },
             {
-              "label": "Incarnate Word Cardinals (+35.5)",
-              "linea": 35.5,
+              "label": "Incarnate Word Cardinals (+34.5)",
+              "linea": 34.5,
               "cuota": 1.9
             }
           ]
@@ -785,13 +785,13 @@
           "tipo": "Puntos Equipo Local (Texas Tech Red Raiders)",
           "opciones": [
             {
-              "label": "Más de 87.0",
-              "linea": 87.0,
+              "label": "Más de 86.5",
+              "linea": 86.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 87.0",
-              "linea": 87.0,
+              "label": "Menos de 86.5",
+              "linea": 86.5,
               "cuota": 1.88
             }
           ]
@@ -800,13 +800,13 @@
           "tipo": "Puntos Equipo Visita (Incarnate Word Cardinals)",
           "opciones": [
             {
-              "label": "Más de 51.5",
-              "linea": 51.5,
+              "label": "Más de 52.0",
+              "linea": 52.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 51.5",
-              "linea": 51.5,
+              "label": "Menos de 52.0",
+              "linea": 52.0,
               "cuota": 1.88
             }
           ]
