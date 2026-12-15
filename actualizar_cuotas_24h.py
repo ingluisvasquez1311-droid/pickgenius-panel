@@ -269,12 +269,16 @@ def extraer_stats_espn(home_c, away_c):
 
 def extraer_mercados_espn(comp, deporte, local, visita):
     mercados = []
-    odds_list = comp.get("odds") or []
+    raw_odds = comp.get("odds")
+    odds_list = [o for o in raw_odds if isinstance(o, dict)] if isinstance(raw_odds, list) else []
     odds = odds_list[0] if odds_list else {}
 
-    home_odds = odds.get("homeTeamOdds") or {}
-    away_odds = odds.get("awayTeamOdds") or {}
-    draw_odds = odds.get("drawOdds") or {}
+    home_raw = odds.get("homeTeamOdds")
+    away_raw = odds.get("awayTeamOdds")
+    draw_raw = odds.get("drawOdds")
+    home_odds = home_raw if isinstance(home_raw, dict) else {}
+    away_odds = away_raw if isinstance(away_raw, dict) else {}
+    draw_odds = draw_raw if isinstance(draw_raw, dict) else {}
 
     cuota_local = american_to_decimal(home_odds.get("moneyLine"))
     cuota_visita = american_to_decimal(away_odds.get("moneyLine"))
