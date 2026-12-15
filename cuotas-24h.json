@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2026-12-15T00:16:32Z",
-  "actualizado_cot": "2026-12-14 19:16:32 COT",
+  "actualizado_utc": "2026-12-15T00:27:24Z",
+  "actualizado_cot": "2026-12-14 19:27:24 COT",
   "version_extractor": "v5.0-F9",
   "total_eventos": 40,
   "eventos_con_metricas_f9": 36,
@@ -401,13 +401,13 @@
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 233.5",
-              "linea": 233.5,
+              "label": "Más de 234.5",
+              "linea": 234.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 233.5",
-              "linea": 233.5,
+              "label": "Menos de 234.5",
+              "linea": 234.5,
               "cuota": 1.9
             }
           ]
@@ -431,13 +431,13 @@
           "tipo": "Puntos Equipo Local (Chicago Bulls)",
           "opciones": [
             {
-              "label": "Más de 112.5",
-              "linea": 112.5,
+              "label": "Más de 113.0",
+              "linea": 113.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 112.5",
-              "linea": 112.5,
+              "label": "Menos de 113.0",
+              "linea": 113.0,
               "cuota": 1.88
             }
           ]
@@ -446,13 +446,13 @@
           "tipo": "Puntos Equipo Visita (Miami Heat)",
           "opciones": [
             {
-              "label": "Más de 121.0",
-              "linea": 121.0,
+              "label": "Más de 121.5",
+              "linea": 121.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 121.0",
-              "linea": 121.0,
+              "label": "Menos de 121.5",
+              "linea": 121.5,
               "cuota": 1.88
             }
           ]
@@ -461,13 +461,13 @@
           "tipo": "Total de Puntos 1.ª Mitad",
           "opciones": [
             {
-              "label": "Más de 115.5",
-              "linea": 115.5,
+              "label": "Más de 116.0",
+              "linea": 116.0,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 115.5",
-              "linea": 115.5,
+              "label": "Menos de 116.0",
+              "linea": 116.0,
               "cuota": 1.9
             }
           ]
@@ -653,7 +653,6 @@
           "Richie Saunders (G, Out)"
         ],
         "visita": [
-          "Draymond Green (F, Day-To-Day)",
           "Moses Moody (G, Out)",
           "Jimmy Butler III (F, Out)",
           "Kristaps Porzingis (C, Out)"
@@ -806,11 +805,11 @@
           "Parker Washington (WR, Out)"
         ],
         "visita": [
+          "Drew Allar (QB, Out)",
           "Gabriel Rubio (DE, Out)",
           "Jack Sawyer (LB, Out)",
           "Kaden Wetjen (WR, Out)",
-          "Brandin Echols (CB, Out)",
-          "Eli Heidenreich (RB, Out)"
+          "Brandin Echols (CB, Out)"
         ]
       },
       "mercados": [
@@ -1447,13 +1446,13 @@
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 147.5",
-              "linea": 147.5,
+              "label": "Más de 148.5",
+              "linea": 148.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 147.5",
-              "linea": 147.5,
+              "label": "Menos de 148.5",
+              "linea": 148.5,
               "cuota": 1.9
             }
           ]
@@ -1477,13 +1476,13 @@
           "tipo": "Puntos Equipo Local (Utah Tech Trailblazers)",
           "opciones": [
             {
-              "label": "Más de 74.5",
-              "linea": 74.5,
+              "label": "Más de 75.0",
+              "linea": 75.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 74.5",
-              "linea": 74.5,
+              "label": "Menos de 75.0",
+              "linea": 75.0,
               "cuota": 1.88
             }
           ]
@@ -1492,13 +1491,13 @@
           "tipo": "Puntos Equipo Visita (Denver Pioneers)",
           "opciones": [
             {
-              "label": "Más de 73.0",
-              "linea": 73.0,
+              "label": "Más de 73.5",
+              "linea": 73.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 73.0",
-              "linea": 73.0,
+              "label": "Menos de 73.5",
+              "linea": 73.5,
               "cuota": 1.88
             }
           ]
@@ -1507,13 +1506,13 @@
           "tipo": "Total de Puntos 1.ª Mitad",
           "opciones": [
             {
-              "label": "Más de 73.0",
-              "linea": 73.0,
+              "label": "Más de 73.5",
+              "linea": 73.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 73.0",
-              "linea": 73.0,
+              "label": "Menos de 73.5",
+              "linea": 73.5,
               "cuota": 1.9
             }
           ]
@@ -1567,13 +1566,13 @@
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 153.5",
-              "linea": 153.5,
+              "label": "Más de 152.5",
+              "linea": 152.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 153.5",
-              "linea": 153.5,
+              "label": "Menos de 152.5",
+              "linea": 152.5,
               "cuota": 1.9
             }
           ]
@@ -1582,13 +1581,13 @@
           "tipo": "Hándicap de Puntos",
           "opciones": [
             {
-              "label": "McNeese Cowboys (+3.5)",
-              "linea": 3.5,
+              "label": "McNeese Cowboys (+2.5)",
+              "linea": 2.5,
               "cuota": 1.9
             },
             {
-              "label": "Santa Clara Broncos (-3.5)",
-              "linea": -3.5,
+              "label": "Santa Clara Broncos (-2.5)",
+              "linea": -2.5,
               "cuota": 1.9
             }
           ]
@@ -1612,13 +1611,13 @@
           "tipo": "Puntos Equipo Visita (Santa Clara Broncos)",
           "opciones": [
             {
-              "label": "Más de 78.5",
-              "linea": 78.5,
+              "label": "Más de 77.5",
+              "linea": 77.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 78.5",
-              "linea": 78.5,
+              "label": "Menos de 77.5",
+              "linea": 77.5,
               "cuota": 1.88
             }
           ]
@@ -1627,13 +1626,13 @@
           "tipo": "Total de Puntos 1.ª Mitad",
           "opciones": [
             {
-              "label": "Más de 76.0",
-              "linea": 76.0,
+              "label": "Más de 75.5",
+              "linea": 75.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 76.0",
-              "linea": 76.0,
+              "label": "Menos de 75.5",
+              "linea": 75.5,
               "cuota": 1.9
             }
           ]
