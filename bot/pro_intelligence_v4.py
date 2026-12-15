@@ -1,12 +1,21 @@
 import math
 import os
+import re
 import requests
+import unicodedata
 from typing import Dict, List, Optional, Tuple
 
 APPS_SCRIPT_WEBHOOK = os.getenv("APPS_SCRIPT_WEBHOOK", "").strip()
 SYNC_API_KEY = os.getenv("SYNC_API_KEY", "").strip()
 TELEGRAM_BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
 TELEGRAM_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID", "").strip()
+
+
+def _norm_liga(s: str) -> str:
+    """Minúsculas, sin acentos, espacios ni símbolos: 'La Liga' == 'LaLiga'."""
+    s = unicodedata.normalize("NFD", str(s).lower())
+    s = "".join(c for c in s if unicodedata.category(c) != "Mn")
+    return re.sub(r"[^a-z0-9]", "", s)
 
 
 # ============================================================================
@@ -221,13 +230,13 @@ def calcular_stake_kelly_v4(
 
     # Topes por liga desde REGLAS_MAESTRAS + blindaje estricto Esports (0.25u)
     topes = reglas["topes_unidades_por_liga"]
-    liga_l = liga.lower()
-    if any(k in liga_l for k in ("esport", "esoccer", "ebasketball", "ea fc", "nba 2k")):
+    liga_l = _norm_liga(liga)
+    if any(k in liga_l for k in ("esport", "esoccer", "ebasketball", "eafc", "nba2k")):
         tope_u = 0.25
     else:
         tope_u = float(topes["default"])
         for k, v in topes.items():
-            if k != "default" and k in liga_l:
+            if k != "default" and _norm_liga(k) in liga_l:
                 tope_u = float(v)
                 break
 
