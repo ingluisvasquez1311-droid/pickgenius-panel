@@ -1,3 +1,4 @@
+import json
 import os
 import requests
 from pro_intelligence_v4 import (
@@ -9,6 +10,29 @@ try:
     from strategic_auditor import auditar_con_ia, LIGAS_SIN_OPTA
 except ImportError:
     from bot.strategic_auditor import auditar_con_ia, LIGAS_SIN_OPTA
+
+
+def cargar_mapa_f9(ruta_json: str = "cuotas-24h.json") -> dict:
+    """Carga metricas_f9 y lesiones desde cuotas-24h.json indexadas por partido."""
+    posibles_rutas = [ruta_json, os.path.join("..", ruta_json)]
+    for ruta in posibles_rutas:
+        if os.path.exists(ruta):
+            try:
+                with open(ruta, "r", encoding="utf-8") as f:
+                    data = json.load(f)
+                mapa = {}
+                for ev in data.get("eventos", []):
+                    partido = str(ev.get("partido", "")).strip().lower()
+                    if partido:
+                        mapa[partido] = {
+                            "metricas_f9": ev.get("metricas_f9"),
+                            "lesiones": ev.get("lesiones"),
+                            "stats": ev.get("stats"),
+                        }
+                return mapa
+            except Exception as exc:
+                print(f"⚠️ No se pudo leer {ruta}: {exc}")
+    return {}
 
 
 def prioridad_mercado_score(candidato: dict) -> int:
@@ -23,9 +47,11 @@ def prioridad_mercado_score(candidato: dict) -> int:
         return 90
     if any(k in mercado for k in ("rebote", "asistencia", "pra", "combo")):
         return 90
+    if any(k in mercado for k in ("hándicap", "handicap", "spread", "run line")):
+        return 85
     if "nhl" in liga or "hockey" in liga:
         return 80
-    if any(k in mercado for k in ("puntos", "total de puntos")):
+    if any(k in mercado for k in ("puntos", "total de puntos", "carreras", "juegos")):
         return 75
     if es_sin_opta and any(k in mercado for k in ("gol", "ambos", "btts", "córner", "corner")):
         return 70
@@ -74,12 +100,22 @@ def enviar_tarjeta_decision_telegram(candidato: dict, auditoria: dict, stake_fin
     linea_alt = f"\n• Sugerencia Alt.: <i>{alt}</i>" if alt and alt.lower() != "ninguno" else ""
     edge_pct = float(candidato.get("edge_pct", 0.0))
 
+    # Bloque opcional de lesiones clave (Escudo Anti-Lesiones F9)
+    lesiones = candidato.get("lesiones") or {}
+    bajas_txt = []
+    if lesiones.get("local"):
+        bajas_txt.append(f"L: {', '.join(lesiones['local'][:2])}")
+    if lesiones.get("visita"):
+        bajas_txt.append(f"V: {', '.join(lesiones['visita'][:2])}")
+    linea_bajas = f"\n• 🏥 Bajas: <i>{' | '.join(bajas_txt)}</i>" if bajas_txt else ""
+
     texto = (
         f"🧠 <b>PICKGENIUS PRO F9 — AUDITORÍA ESTRATÉGICA (Fila {fila})</b>\n\n"
         f"• <b>{candidato.get('partido')}</b> ({candidato.get('liga')})\n"
         f"• Mercado: <code>{candidato.get('mercado')}</code>\n"
         f"• Cuota: <code>{candidato.get('cuota')}</code> | Edge: <b>+{edge_pct:.1f}%</b>\n"
-        f"• Stake Auditado: <b>${stake_final_cop:,} COP</b> | Riesgo: {badge_riesgo} <b>{riesgo}</b>{linea_alt}\n\n"
+        f"• Stake Auditado: <b>${stake_final_cop:,} COP</b> | Riesgo: {badge_riesgo} <b>{riesgo}</b>"
+        f"{linea_alt}{linea_bajas}\n\n"
         f"📋 <b>Razonamiento IA:</b>\n<i>{auditoria.get('razonamiento', '')}</i>"
     )
 
@@ -165,6 +201,7 @@ def calcular_calibracion(historial, margen_default=0.055):
 
 def ejecutar_pipeline_pro():
     reglas, payload = obtener_contexto_v4()
+    mapa_f9 = cargar_mapa_f9("cuotas-24h.json")
 
     # 1. Leer candidatos pendientes desde Propuestas_24h
     cand_resp = requests.get(
@@ -178,6 +215,14 @@ def ejecutar_pipeline_pro():
 
     enviados_tg = 0
     for c in candidatos:
+        # Enriquecer candidato con métricas reales y lesiones de ESPN (Fase 9)
+        clave_partido = str(c.get("partido", "")).strip().lower()
+        extra_f9 = mapa_f9.get(clave_partido) or {}
+        if extra_f9.get("metricas_f9"):
+            c["metricas_f9"] = extra_f9["metricas_f9"]
+        if extra_f9.get("lesiones"):
+            c["lesiones"] = extra_f9["lesiones"]
+
         res = evaluar_candidato_pro(c, reglas, payload)
 
         if res.get("aprobado"):
@@ -257,6 +302,7 @@ def ejecutar_pipeline_pro():
 
     print(
         f"Pipeline Pro F9 OK | Candidatos: {len(candidatos)} | "
+        f"Métricas F9 cargadas: {len(mapa_f9)} | "
         f"Tarjetas IA enviadas: {enviados_tg} | Calibración N={cal['n']} | Buckets={len(cal['buckets'])}"
     )
 
