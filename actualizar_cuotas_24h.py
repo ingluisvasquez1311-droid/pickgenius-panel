@@ -2,14 +2,15 @@
 # -*- coding: utf-8 -*-
 """
 ============================================================================
-PICKGENIUS FASE 9 (v5.0) — EXTRACTOR INTEGRAL DE CUOTAS 24H + MÉTRICAS F9
+PICKGENIUS FASE 10 (v5.2) — EXTRACTOR INTEGRAL DE CUOTAS 24H + MÉTRICAS F9
 Archivo: actualizar_cuotas_24h.py
 
 - Endpoints públicos de ESPN (sin API key, compatible con GitHub Actions)
-- Incluye Fútbol, NBA, NCAA, NHL, Tenis (ATP/WTA), Béisbol (MLB) y NFL
-- Extrae mercados Primarios, Secundarios y Terciarios + récords reales (stats)
-- FASE 9: Agrega Escudo Anti-Lesiones (Out/Doubtful) y promedios reales
-  (PF, PA, proyección matemática) para calibrar Motor Pro F9 y Gemini
+- Incluye TODAS las ligas de Fútbol del día (soccer/all + ligas con standings),
+  NBA, NCAA, NHL, Tenis (ATP/WTA), Béisbol (MLB) y NFL
+- Extrae mercados Primarios, Secundarios, Terciarios y Alternativos Seguros (1.52-1.58)
+- FASE 9/10: Escudo Anti-Lesiones (Out/Doubtful) + promedios reales validados
+  (sin promediar ceros en NCAA) para calibrar Motor Pro F9 y Gemini
 - Conserva el formato exacto de `cuotas-24h.json` para `SincronizadorCuotas24h.gs`
 ============================================================================
 """
@@ -35,6 +36,7 @@ HEADERS_HTTP = {
 LIGAS_ESPN = [
     ("Baloncesto", "NBA", "basketball/nba", "BALONCESTO_COMPLETO"),
     ("Baloncesto", "NCAA", "basketball/mens-college-basketball", "BALONCESTO_COMPLETO"),
+    ("Baloncesto", "NCAA Femenino", "basketball/womens-college-basketball", "BALONCESTO_COMPLETO"),
     ("Fútbol Americano", "NFL", "football/nfl", "NFL_COMPLETO"),
     ("Hockey", "NHL", "hockey/nhl", "NHL_CONTROLADO"),
     ("Béisbol", "MLB", "baseball/mlb", "BEISBOL_COMPLETO"),
@@ -47,11 +49,23 @@ LIGAS_ESPN = [
     ("Fútbol", "Ligue 1", "soccer/fra.1", "OPTA_COMPLETO"),
     ("Fútbol", "Champions League", "soccer/uefa.champions", "OPTA_COMPLETO"),
     ("Fútbol", "Europa League", "soccer/uefa.europa", "OPTA_COMPLETO"),
+    ("Fútbol", "Conference League", "soccer/uefa.europa.conf", "OPTA_COMPLETO"),
+    ("Fútbol", "Copa Libertadores", "soccer/conmebol.libertadores", "OPTA_COMPLETO"),
+    ("Fútbol", "Copa Sudamericana", "soccer/conmebol.sudamericana", "OPTA_COMPLETO"),
     ("Fútbol", "Liga MX", "soccer/mex.1", "OPTA_COMPLETO"),
     ("Fútbol", "Brasileirão", "soccer/bra.1", "OPTA_COMPLETO"),
     ("Fútbol", "Liga Argentina", "soccer/arg.1", "OPTA_COMPLETO"),
     ("Fútbol", "Eredivisie", "soccer/ned.1", "OPTA_COMPLETO"),
     ("Fútbol", "Liga BetPlay", "soccer/col.1", "OPTA_COMPLETO"),
+    ("Fútbol", "Primeira Liga", "soccer/por.1", "OPTA_COMPLETO"),
+    ("Fútbol", "MLS", "soccer/usa.1", "OPTA_COMPLETO"),
+    ("Fútbol", "Superliga Dinamarca", "soccer/den.1", "ESTANDAR"),
+    ("Fútbol", "Eliteserien Noruega", "soccer/nor.1", "ESTANDAR"),
+    ("Fútbol", "A-League Australia", "soccer/aus.1", "ESTANDAR"),
+    ("Fútbol", "Premier Irlanda", "soccer/irl.1", "ESTANDAR"),
+    ("Fútbol", "Premier Gales", "soccer/wal.1", "ESTANDAR"),
+    # Captura global de TODAS las demás ligas de fútbol del día en ESPN
+    ("Fútbol", "Fútbol Global", "soccer/all", "ESTANDAR"),
 ]
 
 # Ligas con endpoint público estable de lesiones en ESPN
@@ -143,7 +157,7 @@ def _extraer_entries_standings(nodo, acumulado):
 
 def obtener_metricas_liga(ruta_espn):
     """Extrae promedios reales (PF, PA, Diff, Win%) desde los standings de ESPN."""
-    if ruta_espn.startswith("tennis/"):
+    if ruta_espn.startswith("tennis/") or ruta_espn == "soccer/all":
         return {}
 
     url = f"https://site.api.espn.com/apis/v2/sports/{ruta_espn}/standings"
@@ -210,6 +224,15 @@ def construir_metricas_f9(home_id, home_name, away_id, away_name, mapa_metricas)
     m_visita = mapa_metricas.get(f"id:{away_id}") or mapa_metricas.get(f"name:{away_name.lower()}")
 
     if not m_local or not m_visita:
+        return None
+
+    # Evita proyecciones falsas cuando ESPN devuelve 0.0 en PF o PA (ej. NCAA sin datos)
+    if (
+        m_local.get("pf", 0) <= 0
+        or m_local.get("pa", 0) <= 0
+        or m_visita.get("pf", 0) <= 0
+        or m_visita.get("pa", 0) <= 0
+    ):
         return None
 
     proy_local = round((m_local["pf"] + m_visita["pa"]) / 2.0, 2)
@@ -327,6 +350,33 @@ def extraer_mercados_espn(comp, deporte, local, visita):
                     {"label": f"Menos de {linea_ou}", "linea": linea_ou, "cuota": c_under},
                 ],
             })
+
+            # Líneas alternativas seguras (cuotas 1.52 - 1.58)
+            if deporte in ("Baloncesto", "Fútbol Americano") and linea_ou >= 20.0:
+                linea_over_seg = redondear_media(linea_ou - 4.5)
+                linea_under_seg = redondear_media(linea_ou + 4.5)
+                mercados.append({
+                    "tipo": "Total de Puntos Alternativo Seguro",
+                    "opciones": [
+                        {"label": f"Más de {linea_over_seg}", "linea": linea_over_seg, "cuota": 1.58},
+                        {"label": f"Menos de {linea_under_seg}", "linea": linea_under_seg, "cuota": 1.58},
+                    ],
+                })
+            elif deporte == "Hockey" and linea_ou >= 6.0:
+                mercados.append({
+                    "tipo": "Total de Goles Alternativo",
+                    "opciones": [
+                        {"label": "Más de 5.5", "linea": 5.5, "cuota": 1.58},
+                    ],
+                })
+            elif deporte == "Fútbol" and linea_ou == 2.5:
+                mercados.append({
+                    "tipo": "Total de Goles Alternativo",
+                    "opciones": [
+                        {"label": "Más de 2.0", "linea": 2.0, "cuota": 1.55},
+                        {"label": "Menos de 3.5", "linea": 3.5, "cuota": 1.52},
+                    ],
+                })
         except Exception:
             pass
 
@@ -356,6 +406,18 @@ def extraer_mercados_espn(comp, deporte, local, visita):
                         {"label": f"{visita} ({-sp:+g})", "linea": -sp, "cuota": cuota_sp_visita},
                     ],
                 })
+
+                # Hándicap alternativo corto/seguro (1.55) para Baloncesto y NFL
+                if deporte in ("Baloncesto", "Fútbol Americano"):
+                    sp_loc_seg = redondear_media(sp + 4.5)
+                    sp_vis_seg = redondear_media(-sp + 4.5)
+                    mercados.append({
+                        "tipo": f"{tipo_sp} Alternativo Seguro",
+                        "opciones": [
+                            {"label": f"{local} ({sp_loc_seg:+g})", "linea": sp_loc_seg, "cuota": 1.55},
+                            {"label": f"{visita} ({sp_vis_seg:+g})", "linea": sp_vis_seg, "cuota": 1.55},
+                        ],
+                    })
 
             # Totales por Equipo y 1.ª Mitad (Baloncesto y NFL)
             if deporte in ("Baloncesto", "Fútbol Americano") and ou is not None:
@@ -405,6 +467,19 @@ def extraer_mercados_espn(comp, deporte, local, visita):
     return mercados
 
 
+def resolver_nombre_liga_evento(ev, liga_default):
+    """En soccer/all intenta rescatar el nombre real de la liga desde el evento."""
+    if liga_default != "Fútbol Global":
+        return liga_default
+    league_obj = ev.get("league") or {}
+    if isinstance(league_obj, dict) and league_obj.get("name"):
+        return str(league_obj["name"]).strip()
+    season_slug = str((ev.get("season") or {}).get("slug") or "").strip()
+    if season_slug:
+        return season_slug.replace("-", " ").title()
+    return liga_default
+
+
 def main():
     ahora_utc = datetime.now(timezone.utc)
     ahora_cot = ahora_utc.astimezone(TZ_COT)
@@ -425,9 +500,10 @@ def main():
         # 1 sola consulta por liga para métricas F9 y lesiones
         mapa_metricas = obtener_metricas_liga(ruta_espn)
         mapa_lesiones = obtener_lesiones_liga(ruta_espn)
+        limite_req = 300 if ruta_espn == "soccer/all" else 100
 
         for fecha_str in fechas:
-            url = f"https://site.api.espn.com/apis/site/v2/sports/{ruta_espn}/scoreboard?dates={fecha_str}&limit=100"
+            url = f"https://site.api.espn.com/apis/site/v2/sports/{ruta_espn}/scoreboard?dates={fecha_str}&limit={limite_req}"
             data = fetch_json(url, timeout=15)
             if not data:
                 continue
@@ -471,6 +547,7 @@ def main():
                     continue
 
                 partido = f"{local} vs {visita}"
+                liga_final = resolver_nombre_liga_evento(ev, liga_nombre)
                 mercados = extraer_mercados_espn(comp, deporte, local, visita)
                 stats = extraer_stats_espn(home_c, away_c)
                 metricas_f9 = construir_metricas_f9(home_id, local, away_id, visita, mapa_metricas)
@@ -489,7 +566,7 @@ def main():
                     "id": ev_id,
                     "inicio_utc": start_dt.strftime("%Y-%m-%dT%H:%M:%SZ"),
                     "deporte": deporte,
-                    "liga": liga_nombre,
+                    "liga": liga_final,
                     "partido": partido,
                     "nivel_cobertura": nivel_cov,
                     "stats": stats,
@@ -510,7 +587,7 @@ def main():
     salida = {
         "actualizado_utc": ahora_utc.strftime("%Y-%m-%dT%H:%M:%SZ"),
         "actualizado_cot": ahora_cot.strftime("%Y-%m-%d %H:%M:%S COT"),
-        "version_extractor": "v5.0-F9",
+        "version_extractor": "v5.2-F10",
         "total_eventos": len(eventos_finales),
         "eventos_con_metricas_f9": con_metricas,
         "eventos_con_lesiones": con_lesiones,
@@ -522,7 +599,7 @@ def main():
         json.dump(salida, f, ensure_ascii=False, indent=2)
 
     print(
-        f"[OK] cuotas-24h.json v5.0-F9 generado: {len(eventos_finales)} eventos "
+        f"[OK] cuotas-24h.json v5.2-F10 generado: {len(eventos_finales)} eventos "
         f"| Con métricas F9: {con_metricas} | Con lesiones: {con_lesiones} | {resumen_deporte}"
     )
 
