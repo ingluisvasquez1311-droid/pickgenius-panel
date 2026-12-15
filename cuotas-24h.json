@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2026-12-15T05:18:12Z",
-  "actualizado_cot": "2026-12-15 00:18:12 COT",
+  "actualizado_utc": "2026-12-15T05:26:00Z",
+  "actualizado_cot": "2026-12-15 00:26:00 COT",
   "version_extractor": "v5.2-F10",
   "total_eventos": 47,
   "eventos_con_metricas_f9": 14,
@@ -1678,7 +1678,8 @@
           "Elias Lindholm (C, Injured Reserve)"
         ],
         "visita": [
-          "Matthew Tkachuk (LW, Out)"
+          "Matthew Tkachuk (LW, Out)",
+          "Jonah Gadjovich (LW, Injured Reserve)"
         ]
       },
       "mercados": [
@@ -1751,7 +1752,8 @@
       "lesiones": {
         "local": [
           "Mattias Samuelsson (D, Injured Reserve)",
-          "Noah Ostlund (C, Injured Reserve)"
+          "Noah Ostlund (C, Injured Reserve)",
+          "Matt Grzelcyk (D, Injured Reserve)"
         ],
         "visita": [
           "Jonathan Huberdeau (LW, Injured Reserve)",
@@ -1838,8 +1840,8 @@
           "Eeli Tolvanen (RW, Injured Reserve)",
           "Pavel Dorofeyev (RW, Injured Reserve)",
           "Gabe Perreault (RW, Injured Reserve)",
-          "Alberts Smits (D, Injured Reserve)",
-          "Aidan Thompson (C, Injured Reserve)"
+          "Oliver Bjorkstrand (RW, Injured Reserve)",
+          "Alberts Smits (D, Injured Reserve)"
         ]
       },
       "mercados": [
@@ -1913,7 +1915,8 @@
         "local": [
           "Trevor van Riemsdyk (D, Injured Reserve)",
           "Elmer Soderblom (LW, Injured Reserve)",
-          "Egor Chinakhov (RW, Injured Reserve)"
+          "Egor Chinakhov (RW, Injured Reserve)",
+          "Ryan Graves (D, Injured Reserve)"
         ],
         "visita": [
           "Nikita Kucherov (RW, Day-To-Day)",
@@ -2497,11 +2500,13 @@
       "lesiones": {
         "local": [
           "Tyler Tucker (D, Injured Reserve)",
-          "Dillon Dube (C, Injured Reserve)"
+          "Dillon Dube (C, Injured Reserve)",
+          "Torey Krug (D, Injured Reserve)"
         ],
         "visita": [
           "Alex Iafallo (LW, Day-To-Day)",
-          "Dylan DeMelo (D, Injured Reserve)"
+          "Dylan DeMelo (D, Injured Reserve)",
+          "Nick Bjugstad (C, Injured Reserve)"
         ]
       },
       "mercados": [
@@ -2575,7 +2580,8 @@
         "local": [],
         "visita": [
           "Mackie Samoskevich (RW, Injured Reserve)",
-          "Berkly Catton (C, Injured Reserve)"
+          "Berkly Catton (C, Injured Reserve)",
+          "Jared McCann (LW, Injured Reserve)"
         ]
       },
       "mercados": [
@@ -2653,9 +2659,9 @@
         "visita": [
           "Oliver Ekman-Larsson (D, Injured Reserve)",
           "Chris Tanev (D, Injured Reserve)",
+          "Miles Wood (LW, Injured Reserve)",
           "Marshall Rifai (D, Injured Reserve)",
-          "Cade Webber (D, Injured Reserve)",
-          "Elvis Merzlikins (G, Injured Reserve)"
+          "Max Domi (C, Injured Reserve)"
         ]
       },
       "mercados": [
@@ -2855,7 +2861,8 @@
         "visita": [
           "Ryan Pulock (D, Out)",
           "Anthony Duclair (LW, Injured Reserve)",
-          "Kyle Palmieri (C, Injured Reserve)"
+          "Kyle Palmieri (C, Injured Reserve)",
+          "Alexander Romanov (D, Injured Reserve)"
         ]
       },
       "mercados": [
