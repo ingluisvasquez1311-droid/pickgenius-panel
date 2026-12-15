@@ -52,7 +52,7 @@ def calcular_factor_enfriamiento(recientes: List[Dict]) -> Tuple[float, str]:
 
 
 # ============================================================================
-# 2. MODELO PROBABILÍSTICO: BINOMIAL NEGATIVA + DEVIGGING
+# 2. MODELO PROBABILÍSTICO: BINOMIAL NEGATIVA + NORMAL F9 + DEVIGGING
 # ============================================================================
 def prob_implicita_sin_margen(
     cuota: float,
@@ -85,6 +85,71 @@ def prob_binomial_negativa(lambda_real: float, linea: float, tipo_linea: str, al
     cdf = sum(_nb_pmf(k, lambda_real, alpha) for k in range(k_max + 1))
     cdf = max(0.0, min(1.0, cdf))
     return (1.0 - cdf) if tipo_linea.lower() == "over" else cdf
+
+
+def _normal_cdf(x: float, mu: float, sigma: float) -> float:
+    """CDF de la distribución Normal usando math.erf (sin dependencias externas)."""
+    if sigma <= 0:
+        return 1.0 if x >= mu else 0.0
+    z = (x - mu) / (sigma * math.sqrt(2.0))
+    return 0.5 * (1.0 + math.erf(z))
+
+
+def calcular_probabilidad_f9(
+    candidato: Dict,
+    alpha: float
+) -> Tuple[float, str]:
+    """
+    Calcula la probabilidad real usando metricas_f9 (ESPN) cuando está disponible:
+    - Totales altos (NBA/NFL): Distribución Normal con proyección real.
+    - Hándicaps/Spreads: Distribución Normal con margen esperado real.
+    - Totales bajos (Fútbol/NHL/MLB): Binomial Negativa con proyección real.
+    - Fallback sin metricas_f9: Binomial Negativa clásica v4.0.
+    """
+    liga = str(candidato.get("liga", "")).lower()
+    mercado = str(candidato.get("mercado", "")).lower()
+    partido = str(candidato.get("partido", "")).lower()
+    linea = float(candidato["linea"])
+    tipo_linea = str(candidato["tipo_linea"]).lower()
+    metricas = candidato.get("metricas_f9") or {}
+
+    es_handicap = any(k in mercado for k in ("hándicap", "handicap", "spread", "run line"))
+    es_total = any(k in mercado for k in ("total", "más de", "mas de", "menos de", "over", "under"))
+
+    # A. HÁNDICAP / SPREAD con margen real de ESPN
+    if es_handicap and "margen_esperado_local" in metricas:
+        margen_local = float(metricas["margen_esperado_local"])
+        sigma = 11.5 if ("nba" in liga or "ncaa" in liga) else (
+            13.5 if "nfl" in liga else (3.2 if "mlb" in liga else 1.4)
+        )
+        # Determinar si el pick respalda al equipo local o visitante
+        equipos = [e.strip() for e in partido.split(" vs ")] if " vs " in partido else []
+        es_visita = bool(len(equipos) == 2 and equipos[1] and equipos[1] in mercado)
+        margen_pick = -margen_local if es_visita else margen_local
+        # Cubrir línea sp (ej. -9.5) equivale a margen_pick + sp > 0 -> margen_pick > -sp
+        p_real = 1.0 - _normal_cdf(-linea, margen_pick, sigma)
+        p_real = max(0.05, min(0.95, p_real))
+        return p_real, f"Normal-Spread μ={margen_pick:+.1f} σ={sigma}"
+
+    # B. TOTALES ALTOS (NBA / NCAA / NFL) con proyección real de puntos
+    if es_total and "proyeccion_total" in metricas and linea >= 20.0:
+        proy_total = float(metricas["proyeccion_total"])
+        sigma = 16.5 if ("nba" in liga or "ncaa" in liga) else 13.0
+        cdf = _normal_cdf(linea, proy_total, sigma)
+        p_real = (1.0 - cdf) if tipo_linea == "over" else cdf
+        p_real = max(0.05, min(0.95, p_real))
+        return p_real, f"Normal-Total μ={proy_total:.1f} σ={sigma}"
+
+    # C. TOTALES BAJOS (Fútbol / NHL / MLB) con proyección real en Binomial Negativa
+    if es_total and "proyeccion_total" in metricas and linea < 20.0:
+        lambda_f9 = float(metricas["proyeccion_total"])
+        p_real = prob_binomial_negativa(lambda_f9, linea, tipo_linea, alpha)
+        return p_real, f"NB-F9 α={alpha} λ={lambda_f9:.2f}"
+
+    # D. FALLBACK CLÁSICO v4.0 (Props o pruebas unitarias sin metricas_f9)
+    lambda_real = float(candidato["lambda_real"])
+    p_real = prob_binomial_negativa(lambda_real, linea, tipo_linea, alpha)
+    return p_real, f"NB α={alpha} λ={lambda_real:.2f}"
 
 
 # ============================================================================
@@ -133,7 +198,7 @@ def auditar_reglas_y_escenario(candidato: Dict, reglas: Dict, payload: Dict) -> 
 
 
 # ============================================================================
-# 4. KELLY FRACCIONAL EN COP + EVALUACIÓN COMPLETA PRO
+# 4. KELLY FRACCIONAL EN COP + EVALUACIÓN COMPLETA PRO F9
 # ============================================================================
 def calcular_stake_kelly_v4(
     prob_real: float,
@@ -154,14 +219,17 @@ def calcular_stake_kelly_v4(
 
     stake_bruto = round(rotacion * kelly_frac * factor_enfriamiento)
 
-    # Topes por liga desde REGLAS_MAESTRAS
+    # Topes por liga desde REGLAS_MAESTRAS + blindaje estricto Esports (0.25u)
     topes = reglas["topes_unidades_por_liga"]
     liga_l = liga.lower()
-    tope_u = float(topes["default"])
-    for k, v in topes.items():
-        if k != "default" and k in liga_l:
-            tope_u = float(v)
-            break
+    if any(k in liga_l for k in ("esport", "esoccer", "ebasketball", "ea fc", "nba 2k")):
+        tope_u = 0.25
+    else:
+        tope_u = float(topes["default"])
+        for k, v in topes.items():
+            if k != "default" and k in liga_l:
+                tope_u = float(v)
+                break
 
     tope_cop = round(u1 * tope_u)
     stake_final = max(0, min(stake_bruto, tope_cop, cupo_libre))
@@ -181,12 +249,17 @@ def evaluar_candidato_pro(candidato: Dict, reglas: Dict, payload: Dict) -> Dict:
         else float(reglas["dispersion_remates"])
     )
 
-    lambda_real = float(candidato["lambda_real"])
-    linea = float(candidato["linea"])
-    tipo_linea = str(candidato["tipo_linea"]).lower()
     cuota = float(candidato["cuota"])
+    p_real, etiqueta_modelo = calcular_probabilidad_f9(candidato, alpha)
 
-    p_real = prob_binomial_negativa(lambda_real, linea, tipo_linea, alpha)
+    # Escudo Anti-Lesiones: ajuste conservador si hay >= 3 bajas críticas reportadas
+    lesiones = candidato.get("lesiones") or {}
+    total_bajas = len(lesiones.get("local") or []) + len(lesiones.get("visita") or [])
+    nota_lesiones = ""
+    if total_bajas >= 6:
+        p_real = max(0.05, p_real - 0.015)
+        nota_lesiones = f" | Bajas({total_bajas})"
+
     p_justa = prob_implicita_sin_margen(
         cuota=cuota,
         cuota_opuesta=candidato.get("cuota_opuesta"),
@@ -198,7 +271,7 @@ def evaluar_candidato_pro(candidato: Dict, reglas: Dict, payload: Dict) -> Dict:
     if edge < float(reglas["edge_minimo"]):
         return {
             "aprobado": False,
-            "motivo": f"Edge insuficiente tras NB + Devigging ({edge*100:+.1f}% vs mín +{reglas['edge_minimo']*100:.1f}%)"
+            "motivo": f"Edge insuficiente tras {etiqueta_modelo} ({edge*100:+.1f}% vs mín +{reglas['edge_minimo']*100:.1f}%)"
         }
 
     factor_enf, alerta_racha = calcular_factor_enfriamiento(payload.get("recientes", []))
@@ -224,7 +297,7 @@ def evaluar_candidato_pro(candidato: Dict, reglas: Dict, payload: Dict) -> Dict:
         "stake_cop": stake_cop,
         "alerta_racha": alerta_racha,
         "veredicto": (
-            f"PRO F9 ({score}/100) | NB α={alpha} λ={lambda_real:.2f} | "
+            f"PRO F9 ({score}/100) | {etiqueta_modelo}{nota_lesiones} | "
             f"P={p_real*100:.1f}% vs Justa={p_justa*100:.1f}% | Edge {edge*100:+.1f}% | {detalle_kelly}"
         )
     }
