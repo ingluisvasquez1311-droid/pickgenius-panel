@@ -250,7 +250,7 @@ def construir_estadisticas_futbol_inyectadas(
 
     h2h_lista = []
     if forma_loc and away_id and away_id in (forma_loc.get("rivales_recientes") or {}):
-         cruce = forma_loc["rivales_recientes"][away_id]
+        cruce = forma_loc["rivales_recientes"][away_id]
         h2h_lista.append(f"{local} {cruce['marcador']} {visita} ({cruce['fecha']})")
     elif forma_vis and home_id and home_id in (forma_vis.get("rivales_recientes") or {}):
         cruce = forma_vis["rivales_recientes"][home_id]
