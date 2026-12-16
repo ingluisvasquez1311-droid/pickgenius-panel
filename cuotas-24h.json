@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2026-12-16T11:39:43Z",
-  "actualizado_cot": "2026-12-16 06:39:43 COT",
+  "actualizado_utc": "2026-12-16T12:20:21Z",
+  "actualizado_cot": "2026-12-16 07:20:21 COT",
   "version_extractor": "v5.2-F10",
   "total_eventos": 81,
   "eventos_con_metricas_f9": 20,
@@ -11,57 +11,6 @@
     "Fútbol": 54
   },
   "eventos": [
-    {
-      "id": "401925387",
-      "inicio_utc": "2026-12-16T11:30:00Z",
-      "deporte": "Fútbol",
-      "liga": "Regular Season",
-      "partido": "Chennaiyin FC vs Inter Kashi",
-      "nivel_cobertura": "ESTANDAR",
-      "visual": {
-        "logo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/18000.png",
-        "logo_visita": "",
-        "color_local": "#000000",
-        "color_visita": "#000000"
-      },
-      "stats": {
-        "local": {
-          "All Splits": "4-3-2"
-        },
-        "visita": {
-          "All Splits": "0-2-6"
-        }
-      },
-      "metricas_f9": null,
-      "lesiones": null,
-      "mercados": [
-        {
-          "tipo": "Resultado Final",
-          "opciones": [
-            {
-              "label": "Empate",
-              "linea": null,
-              "cuota": 6.5
-            }
-          ]
-        },
-        {
-          "tipo": "Total de Goles",
-          "opciones": [
-            {
-              "label": "Más de 3.5",
-              "linea": 3.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Menos de 3.5",
-              "linea": 3.5,
-              "cuota": 1.9
-            }
-          ]
-        }
-      ]
-    },
     {
       "id": "401901986",
       "inicio_utc": "2026-12-16T13:30:00Z",
@@ -151,7 +100,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 3.45
+              "cuota": 3.65
             }
           ]
         },
@@ -592,7 +541,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 4.7
+              "cuota": 4.8
             }
           ]
         },
@@ -1216,7 +1165,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 8.0
+              "cuota": 7.5
             }
           ]
         },
@@ -1523,7 +1472,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 14.0
+              "cuota": 15.0
             }
           ]
         },
@@ -2907,13 +2856,13 @@
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 217.5",
-              "linea": 217.5,
+              "label": "Más de 218.5",
+              "linea": 218.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 217.5",
-              "linea": 217.5,
+              "label": "Menos de 218.5",
+              "linea": 218.5,
               "cuota": 1.9
             }
           ]
@@ -2922,13 +2871,13 @@
           "tipo": "Total de Puntos Alternativo Seguro",
           "opciones": [
             {
-              "label": "Más de 213.0",
-              "linea": 213.0,
+              "label": "Más de 214.0",
+              "linea": 214.0,
               "cuota": 1.58
             },
             {
-              "label": "Menos de 222.0",
-              "linea": 222.0,
+              "label": "Menos de 223.0",
+              "linea": 223.0,
               "cuota": 1.58
             }
           ]
@@ -2967,13 +2916,13 @@
           "tipo": "Puntos Equipo Local (Orlando Magic)",
           "opciones": [
             {
-              "label": "Más de 110.5",
-              "linea": 110.5,
+              "label": "Más de 111.0",
+              "linea": 111.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 110.5",
-              "linea": 110.5,
+              "label": "Menos de 111.0",
+              "linea": 111.0,
               "cuota": 1.88
             }
           ]
@@ -2982,13 +2931,13 @@
           "tipo": "Puntos Equipo Visita (Cleveland Cavaliers)",
           "opciones": [
             {
-              "label": "Más de 107.0",
-              "linea": 107.0,
+              "label": "Más de 107.5",
+              "linea": 107.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 107.0",
-              "linea": 107.0,
+              "label": "Menos de 107.5",
+              "linea": 107.5,
               "cuota": 1.88
             }
           ]
@@ -2997,13 +2946,13 @@
           "tipo": "Total de Puntos 1.ª Mitad",
           "opciones": [
             {
-              "label": "Más de 107.5",
-              "linea": 107.5,
+              "label": "Más de 108.0",
+              "linea": 108.0,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 107.5",
-              "linea": 107.5,
+              "label": "Menos de 108.0",
+              "linea": 108.0,
               "cuota": 1.9
             }
           ]
@@ -3566,13 +3515,13 @@
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 225.5",
-              "linea": 225.5,
+              "label": "Más de 224.5",
+              "linea": 224.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 225.5",
-              "linea": 225.5,
+              "label": "Menos de 224.5",
+              "linea": 224.5,
               "cuota": 1.9
             }
           ]
@@ -3581,13 +3530,13 @@
           "tipo": "Total de Puntos Alternativo Seguro",
           "opciones": [
             {
-              "label": "Más de 221.0",
-              "linea": 221.0,
+              "label": "Más de 220.0",
+              "linea": 220.0,
               "cuota": 1.58
             },
             {
-              "label": "Menos de 230.0",
-              "linea": 230.0,
+              "label": "Menos de 229.0",
+              "linea": 229.0,
               "cuota": 1.58
             }
           ]
@@ -3626,13 +3575,13 @@
           "tipo": "Puntos Equipo Local (Brooklyn Nets)",
           "opciones": [
             {
-              "label": "Más de 111.0",
-              "linea": 111.0,
+              "label": "Más de 110.5",
+              "linea": 110.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 111.0",
-              "linea": 111.0,
+              "label": "Menos de 110.5",
+              "linea": 110.5,
               "cuota": 1.88
             }
           ]
@@ -3641,13 +3590,13 @@
           "tipo": "Puntos Equipo Visita (Dallas Mavericks)",
           "opciones": [
             {
-              "label": "Más de 114.5",
-              "linea": 114.5,
+              "label": "Más de 114.0",
+              "linea": 114.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 114.5",
-              "linea": 114.5,
+              "label": "Menos de 114.0",
+              "linea": 114.0,
               "cuota": 1.88
             }
           ]
@@ -3656,13 +3605,13 @@
           "tipo": "Total de Puntos 1.ª Mitad",
           "opciones": [
             {
-              "label": "Más de 111.5",
-              "linea": 111.5,
+              "label": "Más de 111.0",
+              "linea": 111.0,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 111.5",
-              "linea": 111.5,
+              "label": "Menos de 111.0",
+              "linea": 111.0,
               "cuota": 1.9
             }
           ]
@@ -3884,15 +3833,14 @@
       "lesiones": {
         "local": [
           "Porter Martone (RW, Day-To-Day)",
-          "Dan Vladar (G, Injured Reserve)",
-          "Nikita Grebenkin (RW, Injured Reserve)"
+          "Dan Vladar (G, Injured Reserve)"
         ],
         "visita": [
           "Eeli Tolvanen (RW, Injured Reserve)",
           "Pavel Dorofeyev (RW, Injured Reserve)",
           "Gabe Perreault (RW, Injured Reserve)",
-          "Oliver Bjorkstrand (RW, Injured Reserve)",
-          "Alberts Smits (D, Injured Reserve)"
+          "Alberts Smits (D, Injured Reserve)",
+          "Aidan Thompson (C, Injured Reserve)"
         ]
       },
       "mercados": [
@@ -5141,8 +5089,7 @@
         "visita": [
           "Ryan Pulock (D, Out)",
           "Anthony Duclair (LW, Injured Reserve)",
-          "Kyle Palmieri (C, Injured Reserve)",
-          "Alexander Romanov (D, Injured Reserve)"
+          "Kyle Palmieri (C, Injured Reserve)"
         ]
       },
       "mercados": [
@@ -5389,13 +5336,13 @@
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 225.5",
-              "linea": 225.5,
+              "label": "Más de 226.5",
+              "linea": 226.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 225.5",
-              "linea": 225.5,
+              "label": "Menos de 226.5",
+              "linea": 226.5,
               "cuota": 1.9
             }
           ]
@@ -5404,13 +5351,13 @@
           "tipo": "Total de Puntos Alternativo Seguro",
           "opciones": [
             {
-              "label": "Más de 221.0",
-              "linea": 221.0,
+              "label": "Más de 222.0",
+              "linea": 222.0,
               "cuota": 1.58
             },
             {
-              "label": "Menos de 230.0",
-              "linea": 230.0,
+              "label": "Menos de 231.0",
+              "linea": 231.0,
               "cuota": 1.58
             }
           ]
@@ -5449,13 +5396,13 @@
           "tipo": "Puntos Equipo Local (Minnesota Timberwolves)",
           "opciones": [
             {
-              "label": "Más de 114.0",
-              "linea": 114.0,
+              "label": "Más de 114.5",
+              "linea": 114.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 114.0",
-              "linea": 114.0,
+              "label": "Menos de 114.5",
+              "linea": 114.5,
               "cuota": 1.88
             }
           ]
@@ -5464,13 +5411,13 @@
           "tipo": "Puntos Equipo Visita (Los Angeles Lakers)",
           "opciones": [
             {
-              "label": "Más de 111.5",
-              "linea": 111.5,
+              "label": "Más de 112.0",
+              "linea": 112.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 111.5",
-              "linea": 111.5,
+              "label": "Menos de 112.0",
+              "linea": 112.0,
               "cuota": 1.88
             }
           ]
@@ -5479,13 +5426,13 @@
           "tipo": "Total de Puntos 1.ª Mitad",
           "opciones": [
             {
-              "label": "Más de 111.5",
-              "linea": 111.5,
+              "label": "Más de 112.0",
+              "linea": 112.0,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 111.5",
-              "linea": 111.5,
+              "label": "Menos de 112.0",
+              "linea": 112.0,
               "cuota": 1.9
             }
           ]
@@ -5788,6 +5735,57 @@
               "label": "Empate",
               "linea": null,
               "cuota": 4.7
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Goles",
+          "opciones": [
+            {
+              "label": "Más de 3.5",
+              "linea": 3.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 3.5",
+              "linea": 3.5,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401900850",
+      "inicio_utc": "2026-12-17T16:00:00Z",
+      "deporte": "Fútbol",
+      "liga": "2026 27 Saudi Pro League",
+      "partido": "Al Hilal vs Abha",
+      "nivel_cobertura": "ESTANDAR",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/929.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/soccer/500/21833.png",
+        "color_local": "#1c31ce",
+        "color_visita": "#AED6F1"
+      },
+      "stats": {
+        "local": {
+          "All Splits": "12-1-1"
+        },
+        "visita": {
+          "All Splits": "0-5-10"
+        }
+      },
+      "metricas_f9": null,
+      "lesiones": null,
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "Empate",
+              "linea": null,
+              "cuota": 12.0
             }
           ]
         },
