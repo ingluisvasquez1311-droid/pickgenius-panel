@@ -1,313 +1,16 @@
 {
-  "actualizado_utc": "2026-12-16T03:15:30Z",
-  "actualizado_cot": "2026-12-15 22:15:30 COT",
+  "actualizado_utc": "2026-12-16T11:39:43Z",
+  "actualizado_cot": "2026-12-16 06:39:43 COT",
   "version_extractor": "v5.2-F10",
   "total_eventos": 81,
-  "eventos_con_metricas_f9": 21,
-  "eventos_con_lesiones": 18,
+  "eventos_con_metricas_f9": 20,
+  "eventos_con_lesiones": 17,
   "resumen_por_deporte": {
-    "Baloncesto": 24,
+    "Baloncesto": 23,
     "Hockey": 4,
-    "Fútbol": 53
+    "Fútbol": 54
   },
   "eventos": [
-    {
-      "id": "401910116",
-      "inicio_utc": "2026-12-16T04:00:00Z",
-      "deporte": "Baloncesto",
-      "liga": "NBA",
-      "partido": "Portland Trail Blazers vs Denver Nuggets",
-      "nivel_cobertura": "BALONCESTO_COMPLETO",
-      "visual": {
-        "logo_local": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
-        "logo_visita": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
-        "color_local": "#e03a3e",
-        "color_visita": "#0e2240"
-      },
-      "stats": {
-        "local": {
-          "overall": "15-10",
-          "Home": "7-5",
-          "Road": "8-5"
-        },
-        "visita": {
-          "overall": "13-10",
-          "Home": "5-4",
-          "Road": "7-6"
-        }
-      },
-      "metricas_f9": {
-        "local": {
-          "gp": null,
-          "pf": 113.96,
-          "pa": 110.56,
-          "diff": 3.4,
-          "win_pct": 0.6
-        },
-        "visita": {
-          "gp": null,
-          "pf": 115.3,
-          "pa": 116.13,
-          "diff": -0.8,
-          "win_pct": 0.565
-        },
-        "proyeccion_local": 115.04,
-        "proyeccion_visita": 112.93,
-        "proyeccion_total": 227.97,
-        "margen_esperado_local": 2.11
-      },
-      "lesiones": {
-        "local": [
-          "Damian Lillard (G, Out)",
-          "Yang Hansen (C, Out)",
-          "Jrue Holiday (G, Out)",
-          "Toumani Camara (F, Day-To-Day)",
-          "Vit Krejci (G, Out)"
-        ],
-        "visita": [
-          "Spencer Jones (F, Out)"
-        ]
-      },
-      "mercados": [
-        {
-          "tipo": "Total de Puntos",
-          "opciones": [
-            {
-              "label": "Más de 234.5",
-              "linea": 234.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Menos de 234.5",
-              "linea": 234.5,
-              "cuota": 1.9
-            }
-          ]
-        },
-        {
-          "tipo": "Total de Puntos Alternativo Seguro",
-          "opciones": [
-            {
-              "label": "Más de 230.0",
-              "linea": 230.0,
-              "cuota": 1.58
-            },
-            {
-              "label": "Menos de 239.0",
-              "linea": 239.0,
-              "cuota": 1.58
-            }
-          ]
-        },
-        {
-          "tipo": "Hándicap de Puntos",
-          "opciones": [
-            {
-              "label": "Portland Trail Blazers (+2.5)",
-              "linea": 2.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Denver Nuggets (-2.5)",
-              "linea": -2.5,
-              "cuota": 1.9
-            }
-          ]
-        },
-        {
-          "tipo": "Hándicap de Puntos Alternativo Seguro",
-          "opciones": [
-            {
-              "label": "Portland Trail Blazers (+7)",
-              "linea": 7.0,
-              "cuota": 1.55
-            },
-            {
-              "label": "Denver Nuggets (+2)",
-              "linea": 2.0,
-              "cuota": 1.55
-            }
-          ]
-        },
-        {
-          "tipo": "Puntos Equipo Local (Portland Trail Blazers)",
-          "opciones": [
-            {
-              "label": "Más de 116.0",
-              "linea": 116.0,
-              "cuota": 1.88
-            },
-            {
-              "label": "Menos de 116.0",
-              "linea": 116.0,
-              "cuota": 1.88
-            }
-          ]
-        },
-        {
-          "tipo": "Puntos Equipo Visita (Denver Nuggets)",
-          "opciones": [
-            {
-              "label": "Más de 118.5",
-              "linea": 118.5,
-              "cuota": 1.88
-            },
-            {
-              "label": "Menos de 118.5",
-              "linea": 118.5,
-              "cuota": 1.88
-            }
-          ]
-        },
-        {
-          "tipo": "Total de Puntos 1.ª Mitad",
-          "opciones": [
-            {
-              "label": "Más de 116.0",
-              "linea": 116.0,
-              "cuota": 1.9
-            },
-            {
-              "label": "Menos de 116.0",
-              "linea": 116.0,
-              "cuota": 1.9
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "401877526",
-      "inicio_utc": "2026-12-16T10:00:00Z",
-      "deporte": "Fútbol",
-      "liga": "Regular Season",
-      "partido": "Gamba Osaka vs Kashiwa Reysol",
-      "nivel_cobertura": "ESTANDAR",
-      "visual": {
-        "logo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/7102.png",
-        "logo_visita": "https://a.espncdn.com/i/teamlogos/soccer/500/7476.png",
-        "color_local": "#0105bc",
-        "color_visita": "#000000"
-      },
-      "stats": {
-        "local": {
-          "All Splits": "4-7-7"
-        },
-        "visita": {
-          "All Splits": "12-2-4"
-        }
-      },
-      "metricas_f9": null,
-      "lesiones": null,
-      "mercados": [
-        {
-          "tipo": "Resultado Final",
-          "opciones": [
-            {
-              "label": "Empate",
-              "linea": null,
-              "cuota": 3.8
-            }
-          ]
-        },
-        {
-          "tipo": "Total de Goles",
-          "opciones": [
-            {
-              "label": "Más de 2.5",
-              "linea": 2.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Menos de 2.5",
-              "linea": 2.5,
-              "cuota": 1.9
-            }
-          ]
-        },
-        {
-          "tipo": "Total de Goles Alternativo",
-          "opciones": [
-            {
-              "label": "Más de 2.0",
-              "linea": 2.0,
-              "cuota": 1.55
-            },
-            {
-              "label": "Menos de 3.5",
-              "linea": 3.5,
-              "cuota": 1.52
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "401877544",
-      "inicio_utc": "2026-12-16T10:00:00Z",
-      "deporte": "Fútbol",
-      "liga": "Regular Season",
-      "partido": "Kashima Antlers vs Machida Zelvia",
-      "nivel_cobertura": "ESTANDAR",
-      "visual": {
-        "logo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/7115.png",
-        "logo_visita": "https://a.espncdn.com/i/teamlogos/soccer/500/22167.png",
-        "color_local": "#EF0107",
-        "color_visita": "#000000"
-      },
-      "stats": {
-        "local": {
-          "All Splits": "7-4-7"
-        },
-        "visita": {
-          "All Splits": "10-7-1"
-        }
-      },
-      "metricas_f9": null,
-      "lesiones": null,
-      "mercados": [
-        {
-          "tipo": "Resultado Final",
-          "opciones": [
-            {
-              "label": "Empate",
-              "linea": null,
-              "cuota": 3.3
-            }
-          ]
-        },
-        {
-          "tipo": "Total de Goles",
-          "opciones": [
-            {
-              "label": "Más de 2.5",
-              "linea": 2.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Menos de 2.5",
-              "linea": 2.5,
-              "cuota": 1.9
-            }
-          ]
-        },
-        {
-          "tipo": "Total de Goles Alternativo",
-          "opciones": [
-            {
-              "label": "Más de 2.0",
-              "linea": 2.0,
-              "cuota": 1.55
-            },
-            {
-              "label": "Menos de 3.5",
-              "linea": 3.5,
-              "cuota": 1.52
-            }
-          ]
-        }
-      ]
-    },
     {
       "id": "401925387",
       "inicio_utc": "2026-12-16T11:30:00Z",
@@ -389,7 +92,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 4.1
+              "cuota": 4.3
             }
           ]
         },
@@ -448,7 +151,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 3.05
+              "cuota": 3.45
             }
           ]
         },
@@ -514,7 +217,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 3.55
+              "cuota": 3.65
             }
           ]
         },
@@ -580,7 +283,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 3.7
+              "cuota": 3.55
             }
           ]
         },
@@ -646,7 +349,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 3.7
+              "cuota": 3.75
             }
           ]
         },
@@ -807,7 +510,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 2.7
+              "cuota": 2.8
             }
           ]
         },
@@ -889,7 +592,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 4.5
+              "cuota": 4.7
             }
           ]
         },
@@ -948,7 +651,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 8.0
+              "cuota": 8.5
             }
           ]
         },
@@ -992,7 +695,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 4.4
+              "cuota": 4.3
             }
           ]
         },
@@ -1051,7 +754,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 3.5
+              "cuota": 3.55
             }
           ]
         },
@@ -1110,7 +813,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 6.0
+              "cuota": 6.5
             }
           ]
         },
@@ -1154,7 +857,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 3.25
+              "cuota": 3.35
             }
           ]
         },
@@ -1557,7 +1260,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 3.35
+              "cuota": 3.45
             }
           ]
         },
@@ -1624,29 +1327,14 @@
           "tipo": "Total de Goles",
           "opciones": [
             {
-              "label": "Más de 2.5",
-              "linea": 2.5,
+              "label": "Más de 3.5",
+              "linea": 3.5,
               "cuota": 1.9
-            },
-            {
-              "label": "Menos de 2.5",
-              "linea": 2.5,
-              "cuota": 1.9
-            }
-          ]
-        },
-        {
-          "tipo": "Total de Goles Alternativo",
-          "opciones": [
-            {
-              "label": "Más de 2.0",
-              "linea": 2.0,
-              "cuota": 1.55
             },
             {
               "label": "Menos de 3.5",
               "linea": 3.5,
-              "cuota": 1.52
+              "cuota": 1.9
             }
           ]
         }
@@ -1835,7 +1523,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 15.0
+              "cuota": 14.0
             }
           ]
         },
@@ -1937,7 +1625,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 18.0
+              "cuota": 13.0
             }
           ]
         },
@@ -2064,7 +1752,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 5.5
+              "cuota": 5.75
             }
           ]
         },
@@ -2108,7 +1796,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 10.0
+              "cuota": 11.0
             }
           ]
         },
@@ -2152,7 +1840,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 3.75
+              "cuota": 3.65
             }
           ]
         },
@@ -2211,7 +1899,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 3.8
+              "cuota": 3.95
             }
           ]
         },
@@ -2270,7 +1958,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 3.7
+              "cuota": 3.85
             }
           ]
         },
@@ -2329,7 +2017,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 4.1
+              "cuota": 4.2
             }
           ]
         },
@@ -2396,36 +2084,18 @@
           "tipo": "Total de Goles",
           "opciones": [
             {
-              "label": "Más de 3.5",
-              "linea": 3.5,
+              "label": "Más de 4.5",
+              "linea": 4.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 3.5",
-              "linea": 3.5,
+              "label": "Menos de 4.5",
+              "linea": 4.5,
               "cuota": 1.9
             }
           ]
         }
       ]
-    },
-    {
-      "id": "401942558",
-      "inicio_utc": "2026-12-16T20:00:00Z",
-      "deporte": "Fútbol",
-      "liga": "2026 Club Friendly",
-      "partido": "Atlético de San Luis vs Atlante",
-      "nivel_cobertura": "ESTANDAR",
-      "visual": {
-        "logo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/15720.png",
-        "logo_visita": "https://a.espncdn.com/i/teamlogos/soccer/500/226.png",
-        "color_local": "#EF0107",
-        "color_visita": "#022789"
-      },
-      "stats": null,
-      "metricas_f9": null,
-      "lesiones": null,
-      "mercados": []
     },
     {
       "id": "401931839",
@@ -2439,6 +2109,24 @@
         "logo_visita": "",
         "color_local": "#008127",
         "color_visita": "#000000"
+      },
+      "stats": null,
+      "metricas_f9": null,
+      "lesiones": null,
+      "mercados": []
+    },
+    {
+      "id": "401942558",
+      "inicio_utc": "2026-12-16T22:00:00Z",
+      "deporte": "Fútbol",
+      "liga": "2026 Club Friendly",
+      "partido": "Atlético de San Luis vs Atlante",
+      "nivel_cobertura": "ESTANDAR",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/15720.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/soccer/500/226.png",
+        "color_local": "#EF0107",
+        "color_visita": "#022789"
       },
       "stats": null,
       "metricas_f9": null,
@@ -2556,13 +2244,13 @@
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 216.5",
-              "linea": 216.5,
+              "label": "Más de 218.5",
+              "linea": 218.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 216.5",
-              "linea": 216.5,
+              "label": "Menos de 218.5",
+              "linea": 218.5,
               "cuota": 1.9
             }
           ]
@@ -2571,13 +2259,13 @@
           "tipo": "Total de Puntos Alternativo Seguro",
           "opciones": [
             {
-              "label": "Más de 212.0",
-              "linea": 212.0,
+              "label": "Más de 214.0",
+              "linea": 214.0,
               "cuota": 1.58
             },
             {
-              "label": "Menos de 221.0",
-              "linea": 221.0,
+              "label": "Menos de 223.0",
+              "linea": 223.0,
               "cuota": 1.58
             }
           ]
@@ -2586,13 +2274,13 @@
           "tipo": "Hándicap de Puntos",
           "opciones": [
             {
-              "label": "Boston Celtics (-11.5)",
-              "linea": -11.5,
+              "label": "Boston Celtics (-12.5)",
+              "linea": -12.5,
               "cuota": 1.9
             },
             {
-              "label": "Washington Wizards (+11.5)",
-              "linea": 11.5,
+              "label": "Washington Wizards (+12.5)",
+              "linea": 12.5,
               "cuota": 1.9
             }
           ]
@@ -2601,13 +2289,13 @@
           "tipo": "Hándicap de Puntos Alternativo Seguro",
           "opciones": [
             {
-              "label": "Boston Celtics (-7)",
-              "linea": -7.0,
+              "label": "Boston Celtics (-8)",
+              "linea": -8.0,
               "cuota": 1.55
             },
             {
-              "label": "Washington Wizards (+16)",
-              "linea": 16.0,
+              "label": "Washington Wizards (+17)",
+              "linea": 17.0,
               "cuota": 1.55
             }
           ]
@@ -2616,13 +2304,13 @@
           "tipo": "Puntos Equipo Local (Boston Celtics)",
           "opciones": [
             {
-              "label": "Más de 114.0",
-              "linea": 114.0,
+              "label": "Más de 115.5",
+              "linea": 115.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 114.0",
-              "linea": 114.0,
+              "label": "Menos de 115.5",
+              "linea": 115.5,
               "cuota": 1.88
             }
           ]
@@ -2631,13 +2319,13 @@
           "tipo": "Puntos Equipo Visita (Washington Wizards)",
           "opciones": [
             {
-              "label": "Más de 102.5",
-              "linea": 102.5,
+              "label": "Más de 103.0",
+              "linea": 103.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 102.5",
-              "linea": 102.5,
+              "label": "Menos de 103.0",
+              "linea": 103.0,
               "cuota": 1.88
             }
           ]
@@ -2646,13 +2334,13 @@
           "tipo": "Total de Puntos 1.ª Mitad",
           "opciones": [
             {
-              "label": "Más de 107.0",
-              "linea": 107.0,
+              "label": "Más de 108.0",
+              "linea": 108.0,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 107.0",
-              "linea": 107.0,
+              "label": "Menos de 108.0",
+              "linea": 108.0,
               "cuota": 1.9
             }
           ]
@@ -2719,13 +2407,13 @@
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 212.5",
-              "linea": 212.5,
+              "label": "Más de 213.5",
+              "linea": 213.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 212.5",
-              "linea": 212.5,
+              "label": "Menos de 213.5",
+              "linea": 213.5,
               "cuota": 1.9
             }
           ]
@@ -2734,13 +2422,13 @@
           "tipo": "Total de Puntos Alternativo Seguro",
           "opciones": [
             {
-              "label": "Más de 208.0",
-              "linea": 208.0,
+              "label": "Más de 209.0",
+              "linea": 209.0,
               "cuota": 1.58
             },
             {
-              "label": "Menos de 217.0",
-              "linea": 217.0,
+              "label": "Menos de 218.0",
+              "linea": 218.0,
               "cuota": 1.58
             }
           ]
@@ -2779,13 +2467,13 @@
           "tipo": "Puntos Equipo Local (Charlotte Hornets)",
           "opciones": [
             {
-              "label": "Más de 108.0",
-              "linea": 108.0,
+              "label": "Más de 108.5",
+              "linea": 108.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 108.0",
-              "linea": 108.0,
+              "label": "Menos de 108.5",
+              "linea": 108.5,
               "cuota": 1.88
             }
           ]
@@ -2794,13 +2482,13 @@
           "tipo": "Puntos Equipo Visita (LA Clippers)",
           "opciones": [
             {
-              "label": "Más de 104.5",
-              "linea": 104.5,
+              "label": "Más de 105.0",
+              "linea": 105.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 104.5",
-              "linea": 104.5,
+              "label": "Menos de 105.0",
+              "linea": 105.0,
               "cuota": 1.88
             }
           ]
@@ -2809,13 +2497,13 @@
           "tipo": "Total de Puntos 1.ª Mitad",
           "opciones": [
             {
-              "label": "Más de 105.0",
-              "linea": 105.0,
+              "label": "Más de 105.5",
+              "linea": 105.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 105.0",
-              "linea": 105.0,
+              "label": "Menos de 105.5",
+              "linea": 105.5,
               "cuota": 1.9
             }
           ]
@@ -2917,13 +2605,13 @@
           "tipo": "Hándicap de Puntos",
           "opciones": [
             {
-              "label": "Detroit Pistons (-5.5)",
-              "linea": -5.5,
+              "label": "Detroit Pistons (-4.5)",
+              "linea": -4.5,
               "cuota": 1.9
             },
             {
-              "label": "Phoenix Suns (+5.5)",
-              "linea": 5.5,
+              "label": "Phoenix Suns (+4.5)",
+              "linea": 4.5,
               "cuota": 1.9
             }
           ]
@@ -2932,13 +2620,13 @@
           "tipo": "Hándicap de Puntos Alternativo Seguro",
           "opciones": [
             {
-              "label": "Detroit Pistons (-1)",
-              "linea": -1.0,
+              "label": "Detroit Pistons (+0)",
+              "linea": 0.0,
               "cuota": 1.55
             },
             {
-              "label": "Phoenix Suns (+10)",
-              "linea": 10.0,
+              "label": "Phoenix Suns (+9)",
+              "linea": 9.0,
               "cuota": 1.55
             }
           ]
@@ -2947,13 +2635,13 @@
           "tipo": "Puntos Equipo Local (Detroit Pistons)",
           "opciones": [
             {
-              "label": "Más de 111.0",
-              "linea": 111.0,
+              "label": "Más de 110.5",
+              "linea": 110.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 111.0",
-              "linea": 111.0,
+              "label": "Menos de 110.5",
+              "linea": 110.5,
               "cuota": 1.88
             }
           ]
@@ -2962,13 +2650,13 @@
           "tipo": "Puntos Equipo Visita (Phoenix Suns)",
           "opciones": [
             {
-              "label": "Más de 105.5",
-              "linea": 105.5,
+              "label": "Más de 106.0",
+              "linea": 106.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 105.5",
-              "linea": 105.5,
+              "label": "Menos de 106.0",
+              "linea": 106.0,
               "cuota": 1.88
             }
           ]
@@ -3054,13 +2742,13 @@
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 233.5",
-              "linea": 233.5,
+              "label": "Más de 232.5",
+              "linea": 232.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 233.5",
-              "linea": 233.5,
+              "label": "Menos de 232.5",
+              "linea": 232.5,
               "cuota": 1.9
             }
           ]
@@ -3069,13 +2757,13 @@
           "tipo": "Total de Puntos Alternativo Seguro",
           "opciones": [
             {
-              "label": "Más de 229.0",
-              "linea": 229.0,
+              "label": "Más de 228.0",
+              "linea": 228.0,
               "cuota": 1.58
             },
             {
-              "label": "Menos de 238.0",
-              "linea": 238.0,
+              "label": "Menos de 237.0",
+              "linea": 237.0,
               "cuota": 1.58
             }
           ]
@@ -3114,13 +2802,13 @@
           "tipo": "Puntos Equipo Local (Indiana Pacers)",
           "opciones": [
             {
-              "label": "Más de 117.5",
-              "linea": 117.5,
+              "label": "Más de 117.0",
+              "linea": 117.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 117.5",
-              "linea": 117.5,
+              "label": "Menos de 117.0",
+              "linea": 117.0,
               "cuota": 1.88
             }
           ]
@@ -3129,13 +2817,13 @@
           "tipo": "Puntos Equipo Visita (Golden State Warriors)",
           "opciones": [
             {
-              "label": "Más de 116.0",
-              "linea": 116.0,
+              "label": "Más de 115.5",
+              "linea": 115.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 116.0",
-              "linea": 116.0,
+              "label": "Menos de 115.5",
+              "linea": 115.5,
               "cuota": 1.88
             }
           ]
@@ -3144,13 +2832,13 @@
           "tipo": "Total de Puntos 1.ª Mitad",
           "opciones": [
             {
-              "label": "Más de 115.5",
-              "linea": 115.5,
+              "label": "Más de 115.0",
+              "linea": 115.0,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 115.5",
-              "linea": 115.5,
+              "label": "Menos de 115.0",
+              "linea": 115.0,
               "cuota": 1.9
             }
           ]
@@ -3177,8 +2865,8 @@
           "Road": "11-4"
         },
         "visita": {
-          "overall": "10-15",
-          "Home": "7-7",
+          "overall": "10-16",
+          "Home": "7-8",
           "Road": "3-8"
         }
       },
@@ -3192,15 +2880,15 @@
         },
         "visita": {
           "gp": null,
-          "pf": 114.88,
-          "pa": 117.92,
-          "diff": -3.0,
-          "win_pct": 0.4
+          "pf": 114.81,
+          "pa": 117.88,
+          "diff": -3.1,
+          "win_pct": 0.385
         },
-        "proyeccion_local": 113.62,
-        "proyeccion_visita": 111.81,
-        "proyeccion_total": 225.43,
-        "margen_esperado_local": 1.81
+        "proyeccion_local": 113.6,
+        "proyeccion_visita": 111.78,
+        "proyeccion_total": 225.38,
+        "margen_esperado_local": 1.82
       },
       "lesiones": {
         "local": [
@@ -3214,7 +2902,113 @@
           "Nae'Qwan Tomlin (F, Out)"
         ]
       },
-      "mercados": []
+      "mercados": [
+        {
+          "tipo": "Total de Puntos",
+          "opciones": [
+            {
+              "label": "Más de 217.5",
+              "linea": 217.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 217.5",
+              "linea": 217.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Puntos Alternativo Seguro",
+          "opciones": [
+            {
+              "label": "Más de 213.0",
+              "linea": 213.0,
+              "cuota": 1.58
+            },
+            {
+              "label": "Menos de 222.0",
+              "linea": 222.0,
+              "cuota": 1.58
+            }
+          ]
+        },
+        {
+          "tipo": "Hándicap de Puntos",
+          "opciones": [
+            {
+              "label": "Orlando Magic (-3.5)",
+              "linea": -3.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Cleveland Cavaliers (+3.5)",
+              "linea": 3.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Hándicap de Puntos Alternativo Seguro",
+          "opciones": [
+            {
+              "label": "Orlando Magic (+1)",
+              "linea": 1.0,
+              "cuota": 1.55
+            },
+            {
+              "label": "Cleveland Cavaliers (+8)",
+              "linea": 8.0,
+              "cuota": 1.55
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Local (Orlando Magic)",
+          "opciones": [
+            {
+              "label": "Más de 110.5",
+              "linea": 110.5,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 110.5",
+              "linea": 110.5,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Visita (Cleveland Cavaliers)",
+          "opciones": [
+            {
+              "label": "Más de 107.0",
+              "linea": 107.0,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 107.0",
+              "linea": 107.0,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Puntos 1.ª Mitad",
+          "opciones": [
+            {
+              "label": "Más de 107.5",
+              "linea": 107.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 107.5",
+              "linea": 107.5,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "401921725",
@@ -3280,13 +3074,13 @@
           "tipo": "Hándicap de Puntos",
           "opciones": [
             {
-              "label": "Miami Hurricanes (-45.5)",
-              "linea": -45.5,
+              "label": "Miami Hurricanes (-47.5)",
+              "linea": -47.5,
               "cuota": 1.9
             },
             {
-              "label": "Alcorn State Braves (+45.5)",
-              "linea": 45.5,
+              "label": "Alcorn State Braves (+47.5)",
+              "linea": 47.5,
               "cuota": 1.9
             }
           ]
@@ -3295,13 +3089,13 @@
           "tipo": "Hándicap de Puntos Alternativo Seguro",
           "opciones": [
             {
-              "label": "Miami Hurricanes (-41)",
-              "linea": -41.0,
+              "label": "Miami Hurricanes (-43)",
+              "linea": -43.0,
               "cuota": 1.55
             },
             {
-              "label": "Alcorn State Braves (+50)",
-              "linea": 50.0,
+              "label": "Alcorn State Braves (+52)",
+              "linea": 52.0,
               "cuota": 1.55
             }
           ]
@@ -3310,13 +3104,13 @@
           "tipo": "Puntos Equipo Local (Miami Hurricanes)",
           "opciones": [
             {
-              "label": "Más de 103.0",
-              "linea": 103.0,
+              "label": "Más de 104.0",
+              "linea": 104.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 103.0",
-              "linea": 103.0,
+              "label": "Menos de 104.0",
+              "linea": 104.0,
               "cuota": 1.88
             }
           ]
@@ -3325,13 +3119,13 @@
           "tipo": "Puntos Equipo Visita (Alcorn State Braves)",
           "opciones": [
             {
-              "label": "Más de 57.5",
-              "linea": 57.5,
+              "label": "Más de 56.5",
+              "linea": 56.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 57.5",
-              "linea": 57.5,
+              "label": "Menos de 56.5",
+              "linea": 56.5,
               "cuota": 1.88
             }
           ]
@@ -3387,13 +3181,13 @@
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 136.5",
-              "linea": 136.5,
+              "label": "Más de 135.5",
+              "linea": 135.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 136.5",
-              "linea": 136.5,
+              "label": "Menos de 135.5",
+              "linea": 135.5,
               "cuota": 1.9
             }
           ]
@@ -3402,13 +3196,13 @@
           "tipo": "Total de Puntos Alternativo Seguro",
           "opciones": [
             {
-              "label": "Más de 132.0",
-              "linea": 132.0,
+              "label": "Más de 131.0",
+              "linea": 131.0,
               "cuota": 1.58
             },
             {
-              "label": "Menos de 141.0",
-              "linea": 141.0,
+              "label": "Menos de 140.0",
+              "linea": 140.0,
               "cuota": 1.58
             }
           ]
@@ -3447,13 +3241,13 @@
           "tipo": "Puntos Equipo Local (West Virginia Mountaineers)",
           "opciones": [
             {
-              "label": "Más de 82.5",
-              "linea": 82.5,
+              "label": "Más de 82.0",
+              "linea": 82.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 82.5",
-              "linea": 82.5,
+              "label": "Menos de 82.0",
+              "linea": 82.0,
               "cuota": 1.88
             }
           ]
@@ -3462,13 +3256,13 @@
           "tipo": "Puntos Equipo Visita (Northern Arizona Lumberjacks)",
           "opciones": [
             {
-              "label": "Más de 54.0",
-              "linea": 54.0,
+              "label": "Más de 53.5",
+              "linea": 53.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 54.0",
-              "linea": 54.0,
+              "label": "Menos de 53.5",
+              "linea": 53.5,
               "cuota": 1.88
             }
           ]
@@ -3477,13 +3271,13 @@
           "tipo": "Total de Puntos 1.ª Mitad",
           "opciones": [
             {
-              "label": "Más de 67.5",
-              "linea": 67.5,
+              "label": "Más de 67.0",
+              "linea": 67.0,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 67.5",
-              "linea": 67.5,
+              "label": "Menos de 67.0",
+              "linea": 67.0,
               "cuota": 1.9
             }
           ]
@@ -3569,7 +3363,113 @@
         "margen_esperado_local": 8.0
       },
       "lesiones": null,
-      "mercados": []
+      "mercados": [
+        {
+          "tipo": "Total de Puntos",
+          "opciones": [
+            {
+              "label": "Más de 123.5",
+              "linea": 123.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 123.5",
+              "linea": 123.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Puntos Alternativo Seguro",
+          "opciones": [
+            {
+              "label": "Más de 119.0",
+              "linea": 119.0,
+              "cuota": 1.58
+            },
+            {
+              "label": "Menos de 128.0",
+              "linea": 128.0,
+              "cuota": 1.58
+            }
+          ]
+        },
+        {
+          "tipo": "Hándicap de Puntos",
+          "opciones": [
+            {
+              "label": "UCLA Bruins (-3.5)",
+              "linea": -3.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Duke Blue Devils (+3.5)",
+              "linea": 3.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Hándicap de Puntos Alternativo Seguro",
+          "opciones": [
+            {
+              "label": "UCLA Bruins (+1)",
+              "linea": 1.0,
+              "cuota": 1.55
+            },
+            {
+              "label": "Duke Blue Devils (+8)",
+              "linea": 8.0,
+              "cuota": 1.55
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Local (UCLA Bruins)",
+          "opciones": [
+            {
+              "label": "Más de 63.5",
+              "linea": 63.5,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 63.5",
+              "linea": 63.5,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Visita (Duke Blue Devils)",
+          "opciones": [
+            {
+              "label": "Más de 60.0",
+              "linea": 60.0,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 60.0",
+              "linea": 60.0,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Puntos 1.ª Mitad",
+          "opciones": [
+            {
+              "label": "Más de 61.0",
+              "linea": 61.0,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 61.0",
+              "linea": 61.0,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "401923017",
@@ -3789,9 +3689,9 @@
           "Road": "5-8"
         },
         "visita": {
-          "overall": "21-5",
+          "overall": "22-5",
           "Home": "11-3",
-          "Road": "10-2"
+          "Road": "11-2"
         }
       },
       "metricas_f9": {
@@ -3805,14 +3705,14 @@
         "visita": {
           "gp": null,
           "pf": 117.19,
-          "pa": 106.73,
-          "diff": 10.5,
-          "win_pct": 0.808
+          "pa": 106.96,
+          "diff": 10.2,
+          "win_pct": 0.815
         },
-        "proyeccion_local": 109.71,
+        "proyeccion_local": 109.82,
         "proyeccion_visita": 114.56,
-        "proyeccion_total": 224.27,
-        "margen_esperado_local": -4.85
+        "proyeccion_total": 224.38,
+        "margen_esperado_local": -4.74
       },
       "lesiones": {
         "local": [
@@ -3828,7 +3728,113 @@
           "Keldon Johnson (F, Out)"
         ]
       },
-      "mercados": []
+      "mercados": [
+        {
+          "tipo": "Total de Puntos",
+          "opciones": [
+            {
+              "label": "Más de 218.5",
+              "linea": 218.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 218.5",
+              "linea": 218.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Puntos Alternativo Seguro",
+          "opciones": [
+            {
+              "label": "Más de 214.0",
+              "linea": 214.0,
+              "cuota": 1.58
+            },
+            {
+              "label": "Menos de 223.0",
+              "linea": 223.0,
+              "cuota": 1.58
+            }
+          ]
+        },
+        {
+          "tipo": "Hándicap de Puntos",
+          "opciones": [
+            {
+              "label": "Toronto Raptors (+1.5)",
+              "linea": 1.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "San Antonio Spurs (-1.5)",
+              "linea": -1.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Hándicap de Puntos Alternativo Seguro",
+          "opciones": [
+            {
+              "label": "Toronto Raptors (+6)",
+              "linea": 6.0,
+              "cuota": 1.55
+            },
+            {
+              "label": "San Antonio Spurs (+3)",
+              "linea": 3.0,
+              "cuota": 1.55
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Local (Toronto Raptors)",
+          "opciones": [
+            {
+              "label": "Más de 108.5",
+              "linea": 108.5,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 108.5",
+              "linea": 108.5,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Visita (San Antonio Spurs)",
+          "opciones": [
+            {
+              "label": "Más de 110.0",
+              "linea": 110.0,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 110.0",
+              "linea": 110.0,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Puntos 1.ª Mitad",
+          "opciones": [
+            {
+              "label": "Más de 108.0",
+              "linea": 108.0,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 108.0",
+              "linea": 108.0,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "401892942",
@@ -3949,7 +3955,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 3.05
+              "cuota": 3.1
             }
           ]
         },
@@ -4045,13 +4051,13 @@
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 236.5",
-              "linea": 236.5,
+              "label": "Más de 235.5",
+              "linea": 235.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 236.5",
-              "linea": 236.5,
+              "label": "Menos de 235.5",
+              "linea": 235.5,
               "cuota": 1.9
             }
           ]
@@ -4060,13 +4066,13 @@
           "tipo": "Total de Puntos Alternativo Seguro",
           "opciones": [
             {
-              "label": "Más de 232.0",
-              "linea": 232.0,
+              "label": "Más de 231.0",
+              "linea": 231.0,
               "cuota": 1.58
             },
             {
-              "label": "Menos de 241.0",
-              "linea": 241.0,
+              "label": "Menos de 240.0",
+              "linea": 240.0,
               "cuota": 1.58
             }
           ]
@@ -4075,13 +4081,13 @@
           "tipo": "Hándicap de Puntos",
           "opciones": [
             {
-              "label": "Chicago Bulls (-2.5)",
-              "linea": -2.5,
+              "label": "Chicago Bulls (-1.5)",
+              "linea": -1.5,
               "cuota": 1.9
             },
             {
-              "label": "Utah Jazz (+2.5)",
-              "linea": 2.5,
+              "label": "Utah Jazz (+1.5)",
+              "linea": 1.5,
               "cuota": 1.9
             }
           ]
@@ -4090,13 +4096,13 @@
           "tipo": "Hándicap de Puntos Alternativo Seguro",
           "opciones": [
             {
-              "label": "Chicago Bulls (+2)",
-              "linea": 2.0,
+              "label": "Chicago Bulls (+3)",
+              "linea": 3.0,
               "cuota": 1.55
             },
             {
-              "label": "Utah Jazz (+7)",
-              "linea": 7.0,
+              "label": "Utah Jazz (+6)",
+              "linea": 6.0,
               "cuota": 1.55
             }
           ]
@@ -4105,13 +4111,13 @@
           "tipo": "Puntos Equipo Local (Chicago Bulls)",
           "opciones": [
             {
-              "label": "Más de 119.5",
-              "linea": 119.5,
+              "label": "Más de 118.5",
+              "linea": 118.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 119.5",
-              "linea": 119.5,
+              "label": "Menos de 118.5",
+              "linea": 118.5,
               "cuota": 1.88
             }
           ]
@@ -4135,13 +4141,13 @@
           "tipo": "Total de Puntos 1.ª Mitad",
           "opciones": [
             {
-              "label": "Más de 117.0",
-              "linea": 117.0,
+              "label": "Más de 116.5",
+              "linea": 116.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 117.0",
-              "linea": 117.0,
+              "label": "Menos de 116.5",
+              "linea": 116.5,
               "cuota": 1.9
             }
           ]
@@ -4210,13 +4216,13 @@
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 230.5",
-              "linea": 230.5,
+              "label": "Más de 229.5",
+              "linea": 229.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 230.5",
-              "linea": 230.5,
+              "label": "Menos de 229.5",
+              "linea": 229.5,
               "cuota": 1.9
             }
           ]
@@ -4225,13 +4231,13 @@
           "tipo": "Total de Puntos Alternativo Seguro",
           "opciones": [
             {
-              "label": "Más de 226.0",
-              "linea": 226.0,
+              "label": "Más de 225.0",
+              "linea": 225.0,
               "cuota": 1.58
             },
             {
-              "label": "Menos de 235.0",
-              "linea": 235.0,
+              "label": "Menos de 234.0",
+              "linea": 234.0,
               "cuota": 1.58
             }
           ]
@@ -4240,13 +4246,13 @@
           "tipo": "Hándicap de Puntos",
           "opciones": [
             {
-              "label": "Memphis Grizzlies (+2.5)",
-              "linea": 2.5,
+              "label": "Memphis Grizzlies (+1.5)",
+              "linea": 1.5,
               "cuota": 1.9
             },
             {
-              "label": "Miami Heat (-2.5)",
-              "linea": -2.5,
+              "label": "Miami Heat (-1.5)",
+              "linea": -1.5,
               "cuota": 1.9
             }
           ]
@@ -4255,13 +4261,13 @@
           "tipo": "Hándicap de Puntos Alternativo Seguro",
           "opciones": [
             {
-              "label": "Memphis Grizzlies (+7)",
-              "linea": 7.0,
+              "label": "Memphis Grizzlies (+6)",
+              "linea": 6.0,
               "cuota": 1.55
             },
             {
-              "label": "Miami Heat (+2)",
-              "linea": 2.0,
+              "label": "Miami Heat (+3)",
+              "linea": 3.0,
               "cuota": 1.55
             }
           ]
@@ -4285,13 +4291,13 @@
           "tipo": "Puntos Equipo Visita (Miami Heat)",
           "opciones": [
             {
-              "label": "Más de 116.5",
-              "linea": 116.5,
+              "label": "Más de 115.5",
+              "linea": 115.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 116.5",
-              "linea": 116.5,
+              "label": "Menos de 115.5",
+              "linea": 115.5,
               "cuota": 1.88
             }
           ]
@@ -4300,13 +4306,13 @@
           "tipo": "Total de Puntos 1.ª Mitad",
           "opciones": [
             {
-              "label": "Más de 114.0",
-              "linea": 114.0,
+              "label": "Más de 113.5",
+              "linea": 113.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 114.0",
-              "linea": 114.0,
+              "label": "Menos de 113.5",
+              "linea": 113.5,
               "cuota": 1.9
             }
           ]
@@ -4374,13 +4380,13 @@
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 222.5",
-              "linea": 222.5,
+              "label": "Más de 223.5",
+              "linea": 223.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 222.5",
-              "linea": 222.5,
+              "label": "Menos de 223.5",
+              "linea": 223.5,
               "cuota": 1.9
             }
           ]
@@ -4389,13 +4395,13 @@
           "tipo": "Total de Puntos Alternativo Seguro",
           "opciones": [
             {
-              "label": "Más de 218.0",
-              "linea": 218.0,
+              "label": "Más de 219.0",
+              "linea": 219.0,
               "cuota": 1.58
             },
             {
-              "label": "Menos de 227.0",
-              "linea": 227.0,
+              "label": "Menos de 228.0",
+              "linea": 228.0,
               "cuota": 1.58
             }
           ]
@@ -4434,13 +4440,13 @@
           "tipo": "Puntos Equipo Local (New Orleans Pelicans)",
           "opciones": [
             {
-              "label": "Más de 108.0",
-              "linea": 108.0,
+              "label": "Más de 108.5",
+              "linea": 108.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 108.0",
-              "linea": 108.0,
+              "label": "Menos de 108.5",
+              "linea": 108.5,
               "cuota": 1.88
             }
           ]
@@ -4449,13 +4455,13 @@
           "tipo": "Puntos Equipo Visita (New York Knicks)",
           "opciones": [
             {
-              "label": "Más de 114.5",
-              "linea": 114.5,
+              "label": "Más de 115.0",
+              "linea": 115.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 114.5",
-              "linea": 114.5,
+              "label": "Menos de 115.0",
+              "linea": 115.0,
               "cuota": 1.88
             }
           ]
@@ -4464,13 +4470,13 @@
           "tipo": "Total de Puntos 1.ª Mitad",
           "opciones": [
             {
-              "label": "Más de 110.0",
-              "linea": 110.0,
+              "label": "Más de 110.5",
+              "linea": 110.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 110.0",
-              "linea": 110.0,
+              "label": "Menos de 110.5",
+              "linea": 110.5,
               "cuota": 1.9
             }
           ]
@@ -4540,13 +4546,13 @@
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 225.5",
-              "linea": 225.5,
+              "label": "Más de 226.5",
+              "linea": 226.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 225.5",
-              "linea": 225.5,
+              "label": "Menos de 226.5",
+              "linea": 226.5,
               "cuota": 1.9
             }
           ]
@@ -4555,13 +4561,13 @@
           "tipo": "Total de Puntos Alternativo Seguro",
           "opciones": [
             {
-              "label": "Más de 221.0",
-              "linea": 221.0,
+              "label": "Más de 222.0",
+              "linea": 222.0,
               "cuota": 1.58
             },
             {
-              "label": "Menos de 230.0",
-              "linea": 230.0,
+              "label": "Menos de 231.0",
+              "linea": 231.0,
               "cuota": 1.58
             }
           ]
@@ -4600,13 +4606,13 @@
           "tipo": "Puntos Equipo Local (Oklahoma City Thunder)",
           "opciones": [
             {
-              "label": "Más de 120.0",
-              "linea": 120.0,
+              "label": "Más de 120.5",
+              "linea": 120.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 120.0",
-              "linea": 120.0,
+              "label": "Menos de 120.5",
+              "linea": 120.5,
               "cuota": 1.88
             }
           ]
@@ -4615,13 +4621,13 @@
           "tipo": "Puntos Equipo Visita (Sacramento Kings)",
           "opciones": [
             {
-              "label": "Más de 105.5",
-              "linea": 105.5,
+              "label": "Más de 106.0",
+              "linea": 106.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 105.5",
-              "linea": 105.5,
+              "label": "Menos de 106.0",
+              "linea": 106.0,
               "cuota": 1.88
             }
           ]
@@ -4630,13 +4636,13 @@
           "tipo": "Total de Puntos 1.ª Mitad",
           "opciones": [
             {
-              "label": "Más de 111.5",
-              "linea": 111.5,
+              "label": "Más de 112.0",
+              "linea": 112.0,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 111.5",
-              "linea": 111.5,
+              "label": "Menos de 112.0",
+              "linea": 112.0,
               "cuota": 1.9
             }
           ]
@@ -4677,13 +4683,13 @@
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 143.5",
-              "linea": 143.5,
+              "label": "Más de 142.5",
+              "linea": 142.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 143.5",
-              "linea": 143.5,
+              "label": "Menos de 142.5",
+              "linea": 142.5,
               "cuota": 1.9
             }
           ]
@@ -4692,13 +4698,13 @@
           "tipo": "Total de Puntos Alternativo Seguro",
           "opciones": [
             {
-              "label": "Más de 139.0",
-              "linea": 139.0,
+              "label": "Más de 138.0",
+              "linea": 138.0,
               "cuota": 1.58
             },
             {
-              "label": "Menos de 148.0",
-              "linea": 148.0,
+              "label": "Menos de 147.0",
+              "linea": 147.0,
               "cuota": 1.58
             }
           ]
@@ -4707,13 +4713,13 @@
           "tipo": "Hándicap de Puntos",
           "opciones": [
             {
-              "label": "Tennessee Volunteers (-32.5)",
-              "linea": -32.5,
+              "label": "Tennessee Volunteers (-31.5)",
+              "linea": -31.5,
               "cuota": 1.9
             },
             {
-              "label": "Morehead State Eagles (+32.5)",
-              "linea": 32.5,
+              "label": "Morehead State Eagles (+31.5)",
+              "linea": 31.5,
               "cuota": 1.9
             }
           ]
@@ -4722,13 +4728,13 @@
           "tipo": "Hándicap de Puntos Alternativo Seguro",
           "opciones": [
             {
-              "label": "Tennessee Volunteers (-28)",
-              "linea": -28.0,
+              "label": "Tennessee Volunteers (-27)",
+              "linea": -27.0,
               "cuota": 1.55
             },
             {
-              "label": "Morehead State Eagles (+37)",
-              "linea": 37.0,
+              "label": "Morehead State Eagles (+36)",
+              "linea": 36.0,
               "cuota": 1.55
             }
           ]
@@ -4737,13 +4743,13 @@
           "tipo": "Puntos Equipo Local (Tennessee Volunteers)",
           "opciones": [
             {
-              "label": "Más de 88.0",
-              "linea": 88.0,
+              "label": "Más de 87.0",
+              "linea": 87.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 88.0",
-              "linea": 88.0,
+              "label": "Menos de 87.0",
+              "linea": 87.0,
               "cuota": 1.88
             }
           ]
@@ -4767,13 +4773,13 @@
           "tipo": "Total de Puntos 1.ª Mitad",
           "opciones": [
             {
-              "label": "Más de 71.0",
-              "linea": 71.0,
+              "label": "Más de 70.5",
+              "linea": 70.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 71.0",
-              "linea": 71.0,
+              "label": "Menos de 70.5",
+              "linea": 70.5,
               "cuota": 1.9
             }
           ]
@@ -4841,13 +4847,13 @@
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 229.5",
-              "linea": 229.5,
+              "label": "Más de 228.5",
+              "linea": 228.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 229.5",
-              "linea": 229.5,
+              "label": "Menos de 228.5",
+              "linea": 228.5,
               "cuota": 1.9
             }
           ]
@@ -4856,13 +4862,13 @@
           "tipo": "Total de Puntos Alternativo Seguro",
           "opciones": [
             {
-              "label": "Más de 225.0",
-              "linea": 225.0,
+              "label": "Más de 224.0",
+              "linea": 224.0,
               "cuota": 1.58
             },
             {
-              "label": "Menos de 234.0",
-              "linea": 234.0,
+              "label": "Menos de 233.0",
+              "linea": 233.0,
               "cuota": 1.58
             }
           ]
@@ -4871,13 +4877,13 @@
           "tipo": "Hándicap de Puntos",
           "opciones": [
             {
-              "label": "Houston Rockets (-15.5)",
-              "linea": -15.5,
+              "label": "Houston Rockets (-14.5)",
+              "linea": -14.5,
               "cuota": 1.9
             },
             {
-              "label": "Milwaukee Bucks (+15.5)",
-              "linea": 15.5,
+              "label": "Milwaukee Bucks (+14.5)",
+              "linea": 14.5,
               "cuota": 1.9
             }
           ]
@@ -4886,13 +4892,13 @@
           "tipo": "Hándicap de Puntos Alternativo Seguro",
           "opciones": [
             {
-              "label": "Houston Rockets (-11)",
-              "linea": -11.0,
+              "label": "Houston Rockets (-10)",
+              "linea": -10.0,
               "cuota": 1.55
             },
             {
-              "label": "Milwaukee Bucks (+20)",
-              "linea": 20.0,
+              "label": "Milwaukee Bucks (+19)",
+              "linea": 19.0,
               "cuota": 1.55
             }
           ]
@@ -4901,13 +4907,13 @@
           "tipo": "Puntos Equipo Local (Houston Rockets)",
           "opciones": [
             {
-              "label": "Más de 122.5",
-              "linea": 122.5,
+              "label": "Más de 121.5",
+              "linea": 121.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 122.5",
-              "linea": 122.5,
+              "label": "Menos de 121.5",
+              "linea": 121.5,
               "cuota": 1.88
             }
           ]
@@ -4931,13 +4937,13 @@
           "tipo": "Total de Puntos 1.ª Mitad",
           "opciones": [
             {
-              "label": "Más de 113.5",
-              "linea": 113.5,
+              "label": "Más de 113.0",
+              "linea": 113.0,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 113.5",
-              "linea": 113.5,
+              "label": "Menos de 113.0",
+              "linea": 113.0,
               "cuota": 1.9
             }
           ]
@@ -5101,9 +5107,9 @@
           "Road": "10-7-1"
         },
         "visita": {
-          "overall": "14-11-7",
+          "overall": "15-11-7",
           "Home": "6-8-3",
-          "Road": "8-3-4"
+          "Road": "9-3-4"
         }
       },
       "metricas_f9": {
@@ -5115,16 +5121,16 @@
           "win_pct": 0.606
         },
         "visita": {
-          "gp": 32,
+          "gp": 33,
           "pf": 2.88,
-          "pa": 2.88,
-          "diff": 0.0,
-          "win_pct": 0.438
+          "pa": 2.85,
+          "diff": 0.1,
+          "win_pct": 0.455
         },
-        "proyeccion_local": 3.35,
+        "proyeccion_local": 3.33,
         "proyeccion_visita": 2.82,
-        "proyeccion_total": 6.17,
-        "margen_esperado_local": 0.53
+        "proyeccion_total": 6.15,
+        "margen_esperado_local": 0.51
       },
       "lesiones": {
         "local": [
@@ -5276,11 +5282,11 @@
       "inicio_utc": "2026-12-17T02:00:00Z",
       "deporte": "Fútbol",
       "liga": "Apertura   Grand Final",
-      "partido": "Alajuelense vs Cartaginés",
+      "partido": "Alajuelense vs Sporting San José",
       "nivel_cobertura": "ESTANDAR",
       "visual": {
         "logo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/2057.png",
-        "logo_visita": "https://a.espncdn.com/i/teamlogos/soccer/500/7239.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/soccer/500/20705.png",
         "color_local": "#000000",
         "color_visita": "#000000"
       },
@@ -5383,13 +5389,13 @@
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 224.5",
-              "linea": 224.5,
+              "label": "Más de 225.5",
+              "linea": 225.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 224.5",
-              "linea": 224.5,
+              "label": "Menos de 225.5",
+              "linea": 225.5,
               "cuota": 1.9
             }
           ]
@@ -5398,13 +5404,13 @@
           "tipo": "Total de Puntos Alternativo Seguro",
           "opciones": [
             {
-              "label": "Más de 220.0",
-              "linea": 220.0,
+              "label": "Más de 221.0",
+              "linea": 221.0,
               "cuota": 1.58
             },
             {
-              "label": "Menos de 229.0",
-              "linea": 229.0,
+              "label": "Menos de 230.0",
+              "linea": 230.0,
               "cuota": 1.58
             }
           ]
@@ -5443,13 +5449,13 @@
           "tipo": "Puntos Equipo Local (Minnesota Timberwolves)",
           "opciones": [
             {
-              "label": "Más de 113.5",
-              "linea": 113.5,
+              "label": "Más de 114.0",
+              "linea": 114.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 113.5",
-              "linea": 113.5,
+              "label": "Menos de 114.0",
+              "linea": 114.0,
               "cuota": 1.88
             }
           ]
@@ -5458,13 +5464,13 @@
           "tipo": "Puntos Equipo Visita (Los Angeles Lakers)",
           "opciones": [
             {
-              "label": "Más de 111.0",
-              "linea": 111.0,
+              "label": "Más de 111.5",
+              "linea": 111.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 111.0",
-              "linea": 111.0,
+              "label": "Menos de 111.5",
+              "linea": 111.5,
               "cuota": 1.88
             }
           ]
@@ -5473,13 +5479,13 @@
           "tipo": "Total de Puntos 1.ª Mitad",
           "opciones": [
             {
-              "label": "Más de 111.0",
-              "linea": 111.0,
+              "label": "Más de 111.5",
+              "linea": 111.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 111.0",
-              "linea": 111.0,
+              "label": "Menos de 111.5",
+              "linea": 111.5,
               "cuota": 1.9
             }
           ]
@@ -5614,6 +5620,189 @@
               "label": "Más de 5.5",
               "linea": 5.5,
               "cuota": 1.58
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401925385",
+      "inicio_utc": "2026-12-17T11:30:00Z",
+      "deporte": "Fútbol",
+      "liga": "Regular Season",
+      "partido": "Mumbai City FC vs Mohun Bagan Super Giant",
+      "nivel_cobertura": "ESTANDAR",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/18002.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/soccer/500/20774.png",
+        "color_local": "#000000",
+        "color_visita": "#000000"
+      },
+      "stats": {
+        "local": {
+          "All Splits": "0-2-6"
+        },
+        "visita": {
+          "All Splits": "6-1-2"
+        }
+      },
+      "metricas_f9": null,
+      "lesiones": null,
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "Empate",
+              "linea": null,
+              "cuota": 3.75
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Goles",
+          "opciones": [
+            {
+              "label": "Más de 2.5",
+              "linea": 2.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 2.5",
+              "linea": 2.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Goles Alternativo",
+          "opciones": [
+            {
+              "label": "Más de 2.0",
+              "linea": 2.0,
+              "cuota": 1.55
+            },
+            {
+              "label": "Menos de 3.5",
+              "linea": 3.5,
+              "cuota": 1.52
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401925384",
+      "inicio_utc": "2026-12-17T14:00:00Z",
+      "deporte": "Fútbol",
+      "liga": "Regular Season",
+      "partido": "Bengaluru FC vs East Bengal FC",
+      "nivel_cobertura": "ESTANDAR",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/18851.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/soccer/500/8897.png",
+        "color_local": "#0000fd",
+        "color_visita": "#000000"
+      },
+      "stats": {
+        "local": {
+          "All Splits": "6-1-0"
+        },
+        "visita": {
+          "All Splits": "3-1-3"
+        }
+      },
+      "metricas_f9": null,
+      "lesiones": null,
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "Empate",
+              "linea": null,
+              "cuota": 3.6
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Goles",
+          "opciones": [
+            {
+              "label": "Más de 2.5",
+              "linea": 2.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 2.5",
+              "linea": 2.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Goles Alternativo",
+          "opciones": [
+            {
+              "label": "Más de 2.0",
+              "linea": 2.0,
+              "cuota": 1.55
+            },
+            {
+              "label": "Menos de 3.5",
+              "linea": 3.5,
+              "cuota": 1.52
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401900848",
+      "inicio_utc": "2026-12-17T14:45:00Z",
+      "deporte": "Fútbol",
+      "liga": "2026 27 Saudi Pro League",
+      "partido": "Al Riyadh vs Al Ittihad",
+      "nivel_cobertura": "ESTANDAR",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/21965.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/soccer/500/2276.png",
+        "color_local": "#000000",
+        "color_visita": "#ffff00"
+      },
+      "stats": {
+        "local": {
+          "All Splits": "3-4-7"
+        },
+        "visita": {
+          "All Splits": "8-5-1"
+        }
+      },
+      "metricas_f9": null,
+      "lesiones": null,
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "Empate",
+              "linea": null,
+              "cuota": 4.7
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Goles",
+          "opciones": [
+            {
+              "label": "Más de 3.5",
+              "linea": 3.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 3.5",
+              "linea": 3.5,
+              "cuota": 1.9
             }
           ]
         }
