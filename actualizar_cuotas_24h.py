@@ -10,7 +10,7 @@ Archivo: actualizar_cuotas_24h.py
   NBA, NCAA, NHL, Tenis (ATP/WTA), Béisbol (MLB) y NFL
 - Extrae mercados Primarios, Secundarios, Terciarios y Alternativos Seguros (1.52-1.58)
 - FASE 9/10: Escudo Anti-Lesiones (Out/Doubtful) + promedios reales validados
-  (sin promediar ceros en NCAA) para calibrar Motor Pro F9 y Gemini
+  (sin promediar ceros en NCAA) + forma reciente / promedio de goles / H2H en Fútbol
 - Incluye bloque `visual` (escudos y colores oficiales) para tarjetas gráficas
 - Conserva el formato exacto de `cuotas-24h.json` para `SincronizadorCuotas24h.gs`
 ============================================================================
@@ -106,6 +106,210 @@ def american_to_decimal(ml):
 
 def redondear_media(valor):
     return round(float(valor) * 2.0) / 2.0
+
+
+def _extraer_puntaje_numerico(competidor):
+    """Intenta extraer goles/puntos numéricos de un competidor en un evento finalizado."""
+    score = competidor.get("score")
+    if isinstance(score, dict):
+        val = score.get("value") if score.get("value") is not None else score.get("displayValue")
+    else:
+        val = score
+    if val is None or str(val).strip() == "":
+        return None
+    try:
+        return float(str(val).strip())
+    except (ValueError, TypeError):
+        return None
+
+
+def _es_partido_finalizado(ev, comp):
+    status_type = (
+        (comp.get("status") or {}).get("type")
+        or (ev.get("status") or {}).get("type")
+        or {}
+    )
+    if bool(status_type.get("completed")):
+        return True
+    state = str(status_type.get("state") or "").lower()
+    return state in ("post", "final")
+
+
+def obtener_forma_equipo_futbol(team_id, ruta_espn, cache_equipos, max_partidos=6):
+    """
+    Consulta los últimos partidos jugados de un equipo en ESPN y calcula:
+    - pj, gf, gc, prom_gf, prom_gc, prom_goles_partido
+    - racha (ej. 'W-D-L-W-L') y últimos resultados resumidos
+    - historial reciente de rivales (id -> marcador) para detectar H2H
+    """
+    if not team_id:
+        return None
+
+    clave_cache = f"{ruta_espn}:{team_id}"
+    if clave_cache in cache_equipos:
+        return cache_equipos[clave_cache]
+
+    rutas_a_probar = []
+    if ruta_espn and ruta_espn != "soccer/all":
+        rutas_a_probar.append(ruta_espn)
+    rutas_a_probar.append("soccer/all")
+
+    data = None
+    for ruta in rutas_a_probar:
+        url = f"https://site.api.espn.com/apis/site/v2/sports/{ruta}/teams/{team_id}/schedule"
+        data = fetch_json(url, timeout=10)
+        if data and isinstance(data.get("events"), list) and len(data["events"]) > 0:
+            break
+
+    if not data or not isinstance(data.get("events"), list):
+        cache_equipos[clave_cache] = None
+        return None
+
+    jugados = []
+    for ev in data["events"]:
+        comps = ev.get("competitions") or []
+        if not comps:
+            continue
+        comp = comps[0]
+        if not _es_partido_finalizado(ev, comp):
+            continue
+
+        competitors = comp.get("competitors") or []
+        if len(competitors) < 2:
+            continue
+
+        mio = next((c for c in competitors if str((c.get("team") or {}).get("id") or "") == str(team_id)), None)
+        rival = next((c for c in competitors if c is not mio), None)
+        if not mio or not rival:
+            continue
+
+        gf = _extraer_puntaje_numerico(mio)
+        gc = _extraer_puntaje_numerico(rival)
+        if gf is None or gc is None:
+            continue
+
+        rival_id = str((rival.get("team") or {}).get("id") or "").strip()
+        rival_nombre = str((rival.get("team") or {}).get("displayName") or "Rival").strip()
+        fecha_iso = str(ev.get("date") or "")[:10]
+
+        if gf > gc:
+            res_letra = "W"
+        elif gf < gc:
+            res_letra = "L"
+        else:
+            res_letra = "D"
+
+        jugados.append({
+            "fecha": fecha_iso,
+            "rival_id": rival_id,
+            "rival": rival_nombre,
+            "gf": gf,
+            "gc": gc,
+            "total": gf + gc,
+            "res": res_letra,
+            "marcador": f"{int(gf)}-{int(gc)}",
+        })
+
+    if not jugados:
+        cache_equipos[clave_cache] = None
+        return None
+
+    # Tomar los últimos N partidos más recientes
+    jugados.sort(key=lambda x: x["fecha"])
+    ultimos = jugados[-max_partidos:]
+    pj = len(ultimos)
+    sum_gf = sum(x["gf"] for x in ultimos)
+    sum_gc = sum(x["gc"] for x in ultimos)
+    sum_tot = sum(x["total"] for x in ultimos)
+
+    perfil = {
+        "pj": pj,
+        "gf": int(sum_gf) if sum_gf.is_integer() else round(sum_gf, 1),
+        "gc": int(sum_gc) if sum_gc.is_integer() else round(sum_gc, 1),
+        "prom_gf": round(sum_gf / pj, 2),
+        "prom_gc": round(sum_gc / pj, 2),
+        "prom_goles_partido": round(sum_tot / pj, 2),
+        "racha": "-".join(x["res"] for x in ultimos[-5:]),
+        "ultimos_5": [f"{x['rival']} ({x['marcador']}, {x['res']})" for x in ultimos[-5:]],
+        "rivales_recientes": {x["rival_id"]: x for x in ultimos if x["rival_id"]},
+    }
+
+    cache_equipos[clave_cache] = perfil
+    return perfil
+
+
+def construir_estadisticas_futbol_inyectadas(
+    home_id, local, away_id, visita, ruta_espn, metricas_f9_actual, cache_equipos, stats_actual
+):
+    """
+    Construye un bloque estadístico enriquecido para Fútbol cuando faltan métricas F9
+    o para complementar los récords existentes con promedios de goles, racha y H2H.
+    """
+    forma_loc = obtener_forma_equipo_futbol(home_id, ruta_espn, cache_equipos)
+    forma_vis = obtener_forma_equipo_futbol(away_id, ruta_espn, cache_equipos)
+
+    h2h_lista = []
+    if forma_loc and away_id and away_id in (forma_loc.get("rivales_recientes") or {}):
+         cruce = forma_loc["rivales_recientes"][away_id]
+        h2h_lista.append(f"{local} {cruce['marcador']} {visita} ({cruce['fecha']})")
+    elif forma_vis and home_id and home_id in (forma_vis.get("rivales_recientes") or {}):
+        cruce = forma_vis["rivales_recientes"][home_id]
+        h2h_lista.append(f"{visita} {cruce['marcador']} {local} ({cruce['fecha']})")
+
+    metricas_out = metricas_f9_actual
+    if not metricas_out and forma_loc and forma_vis:
+        proy_loc = round((forma_loc["prom_gf"] + forma_vis["prom_gc"]) / 2.0, 2)
+        proy_vis = round((forma_vis["prom_gf"] + forma_loc["prom_gc"]) / 2.0, 2)
+        proy_tot = round(proy_loc + proy_vis, 2)
+        metricas_out = {
+            "fuente": "ultimos_partidos_espn",
+            "local": {
+                "gp": forma_loc["pj"],
+                "pf": forma_loc["prom_gf"],
+                "pa": forma_loc["prom_gc"],
+                "prom_goles_partido": forma_loc["prom_goles_partido"],
+                "racha": forma_loc["racha"],
+                "ultimos_5": forma_loc["ultimos_5"],
+            },
+            "visita": {
+                "gp": forma_vis["pj"],
+                "pf": forma_vis["prom_gf"],
+                "pa": forma_vis["prom_gc"],
+                "prom_goles_partido": forma_vis["prom_goles_partido"],
+                "racha": forma_vis["racha"],
+                "ultimos_5": forma_vis["ultimos_5"],
+            },
+            "proyeccion_local": proy_loc,
+            "proyeccion_visita": proy_vis,
+            "proyeccion_total": proy_tot,
+            "margen_esperado_local": round(proy_loc - proy_vis, 2),
+            "h2h_reciente": h2h_lista,
+        }
+
+    stats_out = stats_actual
+    if forma_loc or forma_vis or h2h_lista:
+        base_stats = dict(stats_actual) if isinstance(stats_actual, dict) else {}
+        if forma_loc:
+            base_stats["forma_local"] = {
+                "racha_5": forma_loc["racha"],
+                "prom_gf": forma_loc["prom_gf"],
+                "prom_gc": forma_loc["prom_gc"],
+                "prom_total_goles": forma_loc["prom_goles_partido"],
+                "ultimos_5": forma_loc["ultimos_5"],
+            }
+        if forma_vis:
+            base_stats["forma_visita"] = {
+                "racha_5": forma_vis["racha"],
+                "prom_gf": forma_vis["prom_gf"],
+                "prom_gc": forma_vis["prom_gc"],
+                "prom_total_goles": forma_vis["prom_goles_partido"],
+                "ultimos_5": forma_vis["ultimos_5"],
+            }
+        if h2h_lista:
+            base_stats["h2h_reciente"] = h2h_lista
+        stats_out = base_stats
+
+    return stats_out, metricas_out
 
 
 def obtener_lesiones_liga(ruta_espn):
@@ -500,6 +704,7 @@ def main():
     resumen_deporte = {}
     con_metricas = 0
     con_lesiones = 0
+    cache_equipos_futbol = {}
 
     for deporte, liga_nombre, ruta_espn, nivel_cov in LIGAS_ESPN:
         # 1 sola consulta por liga para métricas F9 y lesiones
@@ -561,6 +766,11 @@ def main():
                 mercados = extraer_mercados_espn(comp, deporte, local, visita)
                 stats = extraer_stats_espn(home_c, away_c)
                 metricas_f9 = construir_metricas_f9(home_id, local, away_id, visita, mapa_metricas)
+
+                if deporte == "Fútbol" and len(cache_equipos_futbol) < 120:
+                    stats, metricas_f9 = construir_estadisticas_futbol_inyectadas(
+                        home_id, local, away_id, visita, ruta_espn, metricas_f9, cache_equipos_futbol, stats
+                    )
 
                 les_local = mapa_lesiones.get(f"id:{home_id}") or mapa_lesiones.get(f"name:{local.lower()}") or []
                 les_visita = mapa_lesiones.get(f"id:{away_id}") or mapa_lesiones.get(f"name:{visita.lower()}") or []
