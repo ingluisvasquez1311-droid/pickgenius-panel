@@ -11,6 +11,7 @@ Archivo: actualizar_cuotas_24h.py
 - Extrae mercados Primarios, Secundarios, Terciarios y Alternativos Seguros (1.52-1.58)
 - FASE 9/10: Escudo Anti-Lesiones (Out/Doubtful) + promedios reales validados
   (sin promediar ceros en NCAA) para calibrar Motor Pro F9 y Gemini
+- Incluye bloque `visual` (escudos y colores oficiales) para tarjetas gráficas
 - Conserva el formato exacto de `cuotas-24h.json` para `SincronizadorCuotas24h.gs`
 ============================================================================
 """
@@ -547,6 +548,11 @@ def main():
                 home_id = str(home_obj.get("id") or "").strip()
                 away_id = str(away_obj.get("id") or "").strip()
 
+                logo_local = (home_obj.get("logo") or "").strip()
+                logo_visita = (away_obj.get("logo") or "").strip()
+                color_local = str(home_obj.get("color") or "1e293b").strip().lstrip("#")
+                color_visita = str(away_obj.get("color") or "0f172a").strip().lstrip("#")
+
                 if not local or not visita:
                     continue
 
@@ -573,6 +579,12 @@ def main():
                     "liga": liga_final,
                     "partido": partido,
                     "nivel_cobertura": nivel_cov,
+                    "visual": {
+                        "logo_local": logo_local,
+                        "logo_visita": logo_visita,
+                        "color_local": f"#{color_local}",
+                        "color_visita": f"#{color_visita}",
+                    },
                     "stats": stats,
                     "metricas_f9": metricas_f9,
                     "lesiones": lesiones,
