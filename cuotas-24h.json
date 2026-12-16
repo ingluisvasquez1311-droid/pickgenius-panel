@@ -1,181 +1,16 @@
 {
-  "actualizado_utc": "2026-12-16T02:11:24Z",
-  "actualizado_cot": "2026-12-15 21:11:24 COT",
+  "actualizado_utc": "2026-12-16T03:15:30Z",
+  "actualizado_cot": "2026-12-15 22:15:30 COT",
   "version_extractor": "v5.2-F10",
-  "total_eventos": 84,
-  "eventos_con_metricas_f9": 23,
-  "eventos_con_lesiones": 20,
+  "total_eventos": 81,
+  "eventos_con_metricas_f9": 21,
+  "eventos_con_lesiones": 18,
   "resumen_por_deporte": {
-    "Baloncesto": 25,
-    "Hockey": 6,
+    "Baloncesto": 24,
+    "Hockey": 4,
     "Fútbol": 53
   },
   "eventos": [
-    {
-      "id": "401921744",
-      "inicio_utc": "2026-12-16T02:00:00Z",
-      "deporte": "Baloncesto",
-      "liga": "NCAA",
-      "partido": "BYU Cougars vs Weber State Wildcats",
-      "nivel_cobertura": "BALONCESTO_COMPLETO",
-      "visual": {
-        "logo_local": "https://a.espncdn.com/i/teamlogos/ncaa/500/252.png",
-        "logo_visita": "https://a.espncdn.com/i/teamlogos/ncaa/500/2692.png",
-        "color_local": "#0047ba",
-        "color_visita": "#18005a"
-      },
-      "stats": {
-        "local": {
-          "overall": "9-2",
-          "Home": "5-1",
-          "Road": "0-0",
-          "vs. Conf.": "0-0"
-        },
-        "visita": {
-          "overall": "4-7",
-          "Home": "3-2",
-          "Road": "1-5",
-          "vs. Conf.": "1-1"
-        }
-      },
-      "metricas_f9": null,
-      "lesiones": null,
-      "mercados": []
-    },
-    {
-      "id": "401892940",
-      "inicio_utc": "2026-12-16T02:00:00Z",
-      "deporte": "Hockey",
-      "liga": "NHL",
-      "partido": "Utah Mammoth vs New York Islanders",
-      "nivel_cobertura": "NHL_CONTROLADO",
-      "visual": {
-        "logo_local": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/uta.png",
-        "logo_visita": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyi.png",
-        "color_local": "#000000",
-        "color_visita": "#00529b"
-      },
-      "stats": {
-        "local": {
-          "overall": "19-13-3",
-          "Home": "9-3-2",
-          "Road": "10-10-1"
-        },
-        "visita": {
-          "overall": "14-11-7",
-          "Home": "6-8-3",
-          "Road": "8-3-4"
-        }
-      },
-      "metricas_f9": {
-        "local": {
-          "gp": 35,
-          "pf": 3.37,
-          "pa": 3.4,
-          "diff": 0.0,
-          "win_pct": 0.543
-        },
-        "visita": {
-          "gp": 32,
-          "pf": 2.88,
-          "pa": 2.88,
-          "diff": 0.0,
-          "win_pct": 0.438
-        },
-        "proyeccion_local": 3.12,
-        "proyeccion_visita": 3.14,
-        "proyeccion_total": 6.26,
-        "margen_esperado_local": -0.02
-      },
-      "lesiones": {
-        "local": [
-          "Mikhail Sergachev (D, Injured Reserve)",
-          "Michael Carcone (LW, Injured Reserve)",
-          "Maveric Lamoureux (D, Injured Reserve)"
-        ],
-        "visita": [
-          "Ryan Pulock (D, Out)",
-          "Anthony Duclair (LW, Injured Reserve)",
-          "Kyle Palmieri (C, Injured Reserve)"
-        ]
-      },
-      "mercados": []
-    },
-    {
-      "id": "401892941",
-      "inicio_utc": "2026-12-16T02:30:00Z",
-      "deporte": "Hockey",
-      "liga": "NHL",
-      "partido": "Dallas Stars vs Washington Capitals",
-      "nivel_cobertura": "NHL_CONTROLADO",
-      "visual": {
-        "logo_local": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/dal.png",
-        "logo_visita": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png",
-        "color_local": "#20864c",
-        "color_visita": "#d71830"
-      },
-      "stats": {
-        "local": {
-          "overall": "20-9-2",
-          "Home": "12-6-0",
-          "Road": "8-3-2"
-        },
-        "visita": {
-          "overall": "17-13-0",
-          "Home": "9-7-0",
-          "Road": "8-6-0"
-        }
-      },
-      "metricas_f9": {
-        "local": {
-          "gp": 31,
-          "pf": 3.19,
-          "pa": 2.58,
-          "diff": 0.6,
-          "win_pct": 0.645
-        },
-        "visita": {
-          "gp": 30,
-          "pf": 3.73,
-          "pa": 3.4,
-          "diff": 0.3,
-          "win_pct": 0.567
-        },
-        "proyeccion_local": 3.29,
-        "proyeccion_visita": 3.16,
-        "proyeccion_total": 6.45,
-        "margen_esperado_local": 0.13
-      },
-      "lesiones": {
-        "local": [
-          "Tyler Myers (D, Out)",
-          "Radek Faksa (C, Injured Reserve)",
-          "Matt Duchene (C, Injured Reserve)",
-          "Lian Bichsel (D, Injured Reserve)"
-        ],
-        "visita": [
-          "Jakob Chychrun (D, Injured Reserve)",
-          "Jordan Kyrou (RW, Injured Reserve)"
-        ]
-      },
-      "mercados": [
-        {
-          "tipo": "Total de Goles",
-          "opciones": [
-            {
-              "label": "Más de 5.5",
-              "linea": 5.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Menos de 5.5",
-              "linea": 5.5,
-              "cuota": 1.9
-            }
-          ]
-        }
-      ]
-    },
     {
       "id": "401910116",
       "inicio_utc": "2026-12-16T04:00:00Z",
@@ -238,13 +73,13 @@
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 235.5",
-              "linea": 235.5,
+              "label": "Más de 234.5",
+              "linea": 234.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 235.5",
-              "linea": 235.5,
+              "label": "Menos de 234.5",
+              "linea": 234.5,
               "cuota": 1.9
             }
           ]
@@ -253,13 +88,13 @@
           "tipo": "Total de Puntos Alternativo Seguro",
           "opciones": [
             {
-              "label": "Más de 231.0",
-              "linea": 231.0,
+              "label": "Más de 230.0",
+              "linea": 230.0,
               "cuota": 1.58
             },
             {
-              "label": "Menos de 240.0",
-              "linea": 240.0,
+              "label": "Menos de 239.0",
+              "linea": 239.0,
               "cuota": 1.58
             }
           ]
@@ -268,13 +103,13 @@
           "tipo": "Hándicap de Puntos",
           "opciones": [
             {
-              "label": "Portland Trail Blazers (+3.5)",
-              "linea": 3.5,
+              "label": "Portland Trail Blazers (+2.5)",
+              "linea": 2.5,
               "cuota": 1.9
             },
             {
-              "label": "Denver Nuggets (-3.5)",
-              "linea": -3.5,
+              "label": "Denver Nuggets (-2.5)",
+              "linea": -2.5,
               "cuota": 1.9
             }
           ]
@@ -283,13 +118,13 @@
           "tipo": "Hándicap de Puntos Alternativo Seguro",
           "opciones": [
             {
-              "label": "Portland Trail Blazers (+8)",
-              "linea": 8.0,
+              "label": "Portland Trail Blazers (+7)",
+              "linea": 7.0,
               "cuota": 1.55
             },
             {
-              "label": "Denver Nuggets (+1)",
-              "linea": 1.0,
+              "label": "Denver Nuggets (+2)",
+              "linea": 2.0,
               "cuota": 1.55
             }
           ]
@@ -313,13 +148,13 @@
           "tipo": "Puntos Equipo Visita (Denver Nuggets)",
           "opciones": [
             {
-              "label": "Más de 119.5",
-              "linea": 119.5,
+              "label": "Más de 118.5",
+              "linea": 118.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 119.5",
-              "linea": 119.5,
+              "label": "Menos de 118.5",
+              "linea": 118.5,
               "cuota": 1.88
             }
           ]
@@ -328,13 +163,13 @@
           "tipo": "Total de Puntos 1.ª Mitad",
           "opciones": [
             {
-              "label": "Más de 116.5",
-              "linea": 116.5,
+              "label": "Más de 116.0",
+              "linea": 116.0,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 116.5",
-              "linea": 116.5,
+              "label": "Menos de 116.0",
+              "linea": 116.0,
               "cuota": 1.9
             }
           ]
@@ -2435,7 +2270,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 3.6
+              "cuota": 3.7
             }
           ]
         },
@@ -3415,13 +3250,13 @@
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 162.5",
-              "linea": 162.5,
+              "label": "Más de 160.5",
+              "linea": 160.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 162.5",
-              "linea": 162.5,
+              "label": "Menos de 160.5",
+              "linea": 160.5,
               "cuota": 1.9
             }
           ]
@@ -3430,13 +3265,13 @@
           "tipo": "Total de Puntos Alternativo Seguro",
           "opciones": [
             {
-              "label": "Más de 158.0",
-              "linea": 158.0,
+              "label": "Más de 156.0",
+              "linea": 156.0,
               "cuota": 1.58
             },
             {
-              "label": "Menos de 167.0",
-              "linea": 167.0,
+              "label": "Menos de 165.0",
+              "linea": 165.0,
               "cuota": 1.58
             }
           ]
@@ -3475,13 +3310,13 @@
           "tipo": "Puntos Equipo Local (Miami Hurricanes)",
           "opciones": [
             {
-              "label": "Más de 104.0",
-              "linea": 104.0,
+              "label": "Más de 103.0",
+              "linea": 103.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 104.0",
-              "linea": 104.0,
+              "label": "Menos de 103.0",
+              "linea": 103.0,
               "cuota": 1.88
             }
           ]
@@ -3490,13 +3325,13 @@
           "tipo": "Puntos Equipo Visita (Alcorn State Braves)",
           "opciones": [
             {
-              "label": "Más de 58.5",
-              "linea": 58.5,
+              "label": "Más de 57.5",
+              "linea": 57.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 58.5",
-              "linea": 58.5,
+              "label": "Menos de 57.5",
+              "linea": 57.5,
               "cuota": 1.88
             }
           ]
@@ -3505,13 +3340,13 @@
           "tipo": "Total de Puntos 1.ª Mitad",
           "opciones": [
             {
-              "label": "Más de 80.5",
-              "linea": 80.5,
+              "label": "Más de 79.5",
+              "linea": 79.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 80.5",
-              "linea": 80.5,
+              "label": "Menos de 79.5",
+              "linea": 79.5,
               "cuota": 1.9
             }
           ]
@@ -3826,7 +3661,113 @@
           "Dereck Lively II (C, Out)"
         ]
       },
-      "mercados": []
+      "mercados": [
+        {
+          "tipo": "Total de Puntos",
+          "opciones": [
+            {
+              "label": "Más de 225.5",
+              "linea": 225.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 225.5",
+              "linea": 225.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Puntos Alternativo Seguro",
+          "opciones": [
+            {
+              "label": "Más de 221.0",
+              "linea": 221.0,
+              "cuota": 1.58
+            },
+            {
+              "label": "Menos de 230.0",
+              "linea": 230.0,
+              "cuota": 1.58
+            }
+          ]
+        },
+        {
+          "tipo": "Hándicap de Puntos",
+          "opciones": [
+            {
+              "label": "Brooklyn Nets (+3.5)",
+              "linea": 3.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Dallas Mavericks (-3.5)",
+              "linea": -3.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Hándicap de Puntos Alternativo Seguro",
+          "opciones": [
+            {
+              "label": "Brooklyn Nets (+8)",
+              "linea": 8.0,
+              "cuota": 1.55
+            },
+            {
+              "label": "Dallas Mavericks (+1)",
+              "linea": 1.0,
+              "cuota": 1.55
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Local (Brooklyn Nets)",
+          "opciones": [
+            {
+              "label": "Más de 111.0",
+              "linea": 111.0,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 111.0",
+              "linea": 111.0,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Visita (Dallas Mavericks)",
+          "opciones": [
+            {
+              "label": "Más de 114.5",
+              "linea": 114.5,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 114.5",
+              "linea": 114.5,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Puntos 1.ª Mitad",
+          "opciones": [
+            {
+              "label": "Más de 111.5",
+              "linea": 111.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 111.5",
+              "linea": 111.5,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "401910123",
@@ -3909,9 +3850,9 @@
           "Road": "5-10-3"
         },
         "visita": {
-          "overall": "17-14-2",
+          "overall": "18-14-2",
           "Home": "12-5-1",
-          "Road": "5-9-1"
+          "Road": "6-9-1"
         }
       },
       "metricas_f9": {
@@ -3923,28 +3864,29 @@
           "win_pct": 0.343
         },
         "visita": {
-          "gp": 33,
+          "gp": 34,
           "pf": 2.85,
-          "pa": 3.09,
-          "diff": -0.3,
-          "win_pct": 0.515
+          "pa": 3.06,
+          "diff": -0.2,
+          "win_pct": 0.529
         },
-        "proyeccion_local": 2.86,
+        "proyeccion_local": 2.84,
         "proyeccion_visita": 3.05,
-        "proyeccion_total": 5.91,
-        "margen_esperado_local": -0.19
+        "proyeccion_total": 5.89,
+        "margen_esperado_local": -0.21
       },
       "lesiones": {
         "local": [
           "Porter Martone (RW, Day-To-Day)",
-          "Dan Vladar (G, Injured Reserve)"
+          "Dan Vladar (G, Injured Reserve)",
+          "Nikita Grebenkin (RW, Injured Reserve)"
         ],
         "visita": [
           "Eeli Tolvanen (RW, Injured Reserve)",
           "Pavel Dorofeyev (RW, Injured Reserve)",
           "Gabe Perreault (RW, Injured Reserve)",
-          "Alberts Smits (D, Injured Reserve)",
-          "Aidan Thompson (C, Injured Reserve)"
+          "Oliver Bjorkstrand (RW, Injured Reserve)",
+          "Alberts Smits (D, Injured Reserve)"
         ]
       },
       "mercados": [
@@ -5193,7 +5135,8 @@
         "visita": [
           "Ryan Pulock (D, Out)",
           "Anthony Duclair (LW, Injured Reserve)",
-          "Kyle Palmieri (C, Injured Reserve)"
+          "Kyle Palmieri (C, Injured Reserve)",
+          "Alexander Romanov (D, Injured Reserve)"
         ]
       },
       "mercados": [
@@ -5345,16 +5288,6 @@
       "metricas_f9": null,
       "lesiones": null,
       "mercados": [
-        {
-          "tipo": "Resultado Final",
-          "opciones": [
-            {
-              "label": "Empate",
-              "linea": null,
-              "cuota": 2.35
-            }
-          ]
-        },
         {
           "tipo": "Total de Goles",
           "opciones": [
