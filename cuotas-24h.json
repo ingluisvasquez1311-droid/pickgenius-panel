@@ -1,788 +1,16 @@
 {
-  "actualizado_utc": "2026-12-16T00:17:12Z",
-  "actualizado_cot": "2026-12-15 19:17:12 COT",
+  "actualizado_utc": "2026-12-16T02:11:24Z",
+  "actualizado_cot": "2026-12-15 21:11:24 COT",
   "version_extractor": "v5.2-F10",
-  "total_eventos": 92,
-  "eventos_con_metricas_f9": 28,
-  "eventos_con_lesiones": 25,
+  "total_eventos": 84,
+  "eventos_con_metricas_f9": 23,
+  "eventos_con_lesiones": 20,
   "resumen_por_deporte": {
-    "Baloncesto": 28,
-    "Hockey": 10,
-    "Fútbol": 54
+    "Baloncesto": 25,
+    "Hockey": 6,
+    "Fútbol": 53
   },
   "eventos": [
-    {
-      "id": "401921137",
-      "inicio_utc": "2026-12-16T00:30:00Z",
-      "deporte": "Baloncesto",
-      "liga": "NCAA",
-      "partido": "Texas Tech Red Raiders vs Incarnate Word Cardinals",
-      "nivel_cobertura": "BALONCESTO_COMPLETO",
-      "stats": {
-        "local": {
-          "overall": "8-2",
-          "Home": "6-0",
-          "Road": "0-0",
-          "vs. Conf.": "0-0"
-        },
-        "visita": {
-          "overall": "1-10",
-          "Home": "1-1",
-          "Road": "0-9",
-          "vs. Conf.": "0-2"
-        }
-      },
-      "metricas_f9": null,
-      "lesiones": null,
-      "mercados": [
-        {
-          "tipo": "Total de Puntos",
-          "opciones": [
-            {
-              "label": "Más de 135.5",
-              "linea": 135.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Menos de 135.5",
-              "linea": 135.5,
-              "cuota": 1.9
-            }
-          ]
-        },
-        {
-          "tipo": "Total de Puntos Alternativo Seguro",
-          "opciones": [
-            {
-              "label": "Más de 131.0",
-              "linea": 131.0,
-              "cuota": 1.58
-            },
-            {
-              "label": "Menos de 140.0",
-              "linea": 140.0,
-              "cuota": 1.58
-            }
-          ]
-        },
-        {
-          "tipo": "Hándicap de Puntos",
-          "opciones": [
-            {
-              "label": "Texas Tech Red Raiders (-34.5)",
-              "linea": -34.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Incarnate Word Cardinals (+34.5)",
-              "linea": 34.5,
-              "cuota": 1.9
-            }
-          ]
-        },
-        {
-          "tipo": "Hándicap de Puntos Alternativo Seguro",
-          "opciones": [
-            {
-              "label": "Texas Tech Red Raiders (-30)",
-              "linea": -30.0,
-              "cuota": 1.55
-            },
-            {
-              "label": "Incarnate Word Cardinals (+39)",
-              "linea": 39.0,
-              "cuota": 1.55
-            }
-          ]
-        },
-        {
-          "tipo": "Puntos Equipo Local (Texas Tech Red Raiders)",
-          "opciones": [
-            {
-              "label": "Más de 85.0",
-              "linea": 85.0,
-              "cuota": 1.88
-            },
-            {
-              "label": "Menos de 85.0",
-              "linea": 85.0,
-              "cuota": 1.88
-            }
-          ]
-        },
-        {
-          "tipo": "Puntos Equipo Visita (Incarnate Word Cardinals)",
-          "opciones": [
-            {
-              "label": "Más de 50.5",
-              "linea": 50.5,
-              "cuota": 1.88
-            },
-            {
-              "label": "Menos de 50.5",
-              "linea": 50.5,
-              "cuota": 1.88
-            }
-          ]
-        },
-        {
-          "tipo": "Total de Puntos 1.ª Mitad",
-          "opciones": [
-            {
-              "label": "Más de 67.0",
-              "linea": 67.0,
-              "cuota": 1.9
-            },
-            {
-              "label": "Menos de 67.0",
-              "linea": 67.0,
-              "cuota": 1.9
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "401892933",
-      "inicio_utc": "2026-12-16T00:30:00Z",
-      "deporte": "Hockey",
-      "liga": "NHL",
-      "partido": "Detroit Red Wings vs Los Angeles Kings",
-      "nivel_cobertura": "NHL_CONTROLADO",
-      "stats": {
-        "local": {
-          "overall": "10-17-5",
-          "Home": "5-10-3",
-          "Road": "5-7-2"
-        },
-        "visita": {
-          "overall": "13-15-2",
-          "Home": "6-10-0",
-          "Road": "7-5-2"
-        }
-      },
-      "metricas_f9": {
-        "local": {
-          "gp": 32,
-          "pf": 2.56,
-          "pa": 3.28,
-          "diff": -0.7,
-          "win_pct": 0.312
-        },
-        "visita": {
-          "gp": 30,
-          "pf": 3.03,
-          "pa": 3.27,
-          "diff": -0.3,
-          "win_pct": 0.433
-        },
-        "proyeccion_local": 2.92,
-        "proyeccion_visita": 3.15,
-        "proyeccion_total": 6.07,
-        "margen_esperado_local": -0.23
-      },
-      "lesiones": {
-        "local": [
-          "John Gibson (G, Out)",
-          "Michael Rasmussen (C, Out)",
-          "Mason Appleton (C, Injured Reserve)",
-          "Sam Montembeault (G, Injured Reserve)"
-        ],
-        "visita": []
-      },
-      "mercados": [
-        {
-          "tipo": "Total de Goles",
-          "opciones": [
-            {
-              "label": "Más de 6.5",
-              "linea": 6.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Menos de 6.5",
-              "linea": 6.5,
-              "cuota": 1.9
-            }
-          ]
-        },
-        {
-          "tipo": "Total de Goles Alternativo",
-          "opciones": [
-            {
-              "label": "Más de 5.5",
-              "linea": 5.5,
-              "cuota": 1.58
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "401940752",
-      "inicio_utc": "2026-12-16T00:30:00Z",
-      "deporte": "Fútbol",
-      "liga": "Finals",
-      "partido": "América de Cali vs Once Caldas",
-      "nivel_cobertura": "ESTANDAR",
-      "stats": null,
-      "metricas_f9": null,
-      "lesiones": null,
-      "mercados": [
-        {
-          "tipo": "Resultado Final",
-          "opciones": [
-            {
-              "label": "Empate",
-              "linea": null,
-              "cuota": 3.1
-            }
-          ]
-        },
-        {
-          "tipo": "Total de Goles",
-          "opciones": [
-            {
-              "label": "Más de 2.5",
-              "linea": 2.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Menos de 2.5",
-              "linea": 2.5,
-              "cuota": 1.9
-            }
-          ]
-        },
-        {
-          "tipo": "Total de Goles Alternativo",
-          "opciones": [
-            {
-              "label": "Más de 2.0",
-              "linea": 2.0,
-              "cuota": 1.55
-            },
-            {
-              "label": "Menos de 3.5",
-              "linea": 3.5,
-              "cuota": 1.52
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "401910115",
-      "inicio_utc": "2026-12-16T01:00:00Z",
-      "deporte": "Baloncesto",
-      "liga": "NBA",
-      "partido": "Cleveland Cavaliers vs San Antonio Spurs",
-      "nivel_cobertura": "BALONCESTO_COMPLETO",
-      "stats": {
-        "local": {
-          "overall": "10-15",
-          "Home": "7-7",
-          "Road": "3-8"
-        },
-        "visita": {
-          "overall": "21-5",
-          "Home": "11-3",
-          "Road": "10-2"
-        }
-      },
-      "metricas_f9": {
-        "local": {
-          "gp": null,
-          "pf": 114.88,
-          "pa": 117.92,
-          "diff": -3.0,
-          "win_pct": 0.4
-        },
-        "visita": {
-          "gp": null,
-          "pf": 117.19,
-          "pa": 106.73,
-          "diff": 10.5,
-          "win_pct": 0.808
-        },
-        "proyeccion_local": 110.81,
-        "proyeccion_visita": 117.56,
-        "proyeccion_total": 228.37,
-        "margen_esperado_local": -6.75
-      },
-      "lesiones": {
-        "local": [
-          "Evan Mobley (C, Day-To-Day)",
-          "Nae'Qwan Tomlin (F, Out)"
-        ],
-        "visita": [
-          "Dylan Harper (G, Out)",
-          "Luke Kornet (C, Out)",
-          "Jayden Quaintance (F, Out)",
-          "De'Aaron Fox (G, Out)",
-          "Keldon Johnson (F, Out)"
-        ]
-      },
-      "mercados": [
-        {
-          "tipo": "Total de Puntos",
-          "opciones": [
-            {
-              "label": "Más de 222.5",
-              "linea": 222.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Menos de 222.5",
-              "linea": 222.5,
-              "cuota": 1.9
-            }
-          ]
-        },
-        {
-          "tipo": "Total de Puntos Alternativo Seguro",
-          "opciones": [
-            {
-              "label": "Más de 218.0",
-              "linea": 218.0,
-              "cuota": 1.58
-            },
-            {
-              "label": "Menos de 227.0",
-              "linea": 227.0,
-              "cuota": 1.58
-            }
-          ]
-        },
-        {
-          "tipo": "Hándicap de Puntos",
-          "opciones": [
-            {
-              "label": "Cleveland Cavaliers (+4.5)",
-              "linea": 4.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "San Antonio Spurs (-4.5)",
-              "linea": -4.5,
-              "cuota": 1.9
-            }
-          ]
-        },
-        {
-          "tipo": "Hándicap de Puntos Alternativo Seguro",
-          "opciones": [
-            {
-              "label": "Cleveland Cavaliers (+9)",
-              "linea": 9.0,
-              "cuota": 1.55
-            },
-            {
-              "label": "San Antonio Spurs (+0)",
-              "linea": 0.0,
-              "cuota": 1.55
-            }
-          ]
-        },
-        {
-          "tipo": "Puntos Equipo Local (Cleveland Cavaliers)",
-          "opciones": [
-            {
-              "label": "Más de 109.0",
-              "linea": 109.0,
-              "cuota": 1.88
-            },
-            {
-              "label": "Menos de 109.0",
-              "linea": 109.0,
-              "cuota": 1.88
-            }
-          ]
-        },
-        {
-          "tipo": "Puntos Equipo Visita (San Antonio Spurs)",
-          "opciones": [
-            {
-              "label": "Más de 113.5",
-              "linea": 113.5,
-              "cuota": 1.88
-            },
-            {
-              "label": "Menos de 113.5",
-              "linea": 113.5,
-              "cuota": 1.88
-            }
-          ]
-        },
-        {
-          "tipo": "Total de Puntos 1.ª Mitad",
-          "opciones": [
-            {
-              "label": "Más de 110.0",
-              "linea": 110.0,
-              "cuota": 1.9
-            },
-            {
-              "label": "Menos de 110.0",
-              "linea": 110.0,
-              "cuota": 1.9
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "401918913",
-      "inicio_utc": "2026-12-16T01:00:00Z",
-      "deporte": "Baloncesto",
-      "liga": "NCAA Femenino",
-      "partido": "Minnesota Golden Gophers vs Mercyhurst Lakers",
-      "nivel_cobertura": "BALONCESTO_COMPLETO",
-      "stats": {
-        "local": {
-          "overall": "12-0",
-          "Home": "7-0",
-          "Road": "2-0",
-          "vs. Conf.": "1-0"
-        },
-        "visita": {
-          "overall": "5-7",
-          "Home": "4-2",
-          "Road": "1-5",
-          "vs. Conf.": "0-0"
-        }
-      },
-      "metricas_f9": null,
-      "lesiones": null,
-      "mercados": [
-        {
-          "tipo": "Total de Puntos",
-          "opciones": [
-            {
-              "label": "Más de 132.5",
-              "linea": 132.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Menos de 132.5",
-              "linea": 132.5,
-              "cuota": 1.9
-            }
-          ]
-        },
-        {
-          "tipo": "Total de Puntos Alternativo Seguro",
-          "opciones": [
-            {
-              "label": "Más de 128.0",
-              "linea": 128.0,
-              "cuota": 1.58
-            },
-            {
-              "label": "Menos de 137.0",
-              "linea": 137.0,
-              "cuota": 1.58
-            }
-          ]
-        },
-        {
-          "tipo": "Hándicap de Puntos",
-          "opciones": [
-            {
-              "label": "Minnesota Golden Gophers (-42.5)",
-              "linea": -42.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Mercyhurst Lakers (+42.5)",
-              "linea": 42.5,
-              "cuota": 1.9
-            }
-          ]
-        },
-        {
-          "tipo": "Hándicap de Puntos Alternativo Seguro",
-          "opciones": [
-            {
-              "label": "Minnesota Golden Gophers (-38)",
-              "linea": -38.0,
-              "cuota": 1.55
-            },
-            {
-              "label": "Mercyhurst Lakers (+47)",
-              "linea": 47.0,
-              "cuota": 1.55
-            }
-          ]
-        },
-        {
-          "tipo": "Puntos Equipo Local (Minnesota Golden Gophers)",
-          "opciones": [
-            {
-              "label": "Más de 87.5",
-              "linea": 87.5,
-              "cuota": 1.88
-            },
-            {
-              "label": "Menos de 87.5",
-              "linea": 87.5,
-              "cuota": 1.88
-            }
-          ]
-        },
-        {
-          "tipo": "Puntos Equipo Visita (Mercyhurst Lakers)",
-          "opciones": [
-            {
-              "label": "Más de 45.0",
-              "linea": 45.0,
-              "cuota": 1.88
-            },
-            {
-              "label": "Menos de 45.0",
-              "linea": 45.0,
-              "cuota": 1.88
-            }
-          ]
-        },
-        {
-          "tipo": "Total de Puntos 1.ª Mitad",
-          "opciones": [
-            {
-              "label": "Más de 65.5",
-              "linea": 65.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Menos de 65.5",
-              "linea": 65.5,
-              "cuota": 1.9
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "401892937",
-      "inicio_utc": "2026-12-16T01:00:00Z",
-      "deporte": "Hockey",
-      "liga": "NHL",
-      "partido": "St. Louis Blues vs Winnipeg Jets",
-      "nivel_cobertura": "NHL_CONTROLADO",
-      "stats": {
-        "local": {
-          "overall": "17-14-3",
-          "Home": "12-6-1",
-          "Road": "5-8-2"
-        },
-        "visita": {
-          "overall": "16-14-5",
-          "Home": "9-6-2",
-          "Road": "7-8-3"
-        }
-      },
-      "metricas_f9": {
-        "local": {
-          "gp": 34,
-          "pf": 3.29,
-          "pa": 3.35,
-          "diff": -0.1,
-          "win_pct": 0.5
-        },
-        "visita": {
-          "gp": 35,
-          "pf": 3.11,
-          "pa": 3.23,
-          "diff": -0.1,
-          "win_pct": 0.457
-        },
-        "proyeccion_local": 3.26,
-        "proyeccion_visita": 3.23,
-        "proyeccion_total": 6.49,
-        "margen_esperado_local": 0.03
-      },
-      "lesiones": {
-        "local": [
-          "Robert Thomas (C, Out)",
-          "Tyler Tucker (D, Injured Reserve)",
-          "Dillon Dube (C, Injured Reserve)"
-        ],
-        "visita": [
-          "Dylan DeMelo (D, Injured Reserve)"
-        ]
-      },
-      "mercados": [
-        {
-          "tipo": "Total de Goles",
-          "opciones": [
-            {
-              "label": "Más de 6.5",
-              "linea": 6.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Menos de 6.5",
-              "linea": 6.5,
-              "cuota": 1.9
-            }
-          ]
-        },
-        {
-          "tipo": "Total de Goles Alternativo",
-          "opciones": [
-            {
-              "label": "Más de 5.5",
-              "linea": 5.5,
-              "cuota": 1.58
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "401892938",
-      "inicio_utc": "2026-12-16T01:00:00Z",
-      "deporte": "Hockey",
-      "liga": "NHL",
-      "partido": "Nashville Predators vs Seattle Kraken",
-      "nivel_cobertura": "NHL_CONTROLADO",
-      "stats": {
-        "local": {
-          "overall": "17-9-7",
-          "Home": "8-5-3",
-          "Road": "9-4-4"
-        },
-        "visita": {
-          "overall": "14-13-4",
-          "Home": "9-7-2",
-          "Road": "5-6-2"
-        }
-      },
-      "metricas_f9": {
-        "local": {
-          "gp": 33,
-          "pf": 3.27,
-          "pa": 2.94,
-          "diff": 0.4,
-          "win_pct": 0.515
-        },
-        "visita": {
-          "gp": 31,
-          "pf": 3.26,
-          "pa": 3.61,
-          "diff": -0.3,
-          "win_pct": 0.452
-        },
-        "proyeccion_local": 3.44,
-        "proyeccion_visita": 3.1,
-        "proyeccion_total": 6.54,
-        "margen_esperado_local": 0.34
-      },
-      "lesiones": {
-        "local": [],
-        "visita": [
-          "Mackie Samoskevich (RW, Injured Reserve)",
-          "Berkly Catton (C, Injured Reserve)"
-        ]
-      },
-      "mercados": [
-        {
-          "tipo": "Total de Goles",
-          "opciones": [
-            {
-              "label": "Más de 6.5",
-              "linea": 6.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Menos de 6.5",
-              "linea": 6.5,
-              "cuota": 1.9
-            }
-          ]
-        },
-        {
-          "tipo": "Total de Goles Alternativo",
-          "opciones": [
-            {
-              "label": "Más de 5.5",
-              "linea": 5.5,
-              "cuota": 1.58
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "401892939",
-      "inicio_utc": "2026-12-16T01:00:00Z",
-      "deporte": "Hockey",
-      "liga": "NHL",
-      "partido": "Minnesota Wild vs Toronto Maple Leafs",
-      "nivel_cobertura": "NHL_CONTROLADO",
-      "stats": {
-        "local": {
-          "overall": "22-7-6",
-          "Home": "8-2-3",
-          "Road": "14-5-3"
-        },
-        "visita": {
-          "overall": "12-17-5",
-          "Home": "6-12-2",
-          "Road": "6-5-3"
-        }
-      },
-      "metricas_f9": {
-        "local": {
-          "gp": 35,
-          "pf": 3.51,
-          "pa": 2.57,
-          "diff": 0.9,
-          "win_pct": 0.629
-        },
-        "visita": {
-          "gp": 34,
-          "pf": 2.97,
-          "pa": 3.35,
-          "diff": -0.4,
-          "win_pct": 0.353
-        },
-        "proyeccion_local": 3.43,
-        "proyeccion_visita": 2.77,
-        "proyeccion_total": 6.2,
-        "margen_esperado_local": 0.66
-      },
-      "lesiones": {
-        "local": [
-          "Yakov Trenin (C, Injured Reserve)",
-          "Kirill Kaprizov (LW, Injured Reserve)"
-        ],
-        "visita": [
-          "Chris Tanev (D, Injured Reserve)",
-          "Marshall Rifai (D, Injured Reserve)",
-          "Cade Webber (D, Injured Reserve)",
-          "Elvis Merzlikins (G, Injured Reserve)",
-          "William Villeneuve (D, Injured Reserve)"
-        ]
-      },
-      "mercados": [
-        {
-          "tipo": "Total de Goles",
-          "opciones": [
-            {
-              "label": "Más de 5.5",
-              "linea": 5.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Menos de 5.5",
-              "linea": 5.5,
-              "cuota": 1.9
-            }
-          ]
-        }
-      ]
-    },
     {
       "id": "401921744",
       "inicio_utc": "2026-12-16T02:00:00Z",
@@ -790,6 +18,12 @@
       "liga": "NCAA",
       "partido": "BYU Cougars vs Weber State Wildcats",
       "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/ncaa/500/252.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/ncaa/500/2692.png",
+        "color_local": "#0047ba",
+        "color_visita": "#18005a"
+      },
       "stats": {
         "local": {
           "overall": "9-2",
@@ -806,113 +40,7 @@
       },
       "metricas_f9": null,
       "lesiones": null,
-      "mercados": [
-        {
-          "tipo": "Total de Puntos",
-          "opciones": [
-            {
-              "label": "Más de 171.5",
-              "linea": 171.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Menos de 171.5",
-              "linea": 171.5,
-              "cuota": 1.9
-            }
-          ]
-        },
-        {
-          "tipo": "Total de Puntos Alternativo Seguro",
-          "opciones": [
-            {
-              "label": "Más de 167.0",
-              "linea": 167.0,
-              "cuota": 1.58
-            },
-            {
-              "label": "Menos de 176.0",
-              "linea": 176.0,
-              "cuota": 1.58
-            }
-          ]
-        },
-        {
-          "tipo": "Hándicap de Puntos",
-          "opciones": [
-            {
-              "label": "BYU Cougars (-34.5)",
-              "linea": -34.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Weber State Wildcats (+34.5)",
-              "linea": 34.5,
-              "cuota": 1.9
-            }
-          ]
-        },
-        {
-          "tipo": "Hándicap de Puntos Alternativo Seguro",
-          "opciones": [
-            {
-              "label": "BYU Cougars (-30)",
-              "linea": -30.0,
-              "cuota": 1.55
-            },
-            {
-              "label": "Weber State Wildcats (+39)",
-              "linea": 39.0,
-              "cuota": 1.55
-            }
-          ]
-        },
-        {
-          "tipo": "Puntos Equipo Local (BYU Cougars)",
-          "opciones": [
-            {
-              "label": "Más de 103.0",
-              "linea": 103.0,
-              "cuota": 1.88
-            },
-            {
-              "label": "Menos de 103.0",
-              "linea": 103.0,
-              "cuota": 1.88
-            }
-          ]
-        },
-        {
-          "tipo": "Puntos Equipo Visita (Weber State Wildcats)",
-          "opciones": [
-            {
-              "label": "Más de 68.5",
-              "linea": 68.5,
-              "cuota": 1.88
-            },
-            {
-              "label": "Menos de 68.5",
-              "linea": 68.5,
-              "cuota": 1.88
-            }
-          ]
-        },
-        {
-          "tipo": "Total de Puntos 1.ª Mitad",
-          "opciones": [
-            {
-              "label": "Más de 85.0",
-              "linea": 85.0,
-              "cuota": 1.9
-            },
-            {
-              "label": "Menos de 85.0",
-              "linea": 85.0,
-              "cuota": 1.9
-            }
-          ]
-        }
-      ]
+      "mercados": []
     },
     {
       "id": "401892940",
@@ -921,6 +49,12 @@
       "liga": "NHL",
       "partido": "Utah Mammoth vs New York Islanders",
       "nivel_cobertura": "NHL_CONTROLADO",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/uta.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyi.png",
+        "color_local": "#000000",
+        "color_visita": "#00529b"
+      },
       "stats": {
         "local": {
           "overall": "19-13-3",
@@ -965,33 +99,7 @@
           "Kyle Palmieri (C, Injured Reserve)"
         ]
       },
-      "mercados": [
-        {
-          "tipo": "Total de Goles",
-          "opciones": [
-            {
-              "label": "Más de 6.5",
-              "linea": 6.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Menos de 6.5",
-              "linea": 6.5,
-              "cuota": 1.9
-            }
-          ]
-        },
-        {
-          "tipo": "Total de Goles Alternativo",
-          "opciones": [
-            {
-              "label": "Más de 5.5",
-              "linea": 5.5,
-              "cuota": 1.58
-            }
-          ]
-        }
-      ]
+      "mercados": []
     },
     {
       "id": "401892941",
@@ -1000,6 +108,12 @@
       "liga": "NHL",
       "partido": "Dallas Stars vs Washington Capitals",
       "nivel_cobertura": "NHL_CONTROLADO",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/dal.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wsh.png",
+        "color_local": "#20864c",
+        "color_visita": "#d71830"
+      },
       "stats": {
         "local": {
           "overall": "20-9-2",
@@ -1069,6 +183,12 @@
       "liga": "NBA",
       "partido": "Portland Trail Blazers vs Denver Nuggets",
       "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
+        "color_local": "#e03a3e",
+        "color_visita": "#0e2240"
+      },
       "stats": {
         "local": {
           "overall": "15-10",
@@ -1118,13 +238,13 @@
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 234.5",
-              "linea": 234.5,
+              "label": "Más de 235.5",
+              "linea": 235.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 234.5",
-              "linea": 234.5,
+              "label": "Menos de 235.5",
+              "linea": 235.5,
               "cuota": 1.9
             }
           ]
@@ -1133,13 +253,13 @@
           "tipo": "Total de Puntos Alternativo Seguro",
           "opciones": [
             {
-              "label": "Más de 230.0",
-              "linea": 230.0,
+              "label": "Más de 231.0",
+              "linea": 231.0,
               "cuota": 1.58
             },
             {
-              "label": "Menos de 239.0",
-              "linea": 239.0,
+              "label": "Menos de 240.0",
+              "linea": 240.0,
               "cuota": 1.58
             }
           ]
@@ -1148,13 +268,13 @@
           "tipo": "Hándicap de Puntos",
           "opciones": [
             {
-              "label": "Portland Trail Blazers (+2.5)",
-              "linea": 2.5,
+              "label": "Portland Trail Blazers (+3.5)",
+              "linea": 3.5,
               "cuota": 1.9
             },
             {
-              "label": "Denver Nuggets (-2.5)",
-              "linea": -2.5,
+              "label": "Denver Nuggets (-3.5)",
+              "linea": -3.5,
               "cuota": 1.9
             }
           ]
@@ -1163,13 +283,13 @@
           "tipo": "Hándicap de Puntos Alternativo Seguro",
           "opciones": [
             {
-              "label": "Portland Trail Blazers (+7)",
-              "linea": 7.0,
+              "label": "Portland Trail Blazers (+8)",
+              "linea": 8.0,
               "cuota": 1.55
             },
             {
-              "label": "Denver Nuggets (+2)",
-              "linea": 2.0,
+              "label": "Denver Nuggets (+1)",
+              "linea": 1.0,
               "cuota": 1.55
             }
           ]
@@ -1193,13 +313,13 @@
           "tipo": "Puntos Equipo Visita (Denver Nuggets)",
           "opciones": [
             {
-              "label": "Más de 118.5",
-              "linea": 118.5,
+              "label": "Más de 119.5",
+              "linea": 119.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 118.5",
-              "linea": 118.5,
+              "label": "Menos de 119.5",
+              "linea": 119.5,
               "cuota": 1.88
             }
           ]
@@ -1208,13 +328,13 @@
           "tipo": "Total de Puntos 1.ª Mitad",
           "opciones": [
             {
-              "label": "Más de 116.0",
-              "linea": 116.0,
+              "label": "Más de 116.5",
+              "linea": 116.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 116.0",
-              "linea": 116.0,
+              "label": "Menos de 116.5",
+              "linea": 116.5,
               "cuota": 1.9
             }
           ]
@@ -1228,6 +348,12 @@
       "liga": "Regular Season",
       "partido": "Gamba Osaka vs Kashiwa Reysol",
       "nivel_cobertura": "ESTANDAR",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/7102.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/soccer/500/7476.png",
+        "color_local": "#0105bc",
+        "color_visita": "#000000"
+      },
       "stats": {
         "local": {
           "All Splits": "4-7-7"
@@ -1288,6 +414,12 @@
       "liga": "Regular Season",
       "partido": "Kashima Antlers vs Machida Zelvia",
       "nivel_cobertura": "ESTANDAR",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/7115.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/soccer/500/22167.png",
+        "color_local": "#EF0107",
+        "color_visita": "#000000"
+      },
       "stats": {
         "local": {
           "All Splits": "7-4-7"
@@ -1348,6 +480,12 @@
       "liga": "Regular Season",
       "partido": "Chennaiyin FC vs Inter Kashi",
       "nivel_cobertura": "ESTANDAR",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/18000.png",
+        "logo_visita": "",
+        "color_local": "#000000",
+        "color_visita": "#000000"
+      },
       "stats": {
         "local": {
           "All Splits": "4-3-2"
@@ -1393,6 +531,12 @@
       "liga": "2026 27 South African Premiership",
       "partido": "Richards Bay FC vs Orlando Pirates",
       "nivel_cobertura": "ESTANDAR",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/18825.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/soccer/500/7085.png",
+        "color_local": "#000000",
+        "color_visita": "#000000"
+      },
       "stats": {
         "local": {
           "All Splits": "1-4-6"
@@ -1410,7 +554,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 4.0
+              "cuota": 4.1
             }
           ]
         },
@@ -1453,6 +597,12 @@
       "liga": "5Th Round",
       "partido": "Vianense vs Mafra",
       "nivel_cobertura": "ESTANDAR",
+      "visual": {
+        "logo_local": "",
+        "logo_visita": "",
+        "color_local": "#000000",
+        "color_visita": "#000000"
+      },
       "stats": null,
       "metricas_f9": null,
       "lesiones": null,
@@ -1506,6 +656,12 @@
       "liga": "Regular Season",
       "partido": "Odisha FC vs Sporting Club Delhi",
       "nivel_cobertura": "ESTANDAR",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/17998.png",
+        "logo_visita": "",
+        "color_local": "#000000",
+        "color_visita": "#000000"
+      },
       "stats": {
         "local": {
           "All Splits": "0-2-4"
@@ -1566,6 +722,12 @@
       "liga": "2026 27 Saudi Pro League",
       "partido": "Al Fateh vs Al Kholood",
       "nivel_cobertura": "ESTANDAR",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/13033.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/soccer/500/22028.png",
+        "color_local": "#26ba09",
+        "color_visita": "#008000"
+      },
       "stats": {
         "local": {
           "All Splits": "2-3-10"
@@ -1626,6 +788,12 @@
       "liga": "2026 27 Saudi Pro League",
       "partido": "Al Shabab vs Neom SC",
       "nivel_cobertura": "ESTANDAR",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/793.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/soccer/500/130899.png",
+        "color_local": "#FFAC1C",
+        "color_visita": "#259EEE"
+      },
       "stats": {
         "local": {
           "All Splits": "5-5-4"
@@ -1686,6 +854,12 @@
       "liga": "Final",
       "partido": "Paris Saint-Germain vs Mamelodi Sundowns",
       "nivel_cobertura": "ESTANDAR",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/soccer/500/7084.png",
+        "color_local": "#011F68",
+        "color_visita": "#ffd700"
+      },
       "stats": null,
       "metricas_f9": null,
       "lesiones": null,
@@ -1724,6 +898,12 @@
       "liga": "2026 27 Saudi Pro League",
       "partido": "Al Fayha vs Al Nassr",
       "nivel_cobertura": "ESTANDAR",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/21827.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/soccer/500/817.png",
+        "color_local": "#fa8228",
+        "color_visita": "#f7f316"
+      },
       "stats": {
         "local": {
           "All Splits": "3-6-6"
@@ -1769,6 +949,12 @@
       "liga": "2026 27 South African Premiership",
       "partido": "Polokwane City FC vs Golden Arrows",
       "nivel_cobertura": "ESTANDAR",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/7099.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/soccer/500/7077.png",
+        "color_local": "#ff7f00",
+        "color_visita": "#008000"
+      },
       "stats": {
         "local": {
           "All Splits": "1-5-5"
@@ -1814,6 +1000,12 @@
       "liga": "NCAA Femenino",
       "partido": "Texas Longhorns vs Little Rock Trojans",
       "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/ncaa/500/2031.png",
+        "color_local": "#af5c37",
+        "color_visita": "#AD0000"
+      },
       "stats": {
         "local": {
           "overall": "12-0",
@@ -1839,6 +1031,12 @@
       "liga": "Regular Season",
       "partido": "Atromitos vs AEK Athens",
       "nivel_cobertura": "ESTANDAR",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/6790.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/soccer/500/887.png",
+        "color_local": "#000000",
+        "color_visita": "#ffff00"
+      },
       "stats": {
         "local": {
           "All Splits": "1-4-8"
@@ -1899,6 +1097,12 @@
       "liga": "Second Round",
       "partido": "GVVV vs Feyenoord Rotterdam",
       "nivel_cobertura": "ESTANDAR",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/9987.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
+        "color_local": "#0000ff",
+        "color_visita": "#ef2f24"
+      },
       "stats": null,
       "metricas_f9": null,
       "lesiones": null,
@@ -1937,6 +1141,12 @@
       "liga": "Round Of 32",
       "partido": "Castellón vs Albacete",
       "nivel_cobertura": "ESTANDAR",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/4438.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/soccer/500/2737.png",
+        "color_local": "#000000",
+        "color_visita": "#BC0814"
+      },
       "stats": null,
       "metricas_f9": null,
       "lesiones": null,
@@ -1990,6 +1200,12 @@
       "liga": "Round Of 32",
       "partido": "Girona vs Alavés",
       "nivel_cobertura": "ESTANDAR",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/9812.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
+        "color_local": "#C60000",
+        "color_visita": "#0000ff"
+      },
       "stats": null,
       "metricas_f9": null,
       "lesiones": null,
@@ -2043,6 +1259,12 @@
       "liga": "Round Of 32",
       "partido": "Reus FC Reddis vs Real Sociedad",
       "nivel_cobertura": "ESTANDAR",
+      "visual": {
+        "logo_local": "",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+        "color_local": "#000000",
+        "color_visita": "#3366CC"
+      },
       "stats": null,
       "metricas_f9": null,
       "lesiones": null,
@@ -2081,6 +1303,12 @@
       "liga": "5Th Round",
       "partido": "Maritimo vs Lusitania",
       "nivel_cobertura": "ESTANDAR",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/552.png",
+        "logo_visita": "",
+        "color_local": "#008222",
+        "color_visita": "#000000"
+      },
       "stats": null,
       "metricas_f9": null,
       "lesiones": null,
@@ -2134,6 +1362,12 @@
       "liga": "League Phase",
       "partido": "Aston Villa vs Sheffield United",
       "nivel_cobertura": "ESTANDAR",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/20707.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/soccer/500/21038.png",
+        "color_local": "#7A003C",
+        "color_visita": "#f42727"
+      },
       "stats": {
         "local": {
           "All Splits": "3-1-1"
@@ -2153,6 +1387,12 @@
       "liga": "League Phase",
       "partido": "Birmingham City vs Nottingham Forest",
       "nivel_cobertura": "ESTANDAR",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/19968.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/soccer/500/21070.png",
+        "color_local": "#0000fa",
+        "color_visita": "#f42727"
+      },
       "stats": {
         "local": {
           "All Splits": "2-1-2"
@@ -2172,6 +1412,12 @@
       "liga": "League Phase",
       "partido": "Burnley vs Liverpool",
       "nivel_cobertura": "ESTANDAR",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/21048.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/soccer/500/19971.png",
+        "color_local": "#8bd3f5",
+        "color_visita": "#dc0714"
+      },
       "stats": {
         "local": {
           "All Splits": "1-0-4"
@@ -2191,6 +1437,12 @@
       "liga": "League Phase",
       "partido": "Crystal Palace vs Wolverhampton",
       "nivel_cobertura": "ESTANDAR",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/21037.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/soccer/500/21042.png",
+        "color_local": "#0055a5",
+        "color_visita": "#fdb913"
+      },
       "stats": {
         "local": {
           "All Splits": "2-1-2"
@@ -2210,6 +1462,12 @@
       "liga": "League Phase",
       "partido": "Ipswich Town vs Tottenham Hotspur",
       "nivel_cobertura": "ESTANDAR",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/21068.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/soccer/500/20062.png",
+        "color_local": "#0000fa",
+        "color_visita": "#ffffff"
+      },
       "stats": {
         "local": {
           "All Splits": "2-1-2"
@@ -2229,6 +1487,12 @@
       "liga": "League Phase",
       "partido": "Leicester City vs Charlton Athletic",
       "nivel_cobertura": "ESTANDAR",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/21036.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/soccer/500/21035.png",
+        "color_local": "#0202fb",
+        "color_visita": "#000000"
+      },
       "stats": {
         "local": {
           "All Splits": "0-2-3"
@@ -2248,6 +1512,12 @@
       "liga": "League Phase",
       "partido": "London City Lionesses vs Bristol City",
       "nivel_cobertura": "ESTANDAR",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/21053.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/soccer/500/19974.png",
+        "color_local": "#8bb8e8",
+        "color_visita": "#C8142F"
+      },
       "stats": {
         "local": {
           "All Splits": "4-0-1"
@@ -2267,6 +1537,12 @@
       "liga": "League Phase",
       "partido": "Newcastle United vs Manchester United",
       "nivel_cobertura": "ESTANDAR",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/21076.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/soccer/500/20061.png",
+        "color_local": "#231F20",
+        "color_visita": "#DA020E"
+      },
       "stats": {
         "local": {
           "All Splits": "1-0-4"
@@ -2286,6 +1562,12 @@
       "liga": "League Phase",
       "partido": "Southampton vs Brighton & Hove Albion",
       "nivel_cobertura": "ESTANDAR",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/21039.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/soccer/500/19976.png",
+        "color_local": "#ED1A3B",
+        "color_visita": "#0000ff"
+      },
       "stats": {
         "local": {
           "All Splits": "1-2-2"
@@ -2305,6 +1587,12 @@
       "liga": "League Phase",
       "partido": "Sunderland vs Everton",
       "nivel_cobertura": "ESTANDAR",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/21060.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/soccer/500/19972.png",
+        "color_local": "#EB172B",
+        "color_visita": "#0000ff"
+      },
       "stats": {
         "local": {
           "All Splits": "3-0-2"
@@ -2324,6 +1612,12 @@
       "liga": "League Phase",
       "partido": "Watford vs West Ham United",
       "nivel_cobertura": "ESTANDAR",
+      "visual": {
+        "logo_local": "",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/soccer/500/19975.png",
+        "color_local": "#ffff00",
+        "color_visita": "#60223B"
+      },
       "stats": {
         "local": {
           "All Splits": "0-1-4"
@@ -2343,6 +1637,12 @@
       "liga": "2026 27 Spanish Liga F",
       "partido": "Tenerife vs Alavés",
       "nivel_cobertura": "ESTANDAR",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/131393.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/soccer/500/21378.png",
+        "color_local": "#008bc4",
+        "color_visita": "#0000ff"
+      },
       "stats": {
         "local": {
           "All Splits": "5-3-5"
@@ -2362,6 +1662,12 @@
       "liga": "Second Round",
       "partido": "HSV Hoek vs AZ Alkmaar",
       "nivel_cobertura": "ESTANDAR",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/18836.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
+        "color_local": "#000000",
+        "color_visita": "#ef2f24"
+      },
       "stats": null,
       "metricas_f9": null,
       "lesiones": null,
@@ -2400,6 +1706,12 @@
       "liga": "Quarterfinals",
       "partido": "Crystal Palace vs Sunderland",
       "nivel_cobertura": "ESTANDAR",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+        "color_local": "#0202fb",
+        "color_visita": "#EB172B"
+      },
       "stats": null,
       "metricas_f9": null,
       "lesiones": null,
@@ -2453,6 +1765,12 @@
       "liga": "Quarterfinals",
       "partido": "Liverpool vs AFC Bournemouth",
       "nivel_cobertura": "ESTANDAR",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+        "color_local": "#d11317",
+        "color_visita": "#f42727"
+      },
       "stats": null,
       "metricas_f9": null,
       "lesiones": null,
@@ -2506,6 +1824,12 @@
       "liga": "League Phase",
       "partido": "Bayern Munich vs Barcelona",
       "nivel_cobertura": "ESTANDAR",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/20103.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/soccer/500/20091.png",
+        "color_local": "#C8142F",
+        "color_visita": "#c00000"
+      },
       "stats": {
         "local": {
           "All Splits": "3-2-0"
@@ -2551,6 +1875,12 @@
       "liga": "League Phase",
       "partido": "HB Køge vs Benfica",
       "nivel_cobertura": "ESTANDAR",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/21127.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/soccer/500/20830.png",
+        "color_local": "#0068B3",
+        "color_visita": "#ca281d"
+      },
       "stats": {
         "local": {
           "All Splits": "1-1-3"
@@ -2596,6 +1926,12 @@
       "liga": "League Phase",
       "partido": "Internazionale vs Arsenal",
       "nivel_cobertura": "ESTANDAR",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/131635.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/soccer/500/19973.png",
+        "color_local": "#00239c",
+        "color_visita": "#EF0107"
+      },
       "stats": {
         "local": {
           "All Splits": "1-1-3"
@@ -2641,6 +1977,12 @@
       "liga": "League Phase",
       "partido": "Manchester City vs Austria Vienna",
       "nivel_cobertura": "ESTANDAR",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/19257.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/soccer/500/131643.png",
+        "color_local": "#5CBFEB",
+        "color_visita": "#745692"
+      },
       "stats": {
         "local": {
           "All Splits": "2-3-0"
@@ -2686,6 +2028,12 @@
       "liga": "League Phase",
       "partido": "OL Lyonnes vs BK Häcken",
       "nivel_cobertura": "ESTANDAR",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/19256.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/soccer/500/21124.png",
+        "color_local": "#ffffff",
+        "color_visita": "#F7EE09"
+      },
       "stats": {
         "local": {
           "All Splits": "4-1-0"
@@ -2731,6 +2079,12 @@
       "liga": "League Phase",
       "partido": "OH Leuven vs Chelsea",
       "nivel_cobertura": "ESTANDAR",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/131423.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/soccer/500/19970.png",
+        "color_local": "#601870",
+        "color_visita": "#0000dd"
+      },
       "stats": {
         "local": {
           "All Splits": "0-2-3"
@@ -2776,6 +2130,12 @@
       "liga": "League Phase",
       "partido": "Paris Saint-Germain vs Juventus",
       "nivel_cobertura": "ESTANDAR",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/19258.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/soccer/500/20092.png",
+        "color_local": "#00003e",
+        "color_visita": "#181A21"
+      },
       "stats": {
         "local": {
           "All Splits": "1-2-2"
@@ -2821,6 +2181,12 @@
       "liga": "League Phase",
       "partido": "Roma vs Real Madrid",
       "nivel_cobertura": "ESTANDAR",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/21685.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/soccer/500/21128.png",
+        "color_local": "#990a2c",
+        "color_visita": "#ffffff"
+      },
       "stats": {
         "local": {
           "All Splits": "2-1-2"
@@ -2840,6 +2206,12 @@
       "liga": "League Phase",
       "partido": "Servette vs Paris FC",
       "nivel_cobertura": "ESTANDAR",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/20835.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/soccer/500/21640.png",
+        "color_local": "#65202F",
+        "color_visita": "#000000"
+      },
       "stats": {
         "local": {
           "All Splits": "1-0-4"
@@ -2885,6 +2257,12 @@
       "liga": "Round Of 32",
       "partido": "Arosa vs Atlético Madrid",
       "nivel_cobertura": "ESTANDAR",
+      "visual": {
+        "logo_local": "",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+        "color_local": "#000000",
+        "color_visita": "#ca3624"
+      },
       "stats": null,
       "metricas_f9": null,
       "lesiones": null,
@@ -2923,6 +2301,12 @@
       "liga": "Round Of 32",
       "partido": "Mirandés vs Deportivo",
       "nivel_cobertura": "ESTANDAR",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/4515.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
+        "color_local": "#000000",
+        "color_visita": "#3366CC"
+      },
       "stats": null,
       "metricas_f9": null,
       "lesiones": null,
@@ -2976,6 +2360,12 @@
       "liga": "Round Of 32",
       "partido": "Rayo Majadahonda vs Osasuna",
       "nivel_cobertura": "ESTANDAR",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/9028.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
+        "color_local": "#000000",
+        "color_visita": "#cd0000"
+      },
       "stats": null,
       "metricas_f9": null,
       "lesiones": null,
@@ -3029,6 +2419,12 @@
       "liga": "Round Of 32",
       "partido": "Sant Andreu vs Valencia",
       "nivel_cobertura": "ESTANDAR",
+      "visual": {
+        "logo_local": "",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
+        "color_local": "#000000",
+        "color_visita": "#ffffff"
+      },
       "stats": null,
       "metricas_f9": null,
       "lesiones": null,
@@ -3039,7 +2435,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 3.65
+              "cuota": 3.6
             }
           ]
         },
@@ -3082,6 +2478,12 @@
       "liga": "Round Of 16",
       "partido": "Napoli vs Fiorentina",
       "nivel_cobertura": "ESTANDAR",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
+        "color_local": "#0677d2",
+        "color_visita": "#4c1d84"
+      },
       "stats": null,
       "metricas_f9": null,
       "lesiones": null,
@@ -3135,6 +2537,12 @@
       "liga": "Second Round",
       "partido": "PSV Eindhoven vs Vitesse",
       "nivel_cobertura": "ESTANDAR",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/soccer/500/154.png",
+        "color_local": "#ef2f24",
+        "color_visita": "#FCEE33"
+      },
       "stats": null,
       "metricas_f9": null,
       "lesiones": null,
@@ -3145,7 +2553,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 12.0
+              "cuota": 14.0
             }
           ]
         },
@@ -3173,6 +2581,12 @@
       "liga": "2026 Club Friendly",
       "partido": "Atlético de San Luis vs Atlante",
       "nivel_cobertura": "ESTANDAR",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/15720.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/soccer/500/226.png",
+        "color_local": "#EF0107",
+        "color_visita": "#022789"
+      },
       "stats": null,
       "metricas_f9": null,
       "lesiones": null,
@@ -3185,6 +2599,12 @@
       "liga": "5Th Round",
       "partido": "Sporting CP vs Atlético CP",
       "nivel_cobertura": "ESTANDAR",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
+        "logo_visita": "",
+        "color_local": "#008127",
+        "color_visita": "#000000"
+      },
       "stats": null,
       "metricas_f9": null,
       "lesiones": null,
@@ -3197,6 +2617,12 @@
       "liga": "Playoffs",
       "partido": "Mineros Potosí vs ABB",
       "nivel_cobertura": "ESTANDAR",
+      "visual": {
+        "logo_local": "",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/soccer/500/130875.png",
+        "color_local": "#000000",
+        "color_visita": "#000000"
+      },
       "stats": null,
       "metricas_f9": null,
       "lesiones": null,
@@ -3209,6 +2635,12 @@
       "liga": "NCAA Femenino",
       "partido": "Ohio State Buckeyes vs Miami (OH) RedHawks",
       "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/ncaa/500/194.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/ncaa/500/193.png",
+        "color_local": "#ba0c2f",
+        "color_visita": "#c41230"
+      },
       "stats": {
         "local": {
           "overall": "10-2",
@@ -3234,6 +2666,12 @@
       "liga": "NBA",
       "partido": "Boston Celtics vs Washington Wizards",
       "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
+        "color_local": "#008348",
+        "color_visita": "#e31837"
+      },
       "stats": {
         "local": {
           "overall": "18-8",
@@ -3283,13 +2721,13 @@
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 217.5",
-              "linea": 217.5,
+              "label": "Más de 216.5",
+              "linea": 216.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 217.5",
-              "linea": 217.5,
+              "label": "Menos de 216.5",
+              "linea": 216.5,
               "cuota": 1.9
             }
           ]
@@ -3298,13 +2736,13 @@
           "tipo": "Total de Puntos Alternativo Seguro",
           "opciones": [
             {
-              "label": "Más de 213.0",
-              "linea": 213.0,
+              "label": "Más de 212.0",
+              "linea": 212.0,
               "cuota": 1.58
             },
             {
-              "label": "Menos de 222.0",
-              "linea": 222.0,
+              "label": "Menos de 221.0",
+              "linea": 221.0,
               "cuota": 1.58
             }
           ]
@@ -3343,13 +2781,13 @@
           "tipo": "Puntos Equipo Local (Boston Celtics)",
           "opciones": [
             {
-              "label": "Más de 114.5",
-              "linea": 114.5,
+              "label": "Más de 114.0",
+              "linea": 114.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 114.5",
-              "linea": 114.5,
+              "label": "Menos de 114.0",
+              "linea": 114.0,
               "cuota": 1.88
             }
           ]
@@ -3358,13 +2796,13 @@
           "tipo": "Puntos Equipo Visita (Washington Wizards)",
           "opciones": [
             {
-              "label": "Más de 103.0",
-              "linea": 103.0,
+              "label": "Más de 102.5",
+              "linea": 102.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 103.0",
-              "linea": 103.0,
+              "label": "Menos de 102.5",
+              "linea": 102.5,
               "cuota": 1.88
             }
           ]
@@ -3373,13 +2811,13 @@
           "tipo": "Total de Puntos 1.ª Mitad",
           "opciones": [
             {
-              "label": "Más de 107.5",
-              "linea": 107.5,
+              "label": "Más de 107.0",
+              "linea": 107.0,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 107.5",
-              "linea": 107.5,
+              "label": "Menos de 107.0",
+              "linea": 107.0,
               "cuota": 1.9
             }
           ]
@@ -3393,6 +2831,12 @@
       "liga": "NBA",
       "partido": "Charlotte Hornets vs LA Clippers",
       "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
+        "color_local": "#008ca8",
+        "color_visita": "#12173f"
+      },
       "stats": {
         "local": {
           "overall": "7-17",
@@ -3470,13 +2914,13 @@
           "tipo": "Hándicap de Puntos",
           "opciones": [
             {
-              "label": "Charlotte Hornets (-2.5)",
-              "linea": -2.5,
+              "label": "Charlotte Hornets (-3.5)",
+              "linea": -3.5,
               "cuota": 1.9
             },
             {
-              "label": "LA Clippers (+2.5)",
-              "linea": 2.5,
+              "label": "LA Clippers (+3.5)",
+              "linea": 3.5,
               "cuota": 1.9
             }
           ]
@@ -3485,13 +2929,13 @@
           "tipo": "Hándicap de Puntos Alternativo Seguro",
           "opciones": [
             {
-              "label": "Charlotte Hornets (+2)",
-              "linea": 2.0,
+              "label": "Charlotte Hornets (+1)",
+              "linea": 1.0,
               "cuota": 1.55
             },
             {
-              "label": "LA Clippers (+7)",
-              "linea": 7.0,
+              "label": "LA Clippers (+8)",
+              "linea": 8.0,
               "cuota": 1.55
             }
           ]
@@ -3500,13 +2944,13 @@
           "tipo": "Puntos Equipo Local (Charlotte Hornets)",
           "opciones": [
             {
-              "label": "Más de 107.5",
-              "linea": 107.5,
+              "label": "Más de 108.0",
+              "linea": 108.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 107.5",
-              "linea": 107.5,
+              "label": "Menos de 108.0",
+              "linea": 108.0,
               "cuota": 1.88
             }
           ]
@@ -3515,13 +2959,13 @@
           "tipo": "Puntos Equipo Visita (LA Clippers)",
           "opciones": [
             {
-              "label": "Más de 105.0",
-              "linea": 105.0,
+              "label": "Más de 104.5",
+              "linea": 104.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 105.0",
-              "linea": 105.0,
+              "label": "Menos de 104.5",
+              "linea": 104.5,
               "cuota": 1.88
             }
           ]
@@ -3550,6 +2994,12 @@
       "liga": "NBA",
       "partido": "Detroit Pistons vs Phoenix Suns",
       "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
+        "color_local": "#1d428a",
+        "color_visita": "#29127a"
+      },
       "stats": {
         "local": {
           "overall": "15-10",
@@ -3712,6 +3162,12 @@
       "liga": "NBA",
       "partido": "Indiana Pacers vs Golden State Warriors",
       "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
+        "color_local": "#0c2340",
+        "color_visita": "#fdb927"
+      },
       "stats": {
         "local": {
           "overall": "10-15",
@@ -3873,6 +3329,12 @@
       "liga": "NBA",
       "partido": "Orlando Magic vs Cleveland Cavaliers",
       "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
+        "color_local": "#0150b5",
+        "color_visita": "#860038"
+      },
       "stats": {
         "local": {
           "overall": "13-11",
@@ -3914,7 +3376,6 @@
           "Izaiyah Nelson (F, Out)"
         ],
         "visita": [
-          "Evan Mobley (C, Day-To-Day)",
           "Nae'Qwan Tomlin (F, Out)"
         ]
       },
@@ -3927,6 +3388,12 @@
       "liga": "NCAA",
       "partido": "Miami Hurricanes vs Alcorn State Braves",
       "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/ncaa/500/2016.png",
+        "color_local": "#f47423",
+        "color_visita": "#4b0058"
+      },
       "stats": {
         "local": {
           "overall": "9-3",
@@ -4058,6 +3525,12 @@
       "liga": "NCAA",
       "partido": "West Virginia Mountaineers vs Northern Arizona Lumberjacks",
       "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/ncaa/500/277.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/ncaa/500/2464.png",
+        "color_local": "#eaaa00",
+        "color_visita": "#003976"
+      },
       "stats": {
         "local": {
           "overall": "9-2",
@@ -4189,6 +3662,12 @@
       "liga": "NCAA Femenino",
       "partido": "South Carolina Gamecocks vs UAlbany Great Danes",
       "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/ncaa/500/2579.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/ncaa/500/399.png",
+        "color_local": "#73000a",
+        "color_visita": "#3D2777"
+      },
       "stats": {
         "local": {
           "overall": "12-0",
@@ -4214,6 +3693,12 @@
       "liga": "NCAA Femenino",
       "partido": "UCLA Bruins vs Duke Blue Devils",
       "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/ncaa/500/26.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/ncaa/500/150.png",
+        "color_local": "#2774ae",
+        "color_visita": "#00539b"
+      },
       "stats": {
         "local": {
           "overall": "10-0",
@@ -4258,6 +3743,12 @@
       "liga": "NCAA Femenino",
       "partido": "UConn Huskies vs Creighton Bluejays",
       "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/ncaa/500/41.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/ncaa/500/156.png",
+        "color_local": "#0c2340",
+        "color_visita": "#005ca9"
+      },
       "stats": {
         "local": {
           "overall": "8-4",
@@ -4283,6 +3774,12 @@
       "liga": "NBA",
       "partido": "Brooklyn Nets vs Dallas Mavericks",
       "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
+        "color_local": "#000000",
+        "color_visita": "#0064b1"
+      },
       "stats": {
         "local": {
           "overall": "9-16",
@@ -4338,6 +3835,12 @@
       "liga": "NBA",
       "partido": "Toronto Raptors vs San Antonio Spurs",
       "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+        "color_local": "#d91244",
+        "color_visita": "#000000"
+      },
       "stats": {
         "local": {
           "overall": "10-15",
@@ -4393,6 +3896,12 @@
       "liga": "NHL",
       "partido": "Philadelphia Flyers vs New York Rangers",
       "nivel_cobertura": "NHL_CONTROLADO",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/phi.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyr.png",
+        "color_local": "#fe5823",
+        "color_visita": "#0056ae"
+      },
       "stats": {
         "local": {
           "overall": "12-17-6",
@@ -4463,6 +3972,12 @@
       "liga": "Liga BetPlay",
       "partido": "Atlético Bucaramanga vs Independiente Santa Fe",
       "nivel_cobertura": "OPTA_COMPLETO",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/6137.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/soccer/500/5488.png",
+        "color_local": "#212121",
+        "color_visita": "#E33439"
+      },
       "stats": null,
       "metricas_f9": {
         "local": {
@@ -4535,6 +4050,12 @@
       "liga": "NBA",
       "partido": "Chicago Bulls vs Utah Jazz",
       "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
+        "color_local": "#ce1141",
+        "color_visita": "#4e008e"
+      },
       "stats": {
         "local": {
           "overall": "10-15",
@@ -4577,7 +4098,113 @@
           "Josh Green (G, Out)"
         ]
       },
-      "mercados": []
+      "mercados": [
+        {
+          "tipo": "Total de Puntos",
+          "opciones": [
+            {
+              "label": "Más de 236.5",
+              "linea": 236.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 236.5",
+              "linea": 236.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Puntos Alternativo Seguro",
+          "opciones": [
+            {
+              "label": "Más de 232.0",
+              "linea": 232.0,
+              "cuota": 1.58
+            },
+            {
+              "label": "Menos de 241.0",
+              "linea": 241.0,
+              "cuota": 1.58
+            }
+          ]
+        },
+        {
+          "tipo": "Hándicap de Puntos",
+          "opciones": [
+            {
+              "label": "Chicago Bulls (-2.5)",
+              "linea": -2.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Utah Jazz (+2.5)",
+              "linea": 2.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Hándicap de Puntos Alternativo Seguro",
+          "opciones": [
+            {
+              "label": "Chicago Bulls (+2)",
+              "linea": 2.0,
+              "cuota": 1.55
+            },
+            {
+              "label": "Utah Jazz (+7)",
+              "linea": 7.0,
+              "cuota": 1.55
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Local (Chicago Bulls)",
+          "opciones": [
+            {
+              "label": "Más de 119.5",
+              "linea": 119.5,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 119.5",
+              "linea": 119.5,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Visita (Utah Jazz)",
+          "opciones": [
+            {
+              "label": "Más de 117.0",
+              "linea": 117.0,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 117.0",
+              "linea": 117.0,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Puntos 1.ª Mitad",
+          "opciones": [
+            {
+              "label": "Más de 117.0",
+              "linea": 117.0,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 117.0",
+              "linea": 117.0,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "401910125",
@@ -4586,6 +4213,12 @@
       "liga": "NBA",
       "partido": "Memphis Grizzlies vs Miami Heat",
       "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
+        "color_local": "#5d76a9",
+        "color_visita": "#98002e"
+      },
       "stats": {
         "local": {
           "overall": "18-9",
@@ -4745,6 +4378,12 @@
       "liga": "NBA",
       "partido": "New Orleans Pelicans vs New York Knicks",
       "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
+        "color_local": "#0a2240",
+        "color_visita": "#1d428a"
+      },
       "stats": {
         "local": {
           "overall": "8-19",
@@ -4793,13 +4432,13 @@
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 220.5",
-              "linea": 220.5,
+              "label": "Más de 222.5",
+              "linea": 222.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 220.5",
-              "linea": 220.5,
+              "label": "Menos de 222.5",
+              "linea": 222.5,
               "cuota": 1.9
             }
           ]
@@ -4808,13 +4447,13 @@
           "tipo": "Total de Puntos Alternativo Seguro",
           "opciones": [
             {
-              "label": "Más de 216.0",
-              "linea": 216.0,
+              "label": "Más de 218.0",
+              "linea": 218.0,
               "cuota": 1.58
             },
             {
-              "label": "Menos de 225.0",
-              "linea": 225.0,
+              "label": "Menos de 227.0",
+              "linea": 227.0,
               "cuota": 1.58
             }
           ]
@@ -4853,13 +4492,13 @@
           "tipo": "Puntos Equipo Local (New Orleans Pelicans)",
           "opciones": [
             {
-              "label": "Más de 107.0",
-              "linea": 107.0,
+              "label": "Más de 108.0",
+              "linea": 108.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 107.0",
-              "linea": 107.0,
+              "label": "Menos de 108.0",
+              "linea": 108.0,
               "cuota": 1.88
             }
           ]
@@ -4868,13 +4507,13 @@
           "tipo": "Puntos Equipo Visita (New York Knicks)",
           "opciones": [
             {
-              "label": "Más de 113.5",
-              "linea": 113.5,
+              "label": "Más de 114.5",
+              "linea": 114.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 113.5",
-              "linea": 113.5,
+              "label": "Menos de 114.5",
+              "linea": 114.5,
               "cuota": 1.88
             }
           ]
@@ -4883,13 +4522,13 @@
           "tipo": "Total de Puntos 1.ª Mitad",
           "opciones": [
             {
-              "label": "Más de 109.0",
-              "linea": 109.0,
+              "label": "Más de 110.0",
+              "linea": 110.0,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 109.0",
-              "linea": 109.0,
+              "label": "Menos de 110.0",
+              "linea": 110.0,
               "cuota": 1.9
             }
           ]
@@ -4903,6 +4542,12 @@
       "liga": "NBA",
       "partido": "Oklahoma City Thunder vs Sacramento Kings",
       "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
+        "color_local": "#007ac1",
+        "color_visita": "#5a2d81"
+      },
       "stats": {
         "local": {
           "overall": "13-12",
@@ -4948,7 +4593,113 @@
           "Ben Simmons (G, Out)"
         ]
       },
-      "mercados": []
+      "mercados": [
+        {
+          "tipo": "Total de Puntos",
+          "opciones": [
+            {
+              "label": "Más de 225.5",
+              "linea": 225.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 225.5",
+              "linea": 225.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Puntos Alternativo Seguro",
+          "opciones": [
+            {
+              "label": "Más de 221.0",
+              "linea": 221.0,
+              "cuota": 1.58
+            },
+            {
+              "label": "Menos de 230.0",
+              "linea": 230.0,
+              "cuota": 1.58
+            }
+          ]
+        },
+        {
+          "tipo": "Hándicap de Puntos",
+          "opciones": [
+            {
+              "label": "Oklahoma City Thunder (-14.5)",
+              "linea": -14.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Sacramento Kings (+14.5)",
+              "linea": 14.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Hándicap de Puntos Alternativo Seguro",
+          "opciones": [
+            {
+              "label": "Oklahoma City Thunder (-10)",
+              "linea": -10.0,
+              "cuota": 1.55
+            },
+            {
+              "label": "Sacramento Kings (+19)",
+              "linea": 19.0,
+              "cuota": 1.55
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Local (Oklahoma City Thunder)",
+          "opciones": [
+            {
+              "label": "Más de 120.0",
+              "linea": 120.0,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 120.0",
+              "linea": 120.0,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Visita (Sacramento Kings)",
+          "opciones": [
+            {
+              "label": "Más de 105.5",
+              "linea": 105.5,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 105.5",
+              "linea": 105.5,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Puntos 1.ª Mitad",
+          "opciones": [
+            {
+              "label": "Más de 111.5",
+              "linea": 111.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 111.5",
+              "linea": 111.5,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "401906857",
@@ -4957,6 +4708,12 @@
       "liga": "NCAA",
       "partido": "Tennessee Volunteers vs Morehead State Eagles",
       "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/ncaa/500/2633.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/ncaa/500/2413.png",
+        "color_local": "#ff8200",
+        "color_visita": "#094FA3"
+      },
       "stats": {
         "local": {
           "overall": "8-3",
@@ -5088,6 +4845,12 @@
       "liga": "NBA",
       "partido": "Houston Rockets vs Milwaukee Bucks",
       "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
+        "color_local": "#ce0e2d",
+        "color_visita": "#00471b"
+      },
       "stats": {
         "local": {
           "overall": "19-7",
@@ -5131,7 +4894,113 @@
           "Myles Turner (C, Out)"
         ]
       },
-      "mercados": []
+      "mercados": [
+        {
+          "tipo": "Total de Puntos",
+          "opciones": [
+            {
+              "label": "Más de 229.5",
+              "linea": 229.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 229.5",
+              "linea": 229.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Puntos Alternativo Seguro",
+          "opciones": [
+            {
+              "label": "Más de 225.0",
+              "linea": 225.0,
+              "cuota": 1.58
+            },
+            {
+              "label": "Menos de 234.0",
+              "linea": 234.0,
+              "cuota": 1.58
+            }
+          ]
+        },
+        {
+          "tipo": "Hándicap de Puntos",
+          "opciones": [
+            {
+              "label": "Houston Rockets (-15.5)",
+              "linea": -15.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Milwaukee Bucks (+15.5)",
+              "linea": 15.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Hándicap de Puntos Alternativo Seguro",
+          "opciones": [
+            {
+              "label": "Houston Rockets (-11)",
+              "linea": -11.0,
+              "cuota": 1.55
+            },
+            {
+              "label": "Milwaukee Bucks (+20)",
+              "linea": 20.0,
+              "cuota": 1.55
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Local (Houston Rockets)",
+          "opciones": [
+            {
+              "label": "Más de 122.5",
+              "linea": 122.5,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 122.5",
+              "linea": 122.5,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Visita (Milwaukee Bucks)",
+          "opciones": [
+            {
+              "label": "Más de 107.0",
+              "linea": 107.0,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 107.0",
+              "linea": 107.0,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Puntos 1.ª Mitad",
+          "opciones": [
+            {
+              "label": "Más de 113.5",
+              "linea": 113.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 113.5",
+              "linea": 113.5,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "401906873",
@@ -5140,6 +5009,12 @@
       "liga": "NCAA",
       "partido": "Texas Longhorns vs Memphis Tigers",
       "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/ncaa/500/235.png",
+        "color_local": "#af5c37",
+        "color_visita": "#004991"
+      },
       "stats": {
         "local": {
           "overall": "11-0",
@@ -5271,6 +5146,12 @@
       "liga": "NHL",
       "partido": "Colorado Avalanche vs New York Islanders",
       "nivel_cobertura": "NHL_CONTROLADO",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/col.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/nyi.png",
+        "color_local": "#860038",
+        "color_visita": "#00529b"
+      },
       "stats": {
         "local": {
           "overall": "20-9-4",
@@ -5350,6 +5231,12 @@
       "liga": "NHL",
       "partido": "Anaheim Ducks vs Vancouver Canucks",
       "nivel_cobertura": "NHL_CONTROLADO",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ana.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/van.png",
+        "color_local": "#fc4c02",
+        "color_visita": "#003e7e"
+      },
       "stats": {
         "local": {
           "overall": "16-16-3",
@@ -5430,6 +5317,12 @@
       "liga": "Apertura Playoffs   Finals",
       "partido": "Club Deportivo Marathón vs Club Deportivo Olimpia",
       "nivel_cobertura": "ESTANDAR",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/7249.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/soccer/500/884.png",
+        "color_local": "#000000",
+        "color_visita": "#000000"
+      },
       "stats": null,
       "metricas_f9": null,
       "lesiones": null,
@@ -5442,6 +5335,12 @@
       "liga": "Apertura   Grand Final",
       "partido": "Alajuelense vs Cartaginés",
       "nivel_cobertura": "ESTANDAR",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/2057.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/soccer/500/7239.png",
+        "color_local": "#000000",
+        "color_visita": "#000000"
+      },
       "stats": null,
       "metricas_f9": null,
       "lesiones": null,
@@ -5452,7 +5351,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 2.45
+              "cuota": 2.35
             }
           ]
         },
@@ -5495,6 +5394,12 @@
       "liga": "NBA",
       "partido": "Minnesota Timberwolves vs Los Angeles Lakers",
       "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
+        "color_local": "#266092",
+        "color_visita": "#552583"
+      },
       "stats": {
         "local": {
           "overall": "20-7",
@@ -5540,7 +5445,113 @@
           "Luka Doncic (G, Day-To-Day)"
         ]
       },
-      "mercados": []
+      "mercados": [
+        {
+          "tipo": "Total de Puntos",
+          "opciones": [
+            {
+              "label": "Más de 224.5",
+              "linea": 224.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 224.5",
+              "linea": 224.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Puntos Alternativo Seguro",
+          "opciones": [
+            {
+              "label": "Más de 220.0",
+              "linea": 220.0,
+              "cuota": 1.58
+            },
+            {
+              "label": "Menos de 229.0",
+              "linea": 229.0,
+              "cuota": 1.58
+            }
+          ]
+        },
+        {
+          "tipo": "Hándicap de Puntos",
+          "opciones": [
+            {
+              "label": "Minnesota Timberwolves (-2.5)",
+              "linea": -2.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Los Angeles Lakers (+2.5)",
+              "linea": 2.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Hándicap de Puntos Alternativo Seguro",
+          "opciones": [
+            {
+              "label": "Minnesota Timberwolves (+2)",
+              "linea": 2.0,
+              "cuota": 1.55
+            },
+            {
+              "label": "Los Angeles Lakers (+7)",
+              "linea": 7.0,
+              "cuota": 1.55
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Local (Minnesota Timberwolves)",
+          "opciones": [
+            {
+              "label": "Más de 113.5",
+              "linea": 113.5,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 113.5",
+              "linea": 113.5,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Visita (Los Angeles Lakers)",
+          "opciones": [
+            {
+              "label": "Más de 111.0",
+              "linea": 111.0,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 111.0",
+              "linea": 111.0,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Puntos 1.ª Mitad",
+          "opciones": [
+            {
+              "label": "Más de 111.0",
+              "linea": 111.0,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 111.0",
+              "linea": 111.0,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "401913732",
@@ -5549,6 +5560,12 @@
       "liga": "NCAA Femenino",
       "partido": "USC Trojans vs Miami Hurricanes",
       "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
+        "color_local": "#9d2235",
+        "color_visita": "#f47423"
+      },
       "stats": {
         "local": {
           "overall": "10-1",
@@ -5593,6 +5610,12 @@
       "liga": "NHL",
       "partido": "Vegas Golden Knights vs San Jose Sharks",
       "nivel_cobertura": "NHL_CONTROLADO",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/vgk.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sj.png",
+        "color_local": "#344043",
+        "color_visita": "#00788a"
+      },
       "stats": {
         "local": {
           "overall": "19-8-7",
