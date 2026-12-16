@@ -1,1046 +1,16 @@
 {
-  "actualizado_utc": "2026-12-15T21:40:23Z",
-  "actualizado_cot": "2026-12-15 16:40:23 COT",
+  "actualizado_utc": "2026-12-16T00:17:12Z",
+  "actualizado_cot": "2026-12-15 19:17:12 COT",
   "version_extractor": "v5.2-F10",
-  "total_eventos": 94,
+  "total_eventos": 92,
   "eventos_con_metricas_f9": 28,
   "eventos_con_lesiones": 25,
   "resumen_por_deporte": {
-    "Baloncesto": 30,
-    "Hockey": 12,
-    "Fútbol": 52
+    "Baloncesto": 28,
+    "Hockey": 10,
+    "Fútbol": 54
   },
   "eventos": [
-    {
-      "id": "401909570",
-      "inicio_utc": "2026-12-16T00:00:00Z",
-      "deporte": "Baloncesto",
-      "liga": "NCAA",
-      "partido": "Duke Blue Devils vs Campbell Fighting Camels",
-      "nivel_cobertura": "BALONCESTO_COMPLETO",
-      "stats": {
-        "local": {
-          "overall": "8-2",
-          "Home": "4-1",
-          "Road": "1-0",
-          "vs. Conf.": "0-0"
-        },
-        "visita": {
-          "overall": "5-6",
-          "Home": "2-0",
-          "Road": "3-6",
-          "vs. Conf.": "0-0"
-        }
-      },
-      "metricas_f9": null,
-      "lesiones": null,
-      "mercados": [
-        {
-          "tipo": "Total de Puntos",
-          "opciones": [
-            {
-              "label": "Más de 149.5",
-              "linea": 149.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Menos de 149.5",
-              "linea": 149.5,
-              "cuota": 1.9
-            }
-          ]
-        },
-        {
-          "tipo": "Total de Puntos Alternativo Seguro",
-          "opciones": [
-            {
-              "label": "Más de 145.0",
-              "linea": 145.0,
-              "cuota": 1.58
-            },
-            {
-              "label": "Menos de 154.0",
-              "linea": 154.0,
-              "cuota": 1.58
-            }
-          ]
-        },
-        {
-          "tipo": "Hándicap de Puntos",
-          "opciones": [
-            {
-              "label": "Duke Blue Devils (-31.5)",
-              "linea": -31.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Campbell Fighting Camels (+31.5)",
-              "linea": 31.5,
-              "cuota": 1.9
-            }
-          ]
-        },
-        {
-          "tipo": "Hándicap de Puntos Alternativo Seguro",
-          "opciones": [
-            {
-              "label": "Duke Blue Devils (-27)",
-              "linea": -27.0,
-              "cuota": 1.55
-            },
-            {
-              "label": "Campbell Fighting Camels (+36)",
-              "linea": 36.0,
-              "cuota": 1.55
-            }
-          ]
-        },
-        {
-          "tipo": "Puntos Equipo Local (Duke Blue Devils)",
-          "opciones": [
-            {
-              "label": "Más de 90.5",
-              "linea": 90.5,
-              "cuota": 1.88
-            },
-            {
-              "label": "Menos de 90.5",
-              "linea": 90.5,
-              "cuota": 1.88
-            }
-          ]
-        },
-        {
-          "tipo": "Puntos Equipo Visita (Campbell Fighting Camels)",
-          "opciones": [
-            {
-              "label": "Más de 59.0",
-              "linea": 59.0,
-              "cuota": 1.88
-            },
-            {
-              "label": "Menos de 59.0",
-              "linea": 59.0,
-              "cuota": 1.88
-            }
-          ]
-        },
-        {
-          "tipo": "Total de Puntos 1.ª Mitad",
-          "opciones": [
-            {
-              "label": "Más de 74.0",
-              "linea": 74.0,
-              "cuota": 1.9
-            },
-            {
-              "label": "Menos de 74.0",
-              "linea": 74.0,
-              "cuota": 1.9
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "401920689",
-      "inicio_utc": "2026-12-16T00:00:00Z",
-      "deporte": "Baloncesto",
-      "liga": "NCAA",
-      "partido": "UConn Huskies vs Delaware State Hornets",
-      "nivel_cobertura": "BALONCESTO_COMPLETO",
-      "stats": {
-        "local": {
-          "overall": "7-3",
-          "Home": "6-0",
-          "Road": "0-1",
-          "vs. Conf.": "0-0"
-        },
-        "visita": {
-          "overall": "5-7",
-          "Home": "5-2",
-          "Road": "0-5",
-          "vs. Conf.": "0-0"
-        }
-      },
-      "metricas_f9": null,
-      "lesiones": null,
-      "mercados": [
-        {
-          "tipo": "Total de Puntos",
-          "opciones": [
-            {
-              "label": "Más de 138.5",
-              "linea": 138.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Menos de 138.5",
-              "linea": 138.5,
-              "cuota": 1.9
-            }
-          ]
-        },
-        {
-          "tipo": "Total de Puntos Alternativo Seguro",
-          "opciones": [
-            {
-              "label": "Más de 134.0",
-              "linea": 134.0,
-              "cuota": 1.58
-            },
-            {
-              "label": "Menos de 143.0",
-              "linea": 143.0,
-              "cuota": 1.58
-            }
-          ]
-        },
-        {
-          "tipo": "Hándicap de Puntos",
-          "opciones": [
-            {
-              "label": "UConn Huskies (-42.5)",
-              "linea": -42.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Delaware State Hornets (+42.5)",
-              "linea": 42.5,
-              "cuota": 1.9
-            }
-          ]
-        },
-        {
-          "tipo": "Hándicap de Puntos Alternativo Seguro",
-          "opciones": [
-            {
-              "label": "UConn Huskies (-38)",
-              "linea": -38.0,
-              "cuota": 1.55
-            },
-            {
-              "label": "Delaware State Hornets (+47)",
-              "linea": 47.0,
-              "cuota": 1.55
-            }
-          ]
-        },
-        {
-          "tipo": "Puntos Equipo Local (UConn Huskies)",
-          "opciones": [
-            {
-              "label": "Más de 90.5",
-              "linea": 90.5,
-              "cuota": 1.88
-            },
-            {
-              "label": "Menos de 90.5",
-              "linea": 90.5,
-              "cuota": 1.88
-            }
-          ]
-        },
-        {
-          "tipo": "Puntos Equipo Visita (Delaware State Hornets)",
-          "opciones": [
-            {
-              "label": "Más de 48.0",
-              "linea": 48.0,
-              "cuota": 1.88
-            },
-            {
-              "label": "Menos de 48.0",
-              "linea": 48.0,
-              "cuota": 1.88
-            }
-          ]
-        },
-        {
-          "tipo": "Total de Puntos 1.ª Mitad",
-          "opciones": [
-            {
-              "label": "Más de 68.5",
-              "linea": 68.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Menos de 68.5",
-              "linea": 68.5,
-              "cuota": 1.9
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "401920754",
-      "inicio_utc": "2026-12-16T00:00:00Z",
-      "deporte": "Baloncesto",
-      "liga": "NCAA",
-      "partido": "Ole Miss Rebels vs Youngstown State Penguins",
-      "nivel_cobertura": "BALONCESTO_COMPLETO",
-      "stats": {
-        "local": {
-          "overall": "9-1",
-          "Home": "5-0",
-          "Road": "1-0",
-          "vs. Conf.": "0-0"
-        },
-        "visita": {
-          "overall": "6-5",
-          "Home": "3-1",
-          "Road": "3-4",
-          "vs. Conf.": "2-0"
-        }
-      },
-      "metricas_f9": null,
-      "lesiones": null,
-      "mercados": [
-        {
-          "tipo": "Total de Puntos",
-          "opciones": [
-            {
-              "label": "Más de 147.5",
-              "linea": 147.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Menos de 147.5",
-              "linea": 147.5,
-              "cuota": 1.9
-            }
-          ]
-        },
-        {
-          "tipo": "Total de Puntos Alternativo Seguro",
-          "opciones": [
-            {
-              "label": "Más de 143.0",
-              "linea": 143.0,
-              "cuota": 1.58
-            },
-            {
-              "label": "Menos de 152.0",
-              "linea": 152.0,
-              "cuota": 1.58
-            }
-          ]
-        },
-        {
-          "tipo": "Hándicap de Puntos",
-          "opciones": [
-            {
-              "label": "Ole Miss Rebels (-27.5)",
-              "linea": -27.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Youngstown State Penguins (+27.5)",
-              "linea": 27.5,
-              "cuota": 1.9
-            }
-          ]
-        },
-        {
-          "tipo": "Hándicap de Puntos Alternativo Seguro",
-          "opciones": [
-            {
-              "label": "Ole Miss Rebels (-23)",
-              "linea": -23.0,
-              "cuota": 1.55
-            },
-            {
-              "label": "Youngstown State Penguins (+32)",
-              "linea": 32.0,
-              "cuota": 1.55
-            }
-          ]
-        },
-        {
-          "tipo": "Puntos Equipo Local (Ole Miss Rebels)",
-          "opciones": [
-            {
-              "label": "Más de 87.5",
-              "linea": 87.5,
-              "cuota": 1.88
-            },
-            {
-              "label": "Menos de 87.5",
-              "linea": 87.5,
-              "cuota": 1.88
-            }
-          ]
-        },
-        {
-          "tipo": "Puntos Equipo Visita (Youngstown State Penguins)",
-          "opciones": [
-            {
-              "label": "Más de 60.0",
-              "linea": 60.0,
-              "cuota": 1.88
-            },
-            {
-              "label": "Menos de 60.0",
-              "linea": 60.0,
-              "cuota": 1.88
-            }
-          ]
-        },
-        {
-          "tipo": "Total de Puntos 1.ª Mitad",
-          "opciones": [
-            {
-              "label": "Más de 73.0",
-              "linea": 73.0,
-              "cuota": 1.9
-            },
-            {
-              "label": "Menos de 73.0",
-              "linea": 73.0,
-              "cuota": 1.9
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "401919652",
-      "inicio_utc": "2026-12-16T00:00:00Z",
-      "deporte": "Baloncesto",
-      "liga": "NCAA Femenino",
-      "partido": "Norfolk State Spartans vs Ole Miss Rebels",
-      "nivel_cobertura": "BALONCESTO_COMPLETO",
-      "stats": {
-        "local": {
-          "overall": "6-6",
-          "Home": "5-4",
-          "Road": "1-2",
-          "vs. Conf.": "0-0"
-        },
-        "visita": {
-          "overall": "9-1",
-          "Home": "9-0",
-          "Road": "0-1",
-          "vs. Conf.": "0-0"
-        }
-      },
-      "metricas_f9": null,
-      "lesiones": null,
-      "mercados": [
-        {
-          "tipo": "Total de Puntos",
-          "opciones": [
-            {
-              "label": "Más de 126.5",
-              "linea": 126.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Menos de 126.5",
-              "linea": 126.5,
-              "cuota": 1.9
-            }
-          ]
-        },
-        {
-          "tipo": "Total de Puntos Alternativo Seguro",
-          "opciones": [
-            {
-              "label": "Más de 122.0",
-              "linea": 122.0,
-              "cuota": 1.58
-            },
-            {
-              "label": "Menos de 131.0",
-              "linea": 131.0,
-              "cuota": 1.58
-            }
-          ]
-        },
-        {
-          "tipo": "Hándicap de Puntos",
-          "opciones": [
-            {
-              "label": "Norfolk State Spartans (+36.5)",
-              "linea": 36.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Ole Miss Rebels (-36.5)",
-              "linea": -36.5,
-              "cuota": 1.9
-            }
-          ]
-        },
-        {
-          "tipo": "Hándicap de Puntos Alternativo Seguro",
-          "opciones": [
-            {
-              "label": "Norfolk State Spartans (+41)",
-              "linea": 41.0,
-              "cuota": 1.55
-            },
-            {
-              "label": "Ole Miss Rebels (-32)",
-              "linea": -32.0,
-              "cuota": 1.55
-            }
-          ]
-        },
-        {
-          "tipo": "Puntos Equipo Local (Norfolk State Spartans)",
-          "opciones": [
-            {
-              "label": "Más de 45.0",
-              "linea": 45.0,
-              "cuota": 1.88
-            },
-            {
-              "label": "Menos de 45.0",
-              "linea": 45.0,
-              "cuota": 1.88
-            }
-          ]
-        },
-        {
-          "tipo": "Puntos Equipo Visita (Ole Miss Rebels)",
-          "opciones": [
-            {
-              "label": "Más de 81.5",
-              "linea": 81.5,
-              "cuota": 1.88
-            },
-            {
-              "label": "Menos de 81.5",
-              "linea": 81.5,
-              "cuota": 1.88
-            }
-          ]
-        },
-        {
-          "tipo": "Total de Puntos 1.ª Mitad",
-          "opciones": [
-            {
-              "label": "Más de 62.5",
-              "linea": 62.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Menos de 62.5",
-              "linea": 62.5,
-              "cuota": 1.9
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "401907172",
-      "inicio_utc": "2026-12-16T00:00:00Z",
-      "deporte": "Baloncesto",
-      "liga": "NCAA Femenino",
-      "partido": "West Virginia Mountaineers vs Robert Morris Colonials",
-      "nivel_cobertura": "BALONCESTO_COMPLETO",
-      "stats": {
-        "local": {
-          "overall": "10-1",
-          "Home": "6-0",
-          "Road": "2-0",
-          "vs. Conf.": "0-0"
-        },
-        "visita": {
-          "overall": "6-5",
-          "Home": "4-2",
-          "Road": "1-2",
-          "vs. Conf.": "1-1"
-        }
-      },
-      "metricas_f9": null,
-      "lesiones": null,
-      "mercados": [
-        {
-          "tipo": "Total de Puntos",
-          "opciones": [
-            {
-              "label": "Más de 133.5",
-              "linea": 133.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Menos de 133.5",
-              "linea": 133.5,
-              "cuota": 1.9
-            }
-          ]
-        },
-        {
-          "tipo": "Total de Puntos Alternativo Seguro",
-          "opciones": [
-            {
-              "label": "Más de 129.0",
-              "linea": 129.0,
-              "cuota": 1.58
-            },
-            {
-              "label": "Menos de 138.0",
-              "linea": 138.0,
-              "cuota": 1.58
-            }
-          ]
-        },
-        {
-          "tipo": "Hándicap de Puntos",
-          "opciones": [
-            {
-              "label": "West Virginia Mountaineers (-32.5)",
-              "linea": -32.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Robert Morris Colonials (+32.5)",
-              "linea": 32.5,
-              "cuota": 1.9
-            }
-          ]
-        },
-        {
-          "tipo": "Hándicap de Puntos Alternativo Seguro",
-          "opciones": [
-            {
-              "label": "West Virginia Mountaineers (-28)",
-              "linea": -28.0,
-              "cuota": 1.55
-            },
-            {
-              "label": "Robert Morris Colonials (+37)",
-              "linea": 37.0,
-              "cuota": 1.55
-            }
-          ]
-        },
-        {
-          "tipo": "Puntos Equipo Local (West Virginia Mountaineers)",
-          "opciones": [
-            {
-              "label": "Más de 83.0",
-              "linea": 83.0,
-              "cuota": 1.88
-            },
-            {
-              "label": "Menos de 83.0",
-              "linea": 83.0,
-              "cuota": 1.88
-            }
-          ]
-        },
-        {
-          "tipo": "Puntos Equipo Visita (Robert Morris Colonials)",
-          "opciones": [
-            {
-              "label": "Más de 50.5",
-              "linea": 50.5,
-              "cuota": 1.88
-            },
-            {
-              "label": "Menos de 50.5",
-              "linea": 50.5,
-              "cuota": 1.88
-            }
-          ]
-        },
-        {
-          "tipo": "Total de Puntos 1.ª Mitad",
-          "opciones": [
-            {
-              "label": "Más de 66.0",
-              "linea": 66.0,
-              "cuota": 1.9
-            },
-            {
-              "label": "Menos de 66.0",
-              "linea": 66.0,
-              "cuota": 1.9
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "401892931",
-      "inicio_utc": "2026-12-16T00:00:00Z",
-      "deporte": "Hockey",
-      "liga": "NHL",
-      "partido": "Boston Bruins vs Florida Panthers",
-      "nivel_cobertura": "NHL_CONTROLADO",
-      "stats": {
-        "local": {
-          "overall": "18-13-1",
-          "Home": "11-8-0",
-          "Road": "7-5-1"
-        },
-        "visita": {
-          "overall": "20-10-4",
-          "Home": "9-4-0",
-          "Road": "11-6-4"
-        }
-      },
-      "metricas_f9": {
-        "local": {
-          "gp": 32,
-          "pf": 3.47,
-          "pa": 3.03,
-          "diff": 0.5,
-          "win_pct": 0.562
-        },
-        "visita": {
-          "gp": 34,
-          "pf": 3.29,
-          "pa": 2.85,
-          "diff": 0.4,
-          "win_pct": 0.588
-        },
-        "proyeccion_local": 3.16,
-        "proyeccion_visita": 3.16,
-        "proyeccion_total": 6.32,
-        "margen_esperado_local": 0.0
-      },
-      "lesiones": {
-        "local": [
-          "Hampus Lindholm (D, Out)",
-          "Nikita Zadorov (D, Injured Reserve)",
-          "David Pastrnak (RW, Injured Reserve)",
-          "Elias Lindholm (C, Injured Reserve)"
-        ],
-        "visita": [
-          "Matthew Tkachuk (LW, Out)"
-        ]
-      },
-      "mercados": [
-        {
-          "tipo": "Total de Goles",
-          "opciones": [
-            {
-              "label": "Más de 6.5",
-              "linea": 6.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Menos de 6.5",
-              "linea": 6.5,
-              "cuota": 1.9
-            }
-          ]
-        },
-        {
-          "tipo": "Total de Goles Alternativo",
-          "opciones": [
-            {
-              "label": "Más de 5.5",
-              "linea": 5.5,
-              "cuota": 1.58
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "401892932",
-      "inicio_utc": "2026-12-16T00:00:00Z",
-      "deporte": "Hockey",
-      "liga": "NHL",
-      "partido": "Buffalo Sabres vs Calgary Flames",
-      "nivel_cobertura": "NHL_CONTROLADO",
-      "stats": {
-        "local": {
-          "overall": "15-13-5",
-          "Home": "6-8-0",
-          "Road": "9-5-5"
-        },
-        "visita": {
-          "overall": "14-18-2",
-          "Home": "7-8-1",
-          "Road": "7-10-1"
-        }
-      },
-      "metricas_f9": {
-        "local": {
-          "gp": 33,
-          "pf": 3.15,
-          "pa": 3.33,
-          "diff": -0.1,
-          "win_pct": 0.455
-        },
-        "visita": {
-          "gp": 34,
-          "pf": 2.5,
-          "pa": 3.56,
-          "diff": -1.1,
-          "win_pct": 0.412
-        },
-        "proyeccion_local": 3.35,
-        "proyeccion_visita": 2.92,
-        "proyeccion_total": 6.27,
-        "margen_esperado_local": 0.43
-      },
-      "lesiones": {
-        "local": [
-          "Mattias Samuelsson (D, Injured Reserve)",
-          "Noah Ostlund (C, Injured Reserve)"
-        ],
-        "visita": [
-          "Brennan Othmann (LW, Injured Reserve)",
-          "Kevin Bahl (D, Injured Reserve)"
-        ]
-      },
-      "mercados": [
-        {
-          "tipo": "Total de Goles",
-          "opciones": [
-            {
-              "label": "Más de 6.5",
-              "linea": 6.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Menos de 6.5",
-              "linea": 6.5,
-              "cuota": 1.9
-            }
-          ]
-        },
-        {
-          "tipo": "Total de Goles Alternativo",
-          "opciones": [
-            {
-              "label": "Más de 5.5",
-              "linea": 5.5,
-              "cuota": 1.58
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "401892934",
-      "inicio_utc": "2026-12-16T00:00:00Z",
-      "deporte": "Hockey",
-      "liga": "NHL",
-      "partido": "New Jersey Devils vs New York Rangers",
-      "nivel_cobertura": "NHL_CONTROLADO",
-      "stats": {
-        "local": {
-          "overall": "25-8-0",
-          "Home": "14-3-0",
-          "Road": "11-5-0"
-        },
-        "visita": {
-          "overall": "17-14-2",
-          "Home": "12-5-1",
-          "Road": "5-9-1"
-        }
-      },
-      "metricas_f9": {
-        "local": {
-          "gp": 33,
-          "pf": 4.21,
-          "pa": 2.85,
-          "diff": 1.4,
-          "win_pct": 0.758
-        },
-        "visita": {
-          "gp": 33,
-          "pf": 2.85,
-          "pa": 3.09,
-          "diff": -0.3,
-          "win_pct": 0.515
-        },
-        "proyeccion_local": 3.65,
-        "proyeccion_visita": 2.85,
-        "proyeccion_total": 6.5,
-        "margen_esperado_local": 0.8
-      },
-      "lesiones": {
-        "local": [
-          "Brett Pesce (D, Injured Reserve)",
-          "Cody Glass (C, Injured Reserve)",
-          "Johnathan Kovacevic (D, Injured Reserve)"
-        ],
-        "visita": [
-          "Eeli Tolvanen (RW, Injured Reserve)",
-          "Pavel Dorofeyev (RW, Injured Reserve)",
-          "Gabe Perreault (RW, Injured Reserve)",
-          "Alberts Smits (D, Injured Reserve)",
-          "Aidan Thompson (C, Injured Reserve)"
-        ]
-      },
-      "mercados": [
-        {
-          "tipo": "Total de Goles",
-          "opciones": [
-            {
-              "label": "Más de 6.5",
-              "linea": 6.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Menos de 6.5",
-              "linea": 6.5,
-              "cuota": 1.9
-            }
-          ]
-        },
-        {
-          "tipo": "Total de Goles Alternativo",
-          "opciones": [
-            {
-              "label": "Más de 5.5",
-              "linea": 5.5,
-              "cuota": 1.58
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "401892935",
-      "inicio_utc": "2026-12-16T00:00:00Z",
-      "deporte": "Hockey",
-      "liga": "NHL",
-      "partido": "Pittsburgh Penguins vs Tampa Bay Lightning",
-      "nivel_cobertura": "NHL_CONTROLADO",
-      "stats": {
-        "local": {
-          "overall": "13-18-2",
-          "Home": "7-8-1",
-          "Road": "6-10-1"
-        },
-        "visita": {
-          "overall": "18-10-4",
-          "Home": "10-5-2",
-          "Road": "8-5-2"
-        }
-      },
-      "metricas_f9": {
-        "local": {
-          "gp": 33,
-          "pf": 3.0,
-          "pa": 3.45,
-          "diff": -0.5,
-          "win_pct": 0.394
-        },
-        "visita": {
-          "gp": 32,
-          "pf": 3.19,
-          "pa": 2.97,
-          "diff": 0.2,
-          "win_pct": 0.562
-        },
-        "proyeccion_local": 2.99,
-        "proyeccion_visita": 3.32,
-        "proyeccion_total": 6.31,
-        "margen_esperado_local": -0.33
-      },
-      "lesiones": {
-        "local": [
-          "Trevor van Riemsdyk (D, Injured Reserve)",
-          "Elmer Soderblom (LW, Injured Reserve)",
-          "Egor Chinakhov (RW, Injured Reserve)"
-        ],
-        "visita": [
-          "Anthony Cirelli (C, Day-To-Day)",
-          "Nikita Kucherov (RW, Out)",
-          "Emil Lilleberg (D, Injured Reserve)",
-          "Brandon Hagel (LW, Injured Reserve)",
-          "Pontus Holmberg (RW, Injured Reserve)"
-        ]
-      },
-      "mercados": [
-        {
-          "tipo": "Total de Goles",
-          "opciones": [
-            {
-              "label": "Más de 5.5",
-              "linea": 5.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Menos de 5.5",
-              "linea": 5.5,
-              "cuota": 1.9
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "401892936",
-      "inicio_utc": "2026-12-16T00:00:00Z",
-      "deporte": "Hockey",
-      "liga": "NHL",
-      "partido": "Columbus Blue Jackets vs Carolina Hurricanes",
-      "nivel_cobertura": "NHL_CONTROLADO",
-      "stats": {
-        "local": {
-          "overall": "14-16-1",
-          "Home": "7-8-1",
-          "Road": "7-8-0"
-        },
-        "visita": {
-          "overall": "25-4-3",
-          "Home": "13-2-2",
-          "Road": "12-2-1"
-        }
-      },
-      "metricas_f9": {
-        "local": {
-          "gp": 31,
-          "pf": 2.61,
-          "pa": 3.06,
-          "diff": -0.5,
-          "win_pct": 0.452
-        },
-        "visita": {
-          "gp": 32,
-          "pf": 4.06,
-          "pa": 2.09,
-          "diff": 2.0,
-          "win_pct": 0.781
-        },
-        "proyeccion_local": 2.35,
-        "proyeccion_visita": 3.56,
-        "proyeccion_total": 5.91,
-        "margen_esperado_local": -1.21
-      },
-      "lesiones": null,
-      "mercados": [
-        {
-          "tipo": "Total de Goles",
-          "opciones": [
-            {
-              "label": "Más de 6.5",
-              "linea": 6.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Menos de 6.5",
-              "linea": 6.5,
-              "cuota": 1.9
-            }
-          ]
-        },
-        {
-          "tipo": "Total de Goles Alternativo",
-          "opciones": [
-            {
-              "label": "Más de 5.5",
-              "linea": 5.5,
-              "cuota": 1.58
-            }
-          ]
-        }
-      ]
-    },
     {
       "id": "401921137",
       "inicio_utc": "2026-12-16T00:30:00Z",
@@ -1069,13 +39,13 @@
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 136.5",
-              "linea": 136.5,
+              "label": "Más de 135.5",
+              "linea": 135.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 136.5",
-              "linea": 136.5,
+              "label": "Menos de 135.5",
+              "linea": 135.5,
               "cuota": 1.9
             }
           ]
@@ -1084,13 +54,13 @@
           "tipo": "Total de Puntos Alternativo Seguro",
           "opciones": [
             {
-              "label": "Más de 132.0",
-              "linea": 132.0,
+              "label": "Más de 131.0",
+              "linea": 131.0,
               "cuota": 1.58
             },
             {
-              "label": "Menos de 141.0",
-              "linea": 141.0,
+              "label": "Menos de 140.0",
+              "linea": 140.0,
               "cuota": 1.58
             }
           ]
@@ -1099,13 +69,13 @@
           "tipo": "Hándicap de Puntos",
           "opciones": [
             {
-              "label": "Texas Tech Red Raiders (-35.5)",
-              "linea": -35.5,
+              "label": "Texas Tech Red Raiders (-34.5)",
+              "linea": -34.5,
               "cuota": 1.9
             },
             {
-              "label": "Incarnate Word Cardinals (+35.5)",
-              "linea": 35.5,
+              "label": "Incarnate Word Cardinals (+34.5)",
+              "linea": 34.5,
               "cuota": 1.9
             }
           ]
@@ -1114,13 +84,13 @@
           "tipo": "Hándicap de Puntos Alternativo Seguro",
           "opciones": [
             {
-              "label": "Texas Tech Red Raiders (-31)",
-              "linea": -31.0,
+              "label": "Texas Tech Red Raiders (-30)",
+              "linea": -30.0,
               "cuota": 1.55
             },
             {
-              "label": "Incarnate Word Cardinals (+40)",
-              "linea": 40.0,
+              "label": "Incarnate Word Cardinals (+39)",
+              "linea": 39.0,
               "cuota": 1.55
             }
           ]
@@ -1129,13 +99,13 @@
           "tipo": "Puntos Equipo Local (Texas Tech Red Raiders)",
           "opciones": [
             {
-              "label": "Más de 86.0",
-              "linea": 86.0,
+              "label": "Más de 85.0",
+              "linea": 85.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 86.0",
-              "linea": 86.0,
+              "label": "Menos de 85.0",
+              "linea": 85.0,
               "cuota": 1.88
             }
           ]
@@ -1159,13 +129,13 @@
           "tipo": "Total de Puntos 1.ª Mitad",
           "opciones": [
             {
-              "label": "Más de 67.5",
-              "linea": 67.5,
+              "label": "Más de 67.0",
+              "linea": 67.0,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 67.5",
-              "linea": 67.5,
+              "label": "Menos de 67.0",
+              "linea": 67.0,
               "cuota": 1.9
             }
           ]
@@ -1265,7 +235,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 3.05
+              "cuota": 3.1
             }
           ]
         },
@@ -1346,7 +316,7 @@
           "Nae'Qwan Tomlin (F, Out)"
         ],
         "visita": [
-          "Dylan Harper (G, Day-To-Day)",
+          "Dylan Harper (G, Out)",
           "Luke Kornet (C, Out)",
           "Jayden Quaintance (F, Out)",
           "De'Aaron Fox (G, Out)",
@@ -1358,13 +328,13 @@
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 223.5",
-              "linea": 223.5,
+              "label": "Más de 222.5",
+              "linea": 222.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 223.5",
-              "linea": 223.5,
+              "label": "Menos de 222.5",
+              "linea": 222.5,
               "cuota": 1.9
             }
           ]
@@ -1373,13 +343,13 @@
           "tipo": "Total de Puntos Alternativo Seguro",
           "opciones": [
             {
-              "label": "Más de 219.0",
-              "linea": 219.0,
+              "label": "Más de 218.0",
+              "linea": 218.0,
               "cuota": 1.58
             },
             {
-              "label": "Menos de 228.0",
-              "linea": 228.0,
+              "label": "Menos de 227.0",
+              "linea": 227.0,
               "cuota": 1.58
             }
           ]
@@ -1388,13 +358,13 @@
           "tipo": "Hándicap de Puntos",
           "opciones": [
             {
-              "label": "Cleveland Cavaliers (+5.5)",
-              "linea": 5.5,
+              "label": "Cleveland Cavaliers (+4.5)",
+              "linea": 4.5,
               "cuota": 1.9
             },
             {
-              "label": "San Antonio Spurs (-5.5)",
-              "linea": -5.5,
+              "label": "San Antonio Spurs (-4.5)",
+              "linea": -4.5,
               "cuota": 1.9
             }
           ]
@@ -1403,13 +373,13 @@
           "tipo": "Hándicap de Puntos Alternativo Seguro",
           "opciones": [
             {
-              "label": "Cleveland Cavaliers (+10)",
-              "linea": 10.0,
+              "label": "Cleveland Cavaliers (+9)",
+              "linea": 9.0,
               "cuota": 1.55
             },
             {
-              "label": "San Antonio Spurs (-1)",
-              "linea": -1.0,
+              "label": "San Antonio Spurs (+0)",
+              "linea": 0.0,
               "cuota": 1.55
             }
           ]
@@ -1433,13 +403,13 @@
           "tipo": "Puntos Equipo Visita (San Antonio Spurs)",
           "opciones": [
             {
-              "label": "Más de 114.5",
-              "linea": 114.5,
+              "label": "Más de 113.5",
+              "linea": 113.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 114.5",
-              "linea": 114.5,
+              "label": "Menos de 113.5",
+              "linea": 113.5,
               "cuota": 1.88
             }
           ]
@@ -1448,13 +418,13 @@
           "tipo": "Total de Puntos 1.ª Mitad",
           "opciones": [
             {
-              "label": "Más de 110.5",
-              "linea": 110.5,
+              "label": "Más de 110.0",
+              "linea": 110.0,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 110.5",
-              "linea": 110.5,
+              "label": "Menos de 110.0",
+              "linea": 110.0,
               "cuota": 1.9
             }
           ]
@@ -2079,24 +1049,14 @@
           "tipo": "Total de Goles",
           "opciones": [
             {
-              "label": "Más de 6.5",
-              "linea": 6.5,
+              "label": "Más de 5.5",
+              "linea": 5.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 6.5",
-              "linea": 6.5,
-              "cuota": 1.9
-            }
-          ]
-        },
-        {
-          "tipo": "Total de Goles Alternativo",
-          "opciones": [
-            {
-              "label": "Más de 5.5",
+              "label": "Menos de 5.5",
               "linea": 5.5,
-              "cuota": 1.58
+              "cuota": 1.9
             }
           ]
         }
@@ -3412,7 +2372,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 8.5
+              "cuota": 8.0
             }
           ]
         },
@@ -3743,7 +2703,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 15.0
+              "cuota": 16.0
             }
           ]
         },
@@ -3788,7 +2748,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 13.0
+              "cuota": 18.0
             }
           ]
         },
@@ -3833,7 +2793,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 4.5
+              "cuota": 4.7
             }
           ]
         },
@@ -3841,29 +2801,14 @@
           "tipo": "Total de Goles",
           "opciones": [
             {
-              "label": "Más de 2.5",
-              "linea": 2.5,
+              "label": "Más de 3.5",
+              "linea": 3.5,
               "cuota": 1.9
-            },
-            {
-              "label": "Menos de 2.5",
-              "linea": 2.5,
-              "cuota": 1.9
-            }
-          ]
-        },
-        {
-          "tipo": "Total de Goles Alternativo",
-          "opciones": [
-            {
-              "label": "Más de 2.0",
-              "linea": 2.0,
-              "cuota": 1.55
             },
             {
               "label": "Menos de 3.5",
               "linea": 3.5,
-              "cuota": 1.52
+              "cuota": 1.9
             }
           ]
         }
@@ -3950,7 +2895,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 9.5
+              "cuota": 10.0
             }
           ]
         },
@@ -4041,7 +2986,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 4.0
+              "cuota": 3.8
             }
           ]
         },
@@ -4147,7 +3092,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 4.2
+              "cuota": 4.1
             }
           ]
         },
@@ -4200,7 +3145,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 13.0
+              "cuota": 12.0
             }
           ]
         },
@@ -4208,13 +3153,13 @@
           "tipo": "Total de Goles",
           "opciones": [
             {
-              "label": "Más de 4.5",
-              "linea": 4.5,
+              "label": "Más de 3.5",
+              "linea": 3.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 4.5",
-              "linea": 4.5,
+              "label": "Menos de 3.5",
+              "linea": 3.5,
               "cuota": 1.9
             }
           ]
@@ -4327,6 +3272,7 @@
           "Derrick White (G, Day-To-Day)"
         ],
         "visita": [
+          "Alex Sarr (C, Day-To-Day)",
           "Tristan Vukcevic (F, Out)",
           "Justin Champagnie (F, Out)",
           "Jamir Watkins (G, Out)"
@@ -4337,13 +3283,13 @@
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 216.5",
-              "linea": 216.5,
+              "label": "Más de 217.5",
+              "linea": 217.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 216.5",
-              "linea": 216.5,
+              "label": "Menos de 217.5",
+              "linea": 217.5,
               "cuota": 1.9
             }
           ]
@@ -4352,13 +3298,13 @@
           "tipo": "Total de Puntos Alternativo Seguro",
           "opciones": [
             {
-              "label": "Más de 212.0",
-              "linea": 212.0,
+              "label": "Más de 213.0",
+              "linea": 213.0,
               "cuota": 1.58
             },
             {
-              "label": "Menos de 221.0",
-              "linea": 221.0,
+              "label": "Menos de 222.0",
+              "linea": 222.0,
               "cuota": 1.58
             }
           ]
@@ -4397,13 +3343,13 @@
           "tipo": "Puntos Equipo Local (Boston Celtics)",
           "opciones": [
             {
-              "label": "Más de 114.0",
-              "linea": 114.0,
+              "label": "Más de 114.5",
+              "linea": 114.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 114.0",
-              "linea": 114.0,
+              "label": "Menos de 114.5",
+              "linea": 114.5,
               "cuota": 1.88
             }
           ]
@@ -4412,13 +3358,13 @@
           "tipo": "Puntos Equipo Visita (Washington Wizards)",
           "opciones": [
             {
-              "label": "Más de 102.5",
-              "linea": 102.5,
+              "label": "Más de 103.0",
+              "linea": 103.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 102.5",
-              "linea": 102.5,
+              "label": "Menos de 103.0",
+              "linea": 103.0,
               "cuota": 1.88
             }
           ]
@@ -4427,13 +3373,13 @@
           "tipo": "Total de Puntos 1.ª Mitad",
           "opciones": [
             {
-              "label": "Más de 107.0",
-              "linea": 107.0,
+              "label": "Más de 107.5",
+              "linea": 107.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 107.0",
-              "linea": 107.0,
+              "label": "Menos de 107.5",
+              "linea": 107.5,
               "cuota": 1.9
             }
           ]
@@ -4484,6 +3430,7 @@
           "Kon Knueppel (G, Out)"
         ],
         "visita": [
+          "Yanic Konan Niederhauser (C, Out)",
           "Bradley Beal (G, Out)",
           "Jordan Miller (G, Out)"
         ]
@@ -4637,20 +3584,126 @@
       },
       "lesiones": {
         "local": [
-          "Jalen Duren (C, Out)",
-          "Javonte Green (G, Out)",
           "Paul Reed (F, Out)",
+          "Javonte Green (G, Out)",
+          "Jalen Duren (C, Out)",
           "Cade Cunningham (G, Out)",
           "Taurean Prince (F, Out)"
         ],
         "visita": [
           "Luke Kennard (G, Out)",
-          "Collin Gillespie (G, Day-To-Day)",
-          "Koa Peat (F, Day-To-Day)",
+          "Koa Peat (F, Out)",
+          "Collin Gillespie (G, Out)",
           "Mark Williams (C, Out)"
         ]
       },
-      "mercados": []
+      "mercados": [
+        {
+          "tipo": "Total de Puntos",
+          "opciones": [
+            {
+              "label": "Más de 216.5",
+              "linea": 216.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 216.5",
+              "linea": 216.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Puntos Alternativo Seguro",
+          "opciones": [
+            {
+              "label": "Más de 212.0",
+              "linea": 212.0,
+              "cuota": 1.58
+            },
+            {
+              "label": "Menos de 221.0",
+              "linea": 221.0,
+              "cuota": 1.58
+            }
+          ]
+        },
+        {
+          "tipo": "Hándicap de Puntos",
+          "opciones": [
+            {
+              "label": "Detroit Pistons (-5.5)",
+              "linea": -5.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Phoenix Suns (+5.5)",
+              "linea": 5.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Hándicap de Puntos Alternativo Seguro",
+          "opciones": [
+            {
+              "label": "Detroit Pistons (-1)",
+              "linea": -1.0,
+              "cuota": 1.55
+            },
+            {
+              "label": "Phoenix Suns (+10)",
+              "linea": 10.0,
+              "cuota": 1.55
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Local (Detroit Pistons)",
+          "opciones": [
+            {
+              "label": "Más de 111.0",
+              "linea": 111.0,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 111.0",
+              "linea": 111.0,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Visita (Phoenix Suns)",
+          "opciones": [
+            {
+              "label": "Más de 105.5",
+              "linea": 105.5,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 105.5",
+              "linea": 105.5,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Puntos 1.ª Mitad",
+          "opciones": [
+            {
+              "label": "Más de 107.0",
+              "linea": 107.0,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 107.0",
+              "linea": 107.0,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "401910120",
@@ -4693,17 +3746,125 @@
       },
       "lesiones": {
         "local": [
+          "Johnny Furphy (G, Out)",
           "Tyrese Haliburton (G, Day-To-Day)",
           "Quenton Jackson (G, Out)",
           "Ben Sheppard (G, Out)"
         ],
         "visita": [
+          "Draymond Green (F, Day-To-Day)",
           "Moses Moody (G, Out)",
           "Jimmy Butler III (F, Out)",
           "Kristaps Porzingis (C, Out)"
         ]
       },
-      "mercados": []
+      "mercados": [
+        {
+          "tipo": "Total de Puntos",
+          "opciones": [
+            {
+              "label": "Más de 233.5",
+              "linea": 233.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 233.5",
+              "linea": 233.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Puntos Alternativo Seguro",
+          "opciones": [
+            {
+              "label": "Más de 229.0",
+              "linea": 229.0,
+              "cuota": 1.58
+            },
+            {
+              "label": "Menos de 238.0",
+              "linea": 238.0,
+              "cuota": 1.58
+            }
+          ]
+        },
+        {
+          "tipo": "Hándicap de Puntos",
+          "opciones": [
+            {
+              "label": "Indiana Pacers (-1.5)",
+              "linea": -1.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Golden State Warriors (+1.5)",
+              "linea": 1.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Hándicap de Puntos Alternativo Seguro",
+          "opciones": [
+            {
+              "label": "Indiana Pacers (+3)",
+              "linea": 3.0,
+              "cuota": 1.55
+            },
+            {
+              "label": "Golden State Warriors (+6)",
+              "linea": 6.0,
+              "cuota": 1.55
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Local (Indiana Pacers)",
+          "opciones": [
+            {
+              "label": "Más de 117.5",
+              "linea": 117.5,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 117.5",
+              "linea": 117.5,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Visita (Golden State Warriors)",
+          "opciones": [
+            {
+              "label": "Más de 116.0",
+              "linea": 116.0,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 116.0",
+              "linea": 116.0,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Puntos 1.ª Mitad",
+          "opciones": [
+            {
+              "label": "Más de 115.5",
+              "linea": 115.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 115.5",
+              "linea": 115.5,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "401910121",
@@ -4746,11 +3907,11 @@
       },
       "lesiones": {
         "local": [
-          "Franz Wagner (F, Out)",
-          "Izaiyah Nelson (F, Out)",
           "Noah Penda (F, Out)",
           "Jonathan Isaac (F, Out)",
-          "Paolo Banchero (F, Out)"
+          "Paolo Banchero (F, Out)",
+          "Franz Wagner (F, Out)",
+          "Izaiyah Nelson (F, Out)"
         ],
         "visita": [
           "Evan Mobley (C, Day-To-Day)",
@@ -4782,7 +3943,113 @@
       },
       "metricas_f9": null,
       "lesiones": null,
-      "mercados": []
+      "mercados": [
+        {
+          "tipo": "Total de Puntos",
+          "opciones": [
+            {
+              "label": "Más de 162.5",
+              "linea": 162.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 162.5",
+              "linea": 162.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Puntos Alternativo Seguro",
+          "opciones": [
+            {
+              "label": "Más de 158.0",
+              "linea": 158.0,
+              "cuota": 1.58
+            },
+            {
+              "label": "Menos de 167.0",
+              "linea": 167.0,
+              "cuota": 1.58
+            }
+          ]
+        },
+        {
+          "tipo": "Hándicap de Puntos",
+          "opciones": [
+            {
+              "label": "Miami Hurricanes (-45.5)",
+              "linea": -45.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Alcorn State Braves (+45.5)",
+              "linea": 45.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Hándicap de Puntos Alternativo Seguro",
+          "opciones": [
+            {
+              "label": "Miami Hurricanes (-41)",
+              "linea": -41.0,
+              "cuota": 1.55
+            },
+            {
+              "label": "Alcorn State Braves (+50)",
+              "linea": 50.0,
+              "cuota": 1.55
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Local (Miami Hurricanes)",
+          "opciones": [
+            {
+              "label": "Más de 104.0",
+              "linea": 104.0,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 104.0",
+              "linea": 104.0,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Visita (Alcorn State Braves)",
+          "opciones": [
+            {
+              "label": "Más de 58.5",
+              "linea": 58.5,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 58.5",
+              "linea": 58.5,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Puntos 1.ª Mitad",
+          "opciones": [
+            {
+              "label": "Más de 80.5",
+              "linea": 80.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 80.5",
+              "linea": 80.5,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "401921770",
@@ -5050,14 +4317,14 @@
       },
       "lesiones": {
         "local": [
-          "Trey Murphy III (F, Day-To-Day)",
+          "Day'Ron Sharpe (C, Day-To-Day)",
           "Moritz Wagner (C, Out)",
           "Nolan Traore (G, Out)"
         ],
         "visita": [
-          "Kyrie Irving (G, Day-To-Day)",
-          "P.J. Washington (F, Day-To-Day)",
           "Sergio de Larrea (F, Out)",
+          "P.J. Washington (F, Day-To-Day)",
+          "Kyrie Irving (G, Day-To-Day)",
           "Jett Howard (G, Day-To-Day)",
           "Dereck Lively II (C, Out)"
         ]
@@ -5110,7 +4377,7 @@
           "Trayce Jackson-Davis (F, Out)"
         ],
         "visita": [
-          "Dylan Harper (G, Day-To-Day)",
+          "Dylan Harper (G, Out)",
           "Luke Kornet (C, Out)",
           "Jayden Quaintance (F, Out)",
           "De'Aaron Fox (G, Out)",
@@ -5353,15 +4620,123 @@
       },
       "lesiones": {
         "local": [
+          "Karim Lopez (F, Out)",
           "Lawson Lovering (C, Day-To-Day)",
-          "Karim Lopez (F, Day-To-Day)",
           "Ty Jerome (G, Out)",
           "Cameron Boozer (F, Out)",
           "GG Jackson (F, Out)"
         ],
-        "visita": []
+        "visita": [
+          "Nikola Jovic (F, Day-To-Day)"
+        ]
       },
-      "mercados": []
+      "mercados": [
+        {
+          "tipo": "Total de Puntos",
+          "opciones": [
+            {
+              "label": "Más de 230.5",
+              "linea": 230.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 230.5",
+              "linea": 230.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Puntos Alternativo Seguro",
+          "opciones": [
+            {
+              "label": "Más de 226.0",
+              "linea": 226.0,
+              "cuota": 1.58
+            },
+            {
+              "label": "Menos de 235.0",
+              "linea": 235.0,
+              "cuota": 1.58
+            }
+          ]
+        },
+        {
+          "tipo": "Hándicap de Puntos",
+          "opciones": [
+            {
+              "label": "Memphis Grizzlies (+2.5)",
+              "linea": 2.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Miami Heat (-2.5)",
+              "linea": -2.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Hándicap de Puntos Alternativo Seguro",
+          "opciones": [
+            {
+              "label": "Memphis Grizzlies (+7)",
+              "linea": 7.0,
+              "cuota": 1.55
+            },
+            {
+              "label": "Miami Heat (+2)",
+              "linea": 2.0,
+              "cuota": 1.55
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Local (Memphis Grizzlies)",
+          "opciones": [
+            {
+              "label": "Más de 114.0",
+              "linea": 114.0,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 114.0",
+              "linea": 114.0,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Visita (Miami Heat)",
+          "opciones": [
+            {
+              "label": "Más de 116.5",
+              "linea": 116.5,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 116.5",
+              "linea": 116.5,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Puntos 1.ª Mitad",
+          "opciones": [
+            {
+              "label": "Más de 114.0",
+              "linea": 114.0,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 114.0",
+              "linea": 114.0,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "401910126",
@@ -5404,16 +4779,122 @@
       },
       "lesiones": {
         "local": [
-          "Bennedict Mathurin (G, Out)",
-          "Karlo Matkovic (F, Out)"
+          "Karlo Matkovic (F, Out)",
+          "Bennedict Mathurin (G, Out)"
         ],
         "visita": [
-          "Miles McBride (G, Day-To-Day)",
-          "Mohamed Diawara (F, Day-To-Day)",
-          "Jordan Clarkson (G, Out)"
+          "Mohamed Diawara (F, Out)",
+          "Jordan Clarkson (G, Out)",
+          "Miles McBride (G, Out)"
         ]
       },
-      "mercados": []
+      "mercados": [
+        {
+          "tipo": "Total de Puntos",
+          "opciones": [
+            {
+              "label": "Más de 220.5",
+              "linea": 220.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 220.5",
+              "linea": 220.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Puntos Alternativo Seguro",
+          "opciones": [
+            {
+              "label": "Más de 216.0",
+              "linea": 216.0,
+              "cuota": 1.58
+            },
+            {
+              "label": "Menos de 225.0",
+              "linea": 225.0,
+              "cuota": 1.58
+            }
+          ]
+        },
+        {
+          "tipo": "Hándicap de Puntos",
+          "opciones": [
+            {
+              "label": "New Orleans Pelicans (+6.5)",
+              "linea": 6.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "New York Knicks (-6.5)",
+              "linea": -6.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Hándicap de Puntos Alternativo Seguro",
+          "opciones": [
+            {
+              "label": "New Orleans Pelicans (+11)",
+              "linea": 11.0,
+              "cuota": 1.55
+            },
+            {
+              "label": "New York Knicks (-2)",
+              "linea": -2.0,
+              "cuota": 1.55
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Local (New Orleans Pelicans)",
+          "opciones": [
+            {
+              "label": "Más de 107.0",
+              "linea": 107.0,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 107.0",
+              "linea": 107.0,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Visita (New York Knicks)",
+          "opciones": [
+            {
+              "label": "Más de 113.5",
+              "linea": 113.5,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 113.5",
+              "linea": 113.5,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Puntos 1.ª Mitad",
+          "opciones": [
+            {
+              "label": "Más de 109.0",
+              "linea": 109.0,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 109.0",
+              "linea": 109.0,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "401910127",
@@ -5484,8 +4965,8 @@
           "vs. Conf.": "0-0"
         },
         "visita": {
-          "overall": "4-7",
-          "Home": "4-1",
+          "overall": "5-7",
+          "Home": "5-1",
           "Road": "0-5",
           "vs. Conf.": "0-0"
         }
@@ -5527,13 +5008,13 @@
           "tipo": "Hándicap de Puntos",
           "opciones": [
             {
-              "label": "Tennessee Volunteers (-31.5)",
-              "linea": -31.5,
+              "label": "Tennessee Volunteers (-32.5)",
+              "linea": -32.5,
               "cuota": 1.9
             },
             {
-              "label": "Morehead State Eagles (+31.5)",
-              "linea": 31.5,
+              "label": "Morehead State Eagles (+32.5)",
+              "linea": 32.5,
               "cuota": 1.9
             }
           ]
@@ -5542,13 +5023,13 @@
           "tipo": "Hándicap de Puntos Alternativo Seguro",
           "opciones": [
             {
-              "label": "Tennessee Volunteers (-27)",
-              "linea": -27.0,
+              "label": "Tennessee Volunteers (-28)",
+              "linea": -28.0,
               "cuota": 1.55
             },
             {
-              "label": "Morehead State Eagles (+36)",
-              "linea": 36.0,
+              "label": "Morehead State Eagles (+37)",
+              "linea": 37.0,
               "cuota": 1.55
             }
           ]
@@ -5557,13 +5038,13 @@
           "tipo": "Puntos Equipo Local (Tennessee Volunteers)",
           "opciones": [
             {
-              "label": "Más de 87.5",
-              "linea": 87.5,
+              "label": "Más de 88.0",
+              "linea": 88.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 87.5",
-              "linea": 87.5,
+              "label": "Menos de 88.0",
+              "linea": 88.0,
               "cuota": 1.88
             }
           ]
@@ -5572,13 +5053,13 @@
           "tipo": "Puntos Equipo Visita (Morehead State Eagles)",
           "opciones": [
             {
-              "label": "Más de 56.0",
-              "linea": 56.0,
+              "label": "Más de 55.5",
+              "linea": 55.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 56.0",
-              "linea": 56.0,
+              "label": "Menos de 55.5",
+              "linea": 55.5,
               "cuota": 1.88
             }
           ]
@@ -5641,16 +5122,546 @@
       },
       "lesiones": {
         "local": [
-          "Fred VanVleet (G, Day-To-Day)",
           "Alperen Sengun (C, Day-To-Day)"
         ],
         "visita": [
+          "Nate Ament (F, Day-To-Day)",
+          "Jaime Jaquez Jr. (F, Out)",
           "Kyle Kuzma (F, Day-To-Day)",
-          "Jaime Jaquez Jr. (F, Day-To-Day)",
           "Myles Turner (C, Out)"
         ]
       },
       "mercados": []
+    },
+    {
+      "id": "401906873",
+      "inicio_utc": "2026-12-17T02:00:00Z",
+      "deporte": "Baloncesto",
+      "liga": "NCAA",
+      "partido": "Texas Longhorns vs Memphis Tigers",
+      "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "stats": {
+        "local": {
+          "overall": "11-0",
+          "Home": "6-0",
+          "Road": "1-0",
+          "vs. Conf.": "0-0"
+        },
+        "visita": {
+          "overall": "7-4",
+          "Home": "4-1",
+          "Road": "0-2",
+          "vs. Conf.": "0-0"
+        }
+      },
+      "metricas_f9": null,
+      "lesiones": null,
+      "mercados": [
+        {
+          "tipo": "Total de Puntos",
+          "opciones": [
+            {
+              "label": "Más de 161.5",
+              "linea": 161.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 161.5",
+              "linea": 161.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Puntos Alternativo Seguro",
+          "opciones": [
+            {
+              "label": "Más de 157.0",
+              "linea": 157.0,
+              "cuota": 1.58
+            },
+            {
+              "label": "Menos de 166.0",
+              "linea": 166.0,
+              "cuota": 1.58
+            }
+          ]
+        },
+        {
+          "tipo": "Hándicap de Puntos",
+          "opciones": [
+            {
+              "label": "Texas Longhorns (-15.5)",
+              "linea": -15.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Memphis Tigers (+15.5)",
+              "linea": 15.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Hándicap de Puntos Alternativo Seguro",
+          "opciones": [
+            {
+              "label": "Texas Longhorns (-11)",
+              "linea": -11.0,
+              "cuota": 1.55
+            },
+            {
+              "label": "Memphis Tigers (+20)",
+              "linea": 20.0,
+              "cuota": 1.55
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Local (Texas Longhorns)",
+          "opciones": [
+            {
+              "label": "Más de 88.5",
+              "linea": 88.5,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 88.5",
+              "linea": 88.5,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Visita (Memphis Tigers)",
+          "opciones": [
+            {
+              "label": "Más de 73.0",
+              "linea": 73.0,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 73.0",
+              "linea": 73.0,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Puntos 1.ª Mitad",
+          "opciones": [
+            {
+              "label": "Más de 80.0",
+              "linea": 80.0,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 80.0",
+              "linea": 80.0,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401892943",
+      "inicio_utc": "2026-12-17T02:00:00Z",
+      "deporte": "Hockey",
+      "liga": "NHL",
+      "partido": "Colorado Avalanche vs New York Islanders",
+      "nivel_cobertura": "NHL_CONTROLADO",
+      "stats": {
+        "local": {
+          "overall": "20-9-4",
+          "Home": "10-2-3",
+          "Road": "10-7-1"
+        },
+        "visita": {
+          "overall": "14-11-7",
+          "Home": "6-8-3",
+          "Road": "8-3-4"
+        }
+      },
+      "metricas_f9": {
+        "local": {
+          "gp": 33,
+          "pf": 3.82,
+          "pa": 2.76,
+          "diff": 1.0,
+          "win_pct": 0.606
+        },
+        "visita": {
+          "gp": 32,
+          "pf": 2.88,
+          "pa": 2.88,
+          "diff": 0.0,
+          "win_pct": 0.438
+        },
+        "proyeccion_local": 3.35,
+        "proyeccion_visita": 2.82,
+        "proyeccion_total": 6.17,
+        "margen_esperado_local": 0.53
+      },
+      "lesiones": {
+        "local": [
+          "Nathan MacKinnon (C, Injured Reserve)",
+          "Josh Manson (D, Injured Reserve)",
+          "Mackenzie Blackwood (G, Out)"
+        ],
+        "visita": [
+          "Ryan Pulock (D, Out)",
+          "Anthony Duclair (LW, Injured Reserve)",
+          "Kyle Palmieri (C, Injured Reserve)"
+        ]
+      },
+      "mercados": [
+        {
+          "tipo": "Total de Goles",
+          "opciones": [
+            {
+              "label": "Más de 6.5",
+              "linea": 6.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 6.5",
+              "linea": 6.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Goles Alternativo",
+          "opciones": [
+            {
+              "label": "Más de 5.5",
+              "linea": 5.5,
+              "cuota": 1.58
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401892944",
+      "inicio_utc": "2026-12-17T02:00:00Z",
+      "deporte": "Hockey",
+      "liga": "NHL",
+      "partido": "Anaheim Ducks vs Vancouver Canucks",
+      "nivel_cobertura": "NHL_CONTROLADO",
+      "stats": {
+        "local": {
+          "overall": "16-16-3",
+          "Home": "7-7-2",
+          "Road": "9-9-1"
+        },
+        "visita": {
+          "overall": "7-27-2",
+          "Home": "2-14-0",
+          "Road": "5-13-2"
+        }
+      },
+      "metricas_f9": {
+        "local": {
+          "gp": 35,
+          "pf": 3.69,
+          "pa": 3.77,
+          "diff": -0.1,
+          "win_pct": 0.457
+        },
+        "visita": {
+          "gp": 36,
+          "pf": 2.61,
+          "pa": 4.39,
+          "diff": -1.8,
+          "win_pct": 0.194
+        },
+        "proyeccion_local": 4.04,
+        "proyeccion_visita": 3.19,
+        "proyeccion_total": 7.23,
+        "margen_esperado_local": 0.85
+      },
+      "lesiones": {
+        "local": [
+          "Troy Terry (RW, Out)",
+          "Tim Washe (C, Injured Reserve)"
+        ],
+        "visita": [
+          "Jake DeBrusk (LW, Injured Reserve)",
+          "Zeev Buium (D, Injured Reserve)",
+          "Filip Chytil (C, Injured Reserve)",
+          "Guillaume Brisebois (D, Injured Reserve)",
+          "Mackenzie MacEachern (LW, Injured Reserve)"
+        ]
+      },
+      "mercados": [
+        {
+          "tipo": "Total de Goles",
+          "opciones": [
+            {
+              "label": "Más de 6.5",
+              "linea": 6.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 6.5",
+              "linea": 6.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Goles Alternativo",
+          "opciones": [
+            {
+              "label": "Más de 5.5",
+              "linea": 5.5,
+              "cuota": 1.58
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401942479",
+      "inicio_utc": "2026-12-17T02:00:00Z",
+      "deporte": "Fútbol",
+      "liga": "Apertura Playoffs   Finals",
+      "partido": "Club Deportivo Marathón vs Club Deportivo Olimpia",
+      "nivel_cobertura": "ESTANDAR",
+      "stats": null,
+      "metricas_f9": null,
+      "lesiones": null,
+      "mercados": []
+    },
+    {
+      "id": "401915250",
+      "inicio_utc": "2026-12-17T02:00:00Z",
+      "deporte": "Fútbol",
+      "liga": "Apertura   Grand Final",
+      "partido": "Alajuelense vs Cartaginés",
+      "nivel_cobertura": "ESTANDAR",
+      "stats": null,
+      "metricas_f9": null,
+      "lesiones": null,
+      "mercados": [
+        {
+          "tipo": "Resultado Final",
+          "opciones": [
+            {
+              "label": "Empate",
+              "linea": null,
+              "cuota": 2.45
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Goles",
+          "opciones": [
+            {
+              "label": "Más de 2.5",
+              "linea": 2.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 2.5",
+              "linea": 2.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Goles Alternativo",
+          "opciones": [
+            {
+              "label": "Más de 2.0",
+              "linea": 2.0,
+              "cuota": 1.55
+            },
+            {
+              "label": "Menos de 3.5",
+              "linea": 3.5,
+              "cuota": 1.52
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "401910129",
+      "inicio_utc": "2026-12-17T02:30:00Z",
+      "deporte": "Baloncesto",
+      "liga": "NBA",
+      "partido": "Minnesota Timberwolves vs Los Angeles Lakers",
+      "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "stats": {
+        "local": {
+          "overall": "20-7",
+          "Home": "10-4",
+          "Road": "10-3"
+        },
+        "visita": {
+          "overall": "19-6",
+          "Home": "9-3",
+          "Road": "10-3"
+        }
+      },
+      "metricas_f9": {
+        "local": {
+          "gp": null,
+          "pf": 115.96,
+          "pa": 107.22,
+          "diff": 8.8,
+          "win_pct": 0.741
+        },
+        "visita": {
+          "gp": null,
+          "pf": 117.16,
+          "pa": 111.68,
+          "diff": 5.5,
+          "win_pct": 0.76
+        },
+        "proyeccion_local": 113.82,
+        "proyeccion_visita": 112.19,
+        "proyeccion_total": 226.01,
+        "margen_esperado_local": 1.63
+      },
+      "lesiones": {
+        "local": [
+          "Terrence Shannon Jr. (G, Day-To-Day)",
+          "Jaylen Clark (G, Out)",
+          "Joan Beringer (F, Day-To-Day)",
+          "Donte DiVincenzo (G, Out)",
+          "Anthony Edwards (G, Out)"
+        ],
+        "visita": [
+          "Bronny James (G, Out)",
+          "Luka Doncic (G, Day-To-Day)"
+        ]
+      },
+      "mercados": []
+    },
+    {
+      "id": "401913732",
+      "inicio_utc": "2026-12-17T02:30:00Z",
+      "deporte": "Baloncesto",
+      "liga": "NCAA Femenino",
+      "partido": "USC Trojans vs Miami Hurricanes",
+      "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "stats": {
+        "local": {
+          "overall": "10-1",
+          "Home": "5-0",
+          "Road": "1-0",
+          "vs. Conf.": "1-0"
+        },
+        "visita": {
+          "overall": "10-2",
+          "Home": "8-0",
+          "Road": "1-1",
+          "vs. Conf.": "0-1"
+        }
+      },
+      "metricas_f9": {
+        "local": {
+          "gp": null,
+          "pf": 82.0,
+          "pa": 63.0,
+          "diff": 19.0,
+          "win_pct": 1.0
+        },
+        "visita": {
+          "gp": null,
+          "pf": 61.0,
+          "pa": 77.0,
+          "diff": -16.0,
+          "win_pct": 0.0
+        },
+        "proyeccion_local": 79.5,
+        "proyeccion_visita": 62.0,
+        "proyeccion_total": 141.5,
+        "margen_esperado_local": 17.5
+      },
+      "lesiones": null,
+      "mercados": []
+    },
+    {
+      "id": "401892945",
+      "inicio_utc": "2026-12-17T03:00:00Z",
+      "deporte": "Hockey",
+      "liga": "NHL",
+      "partido": "Vegas Golden Knights vs San Jose Sharks",
+      "nivel_cobertura": "NHL_CONTROLADO",
+      "stats": {
+        "local": {
+          "overall": "19-8-7",
+          "Home": "10-4-3",
+          "Road": "9-4-4"
+        },
+        "visita": {
+          "overall": "16-18-3",
+          "Home": "10-7-1",
+          "Road": "6-11-2"
+        }
+      },
+      "metricas_f9": {
+        "local": {
+          "gp": 34,
+          "pf": 3.5,
+          "pa": 3.03,
+          "diff": 0.5,
+          "win_pct": 0.559
+        },
+        "visita": {
+          "gp": 37,
+          "pf": 2.86,
+          "pa": 3.84,
+          "diff": -0.9,
+          "win_pct": 0.432
+        },
+        "proyeccion_local": 3.67,
+        "proyeccion_visita": 2.94,
+        "proyeccion_total": 6.61,
+        "margen_esperado_local": 0.73
+      },
+      "lesiones": {
+        "local": [
+          "Victor Olofsson (LW, Day-To-Day)",
+          "Brett Howden (C, Injured Reserve)"
+        ],
+        "visita": [
+          "Igor Chernyshov (LW, Injured Reserve)",
+          "Quentin Musty (LW, Injured Reserve)"
+        ]
+      },
+      "mercados": [
+        {
+          "tipo": "Total de Goles",
+          "opciones": [
+            {
+              "label": "Más de 6.5",
+              "linea": 6.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 6.5",
+              "linea": 6.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Goles Alternativo",
+          "opciones": [
+            {
+              "label": "Más de 5.5",
+              "linea": 5.5,
+              "cuota": 1.58
+            }
+          ]
+        }
+      ]
     }
   ]
 }
