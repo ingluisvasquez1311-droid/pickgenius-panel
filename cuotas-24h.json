@@ -1,7 +1,7 @@
 {
-  "actualizado_utc": "2026-12-17T04:05:48Z",
-  "actualizado_cot": "2026-12-16 23:05:48 COT",
-  "version_extractor": "v5.3-F10",
+  "actualizado_utc": "2026-12-17T04:20:31Z",
+  "actualizado_cot": "2026-12-16 23:20:31 COT",
+  "version_extractor": "v5.4-F10",
   "total_eventos": 52,
   "eventos_con_metricas_f9": 46,
   "eventos_con_volumen_futbol": 18,
@@ -1109,6 +1109,8 @@
           "proyeccion_remates_local": 16.0,
           "proyeccion_remates_visita": 17.0,
           "proyeccion_remates_total": 33.0,
+          "proyeccion_arco_local": 6.2,
+          "proyeccion_arco_visita": 6.7,
           "proyeccion_arco_total": 12.9,
           "proyeccion_corners_local": 4.5,
           "proyeccion_corners_visita": 4.3,
@@ -1143,6 +1145,16 @@
             {
               "label": "Más de 8.0 córners",
               "linea": 8.0,
+              "cuota": 1.65
+            }
+          ]
+        },
+        {
+          "tipo": "Tiros a Puerta Totales (Volumen Real)",
+          "opciones": [
+            {
+              "label": "Más de 12.0 tiros a puerta",
+              "linea": 12.0,
               "cuota": 1.65
             }
           ]
@@ -1268,6 +1280,8 @@
           "proyeccion_remates_local": 14.3,
           "proyeccion_remates_visita": 8.8,
           "proyeccion_remates_total": 23.1,
+          "proyeccion_arco_local": 5.3,
+          "proyeccion_arco_visita": 3.1,
           "proyeccion_arco_total": 8.4,
           "proyeccion_corners_local": 6.5,
           "proyeccion_corners_visita": 2.1,
@@ -1307,12 +1321,22 @@
           ]
         },
         {
+          "tipo": "Tiros a Puerta Totales (Volumen Real)",
+          "opciones": [
+            {
+              "label": "Más de 7.5 tiros a puerta",
+              "linea": 7.5,
+              "cuota": 1.65
+            }
+          ]
+        },
+        {
           "tipo": "Resultado Final",
           "opciones": [
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 17.0
+              "cuota": 18.0
             }
           ]
         },
@@ -1427,6 +1451,8 @@
           "proyeccion_remates_local": 17.0,
           "proyeccion_remates_visita": 13.3,
           "proyeccion_remates_total": 30.3,
+          "proyeccion_arco_local": 6.0,
+          "proyeccion_arco_visita": 4.0,
           "proyeccion_arco_total": 10.0,
           "proyeccion_corners_local": 5.8,
           "proyeccion_corners_visita": 3.9,
@@ -1461,6 +1487,16 @@
             {
               "label": "Más de 8.5 córners",
               "linea": 8.5,
+              "cuota": 1.65
+            }
+          ]
+        },
+        {
+          "tipo": "Tiros a Puerta Totales (Volumen Real)",
+          "opciones": [
+            {
+              "label": "Más de 9.0 tiros a puerta",
+              "linea": 9.0,
               "cuota": 1.65
             }
           ]
@@ -1586,6 +1622,8 @@
           "proyeccion_remates_local": 14.3,
           "proyeccion_remates_visita": 15.3,
           "proyeccion_remates_total": 29.6,
+          "proyeccion_arco_local": 5.0,
+          "proyeccion_arco_visita": 4.8,
           "proyeccion_arco_total": 9.8,
           "proyeccion_corners_local": 4.5,
           "proyeccion_corners_visita": 4.7,
@@ -1620,6 +1658,16 @@
             {
               "label": "Más de 8.0 córners",
               "linea": 8.0,
+              "cuota": 1.65
+            }
+          ]
+        },
+        {
+          "tipo": "Tiros a Puerta Totales (Volumen Real)",
+          "opciones": [
+            {
+              "label": "Más de 9.0 tiros a puerta",
+              "linea": 9.0,
               "cuota": 1.65
             }
           ]
@@ -1745,6 +1793,8 @@
           "proyeccion_remates_local": 15.2,
           "proyeccion_remates_visita": 11.3,
           "proyeccion_remates_total": 26.5,
+          "proyeccion_arco_local": 6.0,
+          "proyeccion_arco_visita": 4.2,
           "proyeccion_arco_total": 10.2,
           "proyeccion_corners_local": 5.3,
           "proyeccion_corners_visita": 4.8,
@@ -1778,6 +1828,16 @@
           "opciones": [
             {
               "label": "Más de 9.0 córners",
+              "linea": 9.0,
+              "cuota": 1.65
+            }
+          ]
+        },
+        {
+          "tipo": "Tiros a Puerta Totales (Volumen Real)",
+          "opciones": [
+            {
+              "label": "Más de 9.0 tiros a puerta",
               "linea": 9.0,
               "cuota": 1.65
             }
@@ -1904,6 +1964,8 @@
           "proyeccion_remates_local": 17.1,
           "proyeccion_remates_visita": 14.0,
           "proyeccion_remates_total": 31.1,
+          "proyeccion_arco_local": 6.2,
+          "proyeccion_arco_visita": 6.0,
           "proyeccion_arco_total": 12.2,
           "proyeccion_corners_local": 5.0,
           "proyeccion_corners_visita": 4.7,
@@ -1938,6 +2000,16 @@
             {
               "label": "Más de 8.5 córners",
               "linea": 8.5,
+              "cuota": 1.65
+            }
+          ]
+        },
+        {
+          "tipo": "Tiros a Puerta Totales (Volumen Real)",
+          "opciones": [
+            {
+              "label": "Más de 11.0 tiros a puerta",
+              "linea": 11.0,
               "cuota": 1.65
             }
           ]
@@ -2063,6 +2135,8 @@
           "proyeccion_remates_local": 11.8,
           "proyeccion_remates_visita": 13.7,
           "proyeccion_remates_total": 25.5,
+          "proyeccion_arco_local": 4.2,
+          "proyeccion_arco_visita": 4.3,
           "proyeccion_arco_total": 8.5,
           "proyeccion_corners_local": 4.2,
           "proyeccion_corners_visita": 3.4,
@@ -2088,6 +2162,16 @@
               "label": "Sint-Truidense Más de 12.0 remates",
               "linea": 12.0,
               "cuota": 1.68
+            }
+          ]
+        },
+        {
+          "tipo": "Tiros a Puerta Totales (Volumen Real)",
+          "opciones": [
+            {
+              "label": "Más de 7.5 tiros a puerta",
+              "linea": 7.5,
+              "cuota": 1.65
             }
           ]
         },
@@ -2212,6 +2296,8 @@
           "proyeccion_remates_local": 11.5,
           "proyeccion_remates_visita": 12.2,
           "proyeccion_remates_total": 23.7,
+          "proyeccion_arco_local": 5.3,
+          "proyeccion_arco_visita": 3.4,
           "proyeccion_arco_total": 8.7,
           "proyeccion_corners_local": 3.2,
           "proyeccion_corners_visita": 4.8,
@@ -2226,6 +2312,16 @@
             {
               "label": "Más de 21.5 remates totales",
               "linea": 21.5,
+              "cuota": 1.65
+            }
+          ]
+        },
+        {
+          "tipo": "Tiros a Puerta Totales (Volumen Real)",
+          "opciones": [
+            {
+              "label": "Más de 7.5 tiros a puerta",
+              "linea": 7.5,
               "cuota": 1.65
             }
           ]
@@ -2326,6 +2422,8 @@
           "proyeccion_remates_local": 14.8,
           "proyeccion_remates_visita": 8.3,
           "proyeccion_remates_total": 23.1,
+          "proyeccion_arco_local": 4.5,
+          "proyeccion_arco_visita": 3.0,
           "proyeccion_arco_total": 7.5,
           "proyeccion_corners_local": 5.5,
           "proyeccion_corners_visita": 2.7,
@@ -2351,6 +2449,16 @@
               "label": "FC Nordsjælland Más de 13.5 remates",
               "linea": 13.5,
               "cuota": 1.68
+            }
+          ]
+        },
+        {
+          "tipo": "Tiros a Puerta Totales (Volumen Real)",
+          "opciones": [
+            {
+              "label": "Más de 6.5 tiros a puerta",
+              "linea": 6.5,
+              "cuota": 1.65
             }
           ]
         },
@@ -2475,6 +2583,8 @@
           "proyeccion_remates_local": 16.3,
           "proyeccion_remates_visita": 10.8,
           "proyeccion_remates_total": 27.1,
+          "proyeccion_arco_local": 6.7,
+          "proyeccion_arco_visita": 3.1,
           "proyeccion_arco_total": 9.8,
           "proyeccion_corners_local": 6.0,
           "proyeccion_corners_visita": 2.5,
@@ -2509,6 +2619,16 @@
             {
               "label": "Más de 7.5 córners",
               "linea": 7.5,
+              "cuota": 1.65
+            }
+          ]
+        },
+        {
+          "tipo": "Tiros a Puerta Totales (Volumen Real)",
+          "opciones": [
+            {
+              "label": "Más de 9.0 tiros a puerta",
+              "linea": 9.0,
               "cuota": 1.65
             }
           ]
@@ -2634,6 +2754,8 @@
           "proyeccion_remates_local": 12.7,
           "proyeccion_remates_visita": 18.4,
           "proyeccion_remates_total": 31.1,
+          "proyeccion_arco_local": 4.3,
+          "proyeccion_arco_visita": 6.7,
           "proyeccion_arco_total": 11.0,
           "proyeccion_corners_local": 3.6,
           "proyeccion_corners_visita": 4.8,
@@ -2659,6 +2781,16 @@
               "label": "AGF Más de 17.0 remates",
               "linea": 17.0,
               "cuota": 1.68
+            }
+          ]
+        },
+        {
+          "tipo": "Tiros a Puerta Totales (Volumen Real)",
+          "opciones": [
+            {
+              "label": "Más de 10.0 tiros a puerta",
+              "linea": 10.0,
+              "cuota": 1.65
             }
           ]
         },
@@ -2793,6 +2925,8 @@
           "proyeccion_remates_local": 15.8,
           "proyeccion_remates_visita": 11.8,
           "proyeccion_remates_total": 27.6,
+          "proyeccion_arco_local": 4.3,
+          "proyeccion_arco_visita": 4.0,
           "proyeccion_arco_total": 8.3,
           "proyeccion_corners_local": 5.0,
           "proyeccion_corners_visita": 4.0,
@@ -2827,6 +2961,16 @@
             {
               "label": "Más de 8.0 córners",
               "linea": 8.0,
+              "cuota": 1.65
+            }
+          ]
+        },
+        {
+          "tipo": "Tiros a Puerta Totales (Volumen Real)",
+          "opciones": [
+            {
+              "label": "Más de 7.5 tiros a puerta",
+              "linea": 7.5,
               "cuota": 1.65
             }
           ]
@@ -2962,6 +3106,8 @@
           "proyeccion_remates_local": 15.3,
           "proyeccion_remates_visita": 12.2,
           "proyeccion_remates_total": 27.5,
+          "proyeccion_arco_local": 5.0,
+          "proyeccion_arco_visita": 2.9,
           "proyeccion_arco_total": 7.9,
           "proyeccion_corners_local": 5.2,
           "proyeccion_corners_visita": 5.0,
@@ -2996,6 +3142,16 @@
             {
               "label": "Más de 9.0 córners",
               "linea": 9.0,
+              "cuota": 1.65
+            }
+          ]
+        },
+        {
+          "tipo": "Tiros a Puerta Totales (Volumen Real)",
+          "opciones": [
+            {
+              "label": "Más de 7.0 tiros a puerta",
+              "linea": 7.0,
               "cuota": 1.65
             }
           ]
@@ -3121,6 +3277,8 @@
           "proyeccion_remates_local": 10.7,
           "proyeccion_remates_visita": 12.5,
           "proyeccion_remates_total": 23.2,
+          "proyeccion_arco_local": 3.4,
+          "proyeccion_arco_visita": 4.0,
           "proyeccion_arco_total": 7.4,
           "proyeccion_corners_local": 3.8,
           "proyeccion_corners_visita": 3.1,
@@ -3270,6 +3428,8 @@
           "proyeccion_remates_local": 14.0,
           "proyeccion_remates_visita": 18.3,
           "proyeccion_remates_total": 32.3,
+          "proyeccion_arco_local": 4.5,
+          "proyeccion_arco_visita": 6.8,
           "proyeccion_arco_total": 11.3,
           "proyeccion_corners_local": 4.3,
           "proyeccion_corners_visita": 6.3,
@@ -3304,6 +3464,16 @@
             {
               "label": "Más de 9.5 córners",
               "linea": 9.5,
+              "cuota": 1.65
+            }
+          ]
+        },
+        {
+          "tipo": "Tiros a Puerta Totales (Volumen Real)",
+          "opciones": [
+            {
+              "label": "Más de 10.5 tiros a puerta",
+              "linea": 10.5,
               "cuota": 1.65
             }
           ]
@@ -3429,6 +3599,8 @@
           "proyeccion_remates_local": 12.0,
           "proyeccion_remates_visita": 15.2,
           "proyeccion_remates_total": 27.2,
+          "proyeccion_arco_local": 5.0,
+          "proyeccion_arco_visita": 5.0,
           "proyeccion_arco_total": 10.0,
           "proyeccion_corners_local": 4.3,
           "proyeccion_corners_visita": 4.8,
@@ -3463,6 +3635,16 @@
             {
               "label": "Más de 8.0 córners",
               "linea": 8.0,
+              "cuota": 1.65
+            }
+          ]
+        },
+        {
+          "tipo": "Tiros a Puerta Totales (Volumen Real)",
+          "opciones": [
+            {
+              "label": "Más de 9.0 tiros a puerta",
+              "linea": 9.0,
               "cuota": 1.65
             }
           ]
@@ -3598,6 +3780,8 @@
           "proyeccion_remates_local": 19.6,
           "proyeccion_remates_visita": 11.3,
           "proyeccion_remates_total": 30.9,
+          "proyeccion_arco_local": 5.0,
+          "proyeccion_arco_visita": 4.0,
           "proyeccion_arco_total": 9.0,
           "proyeccion_corners_local": 5.8,
           "proyeccion_corners_visita": 4.2,
@@ -3632,6 +3816,16 @@
             {
               "label": "Más de 9.0 córners",
               "linea": 9.0,
+              "cuota": 1.65
+            }
+          ]
+        },
+        {
+          "tipo": "Tiros a Puerta Totales (Volumen Real)",
+          "opciones": [
+            {
+              "label": "Más de 8.0 tiros a puerta",
+              "linea": 8.0,
               "cuota": 1.65
             }
           ]
@@ -3767,6 +3961,8 @@
           "proyeccion_remates_local": 8.7,
           "proyeccion_remates_visita": 13.8,
           "proyeccion_remates_total": 22.5,
+          "proyeccion_arco_local": 3.5,
+          "proyeccion_arco_visita": 4.3,
           "proyeccion_arco_total": 7.8,
           "proyeccion_corners_local": 2.4,
           "proyeccion_corners_visita": 5.2,
@@ -3792,6 +3988,16 @@
               "label": "F.C. København Más de 12.5 remates",
               "linea": 12.5,
               "cuota": 1.68
+            }
+          ]
+        },
+        {
+          "tipo": "Tiros a Puerta Totales (Volumen Real)",
+          "opciones": [
+            {
+              "label": "Más de 7.0 tiros a puerta",
+              "linea": 7.0,
+              "cuota": 1.65
             }
           ]
         },
