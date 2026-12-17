@@ -1,453 +1,17 @@
 {
-  "actualizado_utc": "2026-12-17T02:20:04Z",
-  "actualizado_cot": "2026-12-16 21:20:04 COT",
+  "actualizado_utc": "2026-12-17T03:59:27Z",
+  "actualizado_cot": "2026-12-16 22:59:27 COT",
   "version_extractor": "v5.2-F10",
-  "total_eventos": 56,
-  "eventos_con_metricas_f9": 49,
-  "eventos_con_lesiones": 14,
+  "total_eventos": 52,
+  "eventos_con_metricas_f9": 46,
+  "eventos_con_lesiones": 12,
   "resumen_por_deporte": {
-    "Baloncesto": 13,
+    "Baloncesto": 10,
     "Fútbol Americano": 1,
-    "Hockey": 9,
+    "Hockey": 8,
     "Fútbol": 33
   },
   "eventos": [
-    {
-      "id": "401906873",
-      "inicio_utc": "2026-12-17T02:10:00Z",
-      "deporte": "Baloncesto",
-      "liga": "NCAA",
-      "partido": "Texas Longhorns vs Memphis Tigers",
-      "nivel_cobertura": "BALONCESTO_COMPLETO",
-      "visual": {
-        "logo_local": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
-        "logo_visita": "https://a.espncdn.com/i/teamlogos/ncaa/500/235.png",
-        "color_local": "#af5c37",
-        "color_visita": "#004991"
-      },
-      "stats": {
-        "local": {
-          "overall": "11-0",
-          "Home": "6-0",
-          "Road": "1-0",
-          "vs. Conf.": "0-0"
-        },
-        "visita": {
-          "overall": "7-4",
-          "Home": "4-1",
-          "Road": "0-2",
-          "vs. Conf.": "0-0"
-        }
-      },
-      "metricas_f9": null,
-      "lesiones": null,
-      "mercados": []
-    },
-    {
-      "id": "401910129",
-      "inicio_utc": "2026-12-17T02:30:00Z",
-      "deporte": "Baloncesto",
-      "liga": "NBA",
-      "partido": "Minnesota Timberwolves vs Los Angeles Lakers",
-      "nivel_cobertura": "BALONCESTO_COMPLETO",
-      "visual": {
-        "logo_local": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
-        "logo_visita": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
-        "color_local": "#266092",
-        "color_visita": "#552583"
-      },
-      "stats": {
-        "local": {
-          "overall": "20-7",
-          "Home": "10-4",
-          "Road": "10-3"
-        },
-        "visita": {
-          "overall": "19-6",
-          "Home": "9-3",
-          "Road": "10-3"
-        }
-      },
-      "metricas_f9": {
-        "local": {
-          "gp": null,
-          "pf": 115.96,
-          "pa": 107.22,
-          "diff": 8.8,
-          "win_pct": 0.741
-        },
-        "visita": {
-          "gp": null,
-          "pf": 117.16,
-          "pa": 111.68,
-          "diff": 5.5,
-          "win_pct": 0.76
-        },
-        "proyeccion_local": 113.82,
-        "proyeccion_visita": 112.19,
-        "proyeccion_total": 226.01,
-        "margen_esperado_local": 1.63
-      },
-      "lesiones": {
-        "local": [
-          "Bones Hyland (G, Out)",
-          "Terrence Shannon Jr. (G, Out)",
-          "Joan Beringer (F, Out)",
-          "Donte DiVincenzo (G, Out)",
-          "Anthony Edwards (G, Out)"
-        ],
-        "visita": [
-          "Cameron Carr (G, Out)",
-          "Bronny James (G, Out)"
-        ]
-      },
-      "mercados": [
-        {
-          "tipo": "Total de Puntos",
-          "opciones": [
-            {
-              "label": "Más de 223.5",
-              "linea": 223.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Menos de 223.5",
-              "linea": 223.5,
-              "cuota": 1.9
-            }
-          ]
-        },
-        {
-          "tipo": "Total de Puntos Alternativo Seguro",
-          "opciones": [
-            {
-              "label": "Más de 219.0",
-              "linea": 219.0,
-              "cuota": 1.58
-            },
-            {
-              "label": "Menos de 228.0",
-              "linea": 228.0,
-              "cuota": 1.58
-            }
-          ]
-        },
-        {
-          "tipo": "Hándicap de Puntos",
-          "opciones": [
-            {
-              "label": "Minnesota Timberwolves (+1.5)",
-              "linea": 1.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Los Angeles Lakers (-1.5)",
-              "linea": -1.5,
-              "cuota": 1.9
-            }
-          ]
-        },
-        {
-          "tipo": "Hándicap de Puntos Alternativo Seguro",
-          "opciones": [
-            {
-              "label": "Minnesota Timberwolves (+6)",
-              "linea": 6.0,
-              "cuota": 1.55
-            },
-            {
-              "label": "Los Angeles Lakers (+3)",
-              "linea": 3.0,
-              "cuota": 1.55
-            }
-          ]
-        },
-        {
-          "tipo": "Puntos Equipo Local (Minnesota Timberwolves)",
-          "opciones": [
-            {
-              "label": "Más de 111.0",
-              "linea": 111.0,
-              "cuota": 1.88
-            },
-            {
-              "label": "Menos de 111.0",
-              "linea": 111.0,
-              "cuota": 1.88
-            }
-          ]
-        },
-        {
-          "tipo": "Puntos Equipo Visita (Los Angeles Lakers)",
-          "opciones": [
-            {
-              "label": "Más de 112.5",
-              "linea": 112.5,
-              "cuota": 1.88
-            },
-            {
-              "label": "Menos de 112.5",
-              "linea": 112.5,
-              "cuota": 1.88
-            }
-          ]
-        },
-        {
-          "tipo": "Total de Puntos 1.ª Mitad",
-          "opciones": [
-            {
-              "label": "Más de 110.5",
-              "linea": 110.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Menos de 110.5",
-              "linea": 110.5,
-              "cuota": 1.9
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "401913732",
-      "inicio_utc": "2026-12-17T02:45:00Z",
-      "deporte": "Baloncesto",
-      "liga": "NCAA Femenino",
-      "partido": "USC Trojans vs Miami Hurricanes",
-      "nivel_cobertura": "BALONCESTO_COMPLETO",
-      "visual": {
-        "logo_local": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png",
-        "logo_visita": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
-        "color_local": "#9d2235",
-        "color_visita": "#f47423"
-      },
-      "stats": {
-        "local": {
-          "overall": "10-1",
-          "Home": "5-0",
-          "Road": "1-0",
-          "vs. Conf.": "1-0"
-        },
-        "visita": {
-          "overall": "10-2",
-          "Home": "8-0",
-          "Road": "1-1",
-          "vs. Conf.": "0-1"
-        }
-      },
-      "metricas_f9": {
-        "local": {
-          "gp": null,
-          "pf": 82.0,
-          "pa": 63.0,
-          "diff": 19.0,
-          "win_pct": 1.0
-        },
-        "visita": {
-          "gp": null,
-          "pf": 61.0,
-          "pa": 77.0,
-          "diff": -16.0,
-          "win_pct": 0.0
-        },
-        "proyeccion_local": 79.5,
-        "proyeccion_visita": 62.0,
-        "proyeccion_total": 141.5,
-        "margen_esperado_local": 17.5
-      },
-      "lesiones": null,
-      "mercados": [
-        {
-          "tipo": "Total de Puntos",
-          "opciones": [
-            {
-              "label": "Más de 135.5",
-              "linea": 135.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Menos de 135.5",
-              "linea": 135.5,
-              "cuota": 1.9
-            }
-          ]
-        },
-        {
-          "tipo": "Total de Puntos Alternativo Seguro",
-          "opciones": [
-            {
-              "label": "Más de 131.0",
-              "linea": 131.0,
-              "cuota": 1.58
-            },
-            {
-              "label": "Menos de 140.0",
-              "linea": 140.0,
-              "cuota": 1.58
-            }
-          ]
-        },
-        {
-          "tipo": "Hándicap de Puntos",
-          "opciones": [
-            {
-              "label": "USC Trojans (-19.5)",
-              "linea": -19.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Miami Hurricanes (+19.5)",
-              "linea": 19.5,
-              "cuota": 1.9
-            }
-          ]
-        },
-        {
-          "tipo": "Hándicap de Puntos Alternativo Seguro",
-          "opciones": [
-            {
-              "label": "USC Trojans (-15)",
-              "linea": -15.0,
-              "cuota": 1.55
-            },
-            {
-              "label": "Miami Hurricanes (+24)",
-              "linea": 24.0,
-              "cuota": 1.55
-            }
-          ]
-        },
-        {
-          "tipo": "Puntos Equipo Local (USC Trojans)",
-          "opciones": [
-            {
-              "label": "Más de 77.5",
-              "linea": 77.5,
-              "cuota": 1.88
-            },
-            {
-              "label": "Menos de 77.5",
-              "linea": 77.5,
-              "cuota": 1.88
-            }
-          ]
-        },
-        {
-          "tipo": "Puntos Equipo Visita (Miami Hurricanes)",
-          "opciones": [
-            {
-              "label": "Más de 58.0",
-              "linea": 58.0,
-              "cuota": 1.88
-            },
-            {
-              "label": "Menos de 58.0",
-              "linea": 58.0,
-              "cuota": 1.88
-            }
-          ]
-        },
-        {
-          "tipo": "Total de Puntos 1.ª Mitad",
-          "opciones": [
-            {
-              "label": "Más de 67.0",
-              "linea": 67.0,
-              "cuota": 1.9
-            },
-            {
-              "label": "Menos de 67.0",
-              "linea": 67.0,
-              "cuota": 1.9
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "401892945",
-      "inicio_utc": "2026-12-17T03:00:00Z",
-      "deporte": "Hockey",
-      "liga": "NHL",
-      "partido": "Vegas Golden Knights vs San Jose Sharks",
-      "nivel_cobertura": "NHL_CONTROLADO",
-      "visual": {
-        "logo_local": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/vgk.png",
-        "logo_visita": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/sj.png",
-        "color_local": "#344043",
-        "color_visita": "#00788a"
-      },
-      "stats": {
-        "local": {
-          "overall": "19-8-7",
-          "Home": "10-4-3",
-          "Road": "9-4-4"
-        },
-        "visita": {
-          "overall": "16-18-3",
-          "Home": "10-7-1",
-          "Road": "6-11-2"
-        }
-      },
-      "metricas_f9": {
-        "local": {
-          "gp": 34,
-          "pf": 3.5,
-          "pa": 3.03,
-          "diff": 0.5,
-          "win_pct": 0.559
-        },
-        "visita": {
-          "gp": 37,
-          "pf": 2.86,
-          "pa": 3.84,
-          "diff": -0.9,
-          "win_pct": 0.432
-        },
-        "proyeccion_local": 3.67,
-        "proyeccion_visita": 2.94,
-        "proyeccion_total": 6.61,
-        "margen_esperado_local": 0.73
-      },
-      "lesiones": {
-        "local": [
-          "Victor Olofsson (LW, Day-To-Day)",
-          "Brett Howden (C, Injured Reserve)"
-        ],
-        "visita": [
-          "Igor Chernyshov (LW, Injured Reserve)",
-          "Quentin Musty (LW, Injured Reserve)"
-        ]
-      },
-      "mercados": [
-        {
-          "tipo": "Total de Goles",
-          "opciones": [
-            {
-              "label": "Más de 6.5",
-              "linea": 6.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Menos de 6.5",
-              "linea": 6.5,
-              "cuota": 1.9
-            }
-          ]
-        },
-        {
-          "tipo": "Total de Goles Alternativo",
-          "opciones": [
-            {
-              "label": "Más de 5.5",
-              "linea": 5.5,
-              "cuota": 1.58
-            }
-          ]
-        }
-      ]
-    },
     {
       "id": "401925385",
       "inicio_utc": "2026-12-17T11:30:00Z",
@@ -1449,7 +1013,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 5.0
+              "cuota": 5.5
             }
           ]
         },
@@ -2701,7 +2265,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 4.3
+              "cuota": 4.2
             }
           ]
         },
@@ -3587,7 +3151,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 23.0
+              "cuota": 21.0
             }
           ]
         },
@@ -3816,7 +3380,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 8.0
+              "cuota": 8.5
             }
           ]
         },
@@ -3963,8 +3527,8 @@
       },
       "stats": {
         "local": {
-          "overall": "10-15",
-          "Home": "5-6",
+          "overall": "11-15",
+          "Home": "6-6",
           "Road": "5-8"
         },
         "visita": {
@@ -3976,10 +3540,10 @@
       "metricas_f9": {
         "local": {
           "gp": null,
-          "pf": 113.32,
-          "pa": 114.08,
-          "diff": -0.8,
-          "win_pct": 0.4
+          "pf": 113.92,
+          "pa": 113.77,
+          "diff": 0.1,
+          "win_pct": 0.423
         },
         "visita": {
           "gp": null,
@@ -3988,10 +3552,10 @@
           "diff": 2.9,
           "win_pct": 0.577
         },
-        "proyeccion_local": 112.12,
-        "proyeccion_visita": 113.97,
-        "proyeccion_total": 226.09,
-        "margen_esperado_local": -1.85
+        "proyeccion_local": 112.42,
+        "proyeccion_visita": 113.81,
+        "proyeccion_total": 226.23,
+        "margen_esperado_local": -1.39
       },
       "lesiones": {
         "local": [
@@ -4030,9 +3594,9 @@
           "Road": "8-4"
         },
         "visita": {
-          "overall": "14-10",
+          "overall": "15-10",
           "Home": "9-5",
-          "Road": "5-5"
+          "Road": "6-5"
         }
       },
       "metricas_f9": {
@@ -4045,15 +3609,15 @@
         },
         "visita": {
           "gp": null,
-          "pf": 112.96,
-          "pa": 111.62,
-          "diff": 1.4,
-          "win_pct": 0.583
+          "pf": 113.4,
+          "pa": 111.88,
+          "diff": 1.5,
+          "win_pct": 0.6
         },
-        "proyeccion_local": 111.44,
-        "proyeccion_visita": 112.63,
-        "proyeccion_total": 224.07,
-        "margen_esperado_local": -1.19
+        "proyeccion_local": 111.57,
+        "proyeccion_visita": 112.85,
+        "proyeccion_total": 224.42,
+        "margen_esperado_local": -1.28
       },
       "lesiones": {
         "local": [
@@ -4075,13 +3639,13 @@
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 224.5",
-              "linea": 224.5,
+              "label": "Más de 223.5",
+              "linea": 223.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 224.5",
-              "linea": 224.5,
+              "label": "Menos de 223.5",
+              "linea": 223.5,
               "cuota": 1.9
             }
           ]
@@ -4090,13 +3654,13 @@
           "tipo": "Total de Puntos Alternativo Seguro",
           "opciones": [
             {
-              "label": "Más de 220.0",
-              "linea": 220.0,
+              "label": "Más de 219.0",
+              "linea": 219.0,
               "cuota": 1.58
             },
             {
-              "label": "Menos de 229.0",
-              "linea": 229.0,
+              "label": "Menos de 228.0",
+              "linea": 228.0,
               "cuota": 1.58
             }
           ]
@@ -4105,13 +3669,13 @@
           "tipo": "Hándicap de Puntos",
           "opciones": [
             {
-              "label": "Philadelphia 76ers (-5.5)",
-              "linea": -5.5,
+              "label": "Philadelphia 76ers (-7.5)",
+              "linea": -7.5,
               "cuota": 1.9
             },
             {
-              "label": "Dallas Mavericks (+5.5)",
-              "linea": 5.5,
+              "label": "Dallas Mavericks (+7.5)",
+              "linea": 7.5,
               "cuota": 1.9
             }
           ]
@@ -4120,13 +3684,13 @@
           "tipo": "Hándicap de Puntos Alternativo Seguro",
           "opciones": [
             {
-              "label": "Philadelphia 76ers (-1)",
-              "linea": -1.0,
+              "label": "Philadelphia 76ers (-3)",
+              "linea": -3.0,
               "cuota": 1.55
             },
             {
-              "label": "Dallas Mavericks (+10)",
-              "linea": 10.0,
+              "label": "Dallas Mavericks (+12)",
+              "linea": 12.0,
               "cuota": 1.55
             }
           ]
@@ -4135,13 +3699,13 @@
           "tipo": "Puntos Equipo Local (Philadelphia 76ers)",
           "opciones": [
             {
-              "label": "Más de 115.0",
-              "linea": 115.0,
+              "label": "Más de 115.5",
+              "linea": 115.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 115.0",
-              "linea": 115.0,
+              "label": "Menos de 115.5",
+              "linea": 115.5,
               "cuota": 1.88
             }
           ]
@@ -4150,13 +3714,13 @@
           "tipo": "Puntos Equipo Visita (Dallas Mavericks)",
           "opciones": [
             {
-              "label": "Más de 109.5",
-              "linea": 109.5,
+              "label": "Más de 108.0",
+              "linea": 108.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 109.5",
-              "linea": 109.5,
+              "label": "Menos de 108.0",
+              "linea": 108.0,
               "cuota": 1.88
             }
           ]
@@ -4165,13 +3729,13 @@
           "tipo": "Total de Puntos 1.ª Mitad",
           "opciones": [
             {
-              "label": "Más de 111.0",
-              "linea": 111.0,
+              "label": "Más de 110.5",
+              "linea": 110.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 111.0",
-              "linea": 111.0,
+              "label": "Menos de 110.5",
+              "linea": 110.5,
               "cuota": 1.9
             }
           ]
@@ -4398,13 +3962,13 @@
           "tipo": "Hándicap de Puntos",
           "opciones": [
             {
-              "label": "Texas A&M Aggies (-42.5)",
-              "linea": -42.5,
+              "label": "Texas A&M Aggies (-41.5)",
+              "linea": -41.5,
               "cuota": 1.9
             },
             {
-              "label": "Holy Cross Crusaders (+42.5)",
-              "linea": 42.5,
+              "label": "Holy Cross Crusaders (+41.5)",
+              "linea": 41.5,
               "cuota": 1.9
             }
           ]
@@ -4413,13 +3977,13 @@
           "tipo": "Hándicap de Puntos Alternativo Seguro",
           "opciones": [
             {
-              "label": "Texas A&M Aggies (-38)",
-              "linea": -38.0,
+              "label": "Texas A&M Aggies (-37)",
+              "linea": -37.0,
               "cuota": 1.55
             },
             {
-              "label": "Holy Cross Crusaders (+47)",
-              "linea": 47.0,
+              "label": "Holy Cross Crusaders (+46)",
+              "linea": 46.0,
               "cuota": 1.55
             }
           ]
@@ -4428,13 +3992,13 @@
           "tipo": "Puntos Equipo Local (Texas A&M Aggies)",
           "opciones": [
             {
-              "label": "Más de 102.0",
-              "linea": 102.0,
+              "label": "Más de 101.5",
+              "linea": 101.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 102.0",
-              "linea": 102.0,
+              "label": "Menos de 101.5",
+              "linea": 101.5,
               "cuota": 1.88
             }
           ]
@@ -4443,13 +4007,13 @@
           "tipo": "Puntos Equipo Visita (Holy Cross Crusaders)",
           "opciones": [
             {
-              "label": "Más de 59.5",
-              "linea": 59.5,
+              "label": "Más de 60.0",
+              "linea": 60.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 59.5",
-              "linea": 59.5,
+              "label": "Menos de 60.0",
+              "linea": 60.0,
               "cuota": 1.88
             }
           ]
@@ -5485,13 +5049,13 @@
           "tipo": "Hándicap de Puntos",
           "opciones": [
             {
-              "label": "Denver Nuggets (-7.5)",
-              "linea": -7.5,
+              "label": "Denver Nuggets (-5.5)",
+              "linea": -5.5,
               "cuota": 1.9
             },
             {
-              "label": "Atlanta Hawks (+7.5)",
-              "linea": 7.5,
+              "label": "Atlanta Hawks (+5.5)",
+              "linea": 5.5,
               "cuota": 1.9
             }
           ]
@@ -5500,13 +5064,13 @@
           "tipo": "Hándicap de Puntos Alternativo Seguro",
           "opciones": [
             {
-              "label": "Denver Nuggets (-3)",
-              "linea": -3.0,
+              "label": "Denver Nuggets (-1)",
+              "linea": -1.0,
               "cuota": 1.55
             },
             {
-              "label": "Atlanta Hawks (+12)",
-              "linea": 12.0,
+              "label": "Atlanta Hawks (+10)",
+              "linea": 10.0,
               "cuota": 1.55
             }
           ]
@@ -5515,13 +5079,13 @@
           "tipo": "Puntos Equipo Local (Denver Nuggets)",
           "opciones": [
             {
-              "label": "Más de 120.0",
-              "linea": 120.0,
+              "label": "Más de 119.0",
+              "linea": 119.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 120.0",
-              "linea": 120.0,
+              "label": "Menos de 119.0",
+              "linea": 119.0,
               "cuota": 1.88
             }
           ]
@@ -5530,13 +5094,13 @@
           "tipo": "Puntos Equipo Visita (Atlanta Hawks)",
           "opciones": [
             {
-              "label": "Más de 112.5",
-              "linea": 112.5,
+              "label": "Más de 113.5",
+              "linea": 113.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 112.5",
-              "linea": 112.5,
+              "label": "Menos de 113.5",
+              "linea": 113.5,
               "cuota": 1.88
             }
           ]
