@@ -1,219 +1,19 @@
 {
-  "actualizado_utc": "2026-12-17T16:29:50Z",
-  "actualizado_cot": "2026-12-17 11:29:50 COT",
+  "actualizado_utc": "2026-12-17T18:02:12Z",
+  "actualizado_cot": "2026-12-17 13:02:12 COT",
   "version_extractor": "v5.5-F10",
-  "total_eventos": 93,
+  "total_eventos": 92,
   "eventos_con_metricas_f9": 72,
   "eventos_con_volumen_futbol": 23,
   "eventos_con_cuotas_betplay": 0,
   "eventos_con_lesiones": 13,
   "resumen_por_deporte": {
-    "Baloncesto": 11,
+    "Baloncesto": 12,
     "Fútbol Americano": 1,
     "Hockey": 9,
-    "Fútbol": 72
+    "Fútbol": 70
   },
   "eventos": [
-    {
-      "id": "401933619",
-      "inicio_utc": "2026-12-17T17:00:00Z",
-      "deporte": "Fútbol",
-      "liga": "Finals",
-      "partido": "Kongsvinger vs Hamarkameratene",
-      "nivel_cobertura": "ESTANDAR",
-      "visual": {
-        "logo_local": "",
-        "logo_visita": "https://a.espncdn.com/i/teamlogos/soccer/500/21380.png",
-        "color_local": "#000000",
-        "color_visita": "#000000"
-      },
-      "stats": {
-        "forma_local": {
-          "racha_5": "W",
-          "prom_gf": 2.0,
-          "prom_gc": 1.0,
-          "prom_total_goles": 3.0,
-          "ultimos_5": [
-            "Stabaek (2-1, W)"
-          ]
-        },
-        "forma_visita": {
-          "racha_5": "W-D-L-D-L",
-          "prom_gf": 1.33,
-          "prom_gc": 1.67,
-          "prom_total_goles": 3.0,
-          "ultimos_5": [
-            "Sarpsborg FK (3-0, W)",
-            "Fredrikstad (0-0, D)",
-            "Lillestrom (0-2, L)",
-            "Sandefjord (3-3, D)",
-            "Viking FK (0-3, L)"
-          ]
-        }
-      },
-      "metricas_f9": {
-        "fuente": "ultimos_partidos_espn",
-        "local": {
-          "gp": 1,
-          "pf": 2.0,
-          "pa": 1.0,
-          "prom_goles_partido": 3.0,
-          "racha": "W",
-          "ultimos_5": [
-            "Stabaek (2-1, W)"
-          ]
-        },
-        "visita": {
-          "gp": 6,
-          "pf": 1.33,
-          "pa": 1.67,
-          "prom_goles_partido": 3.0,
-          "racha": "W-D-L-D-L",
-          "ultimos_5": [
-            "Sarpsborg FK (3-0, W)",
-            "Fredrikstad (0-0, D)",
-            "Lillestrom (0-2, L)",
-            "Sandefjord (3-3, D)",
-            "Viking FK (0-3, L)"
-          ]
-        },
-        "proyeccion_local": 1.83,
-        "proyeccion_visita": 1.17,
-        "proyeccion_total": 3.0,
-        "margen_esperado_local": 0.66,
-        "h2h_reciente": []
-      },
-      "lesiones": null,
-      "mercados": [
-        {
-          "tipo": "Resultado Final",
-          "opciones": [
-            {
-              "label": "Empate",
-              "linea": null,
-              "cuota": 3.75
-            }
-          ]
-        },
-        {
-          "tipo": "Total de Goles",
-          "opciones": [
-            {
-              "label": "Más de 3.5",
-              "linea": 3.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Menos de 3.5",
-              "linea": 3.5,
-              "cuota": 1.9
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "401932627",
-      "inicio_utc": "2026-12-17T17:45:00Z",
-      "deporte": "Fútbol",
-      "liga": "Second Round",
-      "partido": "Excelsior '31 vs NEC Nijmegen",
-      "nivel_cobertura": "ESTANDAR",
-      "visual": {
-        "logo_local": "",
-        "logo_visita": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
-        "color_local": "#C60000",
-        "color_visita": "#ef2f24"
-      },
-      "stats": {
-        "forma_local": {
-          "racha_5": "W-W-D",
-          "prom_gf": 2.0,
-          "prom_gc": 1.33,
-          "prom_total_goles": 3.33,
-          "ultimos_5": [
-            "Harkemase Boys (1-0, W)",
-            "AFC '34 (4-3, W)",
-            "ADO Den Haag (1-1, D)"
-          ]
-        },
-        "forma_visita": {
-          "racha_5": "W-L-W-W-W",
-          "prom_gf": 1.83,
-          "prom_gc": 1.33,
-          "prom_total_goles": 3.17,
-          "ultimos_5": [
-            "Stade Rennais (3-1, W)",
-            "FC Twente (0-1, L)",
-            "Sparta Rotterdam (3-0, W)",
-            "Ararat-Armenia (3-2, W)",
-            "AZ Alkmaar (1-0, W)"
-          ]
-        }
-      },
-      "metricas_f9": {
-        "fuente": "ultimos_partidos_espn",
-        "local": {
-          "gp": 3,
-          "pf": 2.0,
-          "pa": 1.33,
-          "prom_goles_partido": 3.33,
-          "racha": "W-W-D",
-          "ultimos_5": [
-            "Harkemase Boys (1-0, W)",
-            "AFC '34 (4-3, W)",
-            "ADO Den Haag (1-1, D)"
-          ]
-        },
-        "visita": {
-          "gp": 6,
-          "pf": 1.83,
-          "pa": 1.33,
-          "prom_goles_partido": 3.17,
-          "racha": "W-L-W-W-W",
-          "ultimos_5": [
-            "Stade Rennais (3-1, W)",
-            "FC Twente (0-1, L)",
-            "Sparta Rotterdam (3-0, W)",
-            "Ararat-Armenia (3-2, W)",
-            "AZ Alkmaar (1-0, W)"
-          ]
-        },
-        "proyeccion_local": 1.67,
-        "proyeccion_visita": 1.58,
-        "proyeccion_total": 3.25,
-        "margen_esperado_local": 0.09,
-        "h2h_reciente": []
-      },
-      "lesiones": null,
-      "mercados": [
-        {
-          "tipo": "Resultado Final",
-          "opciones": [
-            {
-              "label": "Empate",
-              "linea": null,
-              "cuota": 11.0
-            }
-          ]
-        },
-        {
-          "tipo": "Total de Goles",
-          "opciones": [
-            {
-              "label": "Más de 4.5",
-              "linea": 4.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Menos de 4.5",
-              "linea": 4.5,
-              "cuota": 1.9
-            }
-          ]
-        }
-      ]
-    },
     {
       "id": "401938068",
       "inicio_utc": "2026-12-17T18:00:00Z",
@@ -299,7 +99,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 3.25
+              "cuota": 3.3
             }
           ]
         },
@@ -409,16 +209,6 @@
       },
       "lesiones": null,
       "mercados": [
-        {
-          "tipo": "Resultado Final",
-          "opciones": [
-            {
-              "label": "Empate",
-              "linea": null,
-              "cuota": 3.65
-            }
-          ]
-        },
         {
           "tipo": "Total de Goles",
           "opciones": [
@@ -698,7 +488,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 4.8
+              "cuota": 4.9
             }
           ]
         },
@@ -869,7 +659,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 17.0
+              "cuota": 19.0
             }
           ]
         },
@@ -2172,7 +1962,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 8.5
+              "cuota": 9.0
             }
           ]
         },
@@ -2333,7 +2123,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 5.25
+              "cuota": 5.5
             }
           ]
         },
@@ -2836,7 +2626,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 7.0
+              "cuota": 7.5
             }
           ]
         },
@@ -3017,7 +2807,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 3.7
+              "cuota": 3.75
             }
           ]
         },
@@ -3188,7 +2978,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 3.8
+              "cuota": 3.9
             }
           ]
         },
@@ -3369,7 +3159,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 3.65
+              "cuota": 3.5
             }
           ]
         },
@@ -3772,7 +3562,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 4.1
+              "cuota": 4.3
             }
           ]
         },
@@ -4110,7 +3900,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 9.0
+              "cuota": 10.0
             }
           ]
         },
@@ -4216,7 +4006,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 2.9
+              "cuota": 2.95
             }
           ]
         },
@@ -4224,24 +4014,14 @@
           "tipo": "Total de Goles",
           "opciones": [
             {
-              "label": "Más de 2.5",
-              "linea": 2.5,
+              "label": "Más de 1.5",
+              "linea": 1.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 2.5",
-              "linea": 2.5,
+              "label": "Menos de 1.5",
+              "linea": 1.5,
               "cuota": 1.9
-            }
-          ]
-        },
-        {
-          "tipo": "Total de Goles Alternativo",
-          "opciones": [
-            {
-              "label": "Más de 2.0",
-              "linea": 2.0,
-              "cuota": 1.55
             }
           ]
         }
@@ -4311,13 +4091,13 @@
           "tipo": "Hándicap de Puntos",
           "opciones": [
             {
-              "label": "Oklahoma Sooners (-40.5)",
-              "linea": -40.5,
+              "label": "Oklahoma Sooners (-42.5)",
+              "linea": -42.5,
               "cuota": 1.9
             },
             {
-              "label": "Southern Jaguars (+40.5)",
-              "linea": 40.5,
+              "label": "Southern Jaguars (+42.5)",
+              "linea": 42.5,
               "cuota": 1.9
             }
           ]
@@ -4326,13 +4106,13 @@
           "tipo": "Hándicap de Puntos Alternativo Seguro",
           "opciones": [
             {
-              "label": "Oklahoma Sooners (-36)",
-              "linea": -36.0,
+              "label": "Oklahoma Sooners (-38)",
+              "linea": -38.0,
               "cuota": 1.55
             },
             {
-              "label": "Southern Jaguars (+45)",
-              "linea": 45.0,
+              "label": "Southern Jaguars (+47)",
+              "linea": 47.0,
               "cuota": 1.55
             }
           ]
@@ -4341,13 +4121,13 @@
           "tipo": "Puntos Equipo Local (Oklahoma Sooners)",
           "opciones": [
             {
-              "label": "Más de 88.0",
-              "linea": 88.0,
+              "label": "Más de 89.0",
+              "linea": 89.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 88.0",
-              "linea": 88.0,
+              "label": "Menos de 89.0",
+              "linea": 89.0,
               "cuota": 1.88
             }
           ]
@@ -4356,13 +4136,13 @@
           "tipo": "Puntos Equipo Visita (Southern Jaguars)",
           "opciones": [
             {
-              "label": "Más de 47.5",
-              "linea": 47.5,
+              "label": "Más de 46.5",
+              "linea": 46.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 47.5",
-              "linea": 47.5,
+              "label": "Menos de 46.5",
+              "linea": 46.5,
               "cuota": 1.88
             }
           ]
@@ -4449,13 +4229,13 @@
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 227.5",
-              "linea": 227.5,
+              "label": "Más de 228.5",
+              "linea": 228.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 227.5",
-              "linea": 227.5,
+              "label": "Menos de 228.5",
+              "linea": 228.5,
               "cuota": 1.9
             }
           ]
@@ -4464,13 +4244,13 @@
           "tipo": "Total de Puntos Alternativo Seguro",
           "opciones": [
             {
-              "label": "Más de 223.0",
-              "linea": 223.0,
+              "label": "Más de 224.0",
+              "linea": 224.0,
               "cuota": 1.58
             },
             {
-              "label": "Menos de 232.0",
-              "linea": 232.0,
+              "label": "Menos de 233.0",
+              "linea": 233.0,
               "cuota": 1.58
             }
           ]
@@ -4509,13 +4289,13 @@
           "tipo": "Puntos Equipo Local (Indiana Pacers)",
           "opciones": [
             {
-              "label": "Más de 112.5",
-              "linea": 112.5,
+              "label": "Más de 113.0",
+              "linea": 113.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 112.5",
-              "linea": 112.5,
+              "label": "Menos de 113.0",
+              "linea": 113.0,
               "cuota": 1.88
             }
           ]
@@ -4524,13 +4304,13 @@
           "tipo": "Puntos Equipo Visita (Portland Trail Blazers)",
           "opciones": [
             {
-              "label": "Más de 115.0",
-              "linea": 115.0,
+              "label": "Más de 115.5",
+              "linea": 115.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 115.0",
-              "linea": 115.0,
+              "label": "Menos de 115.5",
+              "linea": 115.5,
               "cuota": 1.88
             }
           ]
@@ -4539,13 +4319,13 @@
           "tipo": "Total de Puntos 1.ª Mitad",
           "opciones": [
             {
-              "label": "Más de 112.5",
-              "linea": 112.5,
+              "label": "Más de 113.0",
+              "linea": 113.0,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 112.5",
-              "linea": 112.5,
+              "label": "Menos de 113.0",
+              "linea": 113.0,
               "cuota": 1.9
             }
           ]
@@ -4599,6 +4379,7 @@
       },
       "lesiones": {
         "local": [
+          "Jabari Walker (F, Day-To-Day)",
           "Jaylen Brown (G, Out)",
           "Labaron Philon Jr. (G, Day-To-Day)",
           "Dean Wade (F, Out)",
@@ -4773,13 +4554,13 @@
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 144.5",
-              "linea": 144.5,
+              "label": "Más de 143.5",
+              "linea": 143.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 144.5",
-              "linea": 144.5,
+              "label": "Menos de 143.5",
+              "linea": 143.5,
               "cuota": 1.9
             }
           ]
@@ -4788,13 +4569,13 @@
           "tipo": "Total de Puntos Alternativo Seguro",
           "opciones": [
             {
-              "label": "Más de 140.0",
-              "linea": 140.0,
+              "label": "Más de 139.0",
+              "linea": 139.0,
               "cuota": 1.58
             },
             {
-              "label": "Menos de 149.0",
-              "linea": 149.0,
+              "label": "Menos de 148.0",
+              "linea": 148.0,
               "cuota": 1.58
             }
           ]
@@ -4833,13 +4614,13 @@
           "tipo": "Puntos Equipo Local (Nebraska Cornhuskers)",
           "opciones": [
             {
-              "label": "Más de 89.5",
-              "linea": 89.5,
+              "label": "Más de 89.0",
+              "linea": 89.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 89.5",
-              "linea": 89.5,
+              "label": "Menos de 89.0",
+              "linea": 89.0,
               "cuota": 1.88
             }
           ]
@@ -4848,13 +4629,13 @@
           "tipo": "Puntos Equipo Visita (Mount St. Mary's Mountaineers)",
           "opciones": [
             {
-              "label": "Más de 55.0",
-              "linea": 55.0,
+              "label": "Más de 54.5",
+              "linea": 54.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 55.0",
-              "linea": 55.0,
+              "label": "Menos de 54.5",
+              "linea": 54.5,
               "cuota": 1.88
             }
           ]
@@ -4863,13 +4644,13 @@
           "tipo": "Total de Puntos 1.ª Mitad",
           "opciones": [
             {
-              "label": "Más de 71.5",
-              "linea": 71.5,
+              "label": "Más de 71.0",
+              "linea": 71.0,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 71.5",
-              "linea": 71.5,
+              "label": "Menos de 71.0",
+              "linea": 71.0,
               "cuota": 1.9
             }
           ]
@@ -4910,13 +4691,13 @@
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 163.5",
-              "linea": 163.5,
+              "label": "Más de 164.5",
+              "linea": 164.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 163.5",
-              "linea": 163.5,
+              "label": "Menos de 164.5",
+              "linea": 164.5,
               "cuota": 1.9
             }
           ]
@@ -4925,13 +4706,13 @@
           "tipo": "Total de Puntos Alternativo Seguro",
           "opciones": [
             {
-              "label": "Más de 159.0",
-              "linea": 159.0,
+              "label": "Más de 160.0",
+              "linea": 160.0,
               "cuota": 1.58
             },
             {
-              "label": "Menos de 168.0",
-              "linea": 168.0,
+              "label": "Menos de 169.0",
+              "linea": 169.0,
               "cuota": 1.58
             }
           ]
@@ -4970,13 +4751,13 @@
           "tipo": "Puntos Equipo Local (Texas A&M Aggies)",
           "opciones": [
             {
-              "label": "Más de 103.5",
-              "linea": 103.5,
+              "label": "Más de 104.0",
+              "linea": 104.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 103.5",
-              "linea": 103.5,
+              "label": "Menos de 104.0",
+              "linea": 104.0,
               "cuota": 1.88
             }
           ]
@@ -4985,13 +4766,13 @@
           "tipo": "Puntos Equipo Visita (Holy Cross Crusaders)",
           "opciones": [
             {
-              "label": "Más de 60.0",
-              "linea": 60.0,
+              "label": "Más de 60.5",
+              "linea": 60.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 60.0",
-              "linea": 60.0,
+              "label": "Menos de 60.5",
+              "linea": 60.5,
               "cuota": 1.88
             }
           ]
@@ -5000,13 +4781,13 @@
           "tipo": "Total de Puntos 1.ª Mitad",
           "opciones": [
             {
-              "label": "Más de 81.0",
-              "linea": 81.0,
+              "label": "Más de 81.5",
+              "linea": 81.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 81.0",
-              "linea": 81.0,
+              "label": "Menos de 81.5",
+              "linea": 81.5,
               "cuota": 1.9
             }
           ]
@@ -5224,8 +5005,7 @@
         "visita": [
           "Robert Thomas (C, Day-To-Day)",
           "Tyler Tucker (D, Injured Reserve)",
-          "Dillon Dube (C, Injured Reserve)",
-          "Torey Krug (D, Injured Reserve)"
+          "Dillon Dube (C, Injured Reserve)"
         ]
       },
       "mercados": [
@@ -5310,7 +5090,6 @@
           "Pontus Holmberg (RW, Injured Reserve)"
         ],
         "visita": [
-          "Jonathan Huberdeau (LW, Day-To-Day)",
           "Brennan Othmann (LW, Injured Reserve)",
           "Kevin Bahl (D, Injured Reserve)"
         ]
@@ -5473,8 +5252,8 @@
       },
       "lesiones": {
         "local": [
-          "Jakob Chychrun (D, Injured Reserve)",
-          "Jordan Kyrou (RW, Injured Reserve)"
+          "Boone Jenner (C, Out)",
+          "Jakob Chychrun (D, Injured Reserve)"
         ],
         "visita": [
           "Sam Montembeault (G, Injured Reserve)",
@@ -5560,8 +5339,7 @@
         "local": [],
         "visita": [
           "Mackie Samoskevich (RW, Injured Reserve)",
-          "Berkly Catton (C, Injured Reserve)",
-          "Jared McCann (LW, Injured Reserve)"
+          "Berkly Catton (C, Injured Reserve)"
         ]
       },
       "mercados": [
@@ -5645,10 +5423,10 @@
         ],
         "visita": [
           "Chris Tanev (D, Injured Reserve)",
-          "Miles Wood (LW, Injured Reserve)",
           "Marshall Rifai (D, Injured Reserve)",
-          "Max Domi (C, Injured Reserve)",
-          "Cade Webber (D, Injured Reserve)"
+          "Cade Webber (D, Injured Reserve)",
+          "Elvis Merzlikins (G, Injured Reserve)",
+          "William Villeneuve (D, Injured Reserve)"
         ]
       },
       "mercados": [
@@ -5968,13 +5746,13 @@
           "tipo": "Hándicap NFL (Spread)",
           "opciones": [
             {
-              "label": "Los Angeles Chargers (+10.5)",
-              "linea": 10.5,
+              "label": "Los Angeles Chargers (+10)",
+              "linea": 10.0,
               "cuota": 1.9
             },
             {
-              "label": "San Francisco 49ers (-10.5)",
-              "linea": -10.5,
+              "label": "San Francisco 49ers (-10)",
+              "linea": -10.0,
               "cuota": 1.9
             }
           ]
@@ -5983,13 +5761,13 @@
           "tipo": "Hándicap NFL (Spread) Alternativo Seguro",
           "opciones": [
             {
-              "label": "Los Angeles Chargers (+15)",
-              "linea": 15.0,
+              "label": "Los Angeles Chargers (+14.5)",
+              "linea": 14.5,
               "cuota": 1.55
             },
             {
-              "label": "San Francisco 49ers (-6)",
-              "linea": -6.0,
+              "label": "San Francisco 49ers (-5.5)",
+              "linea": -5.5,
               "cuota": 1.55
             }
           ]
@@ -6013,13 +5791,13 @@
           "tipo": "Puntos Equipo Visita (San Francisco 49ers)",
           "opciones": [
             {
-              "label": "Más de 30.5",
-              "linea": 30.5,
+              "label": "Más de 30.0",
+              "linea": 30.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 30.5",
-              "linea": 30.5,
+              "label": "Menos de 30.0",
+              "linea": 30.0,
               "cuota": 1.88
             }
           ]
@@ -6354,13 +6132,13 @@
           "tipo": "Hándicap de Puntos",
           "opciones": [
             {
-              "label": "Washington Huskies (-20.5)",
-              "linea": -20.5,
+              "label": "Washington Huskies (-21.5)",
+              "linea": -21.5,
               "cuota": 1.9
             },
             {
-              "label": "Santa Clara Broncos (+20.5)",
-              "linea": 20.5,
+              "label": "Santa Clara Broncos (+21.5)",
+              "linea": 21.5,
               "cuota": 1.9
             }
           ]
@@ -6369,13 +6147,13 @@
           "tipo": "Hándicap de Puntos Alternativo Seguro",
           "opciones": [
             {
-              "label": "Washington Huskies (-16)",
-              "linea": -16.0,
+              "label": "Washington Huskies (-17)",
+              "linea": -17.0,
               "cuota": 1.55
             },
             {
-              "label": "Santa Clara Broncos (+25)",
-              "linea": 25.0,
+              "label": "Santa Clara Broncos (+26)",
+              "linea": 26.0,
               "cuota": 1.55
             }
           ]
@@ -6384,13 +6162,13 @@
           "tipo": "Puntos Equipo Local (Washington Huskies)",
           "opciones": [
             {
-              "label": "Más de 83.0",
-              "linea": 83.0,
+              "label": "Más de 83.5",
+              "linea": 83.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 83.0",
-              "linea": 83.0,
+              "label": "Menos de 83.5",
+              "linea": 83.5,
               "cuota": 1.88
             }
           ]
@@ -6399,13 +6177,13 @@
           "tipo": "Puntos Equipo Visita (Santa Clara Broncos)",
           "opciones": [
             {
-              "label": "Más de 62.5",
-              "linea": 62.5,
+              "label": "Más de 62.0",
+              "linea": 62.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 62.5",
-              "linea": 62.5,
+              "label": "Menos de 62.0",
+              "linea": 62.0,
               "cuota": 1.88
             }
           ]
@@ -7591,7 +7369,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 4.6
+              "cuota": 4.7
             }
           ]
         },
@@ -7874,7 +7652,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 3.85
+              "cuota": 3.9
             }
           ]
         },
@@ -7996,7 +7774,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 3.85
+              "cuota": 3.9
             }
           ]
         },
@@ -8371,9 +8149,70 @@
         },
         "visita": {
           "All Splits": "15-3-1"
+        },
+        "forma_local": {
+          "racha_5": "W-W-W-L-W",
+          "prom_gf": 1.67,
+          "prom_gc": 1.0,
+          "prom_total_goles": 2.67,
+          "ultimos_5": [
+            "MVV Maastricht (3-0, W)",
+            "Vitesse (1-0, W)",
+            "Roda JC Kerkrade (2-1, W)",
+            "Jong PSV (1-3, L)",
+            "FC Dordrecht (2-0, W)"
+          ]
+        },
+        "forma_visita": {
+          "racha_5": "W-W-D-W-W",
+          "prom_gf": 4.0,
+          "prom_gc": 1.17,
+          "prom_total_goles": 5.17,
+          "ultimos_5": [
+            "FC Dordrecht (2-1, W)",
+            "Jong PSV (2-1, W)",
+            "Jong Ajax (4-4, D)",
+            "FC Emmen (7-0, W)",
+            "FC Volendam (4-0, W)"
+          ]
         }
       },
-      "metricas_f9": null,
+      "metricas_f9": {
+        "fuente": "ultimos_partidos_espn",
+        "local": {
+          "gp": 6,
+          "pf": 1.67,
+          "pa": 1.0,
+          "prom_goles_partido": 2.67,
+          "racha": "W-W-W-L-W",
+          "ultimos_5": [
+            "MVV Maastricht (3-0, W)",
+            "Vitesse (1-0, W)",
+            "Roda JC Kerkrade (2-1, W)",
+            "Jong PSV (1-3, L)",
+            "FC Dordrecht (2-0, W)"
+          ]
+        },
+        "visita": {
+          "gp": 6,
+          "pf": 4.0,
+          "pa": 1.17,
+          "prom_goles_partido": 5.17,
+          "racha": "W-W-D-W-W",
+          "ultimos_5": [
+            "FC Dordrecht (2-1, W)",
+            "Jong PSV (2-1, W)",
+            "Jong Ajax (4-4, D)",
+            "FC Emmen (7-0, W)",
+            "FC Volendam (4-0, W)"
+          ]
+        },
+        "proyeccion_local": 1.42,
+        "proyeccion_visita": 2.5,
+        "proyeccion_total": 3.92,
+        "margen_esperado_local": -1.08,
+        "h2h_reciente": []
+      },
       "lesiones": null,
       "mercados": [
         {
@@ -9294,9 +9133,70 @@
         },
         "visita": {
           "All Splits": "7-4-7"
+        },
+        "forma_local": {
+          "racha_5": "L-D-W-L-L",
+          "prom_gf": 1.5,
+          "prom_gc": 2.67,
+          "prom_total_goles": 4.17,
+          "ultimos_5": [
+            "Livingston (1-4, L)",
+            "Clydebank (3-3, D)",
+            "Spartans FC (4-1, W)",
+            "Arbroath (1-3, L)",
+            "Inverness Caledonian Thistle (0-3, L)"
+          ]
+        },
+        "forma_visita": {
+          "racha_5": "L-L-W-L-L",
+          "prom_gf": 1.17,
+          "prom_gc": 1.83,
+          "prom_total_goles": 3.0,
+          "ultimos_5": [
+            "Ayr United (1-3, L)",
+            "Partick Thistle (0-2, L)",
+            "Troon (3-0, W)",
+            "Livingston (1-3, L)",
+            "Greenock Morton (2-3, L)"
+          ]
         }
       },
-      "metricas_f9": null,
+      "metricas_f9": {
+        "fuente": "ultimos_partidos_espn",
+        "local": {
+          "gp": 6,
+          "pf": 1.5,
+          "pa": 2.67,
+          "prom_goles_partido": 4.17,
+          "racha": "L-D-W-L-L",
+          "ultimos_5": [
+            "Livingston (1-4, L)",
+            "Clydebank (3-3, D)",
+            "Spartans FC (4-1, W)",
+            "Arbroath (1-3, L)",
+            "Inverness Caledonian Thistle (0-3, L)"
+          ]
+        },
+        "visita": {
+          "gp": 6,
+          "pf": 1.17,
+          "pa": 1.83,
+          "prom_goles_partido": 3.0,
+          "racha": "L-L-W-L-L",
+          "ultimos_5": [
+            "Ayr United (1-3, L)",
+            "Partick Thistle (0-2, L)",
+            "Troon (3-0, W)",
+            "Livingston (1-3, L)",
+            "Greenock Morton (2-3, L)"
+          ]
+        },
+        "proyeccion_local": 1.67,
+        "proyeccion_visita": 1.92,
+        "proyeccion_total": 3.59,
+        "margen_esperado_local": -0.25,
+        "h2h_reciente": []
+      },
       "lesiones": null,
       "mercados": [
         {
@@ -10756,6 +10656,37 @@
         "color_visita": "#ffffff"
       },
       "stats": null,
+      "metricas_f9": null,
+      "lesiones": null,
+      "mercados": []
+    },
+    {
+      "id": "401921828",
+      "inicio_utc": "2026-12-18T22:00:00Z",
+      "deporte": "Baloncesto",
+      "liga": "NCAA",
+      "partido": "Vanderbilt Commodores vs Southern Indiana Screaming Eagles",
+      "nivel_cobertura": "BALONCESTO_COMPLETO",
+      "visual": {
+        "logo_local": "https://a.espncdn.com/i/teamlogos/ncaa/500/238.png",
+        "logo_visita": "https://a.espncdn.com/i/teamlogos/ncaa/500/88.png",
+        "color_local": "#000000",
+        "color_visita": "#0f172a"
+      },
+      "stats": {
+        "local": {
+          "overall": "11-0",
+          "Home": "8-0",
+          "Road": "3-0",
+          "vs. Conf.": "0-0"
+        },
+        "visita": {
+          "overall": "4-8",
+          "Home": "3-2",
+          "Road": "1-6",
+          "vs. Conf.": "0-0"
+        }
+      },
       "metricas_f9": null,
       "lesiones": null,
       "mercados": []
