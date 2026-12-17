@@ -1,7 +1,7 @@
 {
-  "actualizado_utc": "2026-12-17T04:20:31Z",
-  "actualizado_cot": "2026-12-16 23:20:31 COT",
-  "version_extractor": "v5.4-F10",
+  "actualizado_utc": "2026-12-17T04:28:43Z",
+  "actualizado_cot": "2026-12-16 23:28:43 COT",
+  "version_extractor": "v5.4.1-F10",
   "total_eventos": 52,
   "eventos_con_metricas_f9": 46,
   "eventos_con_volumen_futbol": 18,
@@ -1123,8 +1123,8 @@
           "tipo": "Remates Totales (Volumen Real)",
           "opciones": [
             {
-              "label": "Más de 31.0 remates totales",
-              "linea": 31.0,
+              "label": "Más de 30.5 remates totales",
+              "linea": 30.5,
               "cuota": 1.65
             }
           ]
@@ -1143,8 +1143,8 @@
           "tipo": "Córners Totales (Volumen Real)",
           "opciones": [
             {
-              "label": "Más de 8.0 córners",
-              "linea": 8.0,
+              "label": "Más de 7.5 córners",
+              "linea": 7.5,
               "cuota": 1.65
             }
           ]
@@ -1153,8 +1153,8 @@
           "tipo": "Tiros a Puerta Totales (Volumen Real)",
           "opciones": [
             {
-              "label": "Más de 12.0 tiros a puerta",
-              "linea": 12.0,
+              "label": "Más de 11.5 tiros a puerta",
+              "linea": 11.5,
               "cuota": 1.65
             }
           ]
@@ -1294,8 +1294,8 @@
           "tipo": "Remates Totales (Volumen Real)",
           "opciones": [
             {
-              "label": "Más de 21.0 remates totales",
-              "linea": 21.0,
+              "label": "Más de 20.5 remates totales",
+              "linea": 20.5,
               "cuota": 1.65
             }
           ]
@@ -1304,8 +1304,8 @@
           "tipo": "Remates Equipo (AS Monaco)",
           "opciones": [
             {
-              "label": "AS Monaco Más de 13.0 remates",
-              "linea": 13.0,
+              "label": "AS Monaco Más de 12.5 remates",
+              "linea": 12.5,
               "cuota": 1.68
             }
           ]
@@ -1324,8 +1324,8 @@
           "tipo": "Tiros a Puerta Totales (Volumen Real)",
           "opciones": [
             {
-              "label": "Más de 7.5 tiros a puerta",
-              "linea": 7.5,
+              "label": "Más de 6.5 tiros a puerta",
+              "linea": 6.5,
               "cuota": 1.65
             }
           ]
@@ -1465,8 +1465,8 @@
           "tipo": "Remates Totales (Volumen Real)",
           "opciones": [
             {
-              "label": "Más de 28.5 remates totales",
-              "linea": 28.5,
+              "label": "Más de 27.5 remates totales",
+              "linea": 27.5,
               "cuota": 1.65
             }
           ]
@@ -1495,8 +1495,8 @@
           "tipo": "Tiros a Puerta Totales (Volumen Real)",
           "opciones": [
             {
-              "label": "Más de 9.0 tiros a puerta",
-              "linea": 9.0,
+              "label": "Más de 8.5 tiros a puerta",
+              "linea": 8.5,
               "cuota": 1.65
             }
           ]
@@ -1646,8 +1646,8 @@
           "tipo": "Remates Equipo (Riga FC)",
           "opciones": [
             {
-              "label": "Riga FC Más de 14.0 remates",
-              "linea": 14.0,
+              "label": "Riga FC Más de 13.5 remates",
+              "linea": 13.5,
               "cuota": 1.68
             }
           ]
@@ -1656,8 +1656,8 @@
           "tipo": "Córners Totales (Volumen Real)",
           "opciones": [
             {
-              "label": "Más de 8.0 córners",
-              "linea": 8.0,
+              "label": "Más de 7.5 córners",
+              "linea": 7.5,
               "cuota": 1.65
             }
           ]
@@ -1666,8 +1666,8 @@
           "tipo": "Tiros a Puerta Totales (Volumen Real)",
           "opciones": [
             {
-              "label": "Más de 9.0 tiros a puerta",
-              "linea": 9.0,
+              "label": "Más de 8.5 tiros a puerta",
+              "linea": 8.5,
               "cuota": 1.65
             }
           ]
@@ -1827,8 +1827,8 @@
           "tipo": "Córners Totales (Volumen Real)",
           "opciones": [
             {
-              "label": "Más de 9.0 córners",
-              "linea": 9.0,
+              "label": "Más de 8.5 córners",
+              "linea": 8.5,
               "cuota": 1.65
             }
           ]
@@ -1837,8 +1837,8 @@
           "tipo": "Tiros a Puerta Totales (Volumen Real)",
           "opciones": [
             {
-              "label": "Más de 9.0 tiros a puerta",
-              "linea": 9.0,
+              "label": "Más de 8.5 tiros a puerta",
+              "linea": 8.5,
               "cuota": 1.65
             }
           ]
@@ -1978,8 +1978,8 @@
           "tipo": "Remates Totales (Volumen Real)",
           "opciones": [
             {
-              "label": "Más de 29.0 remates totales",
-              "linea": 29.0,
+              "label": "Más de 28.5 remates totales",
+              "linea": 28.5,
               "cuota": 1.65
             }
           ]
@@ -2008,8 +2008,8 @@
           "tipo": "Tiros a Puerta Totales (Volumen Real)",
           "opciones": [
             {
-              "label": "Más de 11.0 tiros a puerta",
-              "linea": 11.0,
+              "label": "Más de 10.5 tiros a puerta",
+              "linea": 10.5,
               "cuota": 1.65
             }
           ]
@@ -2159,8 +2159,8 @@
           "tipo": "Remates Equipo (Sint-Truidense)",
           "opciones": [
             {
-              "label": "Sint-Truidense Más de 12.0 remates",
-              "linea": 12.0,
+              "label": "Sint-Truidense Más de 11.5 remates",
+              "linea": 11.5,
               "cuota": 1.68
             }
           ]
@@ -2436,8 +2436,8 @@
           "tipo": "Remates Totales (Volumen Real)",
           "opciones": [
             {
-              "label": "Más de 21.0 remates totales",
-              "linea": 21.0,
+              "label": "Más de 20.5 remates totales",
+              "linea": 20.5,
               "cuota": 1.65
             }
           ]
@@ -2446,8 +2446,8 @@
           "tipo": "Remates Equipo (FC Nordsjælland)",
           "opciones": [
             {
-              "label": "FC Nordsjælland Más de 13.5 remates",
-              "linea": 13.5,
+              "label": "FC Nordsjælland Más de 12.5 remates",
+              "linea": 12.5,
               "cuota": 1.68
             }
           ]
@@ -2597,8 +2597,8 @@
           "tipo": "Remates Totales (Volumen Real)",
           "opciones": [
             {
-              "label": "Más de 25.0 remates totales",
-              "linea": 25.0,
+              "label": "Más de 24.5 remates totales",
+              "linea": 24.5,
               "cuota": 1.65
             }
           ]
@@ -2607,8 +2607,8 @@
           "tipo": "Remates Equipo (FC Twente)",
           "opciones": [
             {
-              "label": "FC Twente Más de 15.0 remates",
-              "linea": 15.0,
+              "label": "FC Twente Más de 14.5 remates",
+              "linea": 14.5,
               "cuota": 1.68
             }
           ]
@@ -2627,8 +2627,8 @@
           "tipo": "Tiros a Puerta Totales (Volumen Real)",
           "opciones": [
             {
-              "label": "Más de 9.0 tiros a puerta",
-              "linea": 9.0,
+              "label": "Más de 8.5 tiros a puerta",
+              "linea": 8.5,
               "cuota": 1.65
             }
           ]
@@ -2768,8 +2768,8 @@
           "tipo": "Remates Totales (Volumen Real)",
           "opciones": [
             {
-              "label": "Más de 29.0 remates totales",
-              "linea": 29.0,
+              "label": "Más de 28.5 remates totales",
+              "linea": 28.5,
               "cuota": 1.65
             }
           ]
@@ -2778,8 +2778,8 @@
           "tipo": "Remates Equipo (AGF)",
           "opciones": [
             {
-              "label": "AGF Más de 17.0 remates",
-              "linea": 17.0,
+              "label": "AGF Más de 16.5 remates",
+              "linea": 16.5,
               "cuota": 1.68
             }
           ]
@@ -2788,8 +2788,8 @@
           "tipo": "Tiros a Puerta Totales (Volumen Real)",
           "opciones": [
             {
-              "label": "Más de 10.0 tiros a puerta",
-              "linea": 10.0,
+              "label": "Más de 9.5 tiros a puerta",
+              "linea": 9.5,
               "cuota": 1.65
             }
           ]
@@ -2949,8 +2949,8 @@
           "tipo": "Remates Equipo (Jablonec)",
           "opciones": [
             {
-              "label": "Jablonec Más de 14.5 remates",
-              "linea": 14.5,
+              "label": "Jablonec Más de 13.5 remates",
+              "linea": 13.5,
               "cuota": 1.68
             }
           ]
@@ -2959,8 +2959,8 @@
           "tipo": "Córners Totales (Volumen Real)",
           "opciones": [
             {
-              "label": "Más de 8.0 córners",
-              "linea": 8.0,
+              "label": "Más de 7.5 córners",
+              "linea": 7.5,
               "cuota": 1.65
             }
           ]
@@ -2969,8 +2969,8 @@
           "tipo": "Tiros a Puerta Totales (Volumen Real)",
           "opciones": [
             {
-              "label": "Más de 7.5 tiros a puerta",
-              "linea": 7.5,
+              "label": "Más de 6.5 tiros a puerta",
+              "linea": 6.5,
               "cuota": 1.65
             }
           ]
@@ -3130,8 +3130,8 @@
           "tipo": "Remates Equipo (KAA Gent)",
           "opciones": [
             {
-              "label": "KAA Gent Más de 14.0 remates",
-              "linea": 14.0,
+              "label": "KAA Gent Más de 13.5 remates",
+              "linea": 13.5,
               "cuota": 1.68
             }
           ]
@@ -3140,8 +3140,8 @@
           "tipo": "Córners Totales (Volumen Real)",
           "opciones": [
             {
-              "label": "Más de 9.0 córners",
-              "linea": 9.0,
+              "label": "Más de 8.5 córners",
+              "linea": 8.5,
               "cuota": 1.65
             }
           ]
@@ -3150,8 +3150,8 @@
           "tipo": "Tiros a Puerta Totales (Volumen Real)",
           "opciones": [
             {
-              "label": "Más de 7.0 tiros a puerta",
-              "linea": 7.0,
+              "label": "Más de 6.5 tiros a puerta",
+              "linea": 6.5,
               "cuota": 1.65
             }
           ]
@@ -3291,8 +3291,8 @@
           "tipo": "Remates Totales (Volumen Real)",
           "opciones": [
             {
-              "label": "Más de 21.0 remates totales",
-              "linea": 21.0,
+              "label": "Más de 20.5 remates totales",
+              "linea": 20.5,
               "cuota": 1.65
             }
           ]
@@ -3301,8 +3301,8 @@
           "tipo": "Remates Equipo (SC Freiburg)",
           "opciones": [
             {
-              "label": "SC Freiburg Más de 11.0 remates",
-              "linea": 11.0,
+              "label": "SC Freiburg Más de 10.5 remates",
+              "linea": 10.5,
               "cuota": 1.68
             }
           ]
@@ -3442,8 +3442,8 @@
           "tipo": "Remates Totales (Volumen Real)",
           "opciones": [
             {
-              "label": "Más de 30.5 remates totales",
-              "linea": 30.5,
+              "label": "Más de 29.5 remates totales",
+              "linea": 29.5,
               "cuota": 1.65
             }
           ]
@@ -3452,8 +3452,8 @@
           "tipo": "Remates Equipo (Heart of Midlothian)",
           "opciones": [
             {
-              "label": "Heart of Midlothian Más de 17.0 remates",
-              "linea": 17.0,
+              "label": "Heart of Midlothian Más de 16.5 remates",
+              "linea": 16.5,
               "cuota": 1.68
             }
           ]
@@ -3472,8 +3472,8 @@
           "tipo": "Tiros a Puerta Totales (Volumen Real)",
           "opciones": [
             {
-              "label": "Más de 10.5 tiros a puerta",
-              "linea": 10.5,
+              "label": "Más de 9.5 tiros a puerta",
+              "linea": 9.5,
               "cuota": 1.65
             }
           ]
@@ -3613,8 +3613,8 @@
           "tipo": "Remates Totales (Volumen Real)",
           "opciones": [
             {
-              "label": "Más de 25.0 remates totales",
-              "linea": 25.0,
+              "label": "Más de 24.5 remates totales",
+              "linea": 24.5,
               "cuota": 1.65
             }
           ]
@@ -3633,8 +3633,8 @@
           "tipo": "Córners Totales (Volumen Real)",
           "opciones": [
             {
-              "label": "Más de 8.0 córners",
-              "linea": 8.0,
+              "label": "Más de 7.5 córners",
+              "linea": 7.5,
               "cuota": 1.65
             }
           ]
@@ -3643,8 +3643,8 @@
           "tipo": "Tiros a Puerta Totales (Volumen Real)",
           "opciones": [
             {
-              "label": "Más de 9.0 tiros a puerta",
-              "linea": 9.0,
+              "label": "Más de 8.5 tiros a puerta",
+              "linea": 8.5,
               "cuota": 1.65
             }
           ]
@@ -3794,8 +3794,8 @@
           "tipo": "Remates Totales (Volumen Real)",
           "opciones": [
             {
-              "label": "Más de 29.0 remates totales",
-              "linea": 29.0,
+              "label": "Más de 28.5 remates totales",
+              "linea": 28.5,
               "cuota": 1.65
             }
           ]
@@ -3804,8 +3804,8 @@
           "tipo": "Remates Equipo (Red Star Belgrade)",
           "opciones": [
             {
-              "label": "Red Star Belgrade Más de 18.0 remates",
-              "linea": 18.0,
+              "label": "Red Star Belgrade Más de 17.5 remates",
+              "linea": 17.5,
               "cuota": 1.68
             }
           ]
@@ -3814,8 +3814,8 @@
           "tipo": "Córners Totales (Volumen Real)",
           "opciones": [
             {
-              "label": "Más de 9.0 córners",
-              "linea": 9.0,
+              "label": "Más de 8.5 córners",
+              "linea": 8.5,
               "cuota": 1.65
             }
           ]
@@ -3824,8 +3824,8 @@
           "tipo": "Tiros a Puerta Totales (Volumen Real)",
           "opciones": [
             {
-              "label": "Más de 8.0 tiros a puerta",
-              "linea": 8.0,
+              "label": "Más de 7.5 tiros a puerta",
+              "linea": 7.5,
               "cuota": 1.65
             }
           ]
@@ -3985,8 +3985,8 @@
           "tipo": "Remates Equipo (F.C. København)",
           "opciones": [
             {
-              "label": "F.C. København Más de 12.5 remates",
-              "linea": 12.5,
+              "label": "F.C. København Más de 11.5 remates",
+              "linea": 11.5,
               "cuota": 1.68
             }
           ]
@@ -3995,8 +3995,8 @@
           "tipo": "Tiros a Puerta Totales (Volumen Real)",
           "opciones": [
             {
-              "label": "Más de 7.0 tiros a puerta",
-              "linea": 7.0,
+              "label": "Más de 6.5 tiros a puerta",
+              "linea": 6.5,
               "cuota": 1.65
             }
           ]
@@ -4353,7 +4353,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 21.0
+              "cuota": 20.0
             }
           ]
         },
@@ -5337,8 +5337,7 @@
         "visita": [
           "Robert Thomas (C, Day-To-Day)",
           "Tyler Tucker (D, Injured Reserve)",
-          "Dillon Dube (C, Injured Reserve)",
-          "Torey Krug (D, Injured Reserve)"
+          "Dillon Dube (C, Injured Reserve)"
         ]
       },
       "mercados": [
@@ -5506,8 +5505,7 @@
           "Owen Pickering (D, Out)",
           "Egor Chinakhov (RW, Injured Reserve)",
           "Trevor van Riemsdyk (D, Injured Reserve)",
-          "Elmer Soderblom (LW, Injured Reserve)",
-          "Ryan Graves (D, Injured Reserve)"
+          "Elmer Soderblom (LW, Injured Reserve)"
         ],
         "visita": []
       },
@@ -5673,8 +5671,7 @@
         "local": [],
         "visita": [
           "Mackie Samoskevich (RW, Injured Reserve)",
-          "Berkly Catton (C, Injured Reserve)",
-          "Jared McCann (LW, Injured Reserve)"
+          "Berkly Catton (C, Injured Reserve)"
         ]
       },
       "mercados": [
@@ -5758,10 +5755,10 @@
         ],
         "visita": [
           "Chris Tanev (D, Injured Reserve)",
-          "Miles Wood (LW, Injured Reserve)",
           "Marshall Rifai (D, Injured Reserve)",
-          "Max Domi (C, Injured Reserve)",
-          "Cade Webber (D, Injured Reserve)"
+          "Cade Webber (D, Injured Reserve)",
+          "Elvis Merzlikins (G, Injured Reserve)",
+          "William Villeneuve (D, Injured Reserve)"
         ]
       },
       "mercados": [
