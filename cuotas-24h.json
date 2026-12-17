@@ -1,9 +1,10 @@
 {
-  "actualizado_utc": "2026-12-17T03:59:27Z",
-  "actualizado_cot": "2026-12-16 22:59:27 COT",
-  "version_extractor": "v5.2-F10",
+  "actualizado_utc": "2026-12-17T04:05:48Z",
+  "actualizado_cot": "2026-12-16 23:05:48 COT",
+  "version_extractor": "v5.3-F10",
   "total_eventos": 52,
   "eventos_con_metricas_f9": 46,
+  "eventos_con_volumen_futbol": 18,
   "eventos_con_lesiones": 12,
   "resumen_por_deporte": {
     "Baloncesto": 10,
@@ -129,11 +130,6 @@
               "label": "Más de 2.0",
               "linea": 2.0,
               "cuota": 1.55
-            },
-            {
-              "label": "Menos de 3.5",
-              "linea": 3.5,
-              "cuota": 1.52
             }
           ]
         }
@@ -256,11 +252,6 @@
               "label": "Más de 2.0",
               "linea": 2.0,
               "cuota": 1.55
-            },
-            {
-              "label": "Menos de 3.5",
-              "linea": 3.5,
-              "cuota": 1.52
             }
           ]
         }
@@ -801,11 +792,6 @@
               "label": "Más de 2.0",
               "linea": 2.0,
               "cuota": 1.55
-            },
-            {
-              "label": "Menos de 3.5",
-              "linea": 3.5,
-              "cuota": 1.52
             }
           ]
         }
@@ -922,11 +908,6 @@
               "label": "Más de 2.0",
               "linea": 2.0,
               "cuota": 1.55
-            },
-            {
-              "label": "Menos de 3.5",
-              "linea": 3.5,
-              "cuota": 1.52
             }
           ]
         }
@@ -1065,7 +1046,19 @@
             "FC Midtjylland (6-1, W)",
             "FC Thun (4-0, W)",
             "Sint-Truidense (0-2, L)"
-          ]
+          ],
+          "volumen": {
+            "muestra_pj": 3,
+            "remates_favor": 20.0,
+            "remates_contra": 12.0,
+            "remates_partido": 32.0,
+            "arco_favor": 8.0,
+            "arco_contra": 4.7,
+            "arco_partido": 12.7,
+            "corners_favor": 5.3,
+            "corners_contra": 2.7,
+            "corners_partido": 8.0
+          }
         },
         "forma_visita": {
           "racha_5": "D-L-L-L-W",
@@ -1078,7 +1071,19 @@
             "Brighton & Hove Albion (0-1, L)",
             "Iberia 1999 (0-1, L)",
             "Inter D'Escaldes (4-1, W)"
-          ]
+          ],
+          "volumen": {
+            "muestra_pj": 3,
+            "remates_favor": 22.0,
+            "remates_contra": 12.0,
+            "remates_partido": 34.0,
+            "arco_favor": 8.7,
+            "arco_contra": 4.3,
+            "arco_partido": 13.0,
+            "corners_favor": 6.0,
+            "corners_contra": 3.7,
+            "corners_partido": 9.7
+          }
         }
       },
       "metricas_f9": {
@@ -1099,10 +1104,49 @@
         "proyeccion_local": 2.2,
         "proyeccion_visita": 1.2,
         "proyeccion_total": 3.4,
-        "margen_esperado_local": 1.0
+        "margen_esperado_local": 1.0,
+        "volumen_futbol": {
+          "proyeccion_remates_local": 16.0,
+          "proyeccion_remates_visita": 17.0,
+          "proyeccion_remates_total": 33.0,
+          "proyeccion_arco_total": 12.9,
+          "proyeccion_corners_local": 4.5,
+          "proyeccion_corners_visita": 4.3,
+          "proyeccion_corners_total": 8.8
+        }
       },
       "lesiones": null,
       "mercados": [
+        {
+          "tipo": "Remates Totales (Volumen Real)",
+          "opciones": [
+            {
+              "label": "Más de 31.0 remates totales",
+              "linea": 31.0,
+              "cuota": 1.65
+            }
+          ]
+        },
+        {
+          "tipo": "Remates Equipo (Getafe)",
+          "opciones": [
+            {
+              "label": "Getafe Más de 15.5 remates",
+              "linea": 15.5,
+              "cuota": 1.68
+            }
+          ]
+        },
+        {
+          "tipo": "Córners Totales (Volumen Real)",
+          "opciones": [
+            {
+              "label": "Más de 8.0 córners",
+              "linea": 8.0,
+              "cuota": 1.65
+            }
+          ]
+        },
         {
           "tipo": "Resultado Final",
           "opciones": [
@@ -1161,7 +1205,19 @@
             "FC Nordsjælland (2-0, W)",
             "Heart of Midlothian (3-2, W)",
             "Brighton & Hove Albion (2-2, D)"
-          ]
+          ],
+          "volumen": {
+            "muestra_pj": 3,
+            "remates_favor": 11.0,
+            "remates_contra": 12.0,
+            "remates_partido": 23.0,
+            "arco_favor": 4.3,
+            "arco_contra": 5.0,
+            "arco_partido": 9.3,
+            "corners_favor": 4.3,
+            "corners_contra": 4.0,
+            "corners_partido": 8.3
+          }
         },
         "forma_visita": {
           "racha_5": "L-L-W-L-L",
@@ -1174,7 +1230,19 @@
             "Hajduk Split (1-0, W)",
             "Egnatia (1-2, L)",
             "FC Midtjylland (0-4, L)"
-          ]
+          ],
+          "volumen": {
+            "muestra_pj": 3,
+            "remates_favor": 5.7,
+            "remates_contra": 17.7,
+            "remates_partido": 23.3,
+            "arco_favor": 1.3,
+            "arco_contra": 6.3,
+            "arco_partido": 7.7,
+            "corners_favor": 0.3,
+            "corners_contra": 8.7,
+            "corners_partido": 9.0
+          }
         }
       },
       "metricas_f9": {
@@ -1195,10 +1263,49 @@
         "proyeccion_local": 2.4,
         "proyeccion_visita": 0.9,
         "proyeccion_total": 3.3,
-        "margen_esperado_local": 1.5
+        "margen_esperado_local": 1.5,
+        "volumen_futbol": {
+          "proyeccion_remates_local": 14.3,
+          "proyeccion_remates_visita": 8.8,
+          "proyeccion_remates_total": 23.1,
+          "proyeccion_arco_total": 8.4,
+          "proyeccion_corners_local": 6.5,
+          "proyeccion_corners_visita": 2.1,
+          "proyeccion_corners_total": 8.6
+        }
       },
       "lesiones": null,
       "mercados": [
+        {
+          "tipo": "Remates Totales (Volumen Real)",
+          "opciones": [
+            {
+              "label": "Más de 21.0 remates totales",
+              "linea": 21.0,
+              "cuota": 1.65
+            }
+          ]
+        },
+        {
+          "tipo": "Remates Equipo (AS Monaco)",
+          "opciones": [
+            {
+              "label": "AS Monaco Más de 13.0 remates",
+              "linea": 13.0,
+              "cuota": 1.68
+            }
+          ]
+        },
+        {
+          "tipo": "Córners Totales (Volumen Real)",
+          "opciones": [
+            {
+              "label": "Más de 7.5 córners",
+              "linea": 7.5,
+              "cuota": 1.65
+            }
+          ]
+        },
         {
           "tipo": "Resultado Final",
           "opciones": [
@@ -1257,7 +1364,19 @@
             "Kairat Almaty (1-1, D)",
             "Borac Banja Luka (3-2, W)",
             "Riga FC (6-1, W)"
-          ]
+          ],
+          "volumen": {
+            "muestra_pj": 3,
+            "remates_favor": 18.7,
+            "remates_contra": 12.7,
+            "remates_partido": 31.3,
+            "arco_favor": 8.0,
+            "arco_contra": 3.7,
+            "arco_partido": 11.7,
+            "corners_favor": 6.7,
+            "corners_contra": 3.0,
+            "corners_partido": 9.7
+          }
         },
         "forma_visita": {
           "racha_5": "W-D-W-L-L",
@@ -1270,7 +1389,19 @@
             "Borac Banja Luka (2-0, W)",
             "Kairat Almaty (0-1, L)",
             "Pafos (0-1, L)"
-          ]
+          ],
+          "volumen": {
+            "muestra_pj": 3,
+            "remates_favor": 14.0,
+            "remates_contra": 15.3,
+            "remates_partido": 29.3,
+            "arco_favor": 4.3,
+            "arco_contra": 4.0,
+            "arco_partido": 8.3,
+            "corners_favor": 4.7,
+            "corners_contra": 5.0,
+            "corners_partido": 9.7
+          }
         }
       },
       "metricas_f9": {
@@ -1291,10 +1422,49 @@
         "proyeccion_local": 1.6,
         "proyeccion_visita": 1.2,
         "proyeccion_total": 2.8,
-        "margen_esperado_local": 0.4
+        "margen_esperado_local": 0.4,
+        "volumen_futbol": {
+          "proyeccion_remates_local": 17.0,
+          "proyeccion_remates_visita": 13.3,
+          "proyeccion_remates_total": 30.3,
+          "proyeccion_arco_total": 10.0,
+          "proyeccion_corners_local": 5.8,
+          "proyeccion_corners_visita": 3.9,
+          "proyeccion_corners_total": 9.7
+        }
       },
       "lesiones": null,
       "mercados": [
+        {
+          "tipo": "Remates Totales (Volumen Real)",
+          "opciones": [
+            {
+              "label": "Más de 28.5 remates totales",
+              "linea": 28.5,
+              "cuota": 1.65
+            }
+          ]
+        },
+        {
+          "tipo": "Remates Equipo (Atalanta)",
+          "opciones": [
+            {
+              "label": "Atalanta Más de 15.5 remates",
+              "linea": 15.5,
+              "cuota": 1.68
+            }
+          ]
+        },
+        {
+          "tipo": "Córners Totales (Volumen Real)",
+          "opciones": [
+            {
+              "label": "Más de 8.5 córners",
+              "linea": 8.5,
+              "cuota": 1.65
+            }
+          ]
+        },
         {
           "tipo": "Resultado Final",
           "opciones": [
@@ -1353,7 +1523,19 @@
             "Mjällby AIF (0-2, L)",
             "Atalanta (2-3, L)",
             "Heart of Midlothian (0-1, L)"
-          ]
+          ],
+          "volumen": {
+            "muestra_pj": 3,
+            "remates_favor": 14.3,
+            "remates_contra": 17.3,
+            "remates_partido": 31.7,
+            "arco_favor": 3.3,
+            "arco_contra": 6.0,
+            "arco_partido": 9.3,
+            "corners_favor": 4.3,
+            "corners_contra": 5.7,
+            "corners_partido": 10.0
+          }
         },
         "forma_visita": {
           "racha_5": "D-D-D-L-L",
@@ -1366,7 +1548,19 @@
             "Jablonec (1-1, D)",
             "Kauno Zalgiris (0-2, L)",
             "Atalanta (1-6, L)"
-          ]
+          ],
+          "volumen": {
+            "muestra_pj": 3,
+            "remates_favor": 13.3,
+            "remates_contra": 14.3,
+            "remates_partido": 27.7,
+            "arco_favor": 3.7,
+            "arco_contra": 6.7,
+            "arco_partido": 10.3,
+            "corners_favor": 3.7,
+            "corners_contra": 4.7,
+            "corners_partido": 8.3
+          }
         }
       },
       "metricas_f9": {
@@ -1387,10 +1581,49 @@
         "proyeccion_local": 1.6,
         "proyeccion_visita": 1.2,
         "proyeccion_total": 2.8,
-        "margen_esperado_local": 0.4
+        "margen_esperado_local": 0.4,
+        "volumen_futbol": {
+          "proyeccion_remates_local": 14.3,
+          "proyeccion_remates_visita": 15.3,
+          "proyeccion_remates_total": 29.6,
+          "proyeccion_arco_total": 9.8,
+          "proyeccion_corners_local": 4.5,
+          "proyeccion_corners_visita": 4.7,
+          "proyeccion_corners_total": 9.2
+        }
       },
       "lesiones": null,
       "mercados": [
+        {
+          "tipo": "Remates Totales (Volumen Real)",
+          "opciones": [
+            {
+              "label": "Más de 27.5 remates totales",
+              "linea": 27.5,
+              "cuota": 1.65
+            }
+          ]
+        },
+        {
+          "tipo": "Remates Equipo (Riga FC)",
+          "opciones": [
+            {
+              "label": "Riga FC Más de 14.0 remates",
+              "linea": 14.0,
+              "cuota": 1.68
+            }
+          ]
+        },
+        {
+          "tipo": "Córners Totales (Volumen Real)",
+          "opciones": [
+            {
+              "label": "Más de 8.0 córners",
+              "linea": 8.0,
+              "cuota": 1.65
+            }
+          ]
+        },
         {
           "tipo": "Resultado Final",
           "opciones": [
@@ -1449,7 +1682,19 @@
             "AGF (0-0, D)",
             "KuPS Kuopio (4-0, W)",
             "SK Brann (0-1, L)"
-          ]
+          ],
+          "volumen": {
+            "muestra_pj": 3,
+            "remates_favor": 19.7,
+            "remates_contra": 8.3,
+            "remates_partido": 28.0,
+            "arco_favor": 7.0,
+            "arco_contra": 2.7,
+            "arco_partido": 9.7,
+            "corners_favor": 7.7,
+            "corners_contra": 2.7,
+            "corners_partido": 10.3
+          }
         },
         "forma_visita": {
           "racha_5": "D-D-L-W-W",
@@ -1462,7 +1707,19 @@
             "Universitatea Craiova (0-2, L)",
             "Lincoln Red Imps (2-1, W)",
             "Kauno Zalgiris (3-1, W)"
-          ]
+          ],
+          "volumen": {
+            "muestra_pj": 3,
+            "remates_favor": 14.3,
+            "remates_contra": 10.7,
+            "remates_partido": 25.0,
+            "arco_favor": 5.7,
+            "arco_contra": 5.0,
+            "arco_partido": 10.7,
+            "corners_favor": 7.0,
+            "corners_contra": 3.0,
+            "corners_partido": 10.0
+          }
         }
       },
       "metricas_f9": {
@@ -1483,10 +1740,49 @@
         "proyeccion_local": 1.2,
         "proyeccion_visita": 1.1,
         "proyeccion_total": 2.3,
-        "margen_esperado_local": 0.1
+        "margen_esperado_local": 0.1,
+        "volumen_futbol": {
+          "proyeccion_remates_local": 15.2,
+          "proyeccion_remates_visita": 11.3,
+          "proyeccion_remates_total": 26.5,
+          "proyeccion_arco_total": 10.2,
+          "proyeccion_corners_local": 5.3,
+          "proyeccion_corners_visita": 4.8,
+          "proyeccion_corners_total": 10.1
+        }
       },
       "lesiones": null,
       "mercados": [
+        {
+          "tipo": "Remates Totales (Volumen Real)",
+          "opciones": [
+            {
+              "label": "Más de 24.5 remates totales",
+              "linea": 24.5,
+              "cuota": 1.65
+            }
+          ]
+        },
+        {
+          "tipo": "Remates Equipo (Braga)",
+          "opciones": [
+            {
+              "label": "Braga Más de 13.5 remates",
+              "linea": 13.5,
+              "cuota": 1.68
+            }
+          ]
+        },
+        {
+          "tipo": "Córners Totales (Volumen Real)",
+          "opciones": [
+            {
+              "label": "Más de 9.0 córners",
+              "linea": 9.0,
+              "cuota": 1.65
+            }
+          ]
+        },
         {
           "tipo": "Resultado Final",
           "opciones": [
@@ -1545,7 +1841,19 @@
             "Panathinaikos (1-2, L)",
             "Trabzonspor (1-2, L)",
             "KuPS Kuopio (1-0, W)"
-          ]
+          ],
+          "volumen": {
+            "muestra_pj": 3,
+            "remates_favor": 15.3,
+            "remates_contra": 13.7,
+            "remates_partido": 29.0,
+            "arco_favor": 4.7,
+            "arco_contra": 6.7,
+            "arco_partido": 11.3,
+            "corners_favor": 5.3,
+            "corners_contra": 5.0,
+            "corners_partido": 10.3
+          }
         },
         "forma_visita": {
           "racha_5": "L-L-W-L-L",
@@ -1558,7 +1866,19 @@
             "Heart of Midlothian (3-1, W)",
             "Ajax Amsterdam (0-4, L)",
             "KAA Gent (2-3, L)"
-          ]
+          ],
+          "volumen": {
+            "muestra_pj": 3,
+            "remates_favor": 14.3,
+            "remates_contra": 19.0,
+            "remates_partido": 33.3,
+            "arco_favor": 5.3,
+            "arco_contra": 7.7,
+            "arco_partido": 13.0,
+            "corners_favor": 4.3,
+            "corners_contra": 4.7,
+            "corners_partido": 9.0
+          }
         }
       },
       "metricas_f9": {
@@ -1579,10 +1899,49 @@
         "proyeccion_local": 1.6,
         "proyeccion_visita": 1.3,
         "proyeccion_total": 2.9,
-        "margen_esperado_local": 0.3
+        "margen_esperado_local": 0.3,
+        "volumen_futbol": {
+          "proyeccion_remates_local": 17.1,
+          "proyeccion_remates_visita": 14.0,
+          "proyeccion_remates_total": 31.1,
+          "proyeccion_arco_total": 12.2,
+          "proyeccion_corners_local": 5.0,
+          "proyeccion_corners_visita": 4.7,
+          "proyeccion_corners_total": 9.7
+        }
       },
       "lesiones": null,
       "mercados": [
+        {
+          "tipo": "Remates Totales (Volumen Real)",
+          "opciones": [
+            {
+              "label": "Más de 29.0 remates totales",
+              "linea": 29.0,
+              "cuota": 1.65
+            }
+          ]
+        },
+        {
+          "tipo": "Remates Equipo (CSKA Sofia)",
+          "opciones": [
+            {
+              "label": "CSKA Sofia Más de 15.5 remates",
+              "linea": 15.5,
+              "cuota": 1.68
+            }
+          ]
+        },
+        {
+          "tipo": "Córners Totales (Volumen Real)",
+          "opciones": [
+            {
+              "label": "Más de 8.5 córners",
+              "linea": 8.5,
+              "cuota": 1.65
+            }
+          ]
+        },
         {
           "tipo": "Resultado Final",
           "opciones": [
@@ -1641,7 +2000,19 @@
             "Kauno Zalgiris (3-0, W)",
             "Jablonec (0-2, L)",
             "F.C. København (1-1, D)"
-          ]
+          ],
+          "volumen": {
+            "muestra_pj": 3,
+            "remates_favor": 12.7,
+            "remates_contra": 13.7,
+            "remates_partido": 26.3,
+            "arco_favor": 4.0,
+            "arco_contra": 3.7,
+            "arco_partido": 7.7,
+            "corners_favor": 3.3,
+            "corners_contra": 4.0,
+            "corners_partido": 7.3
+          }
         },
         "forma_visita": {
           "racha_5": "W-W-D-W-W",
@@ -1654,7 +2025,19 @@
             "SK Brann (1-1, D)",
             "Hajduk Split (2-0, W)",
             "Ajax Amsterdam (2-0, W)"
-          ]
+          ],
+          "volumen": {
+            "muestra_pj": 3,
+            "remates_favor": 13.7,
+            "remates_contra": 11.0,
+            "remates_partido": 24.7,
+            "arco_favor": 5.0,
+            "arco_contra": 4.3,
+            "arco_partido": 9.3,
+            "corners_favor": 2.7,
+            "corners_contra": 5.0,
+            "corners_partido": 7.7
+          }
         }
       },
       "metricas_f9": {
@@ -1675,17 +2058,46 @@
         "proyeccion_local": 1.3,
         "proyeccion_visita": 1.5,
         "proyeccion_total": 2.8,
-        "margen_esperado_local": -0.2
+        "margen_esperado_local": -0.2,
+        "volumen_futbol": {
+          "proyeccion_remates_local": 11.8,
+          "proyeccion_remates_visita": 13.7,
+          "proyeccion_remates_total": 25.5,
+          "proyeccion_arco_total": 8.5,
+          "proyeccion_corners_local": 4.2,
+          "proyeccion_corners_visita": 3.4,
+          "proyeccion_corners_total": 7.6
+        }
       },
       "lesiones": null,
       "mercados": [
+        {
+          "tipo": "Remates Totales (Volumen Real)",
+          "opciones": [
+            {
+              "label": "Más de 23.5 remates totales",
+              "linea": 23.5,
+              "cuota": 1.65
+            }
+          ]
+        },
+        {
+          "tipo": "Remates Equipo (Sint-Truidense)",
+          "opciones": [
+            {
+              "label": "Sint-Truidense Más de 12.0 remates",
+              "linea": 12.0,
+              "cuota": 1.68
+            }
+          ]
+        },
         {
           "tipo": "Resultado Final",
           "opciones": [
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 3.8
+              "cuota": 3.85
             }
           ]
         },
@@ -1737,7 +2149,19 @@
             "Ajax Amsterdam (1-6, L)",
             "Pafos (2-0, W)",
             "Lincoln Red Imps (4-0, W)"
-          ]
+          ],
+          "volumen": {
+            "muestra_pj": 3,
+            "remates_favor": 14.7,
+            "remates_contra": 14.7,
+            "remates_partido": 29.3,
+            "arco_favor": 7.3,
+            "arco_contra": 5.0,
+            "arco_partido": 12.3,
+            "corners_favor": 4.7,
+            "corners_contra": 4.7,
+            "corners_partido": 9.3
+          }
         },
         "forma_visita": {
           "racha_5": "W-W-L-L-L",
@@ -1750,7 +2174,19 @@
             "Lincoln Red Imps (0-1, L)",
             "Sint-Truidense (0-2, L)",
             "FC Nordsjælland (0-4, L)"
-          ]
+          ],
+          "volumen": {
+            "muestra_pj": 3,
+            "remates_favor": 9.7,
+            "remates_contra": 8.3,
+            "remates_partido": 18.0,
+            "arco_favor": 1.7,
+            "arco_contra": 3.3,
+            "arco_partido": 5.0,
+            "corners_favor": 5.0,
+            "corners_contra": 1.7,
+            "corners_partido": 6.7
+          }
         }
       },
       "metricas_f9": {
@@ -1771,10 +2207,30 @@
         "proyeccion_local": 1.6,
         "proyeccion_visita": 1.1,
         "proyeccion_total": 2.7,
-        "margen_esperado_local": 0.5
+        "margen_esperado_local": 0.5,
+        "volumen_futbol": {
+          "proyeccion_remates_local": 11.5,
+          "proyeccion_remates_visita": 12.2,
+          "proyeccion_remates_total": 23.7,
+          "proyeccion_arco_total": 8.7,
+          "proyeccion_corners_local": 3.2,
+          "proyeccion_corners_visita": 4.8,
+          "proyeccion_corners_total": 8.0
+        }
       },
       "lesiones": null,
-      "mercados": []
+      "mercados": [
+        {
+          "tipo": "Remates Totales (Volumen Real)",
+          "opciones": [
+            {
+              "label": "Más de 21.5 remates totales",
+              "linea": 21.5,
+              "cuota": 1.65
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "401915729",
@@ -1807,7 +2263,19 @@
             "AS Monaco (0-2, L)",
             "Panathinaikos (3-2, W)",
             "Hajduk Split (4-0, W)"
-          ]
+          ],
+          "volumen": {
+            "muestra_pj": 3,
+            "remates_favor": 8.7,
+            "remates_contra": 11.0,
+            "remates_partido": 19.7,
+            "arco_favor": 3.0,
+            "arco_contra": 4.3,
+            "arco_partido": 7.3,
+            "corners_favor": 3.7,
+            "corners_contra": 2.7,
+            "corners_partido": 6.3
+          }
         },
         "forma_visita": {
           "racha_5": "L-L-D-L-L",
@@ -1820,7 +2288,19 @@
             "KAA Gent (0-0, D)",
             "Braga (0-4, L)",
             "CSKA Sofia (0-1, L)"
-          ]
+          ],
+          "volumen": {
+            "muestra_pj": 3,
+            "remates_favor": 5.7,
+            "remates_contra": 21.0,
+            "remates_partido": 26.7,
+            "arco_favor": 1.7,
+            "arco_contra": 6.0,
+            "arco_partido": 7.7,
+            "corners_favor": 2.7,
+            "corners_contra": 7.3,
+            "corners_partido": 10.0
+          }
         }
       },
       "metricas_f9": {
@@ -1841,10 +2321,39 @@
         "proyeccion_local": 2.1,
         "proyeccion_visita": 0.9,
         "proyeccion_total": 3.0,
-        "margen_esperado_local": 1.2
+        "margen_esperado_local": 1.2,
+        "volumen_futbol": {
+          "proyeccion_remates_local": 14.8,
+          "proyeccion_remates_visita": 8.3,
+          "proyeccion_remates_total": 23.1,
+          "proyeccion_arco_total": 7.5,
+          "proyeccion_corners_local": 5.5,
+          "proyeccion_corners_visita": 2.7,
+          "proyeccion_corners_total": 8.2
+        }
       },
       "lesiones": null,
       "mercados": [
+        {
+          "tipo": "Remates Totales (Volumen Real)",
+          "opciones": [
+            {
+              "label": "Más de 21.0 remates totales",
+              "linea": 21.0,
+              "cuota": 1.65
+            }
+          ]
+        },
+        {
+          "tipo": "Remates Equipo (FC Nordsjælland)",
+          "opciones": [
+            {
+              "label": "FC Nordsjælland Más de 13.5 remates",
+              "linea": 13.5,
+              "cuota": 1.68
+            }
+          ]
+        },
         {
           "tipo": "Resultado Final",
           "opciones": [
@@ -1903,7 +2412,19 @@
             "Pafos (3-1, W)",
             "SC Freiburg (1-2, L)",
             "AGF (0-1, L)"
-          ]
+          ],
+          "volumen": {
+            "muestra_pj": 3,
+            "remates_favor": 19.3,
+            "remates_contra": 9.7,
+            "remates_partido": 29.0,
+            "arco_favor": 8.0,
+            "arco_contra": 3.3,
+            "arco_partido": 11.3,
+            "corners_favor": 6.3,
+            "corners_contra": 2.0,
+            "corners_partido": 8.3
+          }
         },
         "forma_visita": {
           "racha_5": "D-L-D-W-L",
@@ -1916,7 +2437,19 @@
             "Atalanta (1-1, D)",
             "Mjällby AIF (1-0, W)",
             "Universitatea Craiova (0-3, L)"
-          ]
+          ],
+          "volumen": {
+            "muestra_pj": 3,
+            "remates_favor": 12.0,
+            "remates_contra": 13.3,
+            "remates_partido": 25.3,
+            "arco_favor": 3.0,
+            "arco_contra": 5.3,
+            "arco_partido": 8.3,
+            "corners_favor": 3.0,
+            "corners_contra": 5.7,
+            "corners_partido": 8.7
+          }
         }
       },
       "metricas_f9": {
@@ -1937,10 +2470,49 @@
         "proyeccion_local": 1.9,
         "proyeccion_visita": 0.9,
         "proyeccion_total": 2.8,
-        "margen_esperado_local": 1.0
+        "margen_esperado_local": 1.0,
+        "volumen_futbol": {
+          "proyeccion_remates_local": 16.3,
+          "proyeccion_remates_visita": 10.8,
+          "proyeccion_remates_total": 27.1,
+          "proyeccion_arco_total": 9.8,
+          "proyeccion_corners_local": 6.0,
+          "proyeccion_corners_visita": 2.5,
+          "proyeccion_corners_total": 8.5
+        }
       },
       "lesiones": null,
       "mercados": [
+        {
+          "tipo": "Remates Totales (Volumen Real)",
+          "opciones": [
+            {
+              "label": "Más de 25.0 remates totales",
+              "linea": 25.0,
+              "cuota": 1.65
+            }
+          ]
+        },
+        {
+          "tipo": "Remates Equipo (FC Twente)",
+          "opciones": [
+            {
+              "label": "FC Twente Más de 15.0 remates",
+              "linea": 15.0,
+              "cuota": 1.68
+            }
+          ]
+        },
+        {
+          "tipo": "Córners Totales (Volumen Real)",
+          "opciones": [
+            {
+              "label": "Más de 7.5 córners",
+              "linea": 7.5,
+              "cuota": 1.65
+            }
+          ]
+        },
         {
           "tipo": "Resultado Final",
           "opciones": [
@@ -1999,7 +2571,19 @@
             "Red Star Belgrade (1-2, L)",
             "F.C. København (2-0, W)",
             "Getafe (1-4, L)"
-          ]
+          ],
+          "volumen": {
+            "muestra_pj": 3,
+            "remates_favor": 6.3,
+            "remates_contra": 24.7,
+            "remates_partido": 31.0,
+            "arco_favor": 3.0,
+            "arco_contra": 9.0,
+            "arco_partido": 12.0,
+            "corners_favor": 2.3,
+            "corners_contra": 6.3,
+            "corners_partido": 8.7
+          }
         },
         "forma_visita": {
           "racha_5": "L-D-D-W-W",
@@ -2012,7 +2596,19 @@
             "Braga (0-0, D)",
             "SK Brann (4-1, W)",
             "FC Twente (1-0, W)"
-          ]
+          ],
+          "volumen": {
+            "muestra_pj": 3,
+            "remates_favor": 12.0,
+            "remates_contra": 19.0,
+            "remates_partido": 31.0,
+            "arco_favor": 4.3,
+            "arco_contra": 5.7,
+            "arco_partido": 10.0,
+            "corners_favor": 3.3,
+            "corners_contra": 5.0,
+            "corners_partido": 8.3
+          }
         }
       },
       "metricas_f9": {
@@ -2033,10 +2629,39 @@
         "proyeccion_local": 0.8,
         "proyeccion_visita": 1.7,
         "proyeccion_total": 2.5,
-        "margen_esperado_local": -0.9
+        "margen_esperado_local": -0.9,
+        "volumen_futbol": {
+          "proyeccion_remates_local": 12.7,
+          "proyeccion_remates_visita": 18.4,
+          "proyeccion_remates_total": 31.1,
+          "proyeccion_arco_total": 11.0,
+          "proyeccion_corners_local": 3.6,
+          "proyeccion_corners_visita": 4.8,
+          "proyeccion_corners_total": 8.4
+        }
       },
       "lesiones": null,
       "mercados": [
+        {
+          "tipo": "Remates Totales (Volumen Real)",
+          "opciones": [
+            {
+              "label": "Más de 29.0 remates totales",
+              "linea": 29.0,
+              "cuota": 1.65
+            }
+          ]
+        },
+        {
+          "tipo": "Remates Equipo (AGF)",
+          "opciones": [
+            {
+              "label": "AGF Más de 17.0 remates",
+              "linea": 17.0,
+              "cuota": 1.68
+            }
+          ]
+        },
         {
           "tipo": "Resultado Final",
           "opciones": [
@@ -2069,11 +2694,6 @@
               "label": "Más de 2.0",
               "linea": 2.0,
               "cuota": 1.55
-            },
-            {
-              "label": "Menos de 3.5",
-              "linea": 3.5,
-              "cuota": 1.52
             }
           ]
         }
@@ -2110,7 +2730,19 @@
             "Riga FC (1-1, D)",
             "FC Lugano (2-0, W)",
             "Trabzonspor (0-2, L)"
-          ]
+          ],
+          "volumen": {
+            "muestra_pj": 3,
+            "remates_favor": 13.3,
+            "remates_contra": 16.0,
+            "remates_partido": 29.3,
+            "arco_favor": 3.0,
+            "arco_contra": 5.3,
+            "arco_partido": 8.3,
+            "corners_favor": 4.7,
+            "corners_contra": 6.0,
+            "corners_partido": 10.7
+          }
         },
         "forma_visita": {
           "racha_5": "L-D-L-W-L",
@@ -2123,7 +2755,19 @@
             "F.C. København (1-2, L)",
             "Getafe (1-0, W)",
             "Red Star Belgrade (0-1, L)"
-          ]
+          ],
+          "volumen": {
+            "muestra_pj": 3,
+            "remates_favor": 7.7,
+            "remates_contra": 18.3,
+            "remates_partido": 26.0,
+            "arco_favor": 2.7,
+            "arco_contra": 5.7,
+            "arco_partido": 8.3,
+            "corners_favor": 2.0,
+            "corners_contra": 5.3,
+            "corners_partido": 7.3
+          }
         }
       },
       "metricas_f9": {
@@ -2144,10 +2788,49 @@
         "proyeccion_local": 1.1,
         "proyeccion_visita": 0.9,
         "proyeccion_total": 2.0,
-        "margen_esperado_local": 0.2
+        "margen_esperado_local": 0.2,
+        "volumen_futbol": {
+          "proyeccion_remates_local": 15.8,
+          "proyeccion_remates_visita": 11.8,
+          "proyeccion_remates_total": 27.6,
+          "proyeccion_arco_total": 8.3,
+          "proyeccion_corners_local": 5.0,
+          "proyeccion_corners_visita": 4.0,
+          "proyeccion_corners_total": 9.0
+        }
       },
       "lesiones": null,
       "mercados": [
+        {
+          "tipo": "Remates Totales (Volumen Real)",
+          "opciones": [
+            {
+              "label": "Más de 25.5 remates totales",
+              "linea": 25.5,
+              "cuota": 1.65
+            }
+          ]
+        },
+        {
+          "tipo": "Remates Equipo (Jablonec)",
+          "opciones": [
+            {
+              "label": "Jablonec Más de 14.5 remates",
+              "linea": 14.5,
+              "cuota": 1.68
+            }
+          ]
+        },
+        {
+          "tipo": "Córners Totales (Volumen Real)",
+          "opciones": [
+            {
+              "label": "Más de 8.0 córners",
+              "linea": 8.0,
+              "cuota": 1.65
+            }
+          ]
+        },
         {
           "tipo": "Resultado Final",
           "opciones": [
@@ -2180,11 +2863,6 @@
               "label": "Más de 2.0",
               "linea": 2.0,
               "cuota": 1.55
-            },
-            {
-              "label": "Menos de 3.5",
-              "linea": 3.5,
-              "cuota": 1.52
             }
           ]
         }
@@ -2221,7 +2899,19 @@
             "KuPS Kuopio (0-0, D)",
             "Red Star Belgrade (1-1, D)",
             "FC Thun (3-2, W)"
-          ]
+          ],
+          "volumen": {
+            "muestra_pj": 3,
+            "remates_favor": 17.0,
+            "remates_contra": 15.0,
+            "remates_partido": 32.0,
+            "arco_favor": 5.3,
+            "arco_contra": 2.7,
+            "arco_partido": 8.0,
+            "corners_favor": 4.3,
+            "corners_contra": 5.7,
+            "corners_partido": 10.0
+          }
         },
         "forma_visita": {
           "racha_5": "W-W-D-L-W",
@@ -2234,7 +2924,19 @@
             "Sint-Truidense (1-1, D)",
             "AGF (1-4, L)",
             "Braga (1-0, W)"
-          ]
+          ],
+          "volumen": {
+            "muestra_pj": 3,
+            "remates_favor": 9.3,
+            "remates_contra": 13.7,
+            "remates_partido": 23.0,
+            "arco_favor": 3.0,
+            "arco_contra": 4.7,
+            "arco_partido": 7.7,
+            "corners_favor": 4.3,
+            "corners_contra": 6.0,
+            "corners_partido": 10.3
+          }
         }
       },
       "metricas_f9": {
@@ -2255,10 +2957,49 @@
         "proyeccion_local": 1.2,
         "proyeccion_visita": 1.4,
         "proyeccion_total": 2.6,
-        "margen_esperado_local": -0.2
+        "margen_esperado_local": -0.2,
+        "volumen_futbol": {
+          "proyeccion_remates_local": 15.3,
+          "proyeccion_remates_visita": 12.2,
+          "proyeccion_remates_total": 27.5,
+          "proyeccion_arco_total": 7.9,
+          "proyeccion_corners_local": 5.2,
+          "proyeccion_corners_visita": 5.0,
+          "proyeccion_corners_total": 10.2
+        }
       },
       "lesiones": null,
       "mercados": [
+        {
+          "tipo": "Remates Totales (Volumen Real)",
+          "opciones": [
+            {
+              "label": "Más de 25.5 remates totales",
+              "linea": 25.5,
+              "cuota": 1.65
+            }
+          ]
+        },
+        {
+          "tipo": "Remates Equipo (KAA Gent)",
+          "opciones": [
+            {
+              "label": "KAA Gent Más de 14.0 remates",
+              "linea": 14.0,
+              "cuota": 1.68
+            }
+          ]
+        },
+        {
+          "tipo": "Córners Totales (Volumen Real)",
+          "opciones": [
+            {
+              "label": "Más de 9.0 córners",
+              "linea": 9.0,
+              "cuota": 1.65
+            }
+          ]
+        },
         {
           "tipo": "Resultado Final",
           "opciones": [
@@ -2317,7 +3058,19 @@
             "FC Lugano (0-3, L)",
             "Riga FC (2-0, W)",
             "Egnatia (1-3, L)"
-          ]
+          ],
+          "volumen": {
+            "muestra_pj": 3,
+            "remates_favor": 8.7,
+            "remates_contra": 12.7,
+            "remates_partido": 21.3,
+            "arco_favor": 3.7,
+            "arco_contra": 4.0,
+            "arco_partido": 7.7,
+            "corners_favor": 3.3,
+            "corners_contra": 4.0,
+            "corners_partido": 7.3
+          }
         },
         "forma_visita": {
           "racha_5": "W-L-W-W-W",
@@ -2330,7 +3083,19 @@
             "Trabzonspor (1-0, W)",
             "FC Twente (2-1, W)",
             "Panathinaikos (2-1, W)"
-          ]
+          ],
+          "volumen": {
+            "muestra_pj": 3,
+            "remates_favor": 12.3,
+            "remates_contra": 12.7,
+            "remates_partido": 25.0,
+            "arco_favor": 4.0,
+            "arco_contra": 3.0,
+            "arco_partido": 7.0,
+            "corners_favor": 2.3,
+            "corners_contra": 4.3,
+            "corners_partido": 6.7
+          }
         }
       },
       "metricas_f9": {
@@ -2351,10 +3116,39 @@
         "proyeccion_local": 1.1,
         "proyeccion_visita": 2.2,
         "proyeccion_total": 3.3,
-        "margen_esperado_local": -1.1
+        "margen_esperado_local": -1.1,
+        "volumen_futbol": {
+          "proyeccion_remates_local": 10.7,
+          "proyeccion_remates_visita": 12.5,
+          "proyeccion_remates_total": 23.2,
+          "proyeccion_arco_total": 7.4,
+          "proyeccion_corners_local": 3.8,
+          "proyeccion_corners_visita": 3.1,
+          "proyeccion_corners_total": 6.9
+        }
       },
       "lesiones": null,
       "mercados": [
+        {
+          "tipo": "Remates Totales (Volumen Real)",
+          "opciones": [
+            {
+              "label": "Más de 21.0 remates totales",
+              "linea": 21.0,
+              "cuota": 1.65
+            }
+          ]
+        },
+        {
+          "tipo": "Remates Equipo (SC Freiburg)",
+          "opciones": [
+            {
+              "label": "SC Freiburg Más de 11.0 remates",
+              "linea": 11.0,
+              "cuota": 1.68
+            }
+          ]
+        },
         {
           "tipo": "Resultado Final",
           "opciones": [
@@ -2413,7 +3207,19 @@
             "FC Twente (1-3, L)",
             "FC Midtjylland (0-2, L)",
             "Mjällby AIF (1-0, W)"
-          ]
+          ],
+          "volumen": {
+            "muestra_pj": 3,
+            "remates_favor": 11.7,
+            "remates_contra": 20.3,
+            "remates_partido": 32.0,
+            "arco_favor": 3.0,
+            "arco_contra": 8.0,
+            "arco_partido": 11.0,
+            "corners_favor": 4.0,
+            "corners_contra": 7.3,
+            "corners_partido": 11.3
+          }
         },
         "forma_visita": {
           "racha_5": "D-L-L-L-W",
@@ -2426,7 +3232,19 @@
             "FC Thun (1-3, L)",
             "AS Monaco (2-3, L)",
             "Borac Banja Luka (1-0, W)"
-          ]
+          ],
+          "volumen": {
+            "muestra_pj": 3,
+            "remates_favor": 16.3,
+            "remates_contra": 16.3,
+            "remates_partido": 32.7,
+            "arco_favor": 5.7,
+            "arco_contra": 6.0,
+            "arco_partido": 11.7,
+            "corners_favor": 5.3,
+            "corners_contra": 4.7,
+            "corners_partido": 10.0
+          }
         }
       },
       "metricas_f9": {
@@ -2447,17 +3265,56 @@
         "proyeccion_local": 1.3,
         "proyeccion_visita": 1.4,
         "proyeccion_total": 2.7,
-        "margen_esperado_local": -0.1
+        "margen_esperado_local": -0.1,
+        "volumen_futbol": {
+          "proyeccion_remates_local": 14.0,
+          "proyeccion_remates_visita": 18.3,
+          "proyeccion_remates_total": 32.3,
+          "proyeccion_arco_total": 11.3,
+          "proyeccion_corners_local": 4.3,
+          "proyeccion_corners_visita": 6.3,
+          "proyeccion_corners_total": 10.6
+        }
       },
       "lesiones": null,
       "mercados": [
+        {
+          "tipo": "Remates Totales (Volumen Real)",
+          "opciones": [
+            {
+              "label": "Más de 30.5 remates totales",
+              "linea": 30.5,
+              "cuota": 1.65
+            }
+          ]
+        },
+        {
+          "tipo": "Remates Equipo (Heart of Midlothian)",
+          "opciones": [
+            {
+              "label": "Heart of Midlothian Más de 17.0 remates",
+              "linea": 17.0,
+              "cuota": 1.68
+            }
+          ]
+        },
+        {
+          "tipo": "Córners Totales (Volumen Real)",
+          "opciones": [
+            {
+              "label": "Más de 9.5 córners",
+              "linea": 9.5,
+              "cuota": 1.65
+            }
+          ]
+        },
         {
           "tipo": "Resultado Final",
           "opciones": [
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 3.9
+              "cuota": 3.95
             }
           ]
         },
@@ -2465,29 +3322,14 @@
           "tipo": "Total de Goles",
           "opciones": [
             {
-              "label": "Más de 2.5",
-              "linea": 2.5,
+              "label": "Más de 3.5",
+              "linea": 3.5,
               "cuota": 1.9
-            },
-            {
-              "label": "Menos de 2.5",
-              "linea": 2.5,
-              "cuota": 1.9
-            }
-          ]
-        },
-        {
-          "tipo": "Total de Goles Alternativo",
-          "opciones": [
-            {
-              "label": "Más de 2.0",
-              "linea": 2.0,
-              "cuota": 1.55
             },
             {
               "label": "Menos de 3.5",
               "linea": 3.5,
-              "cuota": 1.52
+              "cuota": 1.9
             }
           ]
         }
@@ -2524,7 +3366,19 @@
             "CSKA Sofia (2-1, W)",
             "FC Nordsjælland (2-3, L)",
             "SC Freiburg (1-2, L)"
-          ]
+          ],
+          "volumen": {
+            "muestra_pj": 3,
+            "remates_favor": 18.0,
+            "remates_contra": 10.3,
+            "remates_partido": 28.3,
+            "arco_favor": 7.3,
+            "arco_contra": 3.3,
+            "arco_partido": 10.7,
+            "corners_favor": 6.3,
+            "corners_contra": 3.3,
+            "corners_partido": 9.7
+          }
         },
         "forma_visita": {
           "racha_5": "W-D-W-W-D",
@@ -2537,7 +3391,19 @@
             "Getafe (1-0, W)",
             "Universitatea Craiova (4-0, W)",
             "AS Monaco (2-2, D)"
-          ]
+          ],
+          "volumen": {
+            "muestra_pj": 3,
+            "remates_favor": 20.0,
+            "remates_contra": 6.0,
+            "remates_partido": 26.0,
+            "arco_favor": 6.7,
+            "arco_contra": 2.7,
+            "arco_partido": 9.3,
+            "corners_favor": 6.3,
+            "corners_contra": 2.3,
+            "corners_partido": 8.7
+          }
         }
       },
       "metricas_f9": {
@@ -2558,10 +3424,49 @@
         "proyeccion_local": 1.4,
         "proyeccion_visita": 1.9,
         "proyeccion_total": 3.3,
-        "margen_esperado_local": -0.5
+        "margen_esperado_local": -0.5,
+        "volumen_futbol": {
+          "proyeccion_remates_local": 12.0,
+          "proyeccion_remates_visita": 15.2,
+          "proyeccion_remates_total": 27.2,
+          "proyeccion_arco_total": 10.0,
+          "proyeccion_corners_local": 4.3,
+          "proyeccion_corners_visita": 4.8,
+          "proyeccion_corners_total": 9.1
+        }
       },
       "lesiones": null,
       "mercados": [
+        {
+          "tipo": "Remates Totales (Volumen Real)",
+          "opciones": [
+            {
+              "label": "Más de 25.0 remates totales",
+              "linea": 25.0,
+              "cuota": 1.65
+            }
+          ]
+        },
+        {
+          "tipo": "Remates Equipo (Brighton & Hove Albion)",
+          "opciones": [
+            {
+              "label": "Brighton & Hove Albion Más de 13.5 remates",
+              "linea": 13.5,
+              "cuota": 1.68
+            }
+          ]
+        },
+        {
+          "tipo": "Córners Totales (Volumen Real)",
+          "opciones": [
+            {
+              "label": "Más de 8.0 córners",
+              "linea": 8.0,
+              "cuota": 1.65
+            }
+          ]
+        },
         {
           "tipo": "Resultado Final",
           "opciones": [
@@ -2594,11 +3499,6 @@
               "label": "Más de 2.0",
               "linea": 2.0,
               "cuota": 1.55
-            },
-            {
-              "label": "Menos de 3.5",
-              "linea": 3.5,
-              "cuota": 1.52
             }
           ]
         }
@@ -2635,7 +3535,19 @@
             "Inter D'Escaldes (2-1, W)",
             "KAA Gent (1-1, D)",
             "Iberia 1999 (1-0, W)"
-          ]
+          ],
+          "volumen": {
+            "muestra_pj": 3,
+            "remates_favor": 26.3,
+            "remates_contra": 7.3,
+            "remates_partido": 33.7,
+            "arco_favor": 6.3,
+            "arco_contra": 2.0,
+            "arco_partido": 8.3,
+            "corners_favor": 8.0,
+            "corners_contra": 2.3,
+            "corners_partido": 10.3
+          }
         },
         "forma_visita": {
           "racha_5": "W-W-L-W-W",
@@ -2648,7 +3560,19 @@
             "SC Freiburg (0-1, L)",
             "CSKA Sofia (2-1, W)",
             "Jablonec (2-0, W)"
-          ]
+          ],
+          "volumen": {
+            "muestra_pj": 3,
+            "remates_favor": 15.3,
+            "remates_contra": 13.0,
+            "remates_partido": 28.3,
+            "arco_favor": 6.0,
+            "arco_contra": 3.7,
+            "arco_partido": 9.7,
+            "corners_favor": 6.0,
+            "corners_contra": 3.7,
+            "corners_partido": 9.7
+          }
         }
       },
       "metricas_f9": {
@@ -2669,10 +3593,49 @@
         "proyeccion_local": 1.2,
         "proyeccion_visita": 1.7,
         "proyeccion_total": 2.9,
-        "margen_esperado_local": -0.5
+        "margen_esperado_local": -0.5,
+        "volumen_futbol": {
+          "proyeccion_remates_local": 19.6,
+          "proyeccion_remates_visita": 11.3,
+          "proyeccion_remates_total": 30.9,
+          "proyeccion_arco_total": 9.0,
+          "proyeccion_corners_local": 5.8,
+          "proyeccion_corners_visita": 4.2,
+          "proyeccion_corners_total": 10.0
+        }
       },
       "lesiones": null,
       "mercados": [
+        {
+          "tipo": "Remates Totales (Volumen Real)",
+          "opciones": [
+            {
+              "label": "Más de 29.0 remates totales",
+              "linea": 29.0,
+              "cuota": 1.65
+            }
+          ]
+        },
+        {
+          "tipo": "Remates Equipo (Red Star Belgrade)",
+          "opciones": [
+            {
+              "label": "Red Star Belgrade Más de 18.0 remates",
+              "linea": 18.0,
+              "cuota": 1.68
+            }
+          ]
+        },
+        {
+          "tipo": "Córners Totales (Volumen Real)",
+          "opciones": [
+            {
+              "label": "Más de 9.0 córners",
+              "linea": 9.0,
+              "cuota": 1.65
+            }
+          ]
+        },
         {
           "tipo": "Resultado Final",
           "opciones": [
@@ -2705,11 +3668,6 @@
               "label": "Más de 2.0",
               "linea": 2.0,
               "cuota": 1.55
-            },
-            {
-              "label": "Menos de 3.5",
-              "linea": 3.5,
-              "cuota": 1.52
             }
           ]
         }
@@ -2746,7 +3704,19 @@
             "Egnatia (2-0, W)",
             "Brighton & Hove Albion (0-4, L)",
             "Kairat Almaty (3-0, W)"
-          ]
+          ],
+          "volumen": {
+            "muestra_pj": 3,
+            "remates_favor": 11.0,
+            "remates_contra": 16.3,
+            "remates_partido": 27.3,
+            "arco_favor": 4.7,
+            "arco_contra": 4.7,
+            "arco_partido": 9.3,
+            "corners_favor": 2.7,
+            "corners_contra": 6.3,
+            "corners_partido": 9.0
+          }
         },
         "forma_visita": {
           "racha_5": "W-D-W-L-D",
@@ -2759,7 +3729,19 @@
             "Iberia 1999 (2-1, W)",
             "Inter D'Escaldes (0-2, L)",
             "FC Lugano (1-1, D)"
-          ]
+          ],
+          "volumen": {
+            "muestra_pj": 3,
+            "remates_favor": 11.3,
+            "remates_contra": 6.3,
+            "remates_partido": 17.7,
+            "arco_favor": 4.0,
+            "arco_contra": 2.3,
+            "arco_partido": 6.3,
+            "corners_favor": 4.0,
+            "corners_contra": 2.0,
+            "corners_partido": 6.0
+          }
         }
       },
       "metricas_f9": {
@@ -2780,10 +3762,39 @@
         "proyeccion_local": 1.5,
         "proyeccion_visita": 1.4,
         "proyeccion_total": 2.9,
-        "margen_esperado_local": 0.1
+        "margen_esperado_local": 0.1,
+        "volumen_futbol": {
+          "proyeccion_remates_local": 8.7,
+          "proyeccion_remates_visita": 13.8,
+          "proyeccion_remates_total": 22.5,
+          "proyeccion_arco_total": 7.8,
+          "proyeccion_corners_local": 2.4,
+          "proyeccion_corners_visita": 5.2,
+          "proyeccion_corners_total": 7.6
+        }
       },
       "lesiones": null,
       "mercados": [
+        {
+          "tipo": "Remates Totales (Volumen Real)",
+          "opciones": [
+            {
+              "label": "Más de 20.5 remates totales",
+              "linea": 20.5,
+              "cuota": 1.65
+            }
+          ]
+        },
+        {
+          "tipo": "Remates Equipo (F.C. København)",
+          "opciones": [
+            {
+              "label": "F.C. København Más de 12.5 remates",
+              "linea": 12.5,
+              "cuota": 1.68
+            }
+          ]
+        },
         {
           "tipo": "Resultado Final",
           "opciones": [
@@ -2816,11 +3827,6 @@
               "label": "Más de 2.0",
               "linea": 2.0,
               "cuota": 1.55
-            },
-            {
-              "label": "Menos de 3.5",
-              "linea": 3.5,
-              "cuota": 1.52
             }
           ]
         }
@@ -2937,11 +3943,6 @@
               "label": "Más de 2.0",
               "linea": 2.0,
               "cuota": 1.55
-            },
-            {
-              "label": "Menos de 3.5",
-              "linea": 3.5,
-              "cuota": 1.52
             }
           ]
         }
@@ -3058,11 +4059,6 @@
               "label": "Más de 2.0",
               "linea": 2.0,
               "cuota": 1.55
-            },
-            {
-              "label": "Menos de 3.5",
-              "linea": 3.5,
-              "cuota": 1.52
             }
           ]
         }
@@ -3289,11 +4285,6 @@
               "label": "Más de 2.0",
               "linea": 2.0,
               "cuota": 1.55
-            },
-            {
-              "label": "Menos de 3.5",
-              "linea": 3.5,
-              "cuota": 1.52
             }
           ]
         }
@@ -5019,13 +6010,13 @@
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 232.5",
-              "linea": 232.5,
+              "label": "Más de 233.5",
+              "linea": 233.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 232.5",
-              "linea": 232.5,
+              "label": "Menos de 233.5",
+              "linea": 233.5,
               "cuota": 1.9
             }
           ]
@@ -5034,13 +6025,13 @@
           "tipo": "Total de Puntos Alternativo Seguro",
           "opciones": [
             {
-              "label": "Más de 228.0",
-              "linea": 228.0,
+              "label": "Más de 229.0",
+              "linea": 229.0,
               "cuota": 1.58
             },
             {
-              "label": "Menos de 237.0",
-              "linea": 237.0,
+              "label": "Menos de 238.0",
+              "linea": 238.0,
               "cuota": 1.58
             }
           ]
@@ -5079,13 +6070,13 @@
           "tipo": "Puntos Equipo Local (Denver Nuggets)",
           "opciones": [
             {
-              "label": "Más de 119.0",
-              "linea": 119.0,
+              "label": "Más de 119.5",
+              "linea": 119.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 119.0",
-              "linea": 119.0,
+              "label": "Menos de 119.5",
+              "linea": 119.5,
               "cuota": 1.88
             }
           ]
@@ -5094,13 +6085,13 @@
           "tipo": "Puntos Equipo Visita (Atlanta Hawks)",
           "opciones": [
             {
-              "label": "Más de 113.5",
-              "linea": 113.5,
+              "label": "Más de 114.0",
+              "linea": 114.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 113.5",
-              "linea": 113.5,
+              "label": "Menos de 114.0",
+              "linea": 114.0,
               "cuota": 1.88
             }
           ]
@@ -5109,13 +6100,13 @@
           "tipo": "Total de Puntos 1.ª Mitad",
           "opciones": [
             {
-              "label": "Más de 115.0",
-              "linea": 115.0,
+              "label": "Más de 115.5",
+              "linea": 115.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 115.0",
-              "linea": 115.0,
+              "label": "Menos de 115.5",
+              "linea": 115.5,
               "cuota": 1.9
             }
           ]
