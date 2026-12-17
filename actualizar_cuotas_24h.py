@@ -2,24 +2,23 @@
 # -*- coding: utf-8 -*-
 """
 ============================================================================
-PICKGENIUS FASE 10 (v5.4.1) — EXTRACTOR INTEGRAL DE CUOTAS 24H + MÉTRICAS F9
+PICKGENIUS FASE 10 (v5.5) — EXTRACTOR INTEGRAL DE CUOTAS 24H + BETPLAY/KAMBI
 Archivo: actualizar_cuotas_24h.py
 
 - Endpoints públicos de ESPN (sin API key, compatible con GitHub Actions)
-- Incluye TODAS las ligas de Fútbol del día (soccer/all + ligas con standings),
-  NBA, NCAA, NHL, Tenis (ATP/WTA), Béisbol (MLB) y NFL
-- Extrae mercados Primarios, Secundarios, Terciarios y Alternativos Seguros
-- FASE 10 (v5.4.1): Extrae promedios reales de Remates Totales, Remates al Arco
-  y Córners desde boxscores de ESPN en ligas OPTA_COMPLETO e inyecta mercados
-  de volumen con líneas forzadas a .5 (compatibles con Betano y BetPlay/Opta)
+- FASE 10 (v5.5): Integración no-bloqueante con Kambi/BetPlay Colombia para
+  inyectar cuotas REALES de Tiros a Puerta, Córners y Remates en Fútbol
+- Respaldo automático con boxscores de ESPN (remates, arco y córners en .5)
 - Escudo Anti-Lesiones (Out/Doubtful) + promedios reales validados + H2H
 - Incluye bloque `visual` (escudos y colores oficiales) para tarjetas gráficas
 ============================================================================
 """
 
 import json
+import re
 import sys
 import time
+import unicodedata
 import urllib.request
 from datetime import datetime, timedelta, timezone
 
@@ -33,6 +32,10 @@ HEADERS_HTTP = {
     ),
     "Accept": "application/json",
 }
+
+KAMBI_BASE = "https://eu-offering-api.kambicdn.com/offering/v2018/betplayco"
+MAX_CONSULTAS_BOXSCORE = 140
+MAX_CONSULTAS_KAMBI = 35
 
 # (Deporte, Nombre Liga, Ruta ESPN, Nivel Cobertura)
 LIGAS_ESPN = [
@@ -67,7 +70,6 @@ LIGAS_ESPN = [
     ("Fútbol", "A-League Australia", "soccer/aus.1", "ESTANDAR"),
     ("Fútbol", "Premier Irlanda", "soccer/irl.1", "ESTANDAR"),
     ("Fútbol", "Premier Gales", "soccer/wal.1", "ESTANDAR"),
-    # Captura global de TODAS las demás ligas de fútbol del día en ESPN
     ("Fútbol", "Fútbol Global", "soccer/all", "ESTANDAR"),
 ]
 
@@ -79,7 +81,6 @@ LIGAS_CON_LESIONES = {
 }
 
 ESTADOS_LESION_CRITICOS = {"out", "doubtful", "injured reserve", "suspension", "day-to-day"}
-MAX_CONSULTAS_BOXSCORE = 140
 
 
 def fetch_json(url, timeout=15):
@@ -91,6 +92,119 @@ def fetch_json(url, timeout=15):
     except Exception as exc:
         print(f"[WARN] Error consultando {url}: {exc}")
     return None
+
+
+def normalizar_nombre_equipo(txt):
+    s = unicodedata.normalize("NFD", str(txt or "").lower())
+    s = "".join(ch for ch in s if unicodedata.category(ch) != "Mn")
+    s = re.sub(r"\b(fc|sc|fk|cf|cd|ac|as|ss|sv|afc|bk|if|sk|ik|aif|club|deportivo)\b", " ", s)
+    s = re.sub(r"[^a-z0-9\s]", " ", s)
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def obtener_indice_kambi_futbol():
+    """Descarga la lista de partidos de fútbol en BetPlay/Kambi para cruzar por equipo."""
+    url = f"{KAMBI_BASE}/listView/football.json?lang=es_CO&market=CO&includeParticipants=true"
+    data = fetch_json(url, timeout=12)
+    if not data or not isinstance(data.get("events"), list):
+        return []
+
+    indice = []
+    for item in data["events"]:
+        ev = item.get("event") or {}
+        ev_id = ev.get("id")
+        home = normalizar_nombre_equipo(ev.get("homeName"))
+        away = normalizar_nombre_equipo(ev.get("awayName"))
+        if ev_id and home and away:
+            indice.append({"id": ev_id, "home": home, "away": away})
+    print(f"[INFO] Kambi/BetPlay fútbol indexado: {len(indice)} eventos")
+    return indice
+
+
+def buscar_evento_kambi(local, visita, indice_kambi):
+    if not indice_kambi:
+        return None
+    loc_n = normalizar_nombre_equipo(local)
+    vis_n = normalizar_nombre_equipo(visita)
+    if not loc_n or not vis_n:
+        return None
+
+    loc_toks = [t for t in loc_n.split() if len(t) >= 4] or [loc_n]
+    vis_toks = [t for t in vis_n.split() if len(t) >= 4] or [vis_n]
+
+    for item in indice_kambi:
+        kh, ka = item["home"], item["away"]
+        match_h = (loc_n in kh or kh in loc_n or any(t in kh for t in loc_toks))
+        match_a = (vis_n in ka or ka in vis_n or any(t in ka for t in vis_toks))
+        if match_h and match_a:
+            return item["id"]
+    return None
+
+
+def extraer_mercados_volumen_kambi(kambi_ev_id, contador_kambi):
+    """Extrae líneas REALES de Tiros a Puerta, Córners y Remates desde BetPlay/Kambi."""
+    if not kambi_ev_id or contador_kambi["total"] >= MAX_CONSULTAS_KAMBI:
+        return []
+    contador_kambi["total"] += 1
+
+    url = f"{KAMBI_BASE}/betoffer/event/{kambi_ev_id}.json?lang=es_CO&market=CO"
+    data = fetch_json(url, timeout=10)
+    if not data or not isinstance(data.get("betOffers"), list):
+        return []
+
+    seleccionados = {}  # clave_categoria -> mejor opción cercana a cuota 1.65
+
+    for bo in data["betOffers"]:
+        crit = bo.get("criterion") or {}
+        label_crit = str(crit.get("label") or "").strip()
+        low = normalizar_nombre_equipo(label_crit)
+
+        # Solo totales del partido (no jugador, no 1ª parte si buscamos total)
+        if "jugador" in low or "player" in low or "mitad" in low or "parte" in low:
+            continue
+
+        categoria = None
+        if ("tiros a puerta" in low or "remates a puerta" in low or "shots on target" in low) and "por parte" not in low:
+            categoria = "Tiros a Puerta Totales (BetPlay Real)"
+        elif ("tiros de esquina" in low or "corners" in low) and "por parte" not in low and "mas" not in low:
+            categoria = "Córners Totales (BetPlay Real)"
+        elif ("total de tiros" in low or "remates totales" in low or "total shots" in low) and "puerta" not in low and "por parte" not in low:
+            categoria = "Remates Totales (BetPlay Real)"
+
+        if not categoria:
+            continue
+
+        for out in bo.get("outcomes") or []:
+            tipo_out = str(out.get("type") or "")
+            lbl_out = str(out.get("label") or "").lower()
+            if tipo_out != "OT_OVER" and "mas" not in normalizar_nombre_equipo(lbl_out) and "over" not in lbl_out:
+                continue
+
+            odds_raw = out.get("odds")
+            line_raw = out.get("line")
+            if odds_raw is None or line_raw is None:
+                continue
+            cuota = round(float(odds_raw) / 1000.0, 2)
+            linea = round(float(line_raw) / 1000.0, 1)
+            if cuota < 1.40 or cuota > 2.15:
+                continue
+
+            # Elegir la línea con cuota más cercana a 1.68 (balance valor/seguridad)
+            dist = abs(cuota - 1.68)
+            prev = seleccionados.get(categoria)
+            if prev is None or dist < prev["dist"]:
+                sufijo = "tiros a puerta" if "Puerta" in categoria else ("córners" if "Córners" in categoria else "remates totales")
+                seleccionados[categoria] = {
+                    "dist": dist,
+                    "mercado": {
+                        "tipo": categoria,
+                        "opciones": [
+                            {"label": f"Más de {linea} {sufijo}", "linea": linea, "cuota": cuota}
+                        ],
+                    },
+                }
+
+    return [v["mercado"] for v in seleccionados.values()]
 
 
 def american_to_decimal(ml):
@@ -151,13 +265,6 @@ def _to_float_seguro(val):
 
 
 def extraer_volumen_partido_espn(ev_id, ruta_espn, cache_resumenes, contador_boxscore):
-    """
-    Consulta el boxscore de un partido finalizado en ESPN para obtener:
-    - totalShots (remates totales)
-    - shotsOnTarget (remates al arco)
-    - wonCorners (córners a favor)
-    Devuelve dict {team_id: {remates, remates_arco, corners}}.
-    """
     if not ev_id:
         return None
     if ev_id in cache_resumenes:
@@ -216,11 +323,6 @@ def obtener_forma_equipo_futbol(
     incluir_volumen=False,
     max_partidos=6,
 ):
-    """
-    Consulta los últimos partidos jugados de un equipo en ESPN y calcula:
-    - pj, gf, gc, prom_gf, prom_gc, prom_goles_partido, racha, H2H
-    - Si incluir_volumen=True: promedios reales de remates totales, al arco y córners
-    """
     if not team_id:
         return None
 
@@ -310,7 +412,6 @@ def obtener_forma_equipo_futbol(
         "volumen": None,
     }
 
-    # Extraer remates y córners de los últimos 3 partidos jugados (OPTA_COMPLETO)
     if incluir_volumen:
         muestras = []
         for partido_j in ultimos[-3:]:
@@ -351,10 +452,6 @@ def obtener_forma_equipo_futbol(
 
 
 def construir_mercados_volumen_futbol(local, visita, forma_loc, forma_vis):
-    """
-    Genera mercados de Remates, Córners y Tiros a Puerta basados en promedios reales
-    de boxscore, con líneas siempre terminadas en .5 para Betano y BetPlay/Opta.
-    """
     v_loc = (forma_loc or {}).get("volumen")
     v_vis = (forma_vis or {}).get("volumen")
     if not v_loc or not v_vis:
@@ -386,7 +483,6 @@ def construir_mercados_volumen_futbol(local, visita, forma_loc, forma_vis):
 
     mercados_vol = []
 
-    # 1. Remates Totales del Partido (línea .5 conservadora)
     if proy_rem_tot >= 18.0:
         linea_rem = max(16.5, redondear_punto_cinco(proy_rem_tot - 2.0))
         mercados_vol.append({
@@ -396,7 +492,6 @@ def construir_mercados_volumen_futbol(local, visita, forma_loc, forma_vis):
             ],
         })
 
-    # 2. Remates del Equipo con mayor volumen (línea .5 conservadora)
     if proy_rem_loc >= 12.5 and proy_rem_loc >= proy_rem_vis:
         linea_eq = max(10.5, redondear_punto_cinco(proy_rem_loc - 1.5))
         mercados_vol.append({
@@ -414,7 +509,6 @@ def construir_mercados_volumen_futbol(local, visita, forma_loc, forma_vis):
             ],
         })
 
-    # 3. Córners Totales del Partido (línea .5 conservadora)
     if proy_cor_tot >= 8.5:
         linea_cor = max(7.5, redondear_punto_cinco(proy_cor_tot - 1.0))
         mercados_vol.append({
@@ -424,7 +518,6 @@ def construir_mercados_volumen_futbol(local, visita, forma_loc, forma_vis):
             ],
         })
 
-    # 4. Tiros a Puerta Totales (compatible con BetPlay/Opta y Betano)
     if proy_arco_tot >= 7.5:
         linea_arco = max(6.5, redondear_punto_cinco(proy_arco_tot - 1.0))
         mercados_vol.append({
@@ -703,7 +796,6 @@ def extraer_mercados_espn(comp, deporte, local, visita):
     cuota_sp_local = american_to_decimal(home_odds.get("spreadOdds")) or 1.90
     cuota_sp_visita = american_to_decimal(away_odds.get("spreadOdds")) or 1.90
 
-    # 1. MERCADO PRIMARIO: Ganador / 1X2
     if deporte == "Fútbol":
         ops_1x2 = []
         if cuota_local:
@@ -745,7 +837,6 @@ def extraer_mercados_espn(comp, deporte, local, visita):
             )
             mercados.append({"tipo": titulo, "opciones": ops_ml})
 
-    # 2. MERCADO PRIMARIO: Totales (Puntos / Goles / Carreras / Juegos)
     ou = odds.get("overUnder")
     if ou is not None:
         try:
@@ -797,7 +888,6 @@ def extraer_mercados_espn(comp, deporte, local, visita):
         except Exception:
             pass
 
-    # 3. MERCADOS SECUNDARIOS Y TERCIARIOS POR DEPORTE
     spread = odds.get("spread")
     if spread is not None:
         try:
@@ -903,6 +993,10 @@ def main():
         (ahora_cot + timedelta(days=1)).strftime("%Y%m%d"),
     ]
 
+    indice_kambi = obtener_indice_kambi_futbol()
+    contador_kambi = {"total": 0}
+    con_kambi = 0
+
     eventos_finales = []
     vistos = set()
     resumen_deporte = {}
@@ -988,8 +1082,18 @@ def main():
                         stats,
                         incluir_volumen=es_opta,
                     )
-                    if mercados_vol:
-                        mercados = mercados_vol + mercados
+
+                    # Intentar cuotas REALES de volumen desde Kambi/BetPlay
+                    mercados_kambi = []
+                    if es_opta and indice_kambi:
+                        k_id = buscar_evento_kambi(local, visita, indice_kambi)
+                        if k_id:
+                            mercados_kambi = extraer_mercados_volumen_kambi(k_id, contador_kambi)
+                            if mercados_kambi:
+                                con_kambi += 1
+
+                    if mercados_kambi or mercados_vol:
+                        mercados = mercados_kambi + mercados_vol + mercados
                         con_volumen += 1
 
                 les_local = mapa_lesiones.get(f"id:{home_id}") or mapa_lesiones.get(f"name:{local.lower()}") or []
@@ -1033,10 +1137,11 @@ def main():
     salida = {
         "actualizado_utc": ahora_utc.strftime("%Y-%m-%dT%H:%M:%SZ"),
         "actualizado_cot": ahora_cot.strftime("%Y-%m-%d %H:%M:%S COT"),
-        "version_extractor": "v5.4.1-F10",
+        "version_extractor": "v5.5-F10",
         "total_eventos": len(eventos_finales),
         "eventos_con_metricas_f9": con_metricas,
         "eventos_con_volumen_futbol": con_volumen,
+        "eventos_con_cuotas_betplay": con_kambi,
         "eventos_con_lesiones": con_lesiones,
         "resumen_por_deporte": resumen_deporte,
         "eventos": eventos_finales,
@@ -1046,9 +1151,9 @@ def main():
         json.dump(salida, f, ensure_ascii=False, indent=2)
 
     print(
-        f"[OK] cuotas-24h.json v5.4.1-F10 generado: {len(eventos_finales)} eventos "
-        f"| Con métricas F9: {con_metricas} | Con volumen (remates/córners/tiros): {con_volumen} "
-        f"| Boxscores consultados: {contador_boxscore['total']} | {resumen_deporte}"
+        f"[OK] cuotas-24h.json v5.5-F10 generado: {len(eventos_finales)} eventos "
+        f"| Con métricas F9: {con_metricas} | Con volumen: {con_volumen} "
+        f"| Cuotas reales BetPlay: {con_kambi} | Boxscores: {contador_boxscore['total']} | {resumen_deporte}"
     )
 
 
