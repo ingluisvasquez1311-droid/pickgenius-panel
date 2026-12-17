@@ -2,6 +2,7 @@ import math
 import os
 import re
 import requests
+import time
 import unicodedata
 from typing import Dict, List, Optional, Tuple
 
@@ -19,19 +20,28 @@ def _norm_liga(s: str) -> str:
 
 
 # ============================================================================
-# 1. CONEXIÓN ESTRICTA CON APPS SCRIPT v4.0 (SIN FALLBACKS SILENCIOSOS)
+# 1. CONEXIÓN ESTRICTA CON APPS SCRIPT v4.0 (CON REINTENTOS ANTI-TIMEOUT)
 # ============================================================================
 def obtener_contexto_v4() -> Tuple[Dict, Dict]:
     """Lee REGLAS_MAESTRAS y el estado real de banca/riesgo desde Code.gs v4.0."""
     if not APPS_SCRIPT_WEBHOOK or not SYNC_API_KEY:
         raise RuntimeError("Faltan APPS_SCRIPT_WEBHOOK o SYNC_API_KEY en variables de entorno.")
 
-    resp = requests.get(
-        APPS_SCRIPT_WEBHOOK,
-        params={"key": SYNC_API_KEY, "action": "dashboard"},
-        timeout=25
-    )
-    resp.raise_for_status()
+    resp = None
+    for intento in range(3):
+        try:
+            resp = requests.get(
+                APPS_SCRIPT_WEBHOOK,
+                params={"key": SYNC_API_KEY, "action": "dashboard"},
+                timeout=60
+            )
+            resp.raise_for_status()
+            break
+        except (requests.exceptions.Timeout, requests.exceptions.ConnectionError) as e:
+            if intento == 2:
+                raise RuntimeError(f"Apps Script no respondió tras 3 intentos: {e}") from e
+            time.sleep(5)
+
     payload = resp.json()
 
     if not payload.get("ok"):
@@ -261,7 +271,7 @@ def evaluar_candidato_pro(candidato: Dict, reglas: Dict, payload: Dict) -> Dict:
     cuota = float(candidato["cuota"])
     p_real, etiqueta_modelo = calcular_probabilidad_f9(candidato, alpha)
 
-    # Escudo Anti-Lesiones: ajuste conservador si hay >= 3 bajas críticas reportadas
+    # Escudo Anti-Lesiones: ajuste conservador si hay >= 6 bajas críticas reportadas
     lesiones = candidato.get("lesiones") or {}
     total_bajas = len(lesiones.get("local") or []) + len(lesiones.get("visita") or [])
     nota_lesiones = ""
