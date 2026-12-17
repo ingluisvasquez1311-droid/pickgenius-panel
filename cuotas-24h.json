@@ -1,10 +1,11 @@
 {
-  "actualizado_utc": "2026-12-17T04:28:43Z",
-  "actualizado_cot": "2026-12-16 23:28:43 COT",
-  "version_extractor": "v5.4.1-F10",
+  "actualizado_utc": "2026-12-17T04:32:35Z",
+  "actualizado_cot": "2026-12-16 23:32:35 COT",
+  "version_extractor": "v5.5-F10",
   "total_eventos": 52,
   "eventos_con_metricas_f9": 46,
   "eventos_con_volumen_futbol": 18,
+  "eventos_con_cuotas_betplay": 0,
   "eventos_con_lesiones": 12,
   "resumen_por_deporte": {
     "Baloncesto": 10,
@@ -348,7 +349,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 4.8
+              "cuota": 5.0
             }
           ]
         },
@@ -4769,7 +4770,113 @@
           "Shaedon Sharpe (G, Out)"
         ]
       },
-      "mercados": []
+      "mercados": [
+        {
+          "tipo": "Total de Puntos",
+          "opciones": [
+            {
+              "label": "Más de 225.5",
+              "linea": 225.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 225.5",
+              "linea": 225.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Puntos Alternativo Seguro",
+          "opciones": [
+            {
+              "label": "Más de 221.0",
+              "linea": 221.0,
+              "cuota": 1.58
+            },
+            {
+              "label": "Menos de 230.0",
+              "linea": 230.0,
+              "cuota": 1.58
+            }
+          ]
+        },
+        {
+          "tipo": "Hándicap de Puntos",
+          "opciones": [
+            {
+              "label": "Indiana Pacers (+1.5)",
+              "linea": 1.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Portland Trail Blazers (-1.5)",
+              "linea": -1.5,
+              "cuota": 1.9
+            }
+          ]
+        },
+        {
+          "tipo": "Hándicap de Puntos Alternativo Seguro",
+          "opciones": [
+            {
+              "label": "Indiana Pacers (+6)",
+              "linea": 6.0,
+              "cuota": 1.55
+            },
+            {
+              "label": "Portland Trail Blazers (+3)",
+              "linea": 3.0,
+              "cuota": 1.55
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Local (Indiana Pacers)",
+          "opciones": [
+            {
+              "label": "Más de 112.0",
+              "linea": 112.0,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 112.0",
+              "linea": 112.0,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Puntos Equipo Visita (Portland Trail Blazers)",
+          "opciones": [
+            {
+              "label": "Más de 113.5",
+              "linea": 113.5,
+              "cuota": 1.88
+            },
+            {
+              "label": "Menos de 113.5",
+              "linea": 113.5,
+              "cuota": 1.88
+            }
+          ]
+        },
+        {
+          "tipo": "Total de Puntos 1.ª Mitad",
+          "opciones": [
+            {
+              "label": "Más de 111.5",
+              "linea": 111.5,
+              "cuota": 1.9
+            },
+            {
+              "label": "Menos de 111.5",
+              "linea": 111.5,
+              "cuota": 1.9
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "401910131",
