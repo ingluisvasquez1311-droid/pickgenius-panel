@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2026-12-17T03:59:17Z",
-  "actualizado_cot": "2026-12-16 22:59:17 COT",
+  "actualizado_utc": "2026-12-17T04:05:58Z",
+  "actualizado_cot": "2026-12-16 23:05:58 COT",
   "fuentes": [
     "ESPN Public API",
     "LiveScore Public API",
@@ -8,14 +8,14 @@
   ],
   "resumen": {
     "total_partidos": 981,
-    "terminados": 519,
-    "en_curso_o_programados": 462,
+    "terminados": 520,
+    "en_curso_o_programados": 461,
     "por_fuente": {
-      "ESPN": 56,
+      "ESPN": 57,
       "LiveScore": 488,
-      "365Scores": 437
+      "365Scores": 436
     },
-    "boxscores_nba": 13
+    "boxscores_nba": 14
   },
   "partidos": [
     "[Liga BetPlay] Atlético Bucaramanga vs Independiente Santa Fe | Marcador: 1 - 3 | Terminado: SI (FT-Pens) [ESPN]",
@@ -32,8 +32,8 @@
     "[NBA] Memphis Grizzlies vs Miami Heat | Marcador: 113 - 106 | Terminado: SI (Final) [ESPN]",
     "[NBA] New Orleans Pelicans vs New York Knicks | Marcador: 113 - 114 | Terminado: SI (Final) [ESPN]",
     "[NBA] Oklahoma City Thunder vs Sacramento Kings | Marcador: 113 - 102 | Terminado: SI (Final) [ESPN]",
-    "[NBA] Houston Rockets vs Milwaukee Bucks | Marcador: 118 - 105 | Terminado: SI (4C) [365Scores]",
-    "[NBA] Minnesota Timberwolves vs Los Angeles Lakers | Marcador: 57 - 67 | Terminado: SI (Entretiempo) [365Scores]",
+    "[NBA] Houston Rockets vs Milwaukee Bucks | Marcador: 122 - 111 | Terminado: SI (Final) [ESPN]",
+    "[NBA] Minnesota Timberwolves vs Los Angeles Lakers | Marcador: 61 - 67 | Terminado: SI (3C) [365Scores]",
     "[NHL] Boston Bruins vs Florida Panthers | Marcador: 4 - 3 | Tiempo Reg (60m): 3 - 3 | Terminado: SI (Final/OT) [ESPN]",
     "[NHL] Buffalo Sabres vs Calgary Flames | Marcador: 4 - 3 | Tiempo Reg (60m): 3 - 3 | Terminado: SI (Final/OT) [ESPN]",
     "[NHL] New Jersey Devils vs New York Rangers | Marcador: 2 - 3 | Tiempo Reg (60m): 2 - 3 | Terminado: SI (Final) [ESPN]",
@@ -46,7 +46,7 @@
     "[NHL] Utah Mammoth vs New York Islanders | Marcador: 2 - 3 | Tiempo Reg (60m): 2 - 2 | Terminado: SI (Final/OT) [ESPN]",
     "[NHL] Dallas Stars vs Washington Capitals | Marcador: 1 - 3 | Tiempo Reg (60m): 1 - 3 | Terminado: SI (Final) [ESPN]",
     "[NHL] Philadelphia Flyers vs New York Rangers | Marcador: 4 - 2 | Tiempo Reg (60m): 4 - 2 | Terminado: SI (Final) [ESPN]",
-    "[NHL] Colorado Avalanche vs New York Islanders | Marcador: 3 - 1 | Terminado: SI (P2 Finalizado) [365Scores]",
+    "[NHL] Colorado Avalanche vs New York Islanders | Marcador: 3 - 1 | Terminado: SI (P3) [365Scores]",
     "[NHL] Anaheim Ducks vs Vancouver Canucks | Marcador: 2 - 2 | Terminado: SI (P2 Finalizado) [365Scores]",
     "[NHL] Vegas Golden Knights vs San Jose Sharks | Marcador: 2 - 1 | Terminado: SI (P1 Finalizado) [365Scores]",
     "[WTA] Aneta Kucmova vs Min Liu | Marcador: 0 - 0 | Sets: 6-2 6-4 | Terminado: SI (Final) [ESPN]",
@@ -198,7 +198,7 @@
     "[Inglaterra - Women's League Cup] Watford F vs West Ham United F | Marcador: 0 - 7 | Terminado: SI (FT) [LiveScore]",
     "[Georgia - Umaglesi Liga clasificación] Shturmi vs FC Gagra | Marcador: 1 - 2 | Terminado: SI (FT) [LiveScore]",
     "[Alemania - Oberliga Niederrhein] Fortuna Duesseldorf II vs Sportfreunde Baumberg | Marcador: 3 - 2 | Terminado: SI (FT) [LiveScore]",
-    "[Liga Nacional - Final] CD Marathón vs CD Olimpia | Marcador: 0 - 1 | Terminado: SI (Segundo Tiempo) [365Scores]",
+    "[Liga Nacional - Final] CD Marathón vs CD Olimpia | Marcador: 1 - 1 | Terminado: SI (Segundo Tiempo) [365Scores]",
     "[India - Indian Super League] Chennaiyin FC vs Inter Kashi | Marcador: 2 - 0 | Terminado: SI (FT) [LiveScore]",
     "[India - Indian Super League] Odisha FC vs Hyderabad FC | Marcador: 0 - 1 | Terminado: SI (FT) [LiveScore]",
     "[Indonesia - Soccer Championship A] Persija vs Pelita Jaya | Marcador: 1 - 0 | Terminado: SI (FT) [LiveScore]",
@@ -315,7 +315,7 @@
     "[NCAA - NCAAB] South Carolina Gamecocks vs Clemson Tigers | Marcador: 57 - 66 | Terminado: SI (FT) [LiveScore]",
     "[NCAA - NCAAB] Wake Forest Demon Deacons vs Gardner-Webb Runnin' Bulldogs | Marcador: 96 - 61 | Terminado: SI (FT) [LiveScore]",
     "[NCAA - NCAAB] Seattle Redhawks vs Austin Peay Governors | Marcador: 81 - 61 | Terminado: SI (FT) [LiveScore]",
-    "[NBA - NBA] Minnesota Timberwolves vs LA Lakers | Marcador: 57 - 67 | Terminado: NO (HT) [LiveScore]",
+    "[NBA - NBA] Minnesota Timberwolves vs LA Lakers | Marcador: 61 - 67 | Terminado: NO (3Q) [LiveScore]",
     "[Euroliga - EuroLeague] Besiktas vs Armani Jeans Milano | Marcador: 77 - 84 | Terminado: SI (FT) [LiveScore]",
     "[Euroliga - EuroLeague] Panathinaikos vs FMP BC | Marcador: 91 - 103 | Terminado: SI (FT) [LiveScore]",
     "[Euroliga - EuroLeague] Saski Baskonia vs Barcelona | Marcador: 78 - 72 | Terminado: SI (FT) [LiveScore]",
@@ -465,9 +465,9 @@
     "[NCAA - NCAAB] Denver Pioneers vs Colorado Christian Cougars | Marcador: 71 - 40 | Terminado: SI (FT) [LiveScore]",
     "[NCAA - NCAAB] Louisville Cardinals vs LIU Sharks | Marcador: 0 - 0 | Terminado: NO (NS) [LiveScore]",
     "[NCAA - NCAAB] Texas Longhorns vs Memphis Tigers | Marcador: 0 - 0 | Terminado: NO (NS) [LiveScore]",
-    "[NCAA - NCAAB] UTEP Miners vs Texas Permian Basin Falcons | Marcador: 0 - 0 | Terminado: NO (NS) [LiveScore]",
-    "[NCAAB] Utah vs Portland | Marcador: 65 - 59 | Terminado: SI (Segundo Tiempo) [365Scores]",
-    "[NCAAB] Oregon vs Southern | Marcador: 20 - 25 | Terminado: SI (Primer Tiempo) [365Scores]",
+    "[NCAA - NCAAB] UTEP Miners vs Texas Permian Basin Falcons | Marcador: 87 - 63 | Terminado: SI (FT) [LiveScore]",
+    "[NCAAB] Utah vs Portland | Marcador: 70 - 63 | Terminado: SI (Segundo Tiempo) [365Scores]",
+    "[NCAAB] Oregon vs Southern | Marcador: 30 - 28 | Terminado: SI (Primer Tiempo) [365Scores]",
     "[Champions League - Group H] Telekom Baskets Bonn vs DKV Joventut | Marcador: 73 - 95 | Terminado: SI (FT) [LiveScore]",
     "[Champions League - Group H] Porto vs Bnei Herzliya | Marcador: 89 - 72 | Terminado: SI (FT) [LiveScore]",
     "[ATP Challenger - Blumenau, Brazil] Carlos Eduardo vs Alvaro Guillen Meza | Marcador: 0 - 2 | Sets: 0-6 2-6 | Terminado: SI (FT) [LiveScore]",
@@ -935,11 +935,11 @@
     "[NCAAB] Boise State vs Utah Valley | Marcador: 87 - 53 | Terminado: NO (Finalizado) [365Scores]",
     "[NCAAB (F)] Idaho (F) vs Utah State (F) | Marcador: 78 - 64 | Terminado: NO (Finalizado) [365Scores]",
     "[NCAAB] Denver vs Colorado Christian | Marcador: 71 - 40 | Terminado: NO (Finalizado) [365Scores]",
-    "[NCAAB] Troy vs Louisiana Tech | Marcador: 52 - 49 | Terminado: SI (Segundo Tiempo) [365Scores]",
-    "[NCAAB] Texas vs Memphis | Marcador: 66 - 57 | Terminado: SI (Segundo Tiempo) [365Scores]",
-    "[NCAAB] Louisville vs Long Island University | Marcador: 73 - 56 | Terminado: SI (Segundo Tiempo) [365Scores]",
+    "[NCAAB] Troy vs Louisiana Tech | Marcador: 54 - 54 | Terminado: SI (OT) [365Scores]",
+    "[NCAAB] Texas vs Memphis | Marcador: 68 - 62 | Terminado: SI (Segundo Tiempo) [365Scores]",
+    "[NCAAB] Louisville vs Long Island University | Marcador: 73 - 57 | Terminado: SI (Segundo Tiempo) [365Scores]",
     "[NCAAB] UTEP vs UT Permian Basin | Marcador: 87 - 63 | Terminado: SI (Segundo Tiempo) [365Scores]",
-    "[NCAAB (F)] USC (F) vs Miami (F) | Marcador: 36 - 27 | Terminado: SI (Entretiempo) [365Scores]",
+    "[NCAAB (F)] USC (F) vs Miami (F) | Marcador: 45 - 29 | Terminado: SI (3C) [365Scores]",
     "[Nonthaburi] Johnson S./Papa C. vs Singh K./Strombachs R. | Marcador: 2 - 0 | Sets: 6-4 6-4 2-0 | Terminado: NO (Finalizado) [365Scores]",
     "[Blumenau - 16avos de final] Carlos Eduardo Lino vs Alvaro Gullien Meza | Marcador: 0 - 2 | Sets: 0-6 2-6 0-2 | Terminado: NO (Finalizado) [365Scores]",
     "[La Paz - 16avos de final] Diego Munoz vs Mateus Alves | Marcador: 0 - 2 | Sets: 1-6 1-6 0-2 | Terminado: NO (Finalizado) [365Scores]",
@@ -1013,6 +1013,7 @@
     "=== BOX SCORE NBA: Chicago Bulls (131) vs Utah Jazz (96) ===\nLauri Markkanen (UTAH): 11 PTS, 6 REB, 2 AST, 8 REB+AST, 3 3PM\nJusuf Nurkic (UTAH): 6 PTS, 5 REB, 2 AST, 7 REB+AST, 0 3PM\nSvi Mykhailiuk (UTAH): 3 PTS, 1 REB, 2 AST, 3 REB+AST, 1 3PM\nKeyonte George (UTAH): 17 PTS, 2 REB, 2 AST, 4 REB+AST, 4 3PM\nAce Bailey (UTAH): 14 PTS, 1 REB, 1 AST, 2 REB+AST, 1 3PM\nJaren Jackson Jr. (UTAH): 12 PTS, 1 REB, 1 AST, 2 REB+AST, 1 3PM\nKyle Filipowski (UTAH): 1 PTS, 0 REB, 0 AST, 0 REB+AST, 0 3PM\nBrice Sensabaugh (UTAH): 13 PTS, 13 REB, 0 AST, 13 REB+AST, 1 3PM\nMo Bamba (UTAH): 0 PTS, 0 REB, 0 AST, 0 REB+AST, 0 3PM\nJaxson Hayes (UTAH): 2 PTS, 2 REB, 1 AST, 3 REB+AST, 0 3PM\nJosh Okogie (UTAH): 5 PTS, 2 REB, 0 AST, 2 REB+AST, 1 3PM\nCam Thomas (UTAH): 7 PTS, 2 REB, 7 AST, 9 REB+AST, 0 3PM\nIsaiah Collier (UTAH): 5 PTS, 1 REB, 4 AST, 5 REB+AST, 0 3PM\nJalen Smith (CHI): 12 PTS, 8 REB, 4 AST, 12 REB+AST, 2 3PM\nIsaac Okoro (CHI): 15 PTS, 2 REB, 1 AST, 3 REB+AST, 2 3PM\nMatas Buzelis (CHI): 19 PTS, 3 REB, 4 AST, 7 REB+AST, 3 3PM\nNorman Powell (CHI): 14 PTS, 2 REB, 2 AST, 4 REB+AST, 2 3PM\nJosh Giddey (CHI): 9 PTS, 10 REB, 6 AST, 16 REB+AST, 1 3PM\nZach Collins (CHI): 2 PTS, 5 REB, 0 AST, 5 REB+AST, 0 3PM\nDrew Peterson (CHI): 2 PTS, 2 REB, 0 AST, 2 REB+AST, 0 3PM\nPatrick Williams (CHI): 11 PTS, 3 REB, 0 AST, 3 REB+AST, 2 3PM\nLeonard Miller (CHI): 7 PTS, 3 REB, 0 AST, 3 REB+AST, 0 3PM\nNoa Essengue (CHI): 3 PTS, 1 REB, 0 AST, 1 REB+AST, 0 3PM\nNic Claxton (CHI): 6 PTS, 5 REB, 1 AST, 6 REB+AST, 0 3PM\nBuddy Hield (CHI): 16 PTS, 5 REB, 3 AST, 8 REB+AST, 4 3PM\nTre Jones (CHI): 13 PTS, 0 REB, 11 AST, 11 REB+AST, 0 3PM\nDailyn Swain (CHI): 2 PTS, 3 REB, 5 AST, 8 REB+AST, 0 3PM",
     "=== BOX SCORE NBA: Memphis Grizzlies (113) vs Miami Heat (106) ===\nGiannis Antetokounmpo (MIA): 12 PTS, 20 REB, 3 AST, 23 REB+AST, 0 3PM\nBam Adebayo (MIA): 30 PTS, 5 REB, 1 AST, 6 REB+AST, 2 3PM\nKlay Thompson (MIA): 11 PTS, 2 REB, 2 AST, 4 REB+AST, 3 3PM\nDavion Mitchell (MIA): 16 PTS, 6 REB, 10 AST, 16 REB+AST, 1 3PM\nPelle Larsson (MIA): 8 PTS, 4 REB, 5 AST, 9 REB+AST, 2 3PM\nAndrew Wiggins (MIA): 3 PTS, 2 REB, 0 AST, 2 REB+AST, 1 3PM\nBobby Portis (MIA): 6 PTS, 4 REB, 1 AST, 5 REB+AST, 2 3PM\nNikola Jovic (MIA): 6 PTS, 0 REB, 1 AST, 1 REB+AST, 2 3PM\nDru Smith (MIA): 0 PTS, 1 REB, 4 AST, 5 REB+AST, 0 3PM\nRyan Conwell (MIA): 14 PTS, 0 REB, 1 AST, 1 REB+AST, 4 3PM\nKris Murray (MEM): 7 PTS, 6 REB, 2 AST, 8 REB+AST, 1 3PM\nCedric Coward (MEM): 27 PTS, 10 REB, 4 AST, 14 REB+AST, 2 3PM\nJaylen Wells (MEM): 11 PTS, 5 REB, 2 AST, 7 REB+AST, 2 3PM\nZach Edey (MEM): 6 PTS, 6 REB, 0 AST, 6 REB+AST, 0 3PM\nCam Spencer (MEM): 20 PTS, 4 REB, 11 AST, 15 REB+AST, 3 3PM\nJerami Grant (MEM): 11 PTS, 0 REB, 3 AST, 3 REB+AST, 1 3PM\nTaylor Hendricks (MEM): 2 PTS, 2 REB, 0 AST, 2 REB+AST, 0 3PM\nIsaiah Stewart (MEM): 11 PTS, 5 REB, 0 AST, 5 REB+AST, 2 3PM\nScotty Pippen Jr. (MEM): 3 PTS, 4 REB, 2 AST, 6 REB+AST, 1 3PM\nJahmai Mashack (MEM): 4 PTS, 2 REB, 1 AST, 3 REB+AST, 0 3PM\nJavon Small (MEM): 11 PTS, 1 REB, 6 AST, 7 REB+AST, 3 3PM",
     "=== BOX SCORE NBA: New Orleans Pelicans (113) vs New York Knicks (114) ===\nOG Anunoby (NY): 20 PTS, 10 REB, 2 AST, 12 REB+AST, 2 3PM\nKarl-Anthony Towns (NY): 16 PTS, 11 REB, 4 AST, 15 REB+AST, 1 3PM\nJosh Hart (NY): 18 PTS, 4 REB, 2 AST, 6 REB+AST, 5 3PM\nMikal Bridges (NY): 5 PTS, 1 REB, 3 AST, 4 REB+AST, 1 3PM\nJalen Brunson (NY): 25 PTS, 1 REB, 12 AST, 13 REB+AST, 1 3PM\nTyler Nickel (NY): 0 PTS, 0 REB, 0 AST, 0 REB+AST, 0 3PM\nDalton Knecht (NY): 7 PTS, 1 REB, 0 AST, 1 REB+AST, 1 3PM\nJames Wiseman (NY): 4 PTS, 6 REB, 0 AST, 6 REB+AST, 0 3PM\nLandry Shamet (NY): 17 PTS, 3 REB, 1 AST, 4 REB+AST, 4 3PM\nJose Alvarado (NY): 0 PTS, 0 REB, 0 AST, 0 REB+AST, 0 3PM\nTyler Kolek (NY): 2 PTS, 0 REB, 3 AST, 3 REB+AST, 0 3PM\nMichael Porter Jr. (NO): 15 PTS, 5 REB, 1 AST, 6 REB+AST, 3 3PM\nZion Williamson (NO): 28 PTS, 5 REB, 2 AST, 7 REB+AST, 0 3PM\nYves Missi (NO): 4 PTS, 1 REB, 0 AST, 1 REB+AST, 0 3PM\nJalen Green (NO): 18 PTS, 2 REB, 6 AST, 8 REB+AST, 3 3PM\nJeremiah Fears (NO): 12 PTS, 5 REB, 5 AST, 10 REB+AST, 1 3PM\nHerbert Jones (NO): 9 PTS, 3 REB, 0 AST, 3 REB+AST, 1 3PM\nSaddiq Bey (NO): 15 PTS, 5 REB, 1 AST, 6 REB+AST, 2 3PM\nTrendon Watford (NO): 6 PTS, 3 REB, 1 AST, 4 REB+AST, 2 3PM\nDerik Queen (NO): 6 PTS, 5 REB, 1 AST, 6 REB+AST, 0 3PM\nBryce McGowens (NO): 0 PTS, 1 REB, 2 AST, 3 REB+AST, 0 3PM",
-    "=== BOX SCORE NBA: Oklahoma City Thunder (113) vs Sacramento Kings (102) ===\nDomantas Sabonis (SAC): 12 PTS, 10 REB, 2 AST, 12 REB+AST, 0 3PM\nDe'Andre Hunter (SAC): 14 PTS, 7 REB, 1 AST, 8 REB+AST, 4 3PM\nKeegan Murray (SAC): 0 PTS, 0 REB, 0 AST, 0 REB+AST, 0 3PM\nZach LaVine (SAC): 14 PTS, 3 REB, 2 AST, 5 REB+AST, 4 3PM\nDarius Acuff Jr. (SAC): 10 PTS, 3 REB, 7 AST, 10 REB+AST, 0 3PM\nLeaky Black (SAC): 0 PTS, 1 REB, 1 AST, 2 REB+AST, 0 3PM\nPrecious Achiuwa (SAC): 12 PTS, 8 REB, 1 AST, 9 REB+AST, 0 3PM\nAlex Karaban (SAC): 0 PTS, 1 REB, 0 AST, 1 REB+AST, 0 3PM\nDylan Cardwell (SAC): 0 PTS, 1 REB, 0 AST, 1 REB+AST, 0 3PM\nMaxime Raynaud (SAC): 10 PTS, 9 REB, 0 AST, 9 REB+AST, 0 3PM\nGabe Vincent (SAC): 8 PTS, 0 REB, 2 AST, 2 REB+AST, 1 3PM\nMalik Monk (SAC): 12 PTS, 2 REB, 2 AST, 4 REB+AST, 1 3PM\nDaeqwon Plowden (SAC): 3 PTS, 0 REB, 1 AST, 1 REB+AST, 1 3PM\nEmanuel Sharp (SAC): 7 PTS, 1 REB, 1 AST, 2 REB+AST, 1 3PM\nAday Mara (OKC): 21 PTS, 8 REB, 2 AST, 10 REB+AST, 0 3PM\nAlex Caruso (OKC): 4 PTS, 3 REB, 1 AST, 4 REB+AST, 0 3PM\nShai Gilgeous-Alexander (OKC): 27 PTS, 5 REB, 5 AST, 10 REB+AST, 2 3PM\nJared McCain (OKC): 16 PTS, 1 REB, 1 AST, 2 REB+AST, 2 3PM\nAjay Mitchell (OKC): 16 PTS, 3 REB, 5 AST, 8 REB+AST, 1 3PM\nJaylin Williams (OKC): 0 PTS, 8 REB, 2 AST, 10 REB+AST, 0 3PM\nBrooks Barnhizer (OKC): 0 PTS, 1 REB, 0 AST, 1 REB+AST, 0 3PM\nKenrich Williams (OKC): 6 PTS, 3 REB, 3 AST, 6 REB+AST, 0 3PM\nNique Clifford (OKC): 11 PTS, 7 REB, 1 AST, 8 REB+AST, 1 3PM\nJosh Dix (OKC): 0 PTS, 0 REB, 0 AST, 0 REB+AST, 0 3PM\nNikola Topic (OKC): 6 PTS, 3 REB, 2 AST, 5 REB+AST, 0 3PM\nBennett Stirtz (OKC): 6 PTS, 3 REB, 4 AST, 7 REB+AST, 2 3PM"
+    "=== BOX SCORE NBA: Oklahoma City Thunder (113) vs Sacramento Kings (102) ===\nDomantas Sabonis (SAC): 12 PTS, 10 REB, 2 AST, 12 REB+AST, 0 3PM\nDe'Andre Hunter (SAC): 14 PTS, 7 REB, 1 AST, 8 REB+AST, 4 3PM\nKeegan Murray (SAC): 0 PTS, 0 REB, 0 AST, 0 REB+AST, 0 3PM\nZach LaVine (SAC): 14 PTS, 3 REB, 2 AST, 5 REB+AST, 4 3PM\nDarius Acuff Jr. (SAC): 10 PTS, 3 REB, 7 AST, 10 REB+AST, 0 3PM\nLeaky Black (SAC): 0 PTS, 1 REB, 1 AST, 2 REB+AST, 0 3PM\nPrecious Achiuwa (SAC): 12 PTS, 8 REB, 1 AST, 9 REB+AST, 0 3PM\nAlex Karaban (SAC): 0 PTS, 1 REB, 0 AST, 1 REB+AST, 0 3PM\nDylan Cardwell (SAC): 0 PTS, 1 REB, 0 AST, 1 REB+AST, 0 3PM\nMaxime Raynaud (SAC): 10 PTS, 9 REB, 0 AST, 9 REB+AST, 0 3PM\nGabe Vincent (SAC): 8 PTS, 0 REB, 2 AST, 2 REB+AST, 1 3PM\nMalik Monk (SAC): 12 PTS, 2 REB, 2 AST, 4 REB+AST, 1 3PM\nDaeqwon Plowden (SAC): 3 PTS, 0 REB, 1 AST, 1 REB+AST, 1 3PM\nEmanuel Sharp (SAC): 7 PTS, 1 REB, 1 AST, 2 REB+AST, 1 3PM\nAday Mara (OKC): 21 PTS, 8 REB, 2 AST, 10 REB+AST, 0 3PM\nAlex Caruso (OKC): 4 PTS, 3 REB, 1 AST, 4 REB+AST, 0 3PM\nShai Gilgeous-Alexander (OKC): 27 PTS, 5 REB, 5 AST, 10 REB+AST, 2 3PM\nJared McCain (OKC): 16 PTS, 1 REB, 1 AST, 2 REB+AST, 2 3PM\nAjay Mitchell (OKC): 16 PTS, 3 REB, 5 AST, 8 REB+AST, 1 3PM\nJaylin Williams (OKC): 0 PTS, 8 REB, 2 AST, 10 REB+AST, 0 3PM\nBrooks Barnhizer (OKC): 0 PTS, 1 REB, 0 AST, 1 REB+AST, 0 3PM\nKenrich Williams (OKC): 6 PTS, 3 REB, 3 AST, 6 REB+AST, 0 3PM\nNique Clifford (OKC): 11 PTS, 7 REB, 1 AST, 8 REB+AST, 1 3PM\nJosh Dix (OKC): 0 PTS, 0 REB, 0 AST, 0 REB+AST, 0 3PM\nNikola Topic (OKC): 6 PTS, 3 REB, 2 AST, 5 REB+AST, 0 3PM\nBennett Stirtz (OKC): 6 PTS, 3 REB, 4 AST, 7 REB+AST, 2 3PM",
+    "=== BOX SCORE NBA: Houston Rockets (122) vs Milwaukee Bucks (111) ===\nPete Nance (MIL): 7 PTS, 5 REB, 0 AST, 5 REB+AST, 2 3PM\nKel'el Ware (MIL): 7 PTS, 9 REB, 3 AST, 12 REB+AST, 0 3PM\nCaris LeVert (MIL): 5 PTS, 3 REB, 1 AST, 4 REB+AST, 0 3PM\nTyler Herro (MIL): 15 PTS, 2 REB, 1 AST, 3 REB+AST, 3 3PM\nRyan Rollins (MIL): 16 PTS, 3 REB, 4 AST, 7 REB+AST, 1 3PM\nOusmane Dieng (MIL): 12 PTS, 5 REB, 4 AST, 9 REB+AST, 2 3PM\nJericho Sims (MIL): 4 PTS, 7 REB, 3 AST, 10 REB+AST, 0 3PM\nGary Trent Jr. (MIL): 12 PTS, 0 REB, 2 AST, 2 REB+AST, 3 3PM\nCormac Ryan (MIL): 7 PTS, 0 REB, 0 AST, 0 REB+AST, 2 3PM\nAJ Green (MIL): 8 PTS, 5 REB, 1 AST, 6 REB+AST, 2 3PM\nBrayden Burries (MIL): 18 PTS, 3 REB, 6 AST, 9 REB+AST, 1 3PM\nKevin Durant (HOU): 21 PTS, 1 REB, 3 AST, 4 REB+AST, 0 3PM\nJabari Smith Jr. (HOU): 14 PTS, 10 REB, 2 AST, 12 REB+AST, 0 3PM\nAlperen Sengun (HOU): 15 PTS, 6 REB, 5 AST, 11 REB+AST, 0 3PM\nFred VanVleet (HOU): 11 PTS, 3 REB, 5 AST, 8 REB+AST, 3 3PM\nAmen Thompson (HOU): 10 PTS, 4 REB, 5 AST, 9 REB+AST, 1 3PM\nJae'Sean Tate (HOU): 0 PTS, 1 REB, 0 AST, 1 REB+AST, 0 3PM\nTari Eason (HOU): 15 PTS, 5 REB, 3 AST, 8 REB+AST, 1 3PM\nIsaiah Crawford (HOU): 0 PTS, 1 REB, 0 AST, 1 REB+AST, 0 3PM\nSteven Adams (HOU): 2 PTS, 5 REB, 1 AST, 6 REB+AST, 0 3PM\nClint Capela (HOU): 4 PTS, 6 REB, 0 AST, 6 REB+AST, 0 3PM\nMarcus Smart (HOU): 7 PTS, 1 REB, 5 AST, 6 REB+AST, 2 3PM\nBogdan Bogdanovic (HOU): 0 PTS, 0 REB, 0 AST, 0 REB+AST, 0 3PM\nReed Sheppard (HOU): 13 PTS, 3 REB, 4 AST, 7 REB+AST, 2 3PM\nBruce Thornton (HOU): 10 PTS, 0 REB, 0 AST, 0 REB+AST, 1 3PM"
   ]
 }
