@@ -2,16 +2,16 @@
 # -*- coding: utf-8 -*-
 """
 ============================================================================
-PICKGENIUS FASE 10 (v5.4) — EXTRACTOR INTEGRAL DE CUOTAS 24H + MÉTRICAS F9
+PICKGENIUS FASE 10 (v5.4.1) — EXTRACTOR INTEGRAL DE CUOTAS 24H + MÉTRICAS F9
 Archivo: actualizar_cuotas_24h.py
 
 - Endpoints públicos de ESPN (sin API key, compatible con GitHub Actions)
 - Incluye TODAS las ligas de Fútbol del día (soccer/all + ligas con standings),
   NBA, NCAA, NHL, Tenis (ATP/WTA), Béisbol (MLB) y NFL
 - Extrae mercados Primarios, Secundarios, Terciarios y Alternativos Seguros
-- FASE 10 (v5.4): Extrae promedios reales de Remates Totales, Remates al Arco
+- FASE 10 (v5.4.1): Extrae promedios reales de Remates Totales, Remates al Arco
   y Córners desde boxscores de ESPN en ligas OPTA_COMPLETO e inyecta mercados
-  de Remates Totales, Remates por Equipo, Córners Totales y Tiros a Puerta
+  de volumen con líneas forzadas a .5 (compatibles con Betano y BetPlay/Opta)
 - Escudo Anti-Lesiones (Out/Doubtful) + promedios reales validados + H2H
 - Incluye bloque `visual` (escudos y colores oficiales) para tarjetas gráficas
 ============================================================================
@@ -108,6 +108,11 @@ def american_to_decimal(ml):
 
 def redondear_media(valor):
     return round(float(valor) * 2.0) / 2.0
+
+
+def redondear_punto_cinco(valor):
+    """Fuerza líneas terminadas en .5 siempre por debajo o igual al valor objetivo."""
+    return int(float(valor) - 0.5) + 0.5
 
 
 def _extraer_puntaje_numerico(competidor):
@@ -348,7 +353,7 @@ def obtener_forma_equipo_futbol(
 def construir_mercados_volumen_futbol(local, visita, forma_loc, forma_vis):
     """
     Genera mercados de Remates, Córners y Tiros a Puerta basados en promedios reales
-    de boxscore para que SincronizadorCuotas24h.gs priorice volumen en ligas Tier-1.
+    de boxscore, con líneas siempre terminadas en .5 para Betano y BetPlay/Opta.
     """
     v_loc = (forma_loc or {}).get("volumen")
     v_vis = (forma_vis or {}).get("volumen")
@@ -381,9 +386,9 @@ def construir_mercados_volumen_futbol(local, visita, forma_loc, forma_vis):
 
     mercados_vol = []
 
-    # 1. Remates Totales del Partido (línea conservadora: proyección - 2.0)
+    # 1. Remates Totales del Partido (línea .5 conservadora)
     if proy_rem_tot >= 18.0:
-        linea_rem = max(16.5, redondear_media(proy_rem_tot - 2.0))
+        linea_rem = max(16.5, redondear_punto_cinco(proy_rem_tot - 2.0))
         mercados_vol.append({
             "tipo": "Remates Totales (Volumen Real)",
             "opciones": [
@@ -391,9 +396,9 @@ def construir_mercados_volumen_futbol(local, visita, forma_loc, forma_vis):
             ],
         })
 
-    # 2. Remates del Equipo con mayor volumen (línea conservadora: proyección - 1.5)
+    # 2. Remates del Equipo con mayor volumen (línea .5 conservadora)
     if proy_rem_loc >= 12.5 and proy_rem_loc >= proy_rem_vis:
-        linea_eq = max(10.5, redondear_media(proy_rem_loc - 1.5))
+        linea_eq = max(10.5, redondear_punto_cinco(proy_rem_loc - 1.5))
         mercados_vol.append({
             "tipo": f"Remates Equipo ({local})",
             "opciones": [
@@ -401,7 +406,7 @@ def construir_mercados_volumen_futbol(local, visita, forma_loc, forma_vis):
             ],
         })
     elif proy_rem_vis >= 12.5:
-        linea_eq = max(10.5, redondear_media(proy_rem_vis - 1.5))
+        linea_eq = max(10.5, redondear_punto_cinco(proy_rem_vis - 1.5))
         mercados_vol.append({
             "tipo": f"Remates Equipo ({visita})",
             "opciones": [
@@ -409,9 +414,9 @@ def construir_mercados_volumen_futbol(local, visita, forma_loc, forma_vis):
             ],
         })
 
-    # 3. Córners Totales del Partido (línea conservadora: proyección - 1.0)
+    # 3. Córners Totales del Partido (línea .5 conservadora)
     if proy_cor_tot >= 8.5:
-        linea_cor = max(7.5, redondear_media(proy_cor_tot - 1.0))
+        linea_cor = max(7.5, redondear_punto_cinco(proy_cor_tot - 1.0))
         mercados_vol.append({
             "tipo": "Córners Totales (Volumen Real)",
             "opciones": [
@@ -421,7 +426,7 @@ def construir_mercados_volumen_futbol(local, visita, forma_loc, forma_vis):
 
     # 4. Tiros a Puerta Totales (compatible con BetPlay/Opta y Betano)
     if proy_arco_tot >= 7.5:
-        linea_arco = max(6.5, redondear_media(proy_arco_tot - 1.0))
+        linea_arco = max(6.5, redondear_punto_cinco(proy_arco_tot - 1.0))
         mercados_vol.append({
             "tipo": "Tiros a Puerta Totales (Volumen Real)",
             "opciones": [
@@ -1028,7 +1033,7 @@ def main():
     salida = {
         "actualizado_utc": ahora_utc.strftime("%Y-%m-%dT%H:%M:%SZ"),
         "actualizado_cot": ahora_cot.strftime("%Y-%m-%d %H:%M:%S COT"),
-        "version_extractor": "v5.4-F10",
+        "version_extractor": "v5.4.1-F10",
         "total_eventos": len(eventos_finales),
         "eventos_con_metricas_f9": con_metricas,
         "eventos_con_volumen_futbol": con_volumen,
@@ -1041,7 +1046,7 @@ def main():
         json.dump(salida, f, ensure_ascii=False, indent=2)
 
     print(
-        f"[OK] cuotas-24h.json v5.4-F10 generado: {len(eventos_finales)} eventos "
+        f"[OK] cuotas-24h.json v5.4.1-F10 generado: {len(eventos_finales)} eventos "
         f"| Con métricas F9: {con_metricas} | Con volumen (remates/córners/tiros): {con_volumen} "
         f"| Boxscores consultados: {contador_boxscore['total']} | {resumen_deporte}"
     )
