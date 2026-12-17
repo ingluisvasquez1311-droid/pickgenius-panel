@@ -2,17 +2,18 @@
 # -*- coding: utf-8 -*-
 """
 ============================================================================
-PICKGENIUS FASE 10 (v5.2) — EXTRACTOR INTEGRAL DE CUOTAS 24H + MÉTRICAS F9
+PICKGENIUS FASE 10 (v5.3) — EXTRACTOR INTEGRAL DE CUOTAS 24H + MÉTRICAS F9
 Archivo: actualizar_cuotas_24h.py
 
 - Endpoints públicos de ESPN (sin API key, compatible con GitHub Actions)
 - Incluye TODAS las ligas de Fútbol del día (soccer/all + ligas con standings),
   NBA, NCAA, NHL, Tenis (ATP/WTA), Béisbol (MLB) y NFL
-- Extrae mercados Primarios, Secundarios, Terciarios y Alternativos Seguros (1.52-1.58)
-- FASE 9/10: Escudo Anti-Lesiones (Out/Doubtful) + promedios reales validados
-  (sin promediar ceros en NCAA) + forma reciente / promedio de goles / H2H en Fútbol
+- Extrae mercados Primarios, Secundarios, Terciarios y Alternativos Seguros
+- FASE 10 (v5.3): Extrae promedios reales de Remates Totales, Remates al Arco
+  y Córners desde boxscores de ESPN en ligas OPTA_COMPLETO e inyecta mercados
+  de volumen para que SincronizadorCuotas24h.gs priorice Remates y Córners
+- Escudo Anti-Lesiones (Out/Doubtful) + promedios reales validados + H2H
 - Incluye bloque `visual` (escudos y colores oficiales) para tarjetas gráficas
-- Conserva el formato exacto de `cuotas-24h.json` para `SincronizadorCuotas24h.gs`
 ============================================================================
 """
 
@@ -48,6 +49,7 @@ LIGAS_ESPN = [
     ("Fútbol", "Serie A", "soccer/ita.1", "OPTA_COMPLETO"),
     ("Fútbol", "Bundesliga", "soccer/ger.1", "OPTA_COMPLETO"),
     ("Fútbol", "Ligue 1", "soccer/fra.1", "OPTA_COMPLETO"),
+    ("Fútbol", "Pro League Bélgica", "soccer/bel.1", "OPTA_COMPLETO"),
     ("Fútbol", "Champions League", "soccer/uefa.champions", "OPTA_COMPLETO"),
     ("Fútbol", "Europa League", "soccer/uefa.europa", "OPTA_COMPLETO"),
     ("Fútbol", "Conference League", "soccer/uefa.europa.conf", "OPTA_COMPLETO"),
@@ -69,7 +71,6 @@ LIGAS_ESPN = [
     ("Fútbol", "Fútbol Global", "soccer/all", "ESTANDAR"),
 ]
 
-# Ligas con endpoint público estable de lesiones en ESPN
 LIGAS_CON_LESIONES = {
     "basketball/nba",
     "football/nfl",
@@ -78,6 +79,7 @@ LIGAS_CON_LESIONES = {
 }
 
 ESTADOS_LESION_CRITICOS = {"out", "doubtful", "injured reserve", "suspension", "day-to-day"}
+MAX_CONSULTAS_BOXSCORE = 140
 
 
 def fetch_json(url, timeout=15):
@@ -109,7 +111,6 @@ def redondear_media(valor):
 
 
 def _extraer_puntaje_numerico(competidor):
-    """Intenta extraer goles/puntos numéricos de un competidor en un evento finalizado."""
     score = competidor.get("score")
     if isinstance(score, dict):
         val = score.get("value") if score.get("value") is not None else score.get("displayValue")
@@ -135,17 +136,90 @@ def _es_partido_finalizado(ev, comp):
     return state in ("post", "final")
 
 
-def obtener_forma_equipo_futbol(team_id, ruta_espn, cache_equipos, max_partidos=6):
+def _to_float_seguro(val):
+    if val is None or str(val).strip() == "":
+        return None
+    try:
+        return float(str(val).strip())
+    except (ValueError, TypeError):
+        return None
+
+
+def extraer_volumen_partido_espn(ev_id, ruta_espn, cache_resumenes, contador_boxscore):
+    """
+    Consulta el boxscore de un partido finalizado en ESPN para obtener:
+    - totalShots (remates totales)
+    - shotsOnTarget (remates al arco)
+    - wonCorners (córners a favor)
+    Devuelve dict {team_id: {remates, remates_arco, corners}}.
+    """
+    if not ev_id:
+        return None
+    if ev_id in cache_resumenes:
+        return cache_resumenes[ev_id]
+    if contador_boxscore["total"] >= MAX_CONSULTAS_BOXSCORE:
+        return None
+
+    rutas = [ruta_espn] if (ruta_espn and ruta_espn != "soccer/all") else []
+    rutas.append("soccer/all")
+
+    data = None
+    for ruta in rutas:
+        contador_boxscore["total"] += 1
+        url = f"https://site.api.espn.com/apis/site/v2/sports/{ruta}/summary?event={ev_id}"
+        data = fetch_json(url, timeout=10)
+        if data and isinstance((data.get("boxscore") or {}).get("teams"), list):
+            break
+
+    teams_box = (data.get("boxscore") or {}).get("teams") if isinstance(data, dict) else None
+    if not teams_box or len(teams_box) < 2:
+        cache_resumenes[ev_id] = None
+        return None
+
+    resultado = {}
+    for tb in teams_box:
+        tid = str((tb.get("team") or {}).get("id") or "").strip()
+        if not tid:
+            continue
+        st_map = {}
+        for st in tb.get("statistics") or []:
+            nombre = str(st.get("name") or "").strip()
+            val = _to_float_seguro(st.get("displayValue"))
+            if nombre and val is not None:
+                st_map[nombre] = val
+
+        rem = st_map.get("totalShots")
+        arco = st_map.get("shotsOnTarget")
+        cor = st_map.get("wonCorners")
+        if rem is not None or cor is not None:
+            resultado[tid] = {
+                "remates": rem if rem is not None else 0.0,
+                "remates_arco": arco if arco is not None else 0.0,
+                "corners": cor if cor is not None else 0.0,
+            }
+
+    cache_resumenes[ev_id] = resultado if len(resultado) == 2 else None
+    return cache_resumenes[ev_id]
+
+
+def obtener_forma_equipo_futbol(
+    team_id,
+    ruta_espn,
+    cache_equipos,
+    cache_resumenes,
+    contador_boxscore,
+    incluir_volumen=False,
+    max_partidos=6,
+):
     """
     Consulta los últimos partidos jugados de un equipo en ESPN y calcula:
-    - pj, gf, gc, prom_gf, prom_gc, prom_goles_partido
-    - racha (ej. 'W-D-L-W-L') y últimos resultados resumidos
-    - historial reciente de rivales (id -> marcador) para detectar H2H
+    - pj, gf, gc, prom_gf, prom_gc, prom_goles_partido, racha, H2H
+    - Si incluir_volumen=True: promedios reales de remates totales, al arco y córners
     """
     if not team_id:
         return None
 
-    clave_cache = f"{ruta_espn}:{team_id}"
+    clave_cache = f"{ruta_espn}:{team_id}:{'V' if incluir_volumen else 'B'}"
     if clave_cache in cache_equipos:
         return cache_equipos[clave_cache]
 
@@ -191,15 +265,12 @@ def obtener_forma_equipo_futbol(team_id, ruta_espn, cache_equipos, max_partidos=
         rival_id = str((rival.get("team") or {}).get("id") or "").strip()
         rival_nombre = str((rival.get("team") or {}).get("displayName") or "Rival").strip()
         fecha_iso = str(ev.get("date") or "")[:10]
+        ev_id = str(ev.get("id") or "").strip()
 
-        if gf > gc:
-            res_letra = "W"
-        elif gf < gc:
-            res_letra = "L"
-        else:
-            res_letra = "D"
+        res_letra = "W" if gf > gc else ("L" if gf < gc else "D")
 
         jugados.append({
+            "ev_id": ev_id,
             "fecha": fecha_iso,
             "rival_id": rival_id,
             "rival": rival_nombre,
@@ -214,7 +285,6 @@ def obtener_forma_equipo_futbol(team_id, ruta_espn, cache_equipos, max_partidos=
         cache_equipos[clave_cache] = None
         return None
 
-    # Tomar los últimos N partidos más recientes
     jugados.sort(key=lambda x: x["fecha"])
     ultimos = jugados[-max_partidos:]
     pj = len(ultimos)
@@ -232,21 +302,143 @@ def obtener_forma_equipo_futbol(team_id, ruta_espn, cache_equipos, max_partidos=
         "racha": "-".join(x["res"] for x in ultimos[-5:]),
         "ultimos_5": [f"{x['rival']} ({x['marcador']}, {x['res']})" for x in ultimos[-5:]],
         "rivales_recientes": {x["rival_id"]: x for x in ultimos if x["rival_id"]},
+        "volumen": None,
     }
+
+    # Extraer remates y córners de los últimos 3 partidos jugados (OPTA_COMPLETO)
+    if incluir_volumen:
+        muestras = []
+        for partido_j in ultimos[-3:]:
+            box = extraer_volumen_partido_espn(
+                partido_j["ev_id"], ruta_espn, cache_resumenes, contador_boxscore
+            )
+            if not box or str(team_id) not in box:
+                continue
+            mio_v = box[str(team_id)]
+            riv_v = next((v for k, v in box.items() if k != str(team_id)), None)
+            if not riv_v:
+                continue
+            muestras.append((mio_v, riv_v))
+
+        if len(muestras) >= 2:
+            n = float(len(muestras))
+            rem_f = sum(m[0]["remates"] for m in muestras) / n
+            rem_c = sum(m[1]["remates"] for m in muestras) / n
+            arco_f = sum(m[0]["remates_arco"] for m in muestras) / n
+            arco_c = sum(m[1]["remates_arco"] for m in muestras) / n
+            cor_f = sum(m[0]["corners"] for m in muestras) / n
+            cor_c = sum(m[1]["corners"] for m in muestras) / n
+            perfil["volumen"] = {
+                "muestra_pj": int(n),
+                "remates_favor": round(rem_f, 1),
+                "remates_contra": round(rem_c, 1),
+                "remates_partido": round(rem_f + rem_c, 1),
+                "arco_favor": round(arco_f, 1),
+                "arco_contra": round(arco_c, 1),
+                "arco_partido": round(arco_f + arco_c, 1),
+                "corners_favor": round(cor_f, 1),
+                "corners_contra": round(cor_c, 1),
+                "corners_partido": round(cor_f + cor_c, 1),
+            }
 
     cache_equipos[clave_cache] = perfil
     return perfil
 
 
+def construir_mercados_volumen_futbol(local, visita, forma_loc, forma_vis):
+    """
+    Genera mercados de Remates y Córners basados en promedios reales de boxscore
+    para que SincronizadorCuotas24h.gs priorice volumen en ligas Tier-1.
+    """
+    v_loc = (forma_loc or {}).get("volumen")
+    v_vis = (forma_vis or {}).get("volumen")
+    if not v_loc or not v_vis:
+        return [], None
+
+    proy_rem_loc = round((v_loc["remates_favor"] + v_vis["remates_contra"]) / 2.0, 1)
+    proy_rem_vis = round((v_vis["remates_favor"] + v_loc["remates_contra"]) / 2.0, 1)
+    proy_rem_tot = round(proy_rem_loc + proy_rem_vis, 1)
+
+    proy_arco_loc = round((v_loc["arco_favor"] + v_vis["arco_contra"]) / 2.0, 1)
+    proy_arco_vis = round((v_vis["arco_favor"] + v_loc["arco_contra"]) / 2.0, 1)
+    proy_arco_tot = round(proy_arco_loc + proy_arco_vis, 1)
+
+    proy_cor_loc = round((v_loc["corners_favor"] + v_vis["corners_contra"]) / 2.0, 1)
+    proy_cor_vis = round((v_vis["corners_favor"] + v_loc["corners_contra"]) / 2.0, 1)
+    proy_cor_tot = round(proy_cor_loc + proy_cor_vis, 1)
+
+    resumen_vol = {
+        "proyeccion_remates_local": proy_rem_loc,
+        "proyeccion_remates_visita": proy_rem_vis,
+        "proyeccion_remates_total": proy_rem_tot,
+        "proyeccion_arco_total": proy_arco_tot,
+        "proyeccion_corners_local": proy_cor_loc,
+        "proyeccion_corners_visita": proy_cor_vis,
+        "proyeccion_corners_total": proy_cor_tot,
+    }
+
+    mercados_vol = []
+
+    # 1. Remates Totales del Partido (línea conservadora: proyección - 2.0)
+    if proy_rem_tot >= 18.0:
+        linea_rem = max(16.5, redondear_media(proy_rem_tot - 2.0))
+        mercados_vol.append({
+            "tipo": "Remates Totales (Volumen Real)",
+            "opciones": [
+                {"label": f"Más de {linea_rem} remates totales", "linea": linea_rem, "cuota": 1.65},
+            ],
+        })
+
+    # 2. Remates del Equipo con mayor volumen (línea conservadora: proyección - 1.5)
+    if proy_rem_loc >= 12.5 and proy_rem_loc >= proy_rem_vis:
+        linea_eq = max(10.5, redondear_media(proy_rem_loc - 1.5))
+        mercados_vol.append({
+            "tipo": f"Remates Equipo ({local})",
+            "opciones": [
+                {"label": f"{local} Más de {linea_eq} remates", "linea": linea_eq, "cuota": 1.68},
+            ],
+        })
+    elif proy_rem_vis >= 12.5:
+        linea_eq = max(10.5, redondear_media(proy_rem_vis - 1.5))
+        mercados_vol.append({
+            "tipo": f"Remates Equipo ({visita})",
+            "opciones": [
+                {"label": f"{visita} Más de {linea_eq} remates", "linea": linea_eq, "cuota": 1.68},
+            ],
+        })
+
+    # 3. Córners Totales del Partido (línea conservadora: proyección - 1.0)
+    if proy_cor_tot >= 8.5:
+        linea_cor = max(7.5, redondear_media(proy_cor_tot - 1.0))
+        mercados_vol.append({
+            "tipo": "Córners Totales (Volumen Real)",
+            "opciones": [
+                {"label": f"Más de {linea_cor} córners", "linea": linea_cor, "cuota": 1.65},
+            ],
+        })
+
+    return mercados_vol, resumen_vol
+
+
 def construir_estadisticas_futbol_inyectadas(
-    home_id, local, away_id, visita, ruta_espn, metricas_f9_actual, cache_equipos, stats_actual
+    home_id,
+    local,
+    away_id,
+    visita,
+    ruta_espn,
+    metricas_f9_actual,
+    cache_equipos,
+    cache_resumenes,
+    contador_boxscore,
+    stats_actual,
+    incluir_volumen=False,
 ):
-    """
-    Construye un bloque estadístico enriquecido para Fútbol cuando faltan métricas F9
-    o para complementar los récords existentes con promedios de goles, racha y H2H.
-    """
-    forma_loc = obtener_forma_equipo_futbol(home_id, ruta_espn, cache_equipos)
-    forma_vis = obtener_forma_equipo_futbol(away_id, ruta_espn, cache_equipos)
+    forma_loc = obtener_forma_equipo_futbol(
+        home_id, ruta_espn, cache_equipos, cache_resumenes, contador_boxscore, incluir_volumen=incluir_volumen
+    )
+    forma_vis = obtener_forma_equipo_futbol(
+        away_id, ruta_espn, cache_equipos, cache_resumenes, contador_boxscore, incluir_volumen=incluir_volumen
+    )
 
     h2h_lista = []
     if forma_loc and away_id and away_id in (forma_loc.get("rivales_recientes") or {}):
@@ -256,7 +448,9 @@ def construir_estadisticas_futbol_inyectadas(
         cruce = forma_vis["rivales_recientes"][home_id]
         h2h_lista.append(f"{visita} {cruce['marcador']} {local} ({cruce['fecha']})")
 
-    metricas_out = metricas_f9_actual
+    mercados_vol, resumen_vol = construir_mercados_volumen_futbol(local, visita, forma_loc, forma_vis)
+
+    metricas_out = dict(metricas_f9_actual) if isinstance(metricas_f9_actual, dict) else None
     if not metricas_out and forma_loc and forma_vis:
         proy_loc = round((forma_loc["prom_gf"] + forma_vis["prom_gc"]) / 2.0, 2)
         proy_vis = round((forma_vis["prom_gf"] + forma_loc["prom_gc"]) / 2.0, 2)
@@ -286,6 +480,9 @@ def construir_estadisticas_futbol_inyectadas(
             "h2h_reciente": h2h_lista,
         }
 
+    if metricas_out and resumen_vol:
+        metricas_out["volumen_futbol"] = resumen_vol
+
     stats_out = stats_actual
     if forma_loc or forma_vis or h2h_lista:
         base_stats = dict(stats_actual) if isinstance(stats_actual, dict) else {}
@@ -297,6 +494,8 @@ def construir_estadisticas_futbol_inyectadas(
                 "prom_total_goles": forma_loc["prom_goles_partido"],
                 "ultimos_5": forma_loc["ultimos_5"],
             }
+            if forma_loc.get("volumen"):
+                base_stats["forma_local"]["volumen"] = forma_loc["volumen"]
         if forma_vis:
             base_stats["forma_visita"] = {
                 "racha_5": forma_vis["racha"],
@@ -305,15 +504,16 @@ def construir_estadisticas_futbol_inyectadas(
                 "prom_total_goles": forma_vis["prom_goles_partido"],
                 "ultimos_5": forma_vis["ultimos_5"],
             }
+            if forma_vis.get("volumen"):
+                base_stats["forma_visita"]["volumen"] = forma_vis["volumen"]
         if h2h_lista:
             base_stats["h2h_reciente"] = h2h_lista
         stats_out = base_stats
 
-    return stats_out, metricas_out
+    return stats_out, metricas_out, mercados_vol
 
 
 def obtener_lesiones_liga(ruta_espn):
-    """Extrae bajas clave (Out / Doubtful / IR) por equipo desde ESPN."""
     if ruta_espn not in LIGAS_CON_LESIONES:
         return {}
 
@@ -339,7 +539,6 @@ def obtener_lesiones_liga(ruta_espn):
                 bajas.append(etiqueta)
 
         if bajas:
-            # Máximo 5 bajas relevantes por equipo para no inflar el JSON
             resumen = bajas[:5]
             if team_id:
                 mapa_lesiones[f"id:{team_id}"] = resumen
@@ -350,7 +549,6 @@ def obtener_lesiones_liga(ruta_espn):
 
 
 def _extraer_entries_standings(nodo, acumulado):
-    """Recorre recursivamente la estructura de standings de ESPN."""
     if not isinstance(nodo, dict):
         return
     standings = nodo.get("standings")
@@ -361,7 +559,6 @@ def _extraer_entries_standings(nodo, acumulado):
 
 
 def obtener_metricas_liga(ruta_espn):
-    """Extrae promedios reales (PF, PA, Diff, Win%) desde los standings de ESPN."""
     if ruta_espn.startswith("tennis/") or ruta_espn == "soccer/all":
         return {}
 
@@ -393,7 +590,6 @@ def obtener_metricas_liga(ruta_espn):
         avg_pf = stats_map.get("avgPointsFor")
         avg_pa = stats_map.get("avgPointsAgainst")
 
-        # Si la liga reporta totales acumulados (ej. Fútbol/NHL), derivar promedio por partido
         if avg_pf is None and gp > 0 and "pointsFor" in stats_map:
             avg_pf = stats_map["pointsFor"] / gp
         if avg_pa is None and gp > 0 and "pointsAgainst" in stats_map:
@@ -424,14 +620,12 @@ def obtener_metricas_liga(ruta_espn):
 
 
 def construir_metricas_f9(home_id, home_name, away_id, away_name, mapa_metricas):
-    """Calcula proyecciones reales de puntos/goles y margen esperado para Motor F9."""
     m_local = mapa_metricas.get(f"id:{home_id}") or mapa_metricas.get(f"name:{home_name.lower()}")
     m_visita = mapa_metricas.get(f"id:{away_id}") or mapa_metricas.get(f"name:{away_name.lower()}")
 
     if not m_local or not m_visita:
         return None
 
-    # Evita proyecciones falsas cuando ESPN devuelve 0.0 en PF o PA (ej. NCAA sin datos)
     if (
         m_local.get("pf", 0) <= 0
         or m_local.get("pa", 0) <= 0
@@ -504,7 +698,6 @@ def extraer_mercados_espn(comp, deporte, local, visita):
         if ops_1x2:
             mercados.append({"tipo": "Resultado Final", "opciones": ops_1x2})
 
-        # Secundario Fútbol: Doble Oportunidad derivada si existe 1X2 completo
         if cuota_local and cuota_empate and cuota_visita:
             try:
                 p_1 = 1.0 / cuota_local
@@ -560,7 +753,6 @@ def extraer_mercados_espn(comp, deporte, local, visita):
                 ],
             })
 
-            # Líneas alternativas seguras (cuotas 1.52 - 1.58)
             if deporte in ("Baloncesto", "Fútbol Americano") and linea_ou >= 20.0:
                 linea_over_seg = redondear_media(linea_ou - 4.5)
                 linea_under_seg = redondear_media(linea_ou + 4.5)
@@ -583,7 +775,6 @@ def extraer_mercados_espn(comp, deporte, local, visita):
                     "tipo": "Total de Goles Alternativo",
                     "opciones": [
                         {"label": "Más de 2.0", "linea": 2.0, "cuota": 1.55},
-                        {"label": "Menos de 3.5", "linea": 3.5, "cuota": 1.52},
                     ],
                 })
         except Exception:
@@ -616,7 +807,6 @@ def extraer_mercados_espn(comp, deporte, local, visita):
                     ],
                 })
 
-                # Hándicap alternativo corto/seguro (1.55) para Baloncesto y NFL
                 if deporte in ("Baloncesto", "Fútbol Americano"):
                     sp_loc_seg = redondear_media(sp + 4.5)
                     sp_vis_seg = redondear_media(-sp + 4.5)
@@ -628,7 +818,6 @@ def extraer_mercados_espn(comp, deporte, local, visita):
                         ],
                     })
 
-            # Totales por Equipo y 1.ª Mitad (Baloncesto y NFL)
             if deporte in ("Baloncesto", "Fútbol Americano") and ou is not None:
                 ou_f = float(ou)
                 pts_local = redondear_media((ou_f - sp) / 2.0)
@@ -659,7 +848,6 @@ def extraer_mercados_espn(comp, deporte, local, visita):
         except Exception:
             pass
 
-    # Terciario Béisbol: Total 1.ª Mitad (F5 - primeros 5 innings)
     if deporte == "Béisbol" and ou is not None:
         try:
             f5_ou = redondear_media(float(ou) * 0.54)
@@ -677,7 +865,6 @@ def extraer_mercados_espn(comp, deporte, local, visita):
 
 
 def resolver_nombre_liga_evento(ev, liga_default):
-    """En soccer/all intenta rescatar el nombre real de la liga desde el evento."""
     if liga_default != "Fútbol Global":
         return liga_default
     league_obj = ev.get("league") or {}
@@ -704,10 +891,12 @@ def main():
     resumen_deporte = {}
     con_metricas = 0
     con_lesiones = 0
+    con_volumen = 0
     cache_equipos_futbol = {}
+    cache_resumenes_futbol = {}
+    contador_boxscore = {"total": 0}
 
     for deporte, liga_nombre, ruta_espn, nivel_cov in LIGAS_ESPN:
-        # 1 sola consulta por liga para métricas F9 y lesiones
         mapa_metricas = obtener_metricas_liga(ruta_espn)
         mapa_lesiones = obtener_lesiones_liga(ruta_espn)
         limite_req = 300 if ruta_espn == "soccer/all" else 100
@@ -768,9 +957,23 @@ def main():
                 metricas_f9 = construir_metricas_f9(home_id, local, away_id, visita, mapa_metricas)
 
                 if deporte == "Fútbol" and len(cache_equipos_futbol) < 120:
-                    stats, metricas_f9 = construir_estadisticas_futbol_inyectadas(
-                        home_id, local, away_id, visita, ruta_espn, metricas_f9, cache_equipos_futbol, stats
+                    es_opta = nivel_cov == "OPTA_COMPLETO"
+                    stats, metricas_f9, mercados_vol = construir_estadisticas_futbol_inyectadas(
+                        home_id,
+                        local,
+                        away_id,
+                        visita,
+                        ruta_espn,
+                        metricas_f9,
+                        cache_equipos_futbol,
+                        cache_resumenes_futbol,
+                        contador_boxscore,
+                        stats,
+                        incluir_volumen=es_opta,
                     )
+                    if mercados_vol:
+                        mercados = mercados_vol + mercados
+                        con_volumen += 1
 
                 les_local = mapa_lesiones.get(f"id:{home_id}") or mapa_lesiones.get(f"name:{local.lower()}") or []
                 les_visita = mapa_lesiones.get(f"id:{away_id}") or mapa_lesiones.get(f"name:{visita.lower()}") or []
@@ -813,9 +1016,10 @@ def main():
     salida = {
         "actualizado_utc": ahora_utc.strftime("%Y-%m-%dT%H:%M:%SZ"),
         "actualizado_cot": ahora_cot.strftime("%Y-%m-%d %H:%M:%S COT"),
-        "version_extractor": "v5.2-F10",
+        "version_extractor": "v5.3-F10",
         "total_eventos": len(eventos_finales),
         "eventos_con_metricas_f9": con_metricas,
+        "eventos_con_volumen_futbol": con_volumen,
         "eventos_con_lesiones": con_lesiones,
         "resumen_por_deporte": resumen_deporte,
         "eventos": eventos_finales,
@@ -825,8 +1029,9 @@ def main():
         json.dump(salida, f, ensure_ascii=False, indent=2)
 
     print(
-        f"[OK] cuotas-24h.json v5.2-F10 generado: {len(eventos_finales)} eventos "
-        f"| Con métricas F9: {con_metricas} | Con lesiones: {con_lesiones} | {resumen_deporte}"
+        f"[OK] cuotas-24h.json v5.3-F10 generado: {len(eventos_finales)} eventos "
+        f"| Con métricas F9: {con_metricas} | Con volumen (remates/córners): {con_volumen} "
+        f"| Boxscores consultados: {contador_boxscore['total']} | {resumen_deporte}"
     )
 
 
