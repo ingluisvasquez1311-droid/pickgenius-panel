@@ -1,9 +1,9 @@
 {
-  "actualizado_utc": "2026-12-18T18:26:22Z",
-  "actualizado_cot": "2026-12-18 13:26:22 COT",
+  "actualizado_utc": "2026-12-18T18:51:36Z",
+  "actualizado_cot": "2026-12-18 13:51:36 COT",
   "version_extractor": "v5.5-F10",
-  "total_eventos": 227,
-  "eventos_con_metricas_f9": 80,
+  "total_eventos": 226,
+  "eventos_con_metricas_f9": 81,
   "eventos_con_volumen_futbol": 29,
   "eventos_con_cuotas_betplay": 0,
   "eventos_con_lesiones": 23,
@@ -11,27 +11,9 @@
     "Baloncesto": 25,
     "Fútbol Americano": 1,
     "Hockey": 10,
-    "Fútbol": 191
+    "Fútbol": 190
   },
   "eventos": [
-    {
-      "id": "401939268",
-      "inicio_utc": "2026-12-18T18:30:00Z",
-      "deporte": "Fútbol",
-      "liga": "2026 Club Friendly",
-      "partido": "Caxias do Sul vs Camboriu",
-      "nivel_cobertura": "ESTANDAR",
-      "visual": {
-        "logo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/17131.png",
-        "logo_visita": "",
-        "color_local": "#1C60AA",
-        "color_visita": "#000000"
-      },
-      "stats": null,
-      "metricas_f9": null,
-      "lesiones": null,
-      "mercados": []
-    },
     {
       "id": "401875503",
       "inicio_utc": "2026-12-18T19:00:00Z",
@@ -298,7 +280,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 3.8
+              "cuota": 3.65
             }
           ]
         },
@@ -438,7 +420,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 4.9
+              "cuota": 5.0
             }
           ]
         },
@@ -550,7 +532,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 3.55
+              "cuota": 3.6
             }
           ]
         },
@@ -672,7 +654,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 4.8
+              "cuota": 4.5
             }
           ]
         },
@@ -784,7 +766,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 4.1
+              "cuota": 4.0
             }
           ]
         },
@@ -1130,7 +1112,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 4.8
+              "cuota": 4.7
             }
           ]
         },
@@ -1252,7 +1234,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 4.6
+              "cuota": 4.7
             }
           ]
         },
@@ -1303,7 +1285,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 3.65
+              "cuota": 3.7
             }
           ]
         },
@@ -1553,13 +1535,13 @@
           "tipo": "Total de Goles",
           "opciones": [
             {
-              "label": "Más de 3.5",
-              "linea": 3.5,
+              "label": "Más de 4.5",
+              "linea": 4.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 3.5",
-              "linea": 3.5,
+              "label": "Menos de 4.5",
+              "linea": 4.5,
               "cuota": 1.9
             }
           ]
@@ -1895,7 +1877,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 3.6
+              "cuota": 3.8
             }
           ]
         },
@@ -2076,7 +2058,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 5.75
+              "cuota": 5.5
             }
           ]
         },
@@ -2757,7 +2739,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 3.2
+              "cuota": 3.3
             }
           ]
         },
@@ -2879,7 +2861,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 3.3
+              "cuota": 3.15
             }
           ]
         },
@@ -3223,7 +3205,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 3.35
+              "cuota": 3.4
             }
           ]
         },
@@ -4594,8 +4576,8 @@
           "Pavel Dorofeyev (RW, Injured Reserve)",
           "Eeli Tolvanen (RW, Injured Reserve)",
           "Gabe Perreault (RW, Injured Reserve)",
-          "Oliver Bjorkstrand (RW, Injured Reserve)",
-          "Alberts Smits (D, Injured Reserve)"
+          "Alberts Smits (D, Injured Reserve)",
+          "Aidan Thompson (C, Injured Reserve)"
         ],
         "visita": []
       },
@@ -4674,8 +4656,7 @@
       },
       "lesiones": {
         "local": [
-          "Dan Vladar (G, Injured Reserve)",
-          "Nikita Grebenkin (RW, Injured Reserve)"
+          "Dan Vladar (G, Injured Reserve)"
         ],
         "visita": [
           "John Gibson (G, Day-To-Day)",
@@ -4750,8 +4731,8 @@
       },
       "lesiones": {
         "local": [
-          "Blake Lizotte (C, Day-To-Day)",
-          "Rickard Rakell (RW, Day-To-Day)",
+          "Rickard Rakell (RW, Injured Reserve)",
+          "Blake Lizotte (C, Injured Reserve)",
           "Owen Pickering (D, Out)",
           "Egor Chinakhov (RW, Injured Reserve)",
           "Trevor van Riemsdyk (D, Injured Reserve)"
@@ -5166,9 +5147,9 @@
       },
       "lesiones": {
         "local": [
+          "Javonte Green (G, Out)",
           "Paul Reed (F, Out)",
           "Isaiah Joe (G, Day-To-Day)",
-          "Javonte Green (G, Out)",
           "Cade Cunningham (G, Out)",
           "Taurean Prince (F, Out)"
         ],
@@ -5332,8 +5313,7 @@
       "lesiones": {
         "local": [
           "Mattias Samuelsson (D, Injured Reserve)",
-          "Noah Ostlund (C, Injured Reserve)",
-          "Matt Grzelcyk (D, Injured Reserve)"
+          "Noah Ostlund (C, Injured Reserve)"
         ],
         "visita": [
           "Ivan Demidov (RW, Out)",
@@ -6079,9 +6059,9 @@
       },
       "lesiones": {
         "local": [
+          "Bryce McGowens (G, Out)",
           "Bennedict Mathurin (G, Out)",
           "Karlo Matkovic (F, Out)",
-          "Bryce McGowens (G, Day-To-Day)",
           "AJ Johnson (G, Day-To-Day)"
         ],
         "visita": [
@@ -7013,8 +6993,7 @@
         "visita": [
           "Ryan Pulock (D, Out)",
           "Anthony Duclair (LW, Injured Reserve)",
-          "Kyle Palmieri (C, Injured Reserve)",
-          "Alexander Romanov (D, Injured Reserve)"
+          "Kyle Palmieri (C, Injured Reserve)"
         ]
       },
       "mercados": [
@@ -7173,9 +7152,70 @@
         },
         "visita": {
           "All Splits": "4-7-8"
+        },
+        "forma_local": {
+          "racha_5": "W-L-L-W-W",
+          "prom_gf": 1.67,
+          "prom_gc": 1.33,
+          "prom_total_goles": 3.0,
+          "ultimos_5": [
+            "Kashiwa Reysol (1-0, W)",
+            "Nagoya Grampus (1-2, L)",
+            "Vissel Kobe (1-3, L)",
+            "Kashima Antlers (3-2, W)",
+            "Kyoto Sanga (3-1, W)"
+          ]
+        },
+        "forma_visita": {
+          "racha_5": "L-D-L-D-L",
+          "prom_gf": 1.33,
+          "prom_gc": 2.33,
+          "prom_total_goles": 3.67,
+          "ultimos_5": [
+            "FC Tokyo (0-3, L)",
+            "Urawa Red Diamonds (2-2, D)",
+            "Kyoto Sanga (1-4, L)",
+            "Mito Hollyhock (1-1, D)",
+            "Machida Zelvia (1-2, L)"
+          ]
         }
       },
-      "metricas_f9": null,
+      "metricas_f9": {
+        "fuente": "ultimos_partidos_espn",
+        "local": {
+          "gp": 6,
+          "pf": 1.67,
+          "pa": 1.33,
+          "prom_goles_partido": 3.0,
+          "racha": "W-L-L-W-W",
+          "ultimos_5": [
+            "Kashiwa Reysol (1-0, W)",
+            "Nagoya Grampus (1-2, L)",
+            "Vissel Kobe (1-3, L)",
+            "Kashima Antlers (3-2, W)",
+            "Kyoto Sanga (3-1, W)"
+          ]
+        },
+        "visita": {
+          "gp": 6,
+          "pf": 1.33,
+          "pa": 2.33,
+          "prom_goles_partido": 3.67,
+          "racha": "L-D-L-D-L",
+          "ultimos_5": [
+            "FC Tokyo (0-3, L)",
+            "Urawa Red Diamonds (2-2, D)",
+            "Kyoto Sanga (1-4, L)",
+            "Mito Hollyhock (1-1, D)",
+            "Machida Zelvia (1-2, L)"
+          ]
+        },
+        "proyeccion_local": 2.0,
+        "proyeccion_visita": 1.33,
+        "proyeccion_total": 3.33,
+        "margen_esperado_local": 0.67,
+        "h2h_reciente": []
+      },
       "lesiones": null,
       "mercados": [
         {
@@ -9091,7 +9131,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 3.6
+              "cuota": 3.5
             }
           ]
         },
@@ -11842,7 +11882,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 6.5
+              "cuota": 7.0
             }
           ]
         },
@@ -16745,8 +16785,7 @@
       },
       "lesiones": {
         "local": [
-          "Matthew Tkachuk (LW, Day-To-Day)",
-          "Jonah Gadjovich (LW, Injured Reserve)"
+          "Matthew Tkachuk (LW, Day-To-Day)"
         ],
         "visita": [
           "Brennan Othmann (LW, Injured Reserve)",
@@ -17105,7 +17144,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 3.3
+              "cuota": 3.35
             }
           ]
         },
