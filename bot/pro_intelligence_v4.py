@@ -435,4 +435,80 @@ def filtrar_y_priorizar_candidatos_futbol(candidatos: List[Dict]) -> List[Dict]:
                 mejores_por_partido[partido_key] = (prioridad, edge, cand)
 
     return [item[2] for item in mejores_por_partido.values()]
+    def validar_dominio_territorio(candidato: Dict) -> Tuple[bool, str]:
+    """
+    Filtro de Dominio y Territorio (Feed Opta / ESPN) para Remates y Esquinas.
+    Evita falsas alarmas de equipos que rematan solo en contras aisladas.
+    Si el feed no trae las métricas, deja pasar el candidato sin romper el flujo.
+    """
+    mercado = clasificar_mercado_futbol(candidato.get("mercado", ""))
+    if mercado not in ("remates", "esquinas"):
+        return True, "No aplica filtro de territorio"
+
+    metricas = candidato.get("metricas_f9") or {}
+    posesion = metricas.get("posesion_pct")          # Ej: 56.0
+    entradas_3er = metricas.get("entradas_ultimo_tercio")  # Ej: 38
+    xg_equipo = metricas.get("xg_proyectado")        # Ej: 1.45
+
+    # Si el feed aún no provee datos de dominio, pasa normal
+    if posesion is None and entradas_3er is None and xg_equipo is None:
+        return True, "Sin datos de territorio (bypass seguro)"
+
+    # Umbrales mínimos para validar presión real
+    if posesion is not None and float(posesion) < 46.0:
+        return False, f"Descartado: baja posesión ({posesion}%)"
+
+    if entradas_3er is not None and float(entradas_3er) < 25:
+        return False, f"Descartado: pocas entradas al último tercio ({entradas_3er})"
+
+    if xg_equipo is not None and float(xg_equipo) < 1.05:
+        return False, f"Descartado: xG insuficiente ({xg_equipo})"
+
+    return True, "OK (Dominio territorial validado)"
+
+
+def detectar_sharp_money(candidato: Dict) -> Tuple[bool, str]:
+    """
+    Detecta movimiento fuerte de mercado (Sharp Money) comparando
+    cuota/línea de apertura contra la actual en Betano.
+    """
+    cuota_actual = float(candidato.get("cuota", 0.0) or 0.0)
+    cuota_apertura = float(candidato.get("cuota_apertura", 0.0) or 0.0)
+    linea_actual = candidato.get("linea")
+    linea_apertura = candidato.get("linea_apertura")
+
+    alertas = []
+
+    # Caída fuerte de cuota (>= 8% desde apertura indica dinero fuerte entrando)
+    if cuota_apertura > 1.0 and cuota_actual > 1.0:
+        caida_pct = ((cuota_apertura - cuota_actual) / cuota_apertura) * 100.0
+        if caida_pct >= 8.0:
+            alertas.append(f"Cuota cayó {caida_pct:.1f}% ({cuota_apertura:.2f} -> {cuota_actual:.2f})")
+
+    # Desplazamiento de línea (>= 1.0 punto en remates/esquinas/totales o >= 0.5 en goles)
+    if linea_apertura is not None and linea_actual is not None:
+        diff_linea = abs(float(linea_actual) - float(linea_apertura))
+        if diff_linea >= 0.5:
+            alertas.append(f"Línea movida {linea_apertura} -> {linea_actual}")
+
+    if alertas:
+        return True, "🔥 SHARP MONEY: " + " | ".join(alertas)
+
+    return False, ""
+candidatos = filtrar_y_priorizar_candidatos_futbol(candidatos)
+
+candidatos_validados = []
+for cand in candidatos:
+    ok_dominio, motivo_dominio = validar_dominio_territorio(cand)
+    if not ok_dominio:
+        continue
+
+    es_sharp, nota_sharp = detectar_sharp_money(cand)
+    cand["motivo_dominio"] = motivo_dominio
+    cand["alerta_sharp"] = nota_sharp
+    candidatos_validados.append(cand)
+
+candidatos = candidatos_validados
+
+    
 
