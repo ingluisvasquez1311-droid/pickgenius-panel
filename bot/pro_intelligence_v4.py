@@ -320,12 +320,15 @@ def evaluar_candidato_pro(candidato: Dict, reglas: Dict, payload: Dict) -> Dict:
             f"P={p_real*100:.1f}% vs Justa={p_justa*100:.1f}% | Edge {edge*100:+.1f}% | {detalle_kelly}"
         )
     }
-    import unicodedata
-from typing import Dict, List, Tuple
 
+
+# ============================================================================
+# 5. JERARQUÍA DE LIGAS, DOMINIO TERRITORIAL Y SHARP MONEY (v4)
+# ============================================================================
 def _normalizar_texto(texto: str) -> str:
     txt = unicodedata.normalize("NFKD", str(texto or "")).encode("ascii", "ignore").decode("ascii")
     return txt.lower().strip()
+
 
 # 1. Ligas Tier-1 de GOLES PUROS (Prioridad 1 directa en goles)
 LIGAS_TIER1_GOLES = (
@@ -356,6 +359,7 @@ LIGAS_SOLO_ESQUINAS_Y_GOLES = (
     "venezuela", "liga futve", "futve",
 )
 
+
 def clasificar_mercado_futbol(mercado: str) -> str:
     m = _normalizar_texto(mercado)
     if any(k in m for k in ("remate", "tiros totales", "disparo", "shot")):
@@ -365,6 +369,7 @@ def clasificar_mercado_futbol(mercado: str) -> str:
     if any(k in m for k in ("gol", "ambos anotan", "ambos equipos", "btts", "over", "under", "mas de", "menos de")):
         return "goles"
     return "otro"
+
 
 def validar_mercado_por_liga(liga: str, mercado: str) -> Tuple[bool, str, int]:
     """
@@ -407,6 +412,7 @@ def validar_mercado_por_liga(liga: str, mercado: str) -> Tuple[bool, str, int]:
     # 4. Otras ligas (NBA, NHL, NCAA, etc.) pasan sin restricción de fútbol
     return True, "OK (No fútbol / Otra liga)", 1
 
+
 def filtrar_y_priorizar_candidatos_futbol(candidatos: List[Dict]) -> List[Dict]:
     """
     - Aruba y Curazao: entran con Prioridad 1 exclusiva en Goles.
@@ -435,6 +441,8 @@ def filtrar_y_priorizar_candidatos_futbol(candidatos: List[Dict]) -> List[Dict]:
                 mejores_por_partido[partido_key] = (prioridad, edge, cand)
 
     return [item[2] for item in mejores_por_partido.values()]
+
+
 def validar_dominio_territorio(candidato: Dict) -> Tuple[bool, str]:
     """
     Filtro de Dominio y Territorio (Feed Opta / ESPN) para Remates y Esquinas.
@@ -446,9 +454,9 @@ def validar_dominio_territorio(candidato: Dict) -> Tuple[bool, str]:
         return True, "No aplica filtro de territorio"
 
     metricas = candidato.get("metricas_f9") or {}
-    posesion = metricas.get("posesion_pct")          # Ej: 56.0
-    entradas_3er = metricas.get("entradas_ultimo_tercio")  # Ej: 38
-    xg_equipo = metricas.get("xg_proyectado")        # Ej: 1.45
+    posesion = metricas.get("posesion_pct")                 # Ej: 56.0
+    entradas_3er = metricas.get("entradas_ultimo_tercio")   # Ej: 38
+    xg_equipo = metricas.get("xg_proyectado")               # Ej: 1.45
 
     # Si el feed aún no provee datos de dominio, pasa normal
     if posesion is None and entradas_3er is None and xg_equipo is None:
@@ -465,6 +473,7 @@ def validar_dominio_territorio(candidato: Dict) -> Tuple[bool, str]:
         return False, f"Descartado: xG insuficiente ({xg_equipo})"
 
     return True, "OK (Dominio territorial validado)"
+
 
 def detectar_sharp_money(candidato: Dict) -> Tuple[bool, str]:
     """
@@ -484,7 +493,7 @@ def detectar_sharp_money(candidato: Dict) -> Tuple[bool, str]:
         if caida_pct >= 8.0:
             alertas.append(f"Cuota cayó {caida_pct:.1f}% ({cuota_apertura:.2f} -> {cuota_actual:.2f})")
 
-    # Desplazamiento de línea (>= 1.0 punto en remates/esquinas/totales o >= 0.5 en goles)
+    # Desplazamiento de línea (>= 0.5)
     if linea_apertura is not None and linea_actual is not None:
         diff_linea = abs(float(linea_actual) - float(linea_apertura))
         if diff_linea >= 0.5:
@@ -494,7 +503,9 @@ def detectar_sharp_money(candidato: Dict) -> Tuple[bool, str]:
         return True, "🔥 SHARP MONEY: " + " | ".join(alertas)
 
     return False, ""
-    def aplicar_filtros_futbol_v4(candidatos: List[Dict]) -> List[Dict]:
+
+
+def aplicar_filtros_futbol_v4(candidatos: List[Dict]) -> List[Dict]:
     """Aplica prioridad de ligas/mercados, dominio territorial y alerta Sharp Money."""
     candidatos = filtrar_y_priorizar_candidatos_futbol(candidatos)
 
@@ -510,6 +521,3 @@ def detectar_sharp_money(candidato: Dict) -> Tuple[bool, str]:
         candidatos_validados.append(cand)
 
     return candidatos_validados
-
-    
-
