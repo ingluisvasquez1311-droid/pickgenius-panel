@@ -238,6 +238,10 @@ def ejecutar_pipeline_pro():
             c["metricas_f9"] = extra_f9["metricas_f9"]
         if extra_f9.get("lesiones"):
             c["lesiones"] = extra_f9["lesiones"]
+                    proy_vol = proyectar_volumen_partido(c)
+        if proy_vol:
+            c["proyeccion_volumen"] = proy_vol
+            
 
     # Aplicar filtros unificados v4 (Jerarquía de ligas/mercados + Dominio + Sharp Money)
     candidatos = aplicar_filtros_futbol_v4(candidatos_raw)
