@@ -494,20 +494,22 @@ def detectar_sharp_money(candidato: Dict) -> Tuple[bool, str]:
         return True, "🔥 SHARP MONEY: " + " | ".join(alertas)
 
     return False, ""
-candidatos = filtrar_y_priorizar_candidatos_futbol(candidatos)
+    def aplicar_filtros_futbol_v4(candidatos: List[Dict]) -> List[Dict]:
+    """Aplica prioridad de ligas/mercados, dominio territorial y alerta Sharp Money."""
+    candidatos = filtrar_y_priorizar_candidatos_futbol(candidatos)
 
-candidatos_validados = []
-for cand in candidatos:
-    ok_dominio, motivo_dominio = validar_dominio_territorio(cand)
-    if not ok_dominio:
-        continue
+    candidatos_validados = []
+    for cand in candidatos:
+        ok_dominio, motivo_dominio = validar_dominio_territorio(cand)
+        if not ok_dominio:
+            continue
 
-    es_sharp, nota_sharp = detectar_sharp_money(cand)
-    cand["motivo_dominio"] = motivo_dominio
-    cand["alerta_sharp"] = nota_sharp
-    candidatos_validados.append(cand)
+        es_sharp, nota_sharp = detectar_sharp_money(cand)
+        cand["motivo_dominio"] = motivo_dominio
+        cand["alerta_sharp"] = nota_sharp
+        candidatos_validados.append(cand)
 
-candidatos = candidatos_validados
+    return candidatos_validados
 
     
 
