@@ -4,35 +4,25 @@ import unicodedata
 from datetime import datetime, timezone
 from curl_cffi import requests
 
-BETANO_ENDPOINTS = [
-    # --- FÚTBOL ABIERTO (Todas las ligas primarias y secundarias activas) ---
-    ("futbol", "https://www.betano.co/api/sport/futbol/proximos-partidos/"),
-    ("futbol", "https://www.betano.co/api/sport/futbol/partidos-de-hoy/"),
-    # Respaldo directo de ligas primarias
-    ("futbol", "https://www.betano.co/api/sport/futbol/inglaterra/premier-league/1/"),
-    ("futbol", "https://www.betano.co/api/sport/futbol/espana/laliga/5/"),
-    ("futbol", "https://www.betano.co/api/sport/futbol/alemania/bundesliga/216/"),
-    ("futbol", "https://www.betano.co/api/sport/futbol/italia/serie-a/1635/"),
-
-    # --- BALONCESTO (NBA + NCAA + Europa) ---
-    ("baloncesto", "https://www.betano.co/api/sport/baloncesto/proximos-partidos/"),
-    ("baloncesto", "https://www.betano.co/api/sport/baloncesto/ee-uu/nba/441g/"),
-
-    # --- HOCKEY SOBRE HIELO (NHL + otras ligas) ---
-    ("nhl", "https://www.betano.co/api/sport/hockey-sobre-hielo/proximos-partidos/"),
-    ("nhl", "https://www.betano.co/api/sport/hockey-sobre-hielo/ee-uu/nhl/10114/"),
-
-    # --- FÚTBOL AMERICANO (NFL + NCAAF) ---
-    ("nfl", "https://www.betano.co/api/sport/futbol-americano/proximos-partidos/"),
-
-    # --- TENIS (ATP, WTA, Challengers) ---
-    ("tenis", "https://www.betano.co/api/sport/tenis/proximos-partidos/"),
-
-    # --- BÉISBOL (MLB y ligas invernales) ---
-    ("beisbol", "https://www.betano.co/api/sport/beisbol/proximos-partidos/"),
+SPORT_ROOTS = [
+    ("futbol", "https://www.betano.co/api/sport/futbol/"),
+    ("baloncesto", "https://www.betano.co/api/sport/baloncesto/"),
+    ("nhl", "https://www.betano.co/api/sport/hockey-sobre-hielo/"),
+    ("nfl", "https://www.betano.co/api/sport/futbol-americano/"),
+    ("tenis", "https://www.betano.co/api/sport/tenis/"),
+    ("beisbol", "https://www.betano.co/api/sport/beisbol/"),
 ]
 
-# Palabras clave para clasificar ligas de fútbol
+# Límite máximo de ligas a consultar por deporte para mantener el script rápido (~30-45s) y sin bloqueos
+MAX_LIGAS_POR_DEPORTE = {
+    "futbol": 45,
+    "baloncesto": 15,
+    "nhl": 10,
+    "nfl": 10,
+    "tenis": 20,
+    "beisbol": 10,
+}
+
 LIGAS_PRIMARIAS_KW = [
     "premier league", "laliga", "la liga", "bundesliga", "serie a", "ligue 1",
     "champions league", "europa league", "conference league",
@@ -69,17 +59,68 @@ def normalizar_texto(texto):
 
 def clasificar_liga_futbol(league_name, url_evento=""):
     ref = f"{normalizar_texto(league_name)} {normalizar_texto(url_evento)}"
-
     for kw in LIGAS_PRIMARIAS_KW:
         if kw in ref:
             return "primaria", "corners_remates_goles"
-
     for kw in LIGAS_SECUNDARIAS_GOLES_KW:
         if kw in ref:
             return "secundaria", "goles"
-
-    # Cualquier otra liga abierta de fútbol entra como secundaria enfocada en goles
     return "secundaria", "goles"
+
+
+def recolectar_urls_ligas(nodo, encontradas):
+    """Recorre recursivamente topLeagues y regionGroups extrayendo URLs válidas de ligas."""
+    if isinstance(nodo, list):
+        for item in nodo:
+            recolectar_urls_ligas(item, encontradas)
+    elif isinstance(nodo, dict):
+        url = nodo.get("url")
+        name = nodo.get("name", "")
+        # Las URLs de liga en Betano tienen formato /sport/<deporte>/<pais>/<liga>/<id>/ (mínimo 5 segmentos)
+        if isinstance(url, str) and url.startswith("/sport/"):
+            partes = [p for p in url.split("/") if p]
+            if len(partes) >= 4 and url not in encontradas:
+                encontradas[url] = name
+        for v in nodo.values():
+            if isinstance(v, (dict, list)):
+                recolectar_urls_ligas(v, encontradas)
+
+
+def seleccionar_ligas_activas(data, deporte):
+    """Extrae y prioriza las ligas activas del árbol de Betano para un deporte."""
+    top_map = {}
+    region_map = {}
+
+    recolectar_urls_ligas(data.get("topLeagues", []), top_map)
+    recolectar_urls_ligas(data.get("regionGroups", []), region_map)
+
+    prioritarias = []
+    vistas = set()
+
+    # 1. Siempre incluir primero las topLeagues
+    for url, name in top_map.items():
+        if url not in vistas:
+            prioritarias.append((url, name))
+            vistas.add(url)
+
+    # 2. En fútbol, priorizar ligas primarias y secundarias objetivo (Aruba, Curazao, etc.)
+    if deporte == "futbol":
+        for url, name in region_map.items():
+            if url in vistas:
+                continue
+            ref = f"{normalizar_texto(name)} {normalizar_texto(url)}"
+            if any(kw in ref for kw in LIGAS_PRIMARIAS_KW) or any(kw in ref for kw in LIGAS_SECUNDARIAS_GOLES_KW):
+                prioritarias.append((url, name))
+                vistas.add(url)
+
+    # 3. Completar con el resto de ligas activas hasta el límite configurado
+    for url, name in region_map.items():
+        if url not in vistas:
+            prioritarias.append((url, name))
+            vistas.add(url)
+
+    limite = MAX_LIGAS_POR_DEPORTE.get(deporte, 15)
+    return prioritarias[:limite]
 
 
 def extraer_eventos_de_bloques(data, deporte):
@@ -131,33 +172,34 @@ def actualizar_cuotas_betano(output_path="cuotas-24h.json"):
     conteo_por_deporte = {}
     conteo_futbol_tier = {"primaria": 0, "secundaria": 0}
 
-    for deporte, url in BETANO_ENDPOINTS:
+    for deporte, root_url in SPORT_ROOTS:
         try:
-            resp = requests.get(
-                url,
-                headers=HEADERS,
-                impersonate="chrome120",
-                timeout=20,
-            )
-            if resp.status_code != 200:
-                print(f"[Betano] HTTP {resp.status_code} en {url}")
+            r_root = requests.get(root_url, headers=HEADERS, impersonate="chrome120", timeout=20)
+            if r_root.status_code != 200:
+                print(f"[Betano] HTTP {r_root.status_code} en raíz {root_url}")
                 continue
 
-            data = resp.json()
-            encontrados = extraer_eventos_de_bloques(data, deporte)
-            nuevos = 0
-            for ev in encontrados:
-                if ev["id"] not in eventos_por_id:
-                    eventos_por_id[ev["id"]] = ev
-                    conteo_por_deporte[deporte] = conteo_por_deporte.get(deporte, 0) + 1
-                    if deporte == "futbol":
-                        conteo_futbol_tier[ev["tier"]] = conteo_futbol_tier.get(ev["tier"], 0) + 1
-                    nuevos += 1
+            ligas = seleccionar_ligas_activas(r_root.json().get("data", {}), deporte)
+            print(f"[Betano] {deporte.upper()}: {len(ligas)} ligas activas detectadas.")
 
-            print(f"[Betano] OK ({deporte}) -> +{nuevos} eventos desde {url}")
-            time.sleep(0.8)
+            for rel_url, liga_nombre in ligas:
+                api_url = f"https://www.betano.co/api{rel_url}"
+                try:
+                    resp = requests.get(api_url, headers=HEADERS, impersonate="chrome120", timeout=15)
+                    if resp.status_code != 200:
+                        continue
+                    encontrados = extraer_eventos_de_bloques(resp.json(), deporte)
+                    for ev in encontrados:
+                        if ev["id"] not in eventos_por_id:
+                            eventos_por_id[ev["id"]] = ev
+                            conteo_por_deporte[deporte] = conteo_por_deporte.get(deporte, 0) + 1
+                            if deporte == "futbol":
+                                conteo_futbol_tier[ev["tier"]] = conteo_futbol_tier.get(ev["tier"], 0) + 1
+                    time.sleep(0.25)
+                except Exception:
+                    continue
         except Exception as e:
-            print(f"[Betano] Error en {url}: {e}")
+            print(f"[Betano] Error en raíz {root_url}: {e}")
 
     lista_final = list(eventos_por_id.values())
     payload = {
