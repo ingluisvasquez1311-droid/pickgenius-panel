@@ -4,7 +4,8 @@ import os
 import requests
 from pro_intelligence_v4 import (
     APPS_SCRIPT_WEBHOOK, SYNC_API_KEY,
-    obtener_contexto_v4, evaluar_candidato_pro
+    obtener_contexto_v4, evaluar_candidato_pro,
+    aplicar_filtros_futbol_v4
 )
 
 try:
@@ -106,6 +107,12 @@ def enviar_tarjeta_decision_telegram(candidato: dict, auditoria: dict, stake_fin
     linea_alt = f"\n• Sugerencia Alt.: <i>{alt}</i>" if alt and alt.lower() != "ninguno" else ""
     edge_pct = float(candidato.get("edge_pct", 0.0))
 
+    # Etiquetas v4: Prioridad de mercado/liga + Alerta Sharp Money
+    motivo_merc = str(candidato.get("motivo_mercado", "")).strip()
+    linea_tier = f"\n• 🏷️ Jerarquía: <i>{motivo_merc}</i>" if motivo_merc else ""
+    alerta_sharp = str(candidato.get("alerta_sharp", "")).strip()
+    linea_sharp = f"\n• <b>{alerta_sharp}</b>" if alerta_sharp else ""
+
     # Bloque opcional de lesiones clave (Escudo Anti-Lesiones F9)
     lesiones = candidato.get("lesiones") or {}
     bajas_txt = []
@@ -121,7 +128,7 @@ def enviar_tarjeta_decision_telegram(candidato: dict, auditoria: dict, stake_fin
         f"• Mercado: <code>{candidato.get('mercado')}</code>\n"
         f"• Cuota: <code>{candidato.get('cuota')}</code> | Edge: <b>+{edge_pct:.1f}%</b>\n"
         f"• Stake Auditado: <b>${stake_final_cop:,} COP</b> | Riesgo: {badge_riesgo} <b>{riesgo}</b>"
-        f"{linea_alt}{linea_bajas}\n\n"
+        f"{linea_tier}{linea_sharp}{linea_alt}{linea_bajas}\n\n"
         f"📋 <b>Razonamiento IA:</b>\n<i>{auditoria.get('razonamiento', '')}</i>"
     )
 
@@ -217,12 +224,10 @@ def ejecutar_pipeline_pro():
         timeout=25
     ).json()
 
-    candidatos = cand_resp.get("candidatos", [])
-    candidatos.sort(key=prioridad_mercado_score, reverse=True)
+    candidatos_raw = cand_resp.get("candidatos", [])
 
-    enviados_tg = 0
-    for c in candidatos:
-        # Enriquecer candidato con métricas reales y lesiones de ESPN (Fase 9)
+    # Enriquecer primero con métricas reales y lesiones de ESPN (Fase 9)
+    for c in candidatos_raw:
         clave_partido = str(c.get("partido", "")).strip().lower()
         extra_f9 = mapa_f9.get(clave_partido) or {}
         if extra_f9.get("metricas_f9"):
@@ -230,6 +235,26 @@ def ejecutar_pipeline_pro():
         if extra_f9.get("lesiones"):
             c["lesiones"] = extra_f9["lesiones"]
 
+    # Aplicar filtros unificados v4 (Jerarquía de ligas/mercados + Dominio + Sharp Money)
+    candidatos = aplicar_filtros_futbol_v4(candidatos_raw)
+    filas_aprobadas_v4 = {c.get("fila") for c in candidatos}
+
+    # Marcar en Sheets los descartados por filtro v4 para no re-procesarlos
+    for c in candidatos_raw:
+        if c.get("fila") not in filas_aprobadas_v4:
+            requests.post(APPS_SCRIPT_WEBHOOK, json={
+                "source": "github_pickgenius",
+                "api_key": SYNC_API_KEY,
+                "action": "marcar_candidato",
+                "fila": c["fila"],
+                "estado": "Rechazado",
+                "motivo": "Filtro v4: descartado por jerarquía de liga/mercado o dominio territorial"
+            }, timeout=20)
+
+    candidatos.sort(key=prioridad_mercado_score, reverse=True)
+
+    enviados_tg = 0
+    for c in candidatos:
         res = evaluar_candidato_pro(c, reglas, payload)
 
         if res.get("aprobado"):
@@ -308,8 +333,8 @@ def ejecutar_pipeline_pro():
         }, timeout=20)
 
     print(
-        f"Pipeline Pro F9 OK | Candidatos: {len(candidatos)} | "
-        f"Métricas F9 cargadas: {len(mapa_f9)} | "
+        f"Pipeline Pro F9 OK | Candidatos raw: {len(candidatos_raw)} | "
+        f"Post-Filtro v4: {len(candidatos)} | Métricas F9 cargadas: {len(mapa_f9)} | "
         f"Tarjetas IA enviadas: {enviados_tg} | Calibración N={cal['n']} | Buckets={len(cal['buckets'])}"
     )
 
