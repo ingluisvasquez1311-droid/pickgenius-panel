@@ -1,1033 +1,2266 @@
 {
-  "actualizado_cot": "2026-12-19 14:56 COT",
-  "fuente": "BETANO_CO_REAL",
-  "eventos": [
-    {
-      "event_id": "96551635",
-      "liga": "premier_league",
-      "partido": "Nottingham Forest - Everton FC",
-      "hora_cot": "2026-12-20 09:00 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/nottingham-forest-everton-fc/96551635/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "96551655",
-      "liga": "premier_league",
-      "partido": "Brighton & Hove Albion - Ipswich Town",
-      "hora_cot": "2026-12-20 09:00 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/brighton-hove-albion-ipswich-town/96551655/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "96609591",
-      "liga": "premier_league",
-      "partido": "Sunderland - Crystal Palace FC",
-      "hora_cot": "2026-12-20 09:00 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/sunderland-crystal-palace-fc/96609591/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "96660174",
-      "liga": "premier_league",
-      "partido": "Arsenal FC - Manchester United",
-      "hora_cot": "2026-12-20 11:30 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/arsenal-fc-manchester-united/96660174/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "96807901",
-      "liga": "premier_league",
-      "partido": "Chelsea FC - Aston Villa",
-      "hora_cot": "2026-12-21 15:00 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/chelsea-fc-aston-villa/96807901/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "96609537",
-      "liga": "premier_league",
-      "partido": "Aston Villa - Leeds United",
-      "hora_cot": "2026-12-26 07:30 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/aston-villa-leeds-united/96609537/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "96609536",
-      "liga": "premier_league",
-      "partido": "Everton FC - Sunderland",
-      "hora_cot": "2026-12-26 10:00 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/everton-fc-sunderland/96609536/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "96609539",
-      "liga": "premier_league",
-      "partido": "Fulham - Brighton & Hove Albion",
-      "hora_cot": "2026-12-26 10:00 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/fulham-brighton-hove-albion/96609539/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "96609540",
-      "liga": "premier_league",
-      "partido": "Tottenham Hotspur - AFC Bournemouth",
-      "hora_cot": "2026-12-26 10:00 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/tottenham-hotspur-afc-bournemouth/96609540/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "96898422",
-      "liga": "premier_league",
-      "partido": "Ipswich Town - Brentford FC",
-      "hora_cot": "2026-12-26 10:00 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/ipswich-town-brentford-fc/96898422/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "96609395",
-      "liga": "premier_league",
-      "partido": "Hull City - Liverpool FC",
-      "hora_cot": "2026-12-26 12:30 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/hull-city-liverpool-fc/96609395/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "96609398",
-      "liga": "premier_league",
-      "partido": "Newcastle United - Manchester City",
-      "hora_cot": "2026-12-26 15:00 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/newcastle-united-manchester-city/96609398/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "96609445",
-      "liga": "premier_league",
-      "partido": "Coventry City - Chelsea FC",
-      "hora_cot": "2026-12-27 09:00 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/coventry-city-chelsea-fc/96609445/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "96609519",
-      "liga": "premier_league",
-      "partido": "Manchester United - Nottingham Forest",
-      "hora_cot": "2026-12-27 11:30 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/manchester-united-nottingham-forest/96609519/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "96609520",
-      "liga": "premier_league",
-      "partido": "Crystal Palace FC - Arsenal FC",
-      "hora_cot": "2026-12-27 14:00 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/crystal-palace-fc-arsenal-fc/96609520/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "96609522",
-      "liga": "premier_league",
-      "partido": "Hull City - Leeds United",
-      "hora_cot": "2026-12-29 14:30 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/hull-city-leeds-united/96609522/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "96609524",
-      "liga": "premier_league",
-      "partido": "Tottenham Hotspur - Brighton & Hove Albion",
-      "hora_cot": "2026-12-29 14:30 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/tottenham-hotspur-brighton-hove-albion/96609524/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "96898443",
-      "liga": "premier_league",
-      "partido": "Everton FC - Manchester City",
-      "hora_cot": "2026-12-29 15:15 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/everton-fc-manchester-city/96898443/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "96609616",
-      "liga": "premier_league",
-      "partido": "Fulham - Arsenal FC",
-      "hora_cot": "2026-12-30 14:30 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/fulham-arsenal-fc/96609616/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "96609618",
-      "liga": "premier_league",
-      "partido": "Manchester United - Sunderland",
-      "hora_cot": "2026-12-30 14:30 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/manchester-united-sunderland/96609618/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "96609654",
-      "liga": "premier_league",
-      "partido": "Crystal Palace FC - AFC Bournemouth",
-      "hora_cot": "2026-12-30 14:30 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/crystal-palace-fc-afc-bournemouth/96609654/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "97052239",
-      "liga": "premier_league",
-      "partido": "Newcastle United - Nottingham Forest",
-      "hora_cot": "2026-12-30 14:30 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/newcastle-united-nottingham-forest/97052239/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "97299657",
-      "liga": "premier_league",
-      "partido": "Coventry City - Brentford FC",
-      "hora_cot": "2026-12-30 14:30 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/coventry-city-brentford-fc/97299657/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "96609592",
-      "liga": "premier_league",
-      "partido": "Aston Villa - Liverpool FC",
-      "hora_cot": "2026-12-30 15:15 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/aston-villa-liverpool-fc/96609592/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "96609614",
-      "liga": "premier_league",
-      "partido": "Ipswich Town - Chelsea FC",
-      "hora_cot": "2026-12-30 15:15 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/ipswich-town-chelsea-fc/96609614/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "97053931",
-      "liga": "premier_league",
-      "partido": "Liverpool FC - Coventry City",
-      "hora_cot": "2027-01-02 10:00 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/liverpool-fc-coventry-city/97053931/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "93250919",
-      "liga": "laliga",
-      "partido": "FC Barcelona - Real Sociedad",
-      "hora_cot": "2026-12-19 15:00 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/fc-barcelona-real-sociedad/93250919/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "93250920",
-      "liga": "laliga",
-      "partido": "Rayo Vallecano - Málaga CF",
-      "hora_cot": "2026-12-20 08:00 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/rayo-vallecano-malaga-cf/93250920/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "93250900",
-      "liga": "laliga",
-      "partido": "RC Celta de Vigo - Atlético Madrid",
-      "hora_cot": "2026-12-20 10:15 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/rc-celta-de-vigo-atletico-madrid/93250900/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "93250901",
-      "liga": "laliga",
-      "partido": "Getafe CF - Levante UD",
-      "hora_cot": "2026-12-20 12:30 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/getafe-cf-levante-ud/93250901/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "93250907",
-      "liga": "laliga",
-      "partido": "Deportivo Alavés - Elche CF",
-      "hora_cot": "2026-12-20 12:30 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/deportivo-alaves-elche-cf/93250907/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "93250620",
-      "liga": "laliga",
-      "partido": "Deportivo de A Coruña - Real Madrid",
-      "hora_cot": "2026-12-20 15:00 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/deportivo-de-a-coruna-real-madrid/93250620/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "93250863",
-      "liga": "laliga",
-      "partido": "Athletic Bilbao - Real Betis Balompié",
-      "hora_cot": "2026-12-21 15:00 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/athletic-bilbao-real-betis-balompie/93250863/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "93975549",
-      "liga": "laliga",
-      "partido": "Rayo Vallecano - Atlético Madrid",
-      "hora_cot": "2027-01-02 08:00 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/rayo-vallecano-atletico-madrid/93975549/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "93975544",
-      "liga": "laliga",
-      "partido": "Levante UD - Valencia CF",
-      "hora_cot": "2027-01-02 10:15 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/levante-ud-valencia-cf/93975544/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "93975523",
-      "liga": "laliga",
-      "partido": "Real Sociedad - CA Osasuna",
-      "hora_cot": "2027-01-02 12:30 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/real-sociedad-ca-osasuna/93975523/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "93975547",
-      "liga": "laliga",
-      "partido": "RCD Espanyol - FC Barcelona",
-      "hora_cot": "2027-01-02 15:00 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/rcd-espanyol-fc-barcelona/93975547/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "93975507",
-      "liga": "laliga",
-      "partido": "Villarreal CF - Sevilla FC",
-      "hora_cot": "2027-01-03 08:00 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/villarreal-cf-sevilla-fc/93975507/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "93975548",
-      "liga": "laliga",
-      "partido": "Real Madrid - Getafe CF",
-      "hora_cot": "2027-01-03 10:15 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/real-madrid-getafe-cf/93975548/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "93975319",
-      "liga": "laliga",
-      "partido": "Racing Santander - Athletic Bilbao",
-      "hora_cot": "2027-01-03 12:30 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/racing-santander-athletic-bilbao/93975319/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "93975545",
-      "liga": "laliga",
-      "partido": "Málaga CF - Elche CF",
-      "hora_cot": "2027-01-03 12:30 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/malaga-cf-elche-cf/93975545/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "93975506",
-      "liga": "laliga",
-      "partido": "RC Celta de Vigo - Deportivo de A Coruña",
-      "hora_cot": "2027-01-03 15:00 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/rc-celta-de-vigo-deportivo-de-a-coruna/93975506/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "93975546",
-      "liga": "laliga",
-      "partido": "Real Betis Balompié - Deportivo Alavés",
-      "hora_cot": "2027-01-04 15:00 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/real-betis-balompie-deportivo-alaves/93975546/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "95882053",
-      "liga": "bundesliga",
-      "partido": "SC Friburgo - VfB Stuttgart",
-      "hora_cot": "2026-12-20 09:30 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/sc-friburgo-vfb-stuttgart/95882053/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "95424965",
-      "liga": "bundesliga",
-      "partido": "1. FC Union Berlin - TSG 1899 Hoffenheim",
-      "hora_cot": "2026-12-20 11:30 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/1-fc-union-berlin-tsg-1899-hoffenheim/95424965/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "95424842",
-      "liga": "bundesliga",
-      "partido": "FC Schalke 04 - Borussia Monchengladbach",
-      "hora_cot": "2026-12-20 13:30 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/fc-schalke-04-borussia-monchengladbach/95424842/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "96387959",
-      "liga": "bundesliga",
-      "partido": "Borussia Dortmund - FSV Mainz 05",
-      "hora_cot": "2027-01-08 14:30 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/borussia-dortmund-fsv-mainz-05/96387959/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "96441918",
-      "liga": "bundesliga",
-      "partido": "SC Paderborn 07 - RB Leipzig",
-      "hora_cot": "2027-01-09 09:30 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/sc-paderborn-07-rb-leipzig/96441918/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "96441923",
-      "liga": "bundesliga",
-      "partido": "VfB Stuttgart - FC Augsburg",
-      "hora_cot": "2027-01-09 09:30 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/vfb-stuttgart-fc-augsburg/96441923/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "96441927",
-      "liga": "bundesliga",
-      "partido": "TSG 1899 Hoffenheim - SV Elversberg",
-      "hora_cot": "2027-01-09 09:30 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/tsg-1899-hoffenheim-sv-elversberg/96441927/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "96441928",
-      "liga": "bundesliga",
-      "partido": "Eintracht Frankfurt - FC Schalke 04",
-      "hora_cot": "2027-01-09 09:30 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/eintracht-frankfurt-fc-schalke-04/96441928/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "96441929",
-      "liga": "bundesliga",
-      "partido": "1. FC Köln - SC Friburgo",
-      "hora_cot": "2027-01-09 09:30 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/1-fc-koln-sc-friburgo/96441929/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "96441891",
-      "liga": "bundesliga",
-      "partido": "Borussia Monchengladbach - FC Bayern Munchen",
-      "hora_cot": "2027-01-09 12:30 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/borussia-monchengladbach-fc-bayern-munchen/96441891/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "96491651",
-      "liga": "bundesliga",
-      "partido": "Werder Bremen - 1. FC Union Berlin",
-      "hora_cot": "2027-01-10 09:30 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/werder-bremen-1-fc-union-berlin/96491651/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "96491340",
-      "liga": "bundesliga",
-      "partido": "Hamburger SV - Bayer 04 Leverkusen",
-      "hora_cot": "2027-01-10 11:30 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/hamburger-sv-bayer-04-leverkusen/96491340/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "96496139",
-      "liga": "serie_a",
-      "partido": "AS Roma - Juventus FC",
-      "hora_cot": "2026-12-19 14:45 COT",
-      "url_evento": "https://www.betano.co/live/as-roma-juventus-fc/96496139/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "96496100",
-      "liga": "serie_a",
-      "partido": "AC Fiorentina - Bologna FC",
-      "hora_cot": "2026-12-20 06:30 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/ac-fiorentina-bologna-fc/96496100/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "96495793",
-      "liga": "serie_a",
-      "partido": "Torino FC - Cagliari Calcio",
-      "hora_cot": "2026-12-20 09:00 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/torino-fc-cagliari-calcio/96495793/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "96496041",
-      "liga": "serie_a",
-      "partido": "Venezia FC - AC Monza",
-      "hora_cot": "2026-12-20 09:00 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/venezia-fc-ac-monza/96496041/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "96495849",
-      "liga": "serie_a",
-      "partido": "Genoa CFC - Udinese Calcio",
-      "hora_cot": "2026-12-20 12:00 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/genoa-cfc-udinese-calcio/96495849/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "96495813",
-      "liga": "serie_a",
-      "partido": "Atalanta - SSC Napoli",
-      "hora_cot": "2026-12-20 14:45 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/atalanta-ssc-napoli/96495813/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "96495905",
-      "liga": "serie_a",
-      "partido": "Cagliari Calcio - Genoa CFC",
-      "hora_cot": "2027-01-02 06:30 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/cagliari-calcio-genoa-cfc/96495905/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "96495795",
-      "liga": "serie_a",
-      "partido": "AC Fiorentina - SS Lazio",
-      "hora_cot": "2027-01-02 09:00 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/ac-fiorentina-ss-lazio/96495795/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "96496105",
-      "liga": "serie_a",
-      "partido": "Torino FC - Venezia FC",
-      "hora_cot": "2027-01-02 09:00 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/torino-fc-venezia-fc/96496105/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "96495770",
-      "liga": "serie_a",
-      "partido": "AS Roma - Frosinone",
-      "hora_cot": "2027-01-02 12:00 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/as-roma-frosinone/96495770/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "96496058",
-      "liga": "serie_a",
-      "partido": "AC Monza - AC Milan",
-      "hora_cot": "2027-01-02 14:45 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/ac-monza-ac-milan/96496058/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "96495888",
-      "liga": "serie_a",
-      "partido": "Inter de Milán - US Sassuolo Calcio",
-      "hora_cot": "2027-01-03 06:30 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/inter-de-milan-us-sassuolo-calcio/96495888/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "96495957",
-      "liga": "serie_a",
-      "partido": "Como 1907 - US Lecce",
-      "hora_cot": "2027-01-03 09:00 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/como-1907-us-lecce/96495957/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "96496137",
-      "liga": "serie_a",
-      "partido": "Udinese Calcio - Atalanta",
-      "hora_cot": "2027-01-03 09:00 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/udinese-calcio-atalanta/96496137/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "96496174",
-      "liga": "serie_a",
-      "partido": "Parma Calcio 1913 - SSC Napoli",
-      "hora_cot": "2027-01-03 12:00 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/parma-calcio-1913-ssc-napoli/96496174/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "96496175",
-      "liga": "serie_a",
-      "partido": "Bologna FC - Juventus FC",
-      "hora_cot": "2027-01-03 14:45 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/bologna-fc-juventus-fc/96496175/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": []
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "96730169",
-      "liga": "nba",
-      "partido": "Charlotte Hornets - Portland Trail Blazers",
-      "hora_cot": "2026-12-19 18:00 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/charlotte-hornets-portland-trail-blazers/96730169/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": [
+  "source": "betano_co",
+  "updated_at": "2026-12-19T20:02:28.800452+00:00",
+  "total_events": 75,
+  "by_sport": {
+    "futbol": 71,
+    "baloncesto": 4
+  },
+  "futbol_tiers": {
+    "primaria": 71,
+    "secundaria": 0
+  },
+  "events": [
+    {
+      "id": "96551635",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "Premier League",
+      "name": "Nottingham Forest - Everton FC",
+      "start_time": 1797775200000,
+      "url": "https://www.betano.co/cuotas-de-partido/nottingham-forest-everton-fc/96551635/",
+      "markets": {
+        "Resultado del partido": [
           {
-            "mercado": "Total de Puntos",
-            "seleccion": "Más de 213.5",
-            "linea": 213.5,
-            "cuota_betano": 1.91
+            "name": "1",
+            "price": 2.12,
+            "handicap": 0.0
           },
           {
-            "mercado": "Total de Puntos",
-            "seleccion": "Menos 213.5",
-            "linea": 213.5,
-            "cuota_betano": 1.9
-          }
-        ]
-      },
-      "fuente": "BETANO_CO_REAL"
-    },
-    {
-      "event_id": "96730159",
-      "liga": "nba",
-      "partido": "Atlanta Hawks - Orlando Magic",
-      "hora_cot": "2026-12-19 19:00 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/atlanta-hawks-orlando-magic/96730159/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": [
-          {
-            "mercado": "Total de Puntos",
-            "seleccion": "Más de 215.5",
-            "linea": 215.5,
-            "cuota_betano": 1.88
+            "name": "X",
+            "price": 3.3,
+            "handicap": 0.0
           },
           {
-            "mercado": "Total de Puntos",
-            "seleccion": "Menos 215.5",
-            "linea": 215.5,
-            "cuota_betano": 1.93
+            "name": "2",
+            "price": 3.6,
+            "handicap": 0.0
           }
         ]
-      },
-      "fuente": "BETANO_CO_REAL"
+      }
     },
     {
-      "event_id": "96755516",
-      "liga": "nba",
-      "partido": "Dallas Mavericks - Chicago Bulls",
-      "hora_cot": "2026-12-19 20:00 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/dallas-mavericks-chicago-bulls/96755516/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": [
+      "id": "96551655",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "Premier League",
+      "name": "Brighton & Hove Albion - Ipswich Town",
+      "start_time": 1797775200000,
+      "url": "https://www.betano.co/cuotas-de-partido/brighton-hove-albion-ipswich-town/96551655/",
+      "markets": {
+        "Resultado del partido": [
           {
-            "mercado": "Total de Puntos",
-            "seleccion": "Más de 227.5",
-            "linea": 227.5,
-            "cuota_betano": 1.93
+            "name": "1",
+            "price": 1.33,
+            "handicap": 0.0
           },
           {
-            "mercado": "Total de Puntos",
-            "seleccion": "Menos 227.5",
-            "linea": 227.5,
-            "cuota_betano": 1.87
+            "name": "X",
+            "price": 5.4,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 9.0,
+            "handicap": 0.0
           }
         ]
-      },
-      "fuente": "BETANO_CO_REAL"
+      }
     },
     {
-      "event_id": "96755322",
-      "liga": "nba",
-      "partido": "Denver Nuggets - Los Angeles Lakers",
-      "hora_cot": "2026-12-19 21:00 COT",
-      "url_evento": "https://www.betano.co/cuotas-de-partido/denver-nuggets-los-angeles-lakers/96755322/",
-      "mercados": {
-        "corners": [],
-        "remates": [],
-        "totales": [
+      "id": "96609591",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "Premier League",
+      "name": "Sunderland - Crystal Palace FC",
+      "start_time": 1797775200000,
+      "url": "https://www.betano.co/cuotas-de-partido/sunderland-crystal-palace-fc/96609591/",
+      "markets": {
+        "Resultado del partido": [
           {
-            "mercado": "Total de Puntos",
-            "seleccion": "Más de 232.5",
-            "linea": 232.5,
-            "cuota_betano": 1.87
+            "name": "1",
+            "price": 2.37,
+            "handicap": 0.0
           },
           {
-            "mercado": "Total de Puntos",
-            "seleccion": "Menos 232.5",
-            "linea": 232.5,
-            "cuota_betano": 1.93
+            "name": "X",
+            "price": 3.25,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 3.1,
+            "handicap": 0.0
           }
         ]
-      },
-      "fuente": "BETANO_CO_REAL"
+      }
+    },
+    {
+      "id": "96660174",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "Premier League",
+      "name": "Arsenal FC - Manchester United",
+      "start_time": 1797784200000,
+      "url": "https://www.betano.co/cuotas-de-partido/arsenal-fc-manchester-united/96660174/",
+      "markets": {
+        "Resultado del partido": [
+          {
+            "name": "1",
+            "price": 1.4,
+            "handicap": 0.0
+          },
+          {
+            "name": "X",
+            "price": 5.2,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 6.9,
+            "handicap": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "96807901",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "Premier League",
+      "name": "Chelsea FC - Aston Villa",
+      "start_time": 1797883200000,
+      "url": "https://www.betano.co/cuotas-de-partido/chelsea-fc-aston-villa/96807901/",
+      "markets": {
+        "Resultado del partido": [
+          {
+            "name": "1",
+            "price": 2.02,
+            "handicap": 0.0
+          },
+          {
+            "name": "X",
+            "price": 3.85,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 3.35,
+            "handicap": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "96609537",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "Premier League",
+      "name": "Aston Villa - Leeds United",
+      "start_time": 1798288200000,
+      "url": "https://www.betano.co/cuotas-de-partido/aston-villa-leeds-united/96609537/",
+      "markets": {
+        "Resultado del partido": [
+          {
+            "name": "1",
+            "price": 2.32,
+            "handicap": 0.0
+          },
+          {
+            "name": "X",
+            "price": 3.45,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 3.05,
+            "handicap": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "96609536",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "Premier League",
+      "name": "Everton FC - Sunderland",
+      "start_time": 1798297200000,
+      "url": "https://www.betano.co/cuotas-de-partido/everton-fc-sunderland/96609536/",
+      "markets": {
+        "Resultado del partido": [
+          {
+            "name": "1",
+            "price": 1.87,
+            "handicap": 0.0
+          },
+          {
+            "name": "X",
+            "price": 3.5,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 4.4,
+            "handicap": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "96609539",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "Premier League",
+      "name": "Fulham - Brighton & Hove Albion",
+      "start_time": 1798297200000,
+      "url": "https://www.betano.co/cuotas-de-partido/fulham-brighton-hove-albion/96609539/",
+      "markets": {
+        "Resultado del partido": [
+          {
+            "name": "1",
+            "price": 3.5,
+            "handicap": 0.0
+          },
+          {
+            "name": "X",
+            "price": 3.6,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 2.05,
+            "handicap": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "96609540",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "Premier League",
+      "name": "Tottenham Hotspur - AFC Bournemouth",
+      "start_time": 1798297200000,
+      "url": "https://www.betano.co/cuotas-de-partido/tottenham-hotspur-afc-bournemouth/96609540/",
+      "markets": {
+        "Resultado del partido": [
+          {
+            "name": "1",
+            "price": 2.18,
+            "handicap": 0.0
+          },
+          {
+            "name": "X",
+            "price": 3.55,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 3.25,
+            "handicap": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "96898422",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "Premier League",
+      "name": "Ipswich Town - Brentford FC",
+      "start_time": 1798297200000,
+      "url": "https://www.betano.co/cuotas-de-partido/ipswich-town-brentford-fc/96898422/",
+      "markets": {
+        "Resultado del partido": [
+          {
+            "name": "1",
+            "price": 4.15,
+            "handicap": 0.0
+          },
+          {
+            "name": "X",
+            "price": 3.85,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 1.82,
+            "handicap": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "96609395",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "Premier League",
+      "name": "Hull City - Liverpool FC",
+      "start_time": 1798306200000,
+      "url": "https://www.betano.co/cuotas-de-partido/hull-city-liverpool-fc/96609395/",
+      "markets": {
+        "Resultado del partido": [
+          {
+            "name": "1",
+            "price": 5.0,
+            "handicap": 0.0
+          },
+          {
+            "name": "X",
+            "price": 4.3,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 1.62,
+            "handicap": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "96609398",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "Premier League",
+      "name": "Newcastle United - Manchester City",
+      "start_time": 1798315200000,
+      "url": "https://www.betano.co/cuotas-de-partido/newcastle-united-manchester-city/96609398/",
+      "markets": {
+        "Resultado del partido": [
+          {
+            "name": "1",
+            "price": 3.8,
+            "handicap": 0.0
+          },
+          {
+            "name": "X",
+            "price": 3.9,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 1.88,
+            "handicap": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "96609445",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "Premier League",
+      "name": "Coventry City - Chelsea FC",
+      "start_time": 1798380000000,
+      "url": "https://www.betano.co/cuotas-de-partido/coventry-city-chelsea-fc/96609445/",
+      "markets": {
+        "Resultado del partido": [
+          {
+            "name": "1",
+            "price": 4.45,
+            "handicap": 0.0
+          },
+          {
+            "name": "X",
+            "price": 4.1,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 1.72,
+            "handicap": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "96609519",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "Premier League",
+      "name": "Manchester United - Nottingham Forest",
+      "start_time": 1798389000000,
+      "url": "https://www.betano.co/cuotas-de-partido/manchester-united-nottingham-forest/96609519/",
+      "markets": {
+        "Resultado del partido": [
+          {
+            "name": "1",
+            "price": 2.12,
+            "handicap": 0.0
+          },
+          {
+            "name": "X",
+            "price": 3.6,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 3.3,
+            "handicap": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "96609520",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "Premier League",
+      "name": "Crystal Palace FC - Arsenal FC",
+      "start_time": 1798398000000,
+      "url": "https://www.betano.co/cuotas-de-partido/crystal-palace-fc-arsenal-fc/96609520/",
+      "markets": {
+        "Resultado del partido": [
+          {
+            "name": "1",
+            "price": 6.2,
+            "handicap": 0.0
+          },
+          {
+            "name": "X",
+            "price": 4.75,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 1.47,
+            "handicap": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "96609522",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "Premier League",
+      "name": "Hull City - Leeds United",
+      "start_time": 1798572600000,
+      "url": "https://www.betano.co/cuotas-de-partido/hull-city-leeds-united/96609522/",
+      "markets": {
+        "Resultado del partido": [
+          {
+            "name": "1",
+            "price": 4.65,
+            "handicap": 0.0
+          },
+          {
+            "name": "X",
+            "price": 3.7,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 1.78,
+            "handicap": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "96609524",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "Premier League",
+      "name": "Tottenham Hotspur - Brighton & Hove Albion",
+      "start_time": 1798572600000,
+      "url": "https://www.betano.co/cuotas-de-partido/tottenham-hotspur-brighton-hove-albion/96609524/",
+      "markets": {
+        "Resultado del partido": [
+          {
+            "name": "1",
+            "price": 2.65,
+            "handicap": 0.0
+          },
+          {
+            "name": "X",
+            "price": 3.4,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 2.65,
+            "handicap": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "96898443",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "Premier League",
+      "name": "Everton FC - Manchester City",
+      "start_time": 1798575300000,
+      "url": "https://www.betano.co/cuotas-de-partido/everton-fc-manchester-city/96898443/",
+      "markets": {
+        "Resultado del partido": [
+          {
+            "name": "1",
+            "price": 4.9,
+            "handicap": 0.0
+          },
+          {
+            "name": "X",
+            "price": 4.1,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 1.67,
+            "handicap": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "96609616",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "Premier League",
+      "name": "Fulham - Arsenal FC",
+      "start_time": 1798659000000,
+      "url": "https://www.betano.co/cuotas-de-partido/fulham-arsenal-fc/96609616/",
+      "markets": {
+        "Resultado del partido": [
+          {
+            "name": "1",
+            "price": 6.0,
+            "handicap": 0.0
+          },
+          {
+            "name": "X",
+            "price": 4.25,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 1.55,
+            "handicap": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "96609618",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "Premier League",
+      "name": "Manchester United - Sunderland",
+      "start_time": 1798659000000,
+      "url": "https://www.betano.co/cuotas-de-partido/manchester-united-sunderland/96609618/",
+      "markets": {
+        "Resultado del partido": [
+          {
+            "name": "1",
+            "price": 1.75,
+            "handicap": 0.0
+          },
+          {
+            "name": "X",
+            "price": 3.75,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 4.8,
+            "handicap": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "96609654",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "Premier League",
+      "name": "Crystal Palace FC - AFC Bournemouth",
+      "start_time": 1798659000000,
+      "url": "https://www.betano.co/cuotas-de-partido/crystal-palace-fc-afc-bournemouth/96609654/",
+      "markets": {
+        "Resultado del partido": [
+          {
+            "name": "1",
+            "price": 3.5,
+            "handicap": 0.0
+          },
+          {
+            "name": "X",
+            "price": 3.6,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 2.05,
+            "handicap": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "97052239",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "Premier League",
+      "name": "Newcastle United - Nottingham Forest",
+      "start_time": 1798659000000,
+      "url": "https://www.betano.co/cuotas-de-partido/newcastle-united-nottingham-forest/97052239/",
+      "markets": {
+        "Resultado del partido": [
+          {
+            "name": "1",
+            "price": 2.12,
+            "handicap": 0.0
+          },
+          {
+            "name": "X",
+            "price": 3.6,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 3.35,
+            "handicap": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "97299657",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "Premier League",
+      "name": "Coventry City - Brentford FC",
+      "start_time": 1798659000000,
+      "url": "https://www.betano.co/cuotas-de-partido/coventry-city-brentford-fc/97299657/",
+      "markets": {
+        "Resultado del partido": [
+          {
+            "name": "1",
+            "price": 4.25,
+            "handicap": 0.0
+          },
+          {
+            "name": "X",
+            "price": 3.9,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 1.8,
+            "handicap": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "96609592",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "Premier League",
+      "name": "Aston Villa - Liverpool FC",
+      "start_time": 1798661700000,
+      "url": "https://www.betano.co/cuotas-de-partido/aston-villa-liverpool-fc/96609592/",
+      "markets": {
+        "Resultado del partido": [
+          {
+            "name": "1",
+            "price": 2.95,
+            "handicap": 0.0
+          },
+          {
+            "name": "X",
+            "price": 3.85,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 2.22,
+            "handicap": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "96609614",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "Premier League",
+      "name": "Ipswich Town - Chelsea FC",
+      "start_time": 1798661700000,
+      "url": "https://www.betano.co/cuotas-de-partido/ipswich-town-chelsea-fc/96609614/",
+      "markets": {
+        "Resultado del partido": [
+          {
+            "name": "1",
+            "price": 4.85,
+            "handicap": 0.0
+          },
+          {
+            "name": "X",
+            "price": 4.2,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 1.65,
+            "handicap": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "97053931",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "Premier League",
+      "name": "Liverpool FC - Coventry City",
+      "start_time": 1798902000000,
+      "url": "https://www.betano.co/cuotas-de-partido/liverpool-fc-coventry-city/97053931/",
+      "markets": {
+        "Resultado del partido": [
+          {
+            "name": "1",
+            "price": 1.32,
+            "handicap": 0.0
+          },
+          {
+            "name": "X",
+            "price": 5.3,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 9.75,
+            "handicap": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "93250919",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "LaLiga",
+      "name": "FC Barcelona - Real Sociedad",
+      "start_time": 1797710400000,
+      "url": "https://www.betano.co/cuotas-de-partido/fc-barcelona-real-sociedad/93250919/",
+      "markets": {
+        "Resultado del partido": [
+          {
+            "name": "1",
+            "price": 1.19,
+            "handicap": 0.0
+          },
+          {
+            "name": "X",
+            "price": 7.7,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 12.5,
+            "handicap": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "93250920",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "LaLiga",
+      "name": "Rayo Vallecano - Málaga CF",
+      "start_time": 1797771600000,
+      "url": "https://www.betano.co/cuotas-de-partido/rayo-vallecano-malaga-cf/93250920/",
+      "markets": {
+        "Resultado del partido": [
+          {
+            "name": "1",
+            "price": 1.6,
+            "handicap": 0.0
+          },
+          {
+            "name": "X",
+            "price": 4.25,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 5.3,
+            "handicap": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "93250900",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "LaLiga",
+      "name": "RC Celta de Vigo - Atlético Madrid",
+      "start_time": 1797779700000,
+      "url": "https://www.betano.co/cuotas-de-partido/rc-celta-de-vigo-atletico-madrid/93250900/",
+      "markets": {
+        "Resultado del partido": [
+          {
+            "name": "1",
+            "price": 3.5,
+            "handicap": 0.0
+          },
+          {
+            "name": "X",
+            "price": 3.4,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 2.12,
+            "handicap": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "93250901",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "LaLiga",
+      "name": "Getafe CF - Levante UD",
+      "start_time": 1797787800000,
+      "url": "https://www.betano.co/cuotas-de-partido/getafe-cf-levante-ud/93250901/",
+      "markets": {
+        "Resultado del partido": [
+          {
+            "name": "1",
+            "price": 2.47,
+            "handicap": 0.0
+          },
+          {
+            "name": "X",
+            "price": 3.15,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 3.05,
+            "handicap": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "93250907",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "LaLiga",
+      "name": "Deportivo Alavés - Elche CF",
+      "start_time": 1797787800000,
+      "url": "https://www.betano.co/cuotas-de-partido/deportivo-alaves-elche-cf/93250907/",
+      "markets": {
+        "Resultado del partido": [
+          {
+            "name": "1",
+            "price": 1.83,
+            "handicap": 0.0
+          },
+          {
+            "name": "X",
+            "price": 3.65,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 4.35,
+            "handicap": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "93250620",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "LaLiga",
+      "name": "Deportivo de A Coruña - Real Madrid",
+      "start_time": 1797796800000,
+      "url": "https://www.betano.co/cuotas-de-partido/deportivo-de-a-coruna-real-madrid/93250620/",
+      "markets": {
+        "Resultado del partido": [
+          {
+            "name": "1",
+            "price": 10.75,
+            "handicap": 0.0
+          },
+          {
+            "name": "X",
+            "price": 6.8,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 1.24,
+            "handicap": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "93250863",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "LaLiga",
+      "name": "Athletic Bilbao - Real Betis Balompié",
+      "start_time": 1797883200000,
+      "url": "https://www.betano.co/cuotas-de-partido/athletic-bilbao-real-betis-balompie/93250863/",
+      "markets": {
+        "Resultado del partido": [
+          {
+            "name": "1",
+            "price": 1.98,
+            "handicap": 0.0
+          },
+          {
+            "name": "X",
+            "price": 3.7,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 3.7,
+            "handicap": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "93975549",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "LaLiga",
+      "name": "Rayo Vallecano - Atlético Madrid",
+      "start_time": 1798894800000,
+      "url": "https://www.betano.co/cuotas-de-partido/rayo-vallecano-atletico-madrid/93975549/",
+      "markets": {
+        "Resultado del partido": [
+          {
+            "name": "1",
+            "price": 4.45,
+            "handicap": 0.0
+          },
+          {
+            "name": "X",
+            "price": 3.8,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 1.78,
+            "handicap": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "93975544",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "LaLiga",
+      "name": "Levante UD - Valencia CF",
+      "start_time": 1798902900000,
+      "url": "https://www.betano.co/cuotas-de-partido/levante-ud-valencia-cf/93975544/",
+      "markets": {
+        "Resultado del partido": [
+          {
+            "name": "1",
+            "price": 2.62,
+            "handicap": 0.0
+          },
+          {
+            "name": "X",
+            "price": 3.35,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 2.7,
+            "handicap": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "93975523",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "LaLiga",
+      "name": "Real Sociedad - CA Osasuna",
+      "start_time": 1798911000000,
+      "url": "https://www.betano.co/cuotas-de-partido/real-sociedad-ca-osasuna/93975523/",
+      "markets": {
+        "Resultado del partido": [
+          {
+            "name": "1",
+            "price": 1.72,
+            "handicap": 0.0
+          },
+          {
+            "name": "X",
+            "price": 3.95,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 4.6,
+            "handicap": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "93975547",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "LaLiga",
+      "name": "RCD Espanyol - FC Barcelona",
+      "start_time": 1798920000000,
+      "url": "https://www.betano.co/cuotas-de-partido/rcd-espanyol-fc-barcelona/93975547/",
+      "markets": {
+        "Resultado del partido": [
+          {
+            "name": "1",
+            "price": 8.25,
+            "handicap": 0.0
+          },
+          {
+            "name": "X",
+            "price": 6.1,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 1.31,
+            "handicap": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "93975507",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "LaLiga",
+      "name": "Villarreal CF - Sevilla FC",
+      "start_time": 1798981200000,
+      "url": "https://www.betano.co/cuotas-de-partido/villarreal-cf-sevilla-fc/93975507/",
+      "markets": {
+        "Resultado del partido": [
+          {
+            "name": "1",
+            "price": 1.98,
+            "handicap": 0.0
+          },
+          {
+            "name": "X",
+            "price": 3.7,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 3.65,
+            "handicap": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "93975548",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "LaLiga",
+      "name": "Real Madrid - Getafe CF",
+      "start_time": 1798989300000,
+      "url": "https://www.betano.co/cuotas-de-partido/real-madrid-getafe-cf/93975548/",
+      "markets": {
+        "Resultado del partido": [
+          {
+            "name": "1",
+            "price": 1.12,
+            "handicap": 0.0
+          },
+          {
+            "name": "X",
+            "price": 9.0,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 21.0,
+            "handicap": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "93975319",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "LaLiga",
+      "name": "Racing Santander - Athletic Bilbao",
+      "start_time": 1798997400000,
+      "url": "https://www.betano.co/cuotas-de-partido/racing-santander-athletic-bilbao/93975319/",
+      "markets": {
+        "Resultado del partido": [
+          {
+            "name": "1",
+            "price": 4.2,
+            "handicap": 0.0
+          },
+          {
+            "name": "X",
+            "price": 3.95,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 1.78,
+            "handicap": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "93975545",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "LaLiga",
+      "name": "Málaga CF - Elche CF",
+      "start_time": 1798997400000,
+      "url": "https://www.betano.co/cuotas-de-partido/malaga-cf-elche-cf/93975545/",
+      "markets": {
+        "Resultado del partido": [
+          {
+            "name": "1",
+            "price": 2.6,
+            "handicap": 0.0
+          },
+          {
+            "name": "X",
+            "price": 3.55,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 2.62,
+            "handicap": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "93975506",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "LaLiga",
+      "name": "RC Celta de Vigo - Deportivo de A Coruña",
+      "start_time": 1799006400000,
+      "url": "https://www.betano.co/cuotas-de-partido/rc-celta-de-vigo-deportivo-de-a-coruna/93975506/",
+      "markets": {
+        "Resultado del partido": [
+          {
+            "name": "1",
+            "price": 1.88,
+            "handicap": 0.0
+          },
+          {
+            "name": "X",
+            "price": 3.5,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 4.3,
+            "handicap": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "93975546",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "LaLiga",
+      "name": "Real Betis Balompié - Deportivo Alavés",
+      "start_time": 1799092800000,
+      "url": "https://www.betano.co/cuotas-de-partido/real-betis-balompie-deportivo-alaves/93975546/",
+      "markets": {
+        "Resultado del partido": [
+          {
+            "name": "1",
+            "price": 1.65,
+            "handicap": 0.0
+          },
+          {
+            "name": "X",
+            "price": 4.05,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 5.0,
+            "handicap": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "95882053",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "Bundesliga",
+      "name": "SC Friburgo - VfB Stuttgart",
+      "start_time": 1797777000000,
+      "url": "https://www.betano.co/cuotas-de-partido/sc-friburgo-vfb-stuttgart/95882053/",
+      "markets": {
+        "Resultado del partido": [
+          {
+            "name": "1",
+            "price": 2.05,
+            "handicap": 0.0
+          },
+          {
+            "name": "X",
+            "price": 3.75,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 3.4,
+            "handicap": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "95424965",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "Bundesliga",
+      "name": "1. FC Union Berlin - TSG 1899 Hoffenheim",
+      "start_time": 1797784200000,
+      "url": "https://www.betano.co/cuotas-de-partido/1-fc-union-berlin-tsg-1899-hoffenheim/95424965/",
+      "markets": {
+        "Resultado del partido": [
+          {
+            "name": "1",
+            "price": 3.9,
+            "handicap": 0.0
+          },
+          {
+            "name": "X",
+            "price": 4.15,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 1.8,
+            "handicap": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "95424842",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "Bundesliga",
+      "name": "FC Schalke 04 - Borussia Monchengladbach",
+      "start_time": 1797791400000,
+      "url": "https://www.betano.co/cuotas-de-partido/fc-schalke-04-borussia-monchengladbach/95424842/",
+      "markets": {
+        "Resultado del partido": [
+          {
+            "name": "1",
+            "price": 2.22,
+            "handicap": 0.0
+          },
+          {
+            "name": "X",
+            "price": 3.7,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 3.05,
+            "handicap": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "96387959",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "Bundesliga",
+      "name": "Borussia Dortmund - FSV Mainz 05",
+      "start_time": 1799436600000,
+      "url": "https://www.betano.co/cuotas-de-partido/borussia-dortmund-fsv-mainz-05/96387959/",
+      "markets": {
+        "Resultado del partido": [
+          {
+            "name": "1",
+            "price": 1.67,
+            "handicap": 0.0
+          },
+          {
+            "name": "X",
+            "price": 4.2,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 4.75,
+            "handicap": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "96441918",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "Bundesliga",
+      "name": "SC Paderborn 07 - RB Leipzig",
+      "start_time": 1799505000000,
+      "url": "https://www.betano.co/cuotas-de-partido/sc-paderborn-07-rb-leipzig/96441918/",
+      "markets": {
+        "Resultado del partido": [
+          {
+            "name": "1",
+            "price": 4.35,
+            "handicap": 0.0
+          },
+          {
+            "name": "X",
+            "price": 4.5,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 1.67,
+            "handicap": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "96441923",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "Bundesliga",
+      "name": "VfB Stuttgart - FC Augsburg",
+      "start_time": 1799505000000,
+      "url": "https://www.betano.co/cuotas-de-partido/vfb-stuttgart-fc-augsburg/96441923/",
+      "markets": {
+        "Resultado del partido": [
+          {
+            "name": "1",
+            "price": 1.85,
+            "handicap": 0.0
+          },
+          {
+            "name": "X",
+            "price": 4.3,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 3.65,
+            "handicap": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "96441927",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "Bundesliga",
+      "name": "TSG 1899 Hoffenheim - SV Elversberg",
+      "start_time": 1799505000000,
+      "url": "https://www.betano.co/cuotas-de-partido/tsg-1899-hoffenheim-sv-elversberg/96441927/",
+      "markets": {
+        "Resultado del partido": [
+          {
+            "name": "1",
+            "price": 1.72,
+            "handicap": 0.0
+          },
+          {
+            "name": "X",
+            "price": 4.4,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 4.15,
+            "handicap": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "96441928",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "Bundesliga",
+      "name": "Eintracht Frankfurt - FC Schalke 04",
+      "start_time": 1799505000000,
+      "url": "https://www.betano.co/cuotas-de-partido/eintracht-frankfurt-fc-schalke-04/96441928/",
+      "markets": {
+        "Resultado del partido": [
+          {
+            "name": "1",
+            "price": 1.62,
+            "handicap": 0.0
+          },
+          {
+            "name": "X",
+            "price": 4.5,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 4.75,
+            "handicap": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "96441929",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "Bundesliga",
+      "name": "1. FC Köln - SC Friburgo",
+      "start_time": 1799505000000,
+      "url": "https://www.betano.co/cuotas-de-partido/1-fc-koln-sc-friburgo/96441929/",
+      "markets": {
+        "Resultado del partido": [
+          {
+            "name": "1",
+            "price": 3.0,
+            "handicap": 0.0
+          },
+          {
+            "name": "X",
+            "price": 3.6,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 2.27,
+            "handicap": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "96441891",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "Bundesliga",
+      "name": "Borussia Monchengladbach - FC Bayern Munchen",
+      "start_time": 1799515800000,
+      "url": "https://www.betano.co/cuotas-de-partido/borussia-monchengladbach-fc-bayern-munchen/96441891/",
+      "markets": {
+        "Resultado del partido": [
+          {
+            "name": "1",
+            "price": 7.8,
+            "handicap": 0.0
+          },
+          {
+            "name": "X",
+            "price": 5.8,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 1.34,
+            "handicap": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "96491651",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "Bundesliga",
+      "name": "Werder Bremen - 1. FC Union Berlin",
+      "start_time": 1799591400000,
+      "url": "https://www.betano.co/cuotas-de-partido/werder-bremen-1-fc-union-berlin/96491651/",
+      "markets": {
+        "Resultado del partido": [
+          {
+            "name": "1",
+            "price": 1.67,
+            "handicap": 0.0
+          },
+          {
+            "name": "X",
+            "price": 4.2,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 4.6,
+            "handicap": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "96491340",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "Bundesliga",
+      "name": "Hamburger SV - Bayer 04 Leverkusen",
+      "start_time": 1799598600000,
+      "url": "https://www.betano.co/cuotas-de-partido/hamburger-sv-bayer-04-leverkusen/96491340/",
+      "markets": {
+        "Resultado del partido": [
+          {
+            "name": "1",
+            "price": 5.5,
+            "handicap": 0.0
+          },
+          {
+            "name": "X",
+            "price": 4.65,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 1.53,
+            "handicap": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "96496139",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "Serie A",
+      "name": "AS Roma - Juventus FC",
+      "start_time": 1797709500000,
+      "url": "https://www.betano.co/live/as-roma-juventus-fc/96496139/",
+      "markets": {
+        "Resultado del partido": [
+          {
+            "name": "1",
+            "price": 2.37,
+            "handicap": 0.0
+          },
+          {
+            "name": "X",
+            "price": 3.1,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 3.15,
+            "handicap": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "96496100",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "Serie A",
+      "name": "AC Fiorentina - Bologna FC",
+      "start_time": 1797766200000,
+      "url": "https://www.betano.co/cuotas-de-partido/ac-fiorentina-bologna-fc/96496100/",
+      "markets": {
+        "Resultado del partido": [
+          {
+            "name": "1",
+            "price": 2.18,
+            "handicap": 0.0
+          },
+          {
+            "name": "X",
+            "price": 3.35,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 3.4,
+            "handicap": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "96495793",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "Serie A",
+      "name": "Torino FC - Cagliari Calcio",
+      "start_time": 1797775200000,
+      "url": "https://www.betano.co/cuotas-de-partido/torino-fc-cagliari-calcio/96495793/",
+      "markets": {
+        "Resultado del partido": [
+          {
+            "name": "1",
+            "price": 2.02,
+            "handicap": 0.0
+          },
+          {
+            "name": "X",
+            "price": 3.2,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 4.05,
+            "handicap": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "96496041",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "Serie A",
+      "name": "Venezia FC - AC Monza",
+      "start_time": 1797775200000,
+      "url": "https://www.betano.co/cuotas-de-partido/venezia-fc-ac-monza/96496041/",
+      "markets": {
+        "Resultado del partido": [
+          {
+            "name": "1",
+            "price": 2.35,
+            "handicap": 0.0
+          },
+          {
+            "name": "X",
+            "price": 3.4,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 3.0,
+            "handicap": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "96495849",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "Serie A",
+      "name": "Genoa CFC - Udinese Calcio",
+      "start_time": 1797786000000,
+      "url": "https://www.betano.co/cuotas-de-partido/genoa-cfc-udinese-calcio/96495849/",
+      "markets": {
+        "Resultado del partido": [
+          {
+            "name": "1",
+            "price": 2.3,
+            "handicap": 0.0
+          },
+          {
+            "name": "X",
+            "price": 3.05,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 3.45,
+            "handicap": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "96495813",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "Serie A",
+      "name": "Atalanta - SSC Napoli",
+      "start_time": 1797795900000,
+      "url": "https://www.betano.co/cuotas-de-partido/atalanta-ssc-napoli/96495813/",
+      "markets": {
+        "Resultado del partido": [
+          {
+            "name": "1",
+            "price": 2.47,
+            "handicap": 0.0
+          },
+          {
+            "name": "X",
+            "price": 3.85,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 2.6,
+            "handicap": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "96495905",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "Serie A",
+      "name": "Cagliari Calcio - Genoa CFC",
+      "start_time": 1798889400000,
+      "url": "https://www.betano.co/cuotas-de-partido/cagliari-calcio-genoa-cfc/96495905/",
+      "markets": {
+        "Resultado del partido": [
+          {
+            "name": "1",
+            "price": 2.77,
+            "handicap": 0.0
+          },
+          {
+            "name": "X",
+            "price": 3.1,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 2.72,
+            "handicap": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "96495795",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "Serie A",
+      "name": "AC Fiorentina - SS Lazio",
+      "start_time": 1798898400000,
+      "url": "https://www.betano.co/cuotas-de-partido/ac-fiorentina-ss-lazio/96495795/",
+      "markets": {
+        "Resultado del partido": [
+          {
+            "name": "1",
+            "price": 2.72,
+            "handicap": 0.0
+          },
+          {
+            "name": "X",
+            "price": 3.55,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 2.5,
+            "handicap": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "96496105",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "Serie A",
+      "name": "Torino FC - Venezia FC",
+      "start_time": 1798898400000,
+      "url": "https://www.betano.co/cuotas-de-partido/torino-fc-venezia-fc/96496105/",
+      "markets": {
+        "Resultado del partido": [
+          {
+            "name": "1",
+            "price": 2.37,
+            "handicap": 0.0
+          },
+          {
+            "name": "X",
+            "price": 3.35,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 3.05,
+            "handicap": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "96495770",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "Serie A",
+      "name": "AS Roma - Frosinone",
+      "start_time": 1798909200000,
+      "url": "https://www.betano.co/cuotas-de-partido/as-roma-frosinone/96495770/",
+      "markets": {
+        "Resultado del partido": [
+          {
+            "name": "1",
+            "price": 1.38,
+            "handicap": 0.0
+          },
+          {
+            "name": "X",
+            "price": 5.8,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 6.4,
+            "handicap": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "96496058",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "Serie A",
+      "name": "AC Monza - AC Milan",
+      "start_time": 1798919100000,
+      "url": "https://www.betano.co/cuotas-de-partido/ac-monza-ac-milan/96496058/",
+      "markets": {
+        "Resultado del partido": [
+          {
+            "name": "1",
+            "price": 4.8,
+            "handicap": 0.0
+          },
+          {
+            "name": "X",
+            "price": 3.75,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 1.75,
+            "handicap": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "96495888",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "Serie A",
+      "name": "Inter de Milán - US Sassuolo Calcio",
+      "start_time": 1798975800000,
+      "url": "https://www.betano.co/cuotas-de-partido/inter-de-milan-us-sassuolo-calcio/96495888/",
+      "markets": {
+        "Resultado del partido": [
+          {
+            "name": "1",
+            "price": 1.24,
+            "handicap": 0.0
+          },
+          {
+            "name": "X",
+            "price": 6.8,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 10.5,
+            "handicap": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "96495957",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "Serie A",
+      "name": "Como 1907 - US Lecce",
+      "start_time": 1798984800000,
+      "url": "https://www.betano.co/cuotas-de-partido/como-1907-us-lecce/96495957/",
+      "markets": {
+        "Resultado del partido": [
+          {
+            "name": "1",
+            "price": 1.31,
+            "handicap": 0.0
+          },
+          {
+            "name": "X",
+            "price": 5.6,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 9.25,
+            "handicap": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "96496137",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "Serie A",
+      "name": "Udinese Calcio - Atalanta",
+      "start_time": 1798984800000,
+      "url": "https://www.betano.co/cuotas-de-partido/udinese-calcio-atalanta/96496137/",
+      "markets": {
+        "Resultado del partido": [
+          {
+            "name": "1",
+            "price": 3.3,
+            "handicap": 0.0
+          },
+          {
+            "name": "X",
+            "price": 3.7,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 2.1,
+            "handicap": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "96496174",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "Serie A",
+      "name": "Parma Calcio 1913 - SSC Napoli",
+      "start_time": 1798995600000,
+      "url": "https://www.betano.co/cuotas-de-partido/parma-calcio-1913-ssc-napoli/96496174/",
+      "markets": {
+        "Resultado del partido": [
+          {
+            "name": "1",
+            "price": 7.3,
+            "handicap": 0.0
+          },
+          {
+            "name": "X",
+            "price": 4.9,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 1.42,
+            "handicap": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "96496175",
+      "sport": "futbol",
+      "tier": "primaria",
+      "market_focus": "corners_remates_goles",
+      "league": "Serie A",
+      "name": "Bologna FC - Juventus FC",
+      "start_time": 1799005500000,
+      "url": "https://www.betano.co/cuotas-de-partido/bologna-fc-juventus-fc/96496175/",
+      "markets": {
+        "Resultado del partido": [
+          {
+            "name": "1",
+            "price": 3.55,
+            "handicap": 0.0
+          },
+          {
+            "name": "X",
+            "price": 3.3,
+            "handicap": 0.0
+          },
+          {
+            "name": "2",
+            "price": 2.15,
+            "handicap": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "96730169",
+      "sport": "baloncesto",
+      "tier": "general",
+      "market_focus": "estadistico",
+      "league": "NBA",
+      "name": "Charlotte Hornets - Portland Trail Blazers",
+      "start_time": 1797721200000,
+      "url": "https://www.betano.co/cuotas-de-partido/charlotte-hornets-portland-trail-blazers/96730169/",
+      "markets": {
+        "Ganador": [
+          {
+            "name": "Charlotte Hornets",
+            "price": 2.37,
+            "handicap": 0.0
+          },
+          {
+            "name": "Portland Trail Blazers",
+            "price": 1.6,
+            "handicap": 0.0
+          }
+        ],
+        "Hándicap": [
+          {
+            "name": "Charlotte Hornets +3.5",
+            "price": 1.95,
+            "handicap": 3.5
+          },
+          {
+            "name": "Portland Trail Blazers -3.5",
+            "price": 1.85,
+            "handicap": -3.5
+          }
+        ],
+        "Total de Puntos": [
+          {
+            "name": "Más de 213.5",
+            "price": 1.91,
+            "handicap": 213.5
+          },
+          {
+            "name": "Menos 213.5",
+            "price": 1.9,
+            "handicap": 213.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "96730159",
+      "sport": "baloncesto",
+      "tier": "general",
+      "market_focus": "estadistico",
+      "league": "NBA",
+      "name": "Atlanta Hawks - Orlando Magic",
+      "start_time": 1797724800000,
+      "url": "https://www.betano.co/cuotas-de-partido/atlanta-hawks-orlando-magic/96730159/",
+      "markets": {
+        "Ganador": [
+          {
+            "name": "Atlanta Hawks",
+            "price": 1.53,
+            "handicap": 0.0
+          },
+          {
+            "name": "Orlando Magic",
+            "price": 2.57,
+            "handicap": 0.0
+          }
+        ],
+        "Hándicap": [
+          {
+            "name": "Atlanta Hawks -4.5",
+            "price": 1.91,
+            "handicap": -4.5
+          },
+          {
+            "name": "Orlando Magic +4.5",
+            "price": 1.9,
+            "handicap": 4.5
+          }
+        ],
+        "Total de Puntos": [
+          {
+            "name": "Más de 215.5",
+            "price": 1.88,
+            "handicap": 215.5
+          },
+          {
+            "name": "Menos 215.5",
+            "price": 1.93,
+            "handicap": 215.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "96755516",
+      "sport": "baloncesto",
+      "tier": "general",
+      "market_focus": "estadistico",
+      "league": "NBA",
+      "name": "Dallas Mavericks - Chicago Bulls",
+      "start_time": 1797728400000,
+      "url": "https://www.betano.co/cuotas-de-partido/dallas-mavericks-chicago-bulls/96755516/",
+      "markets": {
+        "Ganador": [
+          {
+            "name": "Dallas Mavericks",
+            "price": 1.38,
+            "handicap": 0.0
+          },
+          {
+            "name": "Chicago Bulls",
+            "price": 3.15,
+            "handicap": 0.0
+          }
+        ],
+        "Hándicap": [
+          {
+            "name": "Dallas Mavericks -6.5",
+            "price": 1.9,
+            "handicap": -6.5
+          },
+          {
+            "name": "Chicago Bulls +6.5",
+            "price": 1.91,
+            "handicap": 6.5
+          }
+        ],
+        "Total de Puntos": [
+          {
+            "name": "Más de 227.5",
+            "price": 1.93,
+            "handicap": 227.5
+          },
+          {
+            "name": "Menos 227.5",
+            "price": 1.87,
+            "handicap": 227.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "96755322",
+      "sport": "baloncesto",
+      "tier": "general",
+      "market_focus": "estadistico",
+      "league": "NBA",
+      "name": "Denver Nuggets - Los Angeles Lakers",
+      "start_time": 1797732000000,
+      "url": "https://www.betano.co/cuotas-de-partido/denver-nuggets-los-angeles-lakers/96755322/",
+      "markets": {
+        "Ganador": [
+          {
+            "name": "Denver Nuggets",
+            "price": 1.45,
+            "handicap": 0.0
+          },
+          {
+            "name": "Los Angeles Lakers",
+            "price": 2.8,
+            "handicap": 0.0
+          }
+        ],
+        "Hándicap": [
+          {
+            "name": "Denver Nuggets -5.5",
+            "price": 1.91,
+            "handicap": -5.5
+          },
+          {
+            "name": "Los Angeles Lakers +5.5",
+            "price": 1.9,
+            "handicap": 5.5
+          }
+        ],
+        "Total de Puntos": [
+          {
+            "name": "Más de 232.5",
+            "price": 1.87,
+            "handicap": 232.5
+          },
+          {
+            "name": "Menos 232.5",
+            "price": 1.93,
+            "handicap": 232.5
+          }
+        ]
+      }
     }
   ]
 }
