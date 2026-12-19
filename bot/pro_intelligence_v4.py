@@ -435,7 +435,7 @@ def filtrar_y_priorizar_candidatos_futbol(candidatos: List[Dict]) -> List[Dict]:
                 mejores_por_partido[partido_key] = (prioridad, edge, cand)
 
     return [item[2] for item in mejores_por_partido.values()]
-    def validar_dominio_territorio(candidato: Dict) -> Tuple[bool, str]:
+def validar_dominio_territorio(candidato: Dict) -> Tuple[bool, str]:
     """
     Filtro de Dominio y Territorio (Feed Opta / ESPN) para Remates y Esquinas.
     Evita falsas alarmas de equipos que rematan solo en contras aisladas.
@@ -465,7 +465,6 @@ def filtrar_y_priorizar_candidatos_futbol(candidatos: List[Dict]) -> List[Dict]:
         return False, f"Descartado: xG insuficiente ({xg_equipo})"
 
     return True, "OK (Dominio territorial validado)"
-
 
 def detectar_sharp_money(candidato: Dict) -> Tuple[bool, str]:
     """
