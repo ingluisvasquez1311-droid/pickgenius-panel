@@ -5,8 +5,6 @@ on:
   schedule:
     - cron: '0 5,13,18,23 * * *' # 00:00, 08:00, 13:00 y 18:00 COT
 
-     # 08:00, 13:00 y 18:00 COT
-
 jobs:
   test-and-sync:
     runs-on: ubuntu-latest
@@ -29,8 +27,10 @@ jobs:
           PYTHONPATH: '.:./bot'
         run: pytest -q
 
-      - name: Actualizar cuotas desde Betano
-        run: python bot/betano_client.py
+      # Deshabilitado en GitHub Actions por geobloqueo HTTP 403 de Betano CO.
+      # Las cuotas reales se actualizan automáticamente desde PC local (actualizar_betano.bat).
+      # - name: Actualizar cuotas desde Betano
+      #   run: python bot/betano_client.py
 
       - name: Ejecutar Motor Pro F9 + Auditor Estratégico IA
         env:
