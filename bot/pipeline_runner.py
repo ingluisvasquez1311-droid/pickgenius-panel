@@ -116,6 +116,12 @@ def enviar_tarjeta_decision_telegram(candidato: dict, auditoria: dict, stake_fin
     linea_tier = f"\n• 🏷️ Jerarquía: <i>{motivo_merc}</i>" if motivo_merc else ""
     alerta_sharp = str(candidato.get("alerta_sharp", "")).strip()
     linea_sharp = f"\n• <b>{alerta_sharp}</b>" if alerta_sharp else ""
+    proy_vol = candidato.get("proyeccion_volumen") or {}
+    linea_vol = (
+        f"\n• 📊 Betano ({proy_vol['prioridad_betano']}): <i>{proy_vol['sugerencia_betano']}</i>"
+        if proy_vol.get("sugerencia_betano") else ""
+    )
+
 
     # Bloque opcional de lesiones clave (Escudo Anti-Lesiones F9)
     lesiones = candidato.get("lesiones") or {}
