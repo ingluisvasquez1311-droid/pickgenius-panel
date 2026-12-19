@@ -1,6 +1,8 @@
 import hashlib
 import json
 import os
+import re
+import unicodedata
 import requests
 from pro_intelligence_v4 import (
     APPS_SCRIPT_WEBHOOK, SYNC_API_KEY,
@@ -11,11 +13,30 @@ try:
     from proyeccion_volumen import proyectar_volumen_partido
 except ImportError:
     from bot.proyeccion_volumen import proyectar_volumen_partido
-    
+
 try:
     from strategic_auditor import auditar_con_ia, LIGAS_SIN_OPTA
 except ImportError:
     from bot.strategic_auditor import auditar_con_ia, LIGAS_SIN_OPTA
+
+try:
+    from auditor_corners import evaluar_mercado_corners
+except ImportError:
+    try:
+        from bot.auditor_corners import evaluar_mercado_corners
+    except ImportError:
+        evaluar_mercado_corners = None
+
+
+def normalizar_partido(texto: str) -> str:
+    """Normaliza nombres de partidos para cruzar Sheets ('A vs B') con Betano ('A - B')."""
+    if not texto:
+        return ""
+    s = unicodedata.normalize("NFKD", str(texto))
+    s = "".join(c for c in s if not unicodedata.combining(c)).lower()
+    s = re.sub(r"\bvs\.?\b|\bv\.?\b| - |–|—", " vs ", s)
+    s = re.sub(r"[^a-z0-9\s]", " ", s)
+    return re.sub(r"\s+", " ", s).strip()
 
 
 def marca_partido(partido: str) -> str:
@@ -24,7 +45,7 @@ def marca_partido(partido: str) -> str:
 
 
 def cargar_mapa_f9(ruta_json: str = "cuotas-24h.json") -> dict:
-    """Carga metricas_f9 y lesiones desde cuotas-24h.json indexadas por partido."""
+    """Carga datos de Betano CO (events) y/o métricas F9 legacy (eventos) indexados por partido."""
     posibles_rutas = [ruta_json, os.path.join("..", ruta_json)]
     for ruta in posibles_rutas:
         if os.path.exists(ruta):
@@ -32,25 +53,84 @@ def cargar_mapa_f9(ruta_json: str = "cuotas-24h.json") -> dict:
                 with open(ruta, "r", encoding="utf-8") as f:
                     data = json.load(f)
                 mapa = {}
+
+                # 1. Formato legacy (ESPN / F9 anterior)
                 for ev in data.get("eventos", []):
-                    partido = str(ev.get("partido", "")).strip().lower()
-                    if partido:
-                        mapa[partido] = {
+                    partido_raw = str(ev.get("partido", "")).strip()
+                    clave = normalizar_partido(partido_raw)
+                    if clave:
+                        mapa[clave] = {
                             "metricas_f9": ev.get("metricas_f9"),
                             "lesiones": ev.get("lesiones"),
                             "stats": ev.get("stats"),
+                            "betano_markets": ev.get("markets", {}),
+                            "tier": ev.get("tier"),
+                            "market_focus": ev.get("market_focus"),
                         }
+
+                # 2. Formato nuevo de Betano CO (bot/betano_client.py)
+                for ev in data.get("events", []):
+                    partido_raw = str(ev.get("name", "")).strip()
+                    clave = normalizar_partido(partido_raw)
+                    if clave:
+                        actual = mapa.get(clave, {})
+                        actual.update({
+                            "betano_id": ev.get("id"),
+                            "betano_sport": ev.get("sport"),
+                            "betano_league": ev.get("league"),
+                            "tier": ev.get("tier", actual.get("tier")),
+                            "market_focus": ev.get("market_focus", actual.get("market_focus")),
+                            "betano_markets": ev.get("markets", {}),
+                            "betano_url": ev.get("url", ""),
+                        })
+                        mapa[clave] = actual
+
                 return mapa
             except Exception as exc:
                 print(f"⚠️ No se pudo leer {ruta}: {exc}")
     return {}
 
 
+def aplicar_candado_corners(candidato: dict) -> tuple[bool, str]:
+    """
+    Aplica el filtro de seguridad en mercados de córners:
+    - Bloquea córners en ligas secundarias (solo goles).
+    - Valida líneas con auditor_corners.py (evita Overs inflados, favorece Unders 12.5/13.5).
+    """
+    mercado = str(candidato.get("mercado", "")).lower()
+    es_corner = any(k in mercado for k in ("córner", "corner", "esquina"))
+    if not es_corner:
+        return True, ""
+
+    # Bloqueo por jerarquía de Betano (ligas secundarias como Aruba/Curazao -> solo goles)
+    if candidato.get("tier") == "secundaria" or candidato.get("market_focus") == "goles":
+        return False, "Candado Betano: liga secundaria reservada exclusivamente para mercado de goles."
+
+    if evaluar_mercado_corners is None:
+        return True, ""
+
+    try:
+        resultado = evaluar_mercado_corners(candidato)
+        if isinstance(resultado, dict):
+            aprobado = resultado.get("aprobado", True)
+            motivo = str(resultado.get("motivo", "")).strip()
+            sugerencia = str(resultado.get("sugerencia", "")).strip()
+            if sugerencia:
+                candidato["nota_corners"] = sugerencia
+            elif motivo:
+                candidato["nota_corners"] = motivo
+            return bool(aprobado), motivo or "Bloqueado por Auditor de Córners (línea inflada o riesgo alto)."
+    except Exception as exc:
+        print(f"⚠️ Error ejecutando auditor_corners en {candidato.get('partido')}: {exc}")
+
+    return True, ""
+
+
 def prioridad_mercado_score(candidato: dict) -> int:
     """Ordena candidatos por prioridad táctica antes de consumir el cupo libre diario."""
     liga = str(candidato.get("liga", "")).lower()
     mercado = str(candidato.get("mercado", "")).lower()
-    es_sin_opta = any(x in liga for x in LIGAS_SIN_OPTA)
+    es_sin_opta = any(x in liga for x in LIGAS_SIN_OPTA) or candidato.get("tier") == "secundaria"
 
     if not es_sin_opta and any(k in mercado for k in ("remate", "tiro")):
         return 100
@@ -64,7 +144,7 @@ def prioridad_mercado_score(candidato: dict) -> int:
         return 80
     if any(k in mercado for k in ("puntos", "total de puntos", "carreras", "juegos")):
         return 75
-    if es_sin_opta and any(k in mercado for k in ("gol", "ambos", "btts", "córner", "corner")):
+    if es_sin_opta and any(k in mercado for k in ("gol", "ambos", "btts")):
         return 70
     return 50
 
@@ -122,6 +202,8 @@ def enviar_tarjeta_decision_telegram(candidato: dict, auditoria: dict, stake_fin
         if proy_vol.get("sugerencia_betano") else ""
     )
 
+    nota_corners = str(candidato.get("nota_corners", "")).strip()
+    linea_corners = f"\n• 🛡️ Auditor Córners: <i>{nota_corners}</i>" if nota_corners else ""
 
     # Bloque opcional de lesiones clave (Escudo Anti-Lesiones F9)
     lesiones = candidato.get("lesiones") or {}
@@ -138,8 +220,7 @@ def enviar_tarjeta_decision_telegram(candidato: dict, auditoria: dict, stake_fin
         f"• Mercado: <code>{candidato.get('mercado')}</code>\n"
         f"• Cuota: <code>{candidato.get('cuota')}</code> | Edge: <b>+{edge_pct:.1f}%</b>\n"
         f"• Stake Auditado: <b>${stake_final_cop:,} COP</b> | Riesgo: {badge_riesgo} <b>{riesgo}</b>"
-             f"{linea_tier}{linea_sharp}{linea_vol}{linea_alt}{linea_bajas}\n\n"
-    
+        f"{linea_tier}{linea_sharp}{linea_vol}{linea_corners}{linea_alt}{linea_bajas}\n\n"
         f"📋 <b>Razonamiento IA:</b>\n<i>{auditoria.get('razonamiento', '')}</i>"
     )
 
@@ -237,18 +318,24 @@ def ejecutar_pipeline_pro():
 
     candidatos_raw = cand_resp.get("candidatos", [])
 
-    # Enriquecer primero con métricas reales y lesiones de ESPN (Fase 9)
+    # Enriquecer con cuotas reales de Betano CO + métricas F9 y lesiones
     for c in candidatos_raw:
-        clave_partido = str(c.get("partido", "")).strip().lower()
+        clave_partido = normalizar_partido(c.get("partido", ""))
         extra_f9 = mapa_f9.get(clave_partido) or {}
         if extra_f9.get("metricas_f9"):
             c["metricas_f9"] = extra_f9["metricas_f9"]
         if extra_f9.get("lesiones"):
             c["lesiones"] = extra_f9["lesiones"]
+        if extra_f9.get("betano_markets"):
+            c["betano_markets"] = extra_f9["betano_markets"]
+        if extra_f9.get("tier"):
+            c["tier"] = extra_f9["tier"]
+        if extra_f9.get("market_focus"):
+            c["market_focus"] = extra_f9["market_focus"]
+
         proy_vol = proyectar_volumen_partido(c)
         if proy_vol:
             c["proyeccion_volumen"] = proy_vol
-            
 
     # Aplicar filtros unificados v4 (Jerarquía de ligas/mercados + Dominio + Sharp Money)
     candidatos = aplicar_filtros_futbol_v4(candidatos_raw)
@@ -270,6 +357,19 @@ def ejecutar_pipeline_pro():
 
     enviados_tg = 0
     for c in candidatos:
+        # Candado previo de Córners (Betano CO + modo Under de seguridad)
+        pasa_corners, motivo_corners = aplicar_candado_corners(c)
+        if not pasa_corners:
+            requests.post(APPS_SCRIPT_WEBHOOK, json={
+                "source": "github_pickgenius",
+                "api_key": SYNC_API_KEY,
+                "action": "marcar_candidato",
+                "fila": c["fila"],
+                "estado": "Rechazado",
+                "motivo": motivo_corners
+            }, timeout=20)
+            continue
+
         res = evaluar_candidato_pro(c, reglas, payload)
 
         if res.get("aprobado"):
@@ -349,7 +449,7 @@ def ejecutar_pipeline_pro():
 
     print(
         f"Pipeline Pro F9 OK | Candidatos raw: {len(candidatos_raw)} | "
-        f"Post-Filtro v4: {len(candidatos)} | Métricas F9 cargadas: {len(mapa_f9)} | "
+        f"Post-Filtro v4: {len(candidatos)} | Eventos Betano/F9 cargados: {len(mapa_f9)} | "
         f"Tarjetas IA enviadas: {enviados_tg} | Calibración N={cal['n']} | Buckets={len(cal['buckets'])}"
     )
 
