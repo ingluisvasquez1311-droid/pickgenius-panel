@@ -20,7 +20,7 @@ jobs:
           python-version: '3.11'
 
       - name: Instalar dependencias
-       run: |
+        run: |
           python -m pip install --upgrade pip
           pip install requests pytest curl_cffi
 
