@@ -7,7 +7,11 @@ from pro_intelligence_v4 import (
     obtener_contexto_v4, evaluar_candidato_pro,
     aplicar_filtros_futbol_v4
 )
-
+try:
+    from proyeccion_volumen import proyectar_volumen_partido
+except ImportError:
+    from bot.proyeccion_volumen import proyectar_volumen_partido
+    
 try:
     from strategic_auditor import auditar_con_ia, LIGAS_SIN_OPTA
 except ImportError:
