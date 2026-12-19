@@ -1,8 +1,8 @@
 {
-  "actualizado_utc": "2026-12-19T05:31:52Z",
-  "actualizado_cot": "2026-12-19 00:31:52 COT",
+  "actualizado_utc": "2026-12-19T05:54:00Z",
+  "actualizado_cot": "2026-12-19 00:54:00 COT",
   "version_extractor": "v5.5-F10",
-  "total_eventos": 191,
+  "total_eventos": 189,
   "eventos_con_metricas_f9": 76,
   "eventos_con_volumen_futbol": 26,
   "eventos_con_cuotas_betplay": 0,
@@ -11,101 +11,9 @@
     "Baloncesto": 18,
     "Fútbol Americano": 2,
     "Hockey": 9,
-    "Fútbol": 162
+    "Fútbol": 160
   },
   "eventos": [
-    {
-      "id": "401877492",
-      "inicio_utc": "2026-12-19T05:30:00Z",
-      "deporte": "Fútbol",
-      "liga": "Regular Season",
-      "partido": "Avispa Fukuoka vs Shimizu S-Pulse",
-      "nivel_cobertura": "ESTANDAR",
-      "visual": {
-        "logo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/7107.png",
-        "logo_visita": "https://a.espncdn.com/i/teamlogos/soccer/500/7104.png",
-        "color_local": "#000000",
-        "color_visita": "#ed561d"
-      },
-      "stats": {
-        "local": {
-          "All Splits": "2-2-15"
-        },
-        "visita": {
-          "All Splits": "6-4-9"
-        }
-      },
-      "metricas_f9": null,
-      "lesiones": null,
-      "mercados": [
-        {
-          "tipo": "Total de Goles",
-          "opciones": [
-            {
-              "label": "Más de 1.5",
-              "linea": 1.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Menos de 1.5",
-              "linea": 1.5,
-              "cuota": 1.9
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "401877497",
-      "inicio_utc": "2026-12-19T05:30:00Z",
-      "deporte": "Fútbol",
-      "liga": "Regular Season",
-      "partido": "V-Varen Nagasaki vs Urawa Red Diamonds",
-      "nivel_cobertura": "ESTANDAR",
-      "visual": {
-        "logo_local": "https://a.espncdn.com/i/teamlogos/soccer/500/19001.png",
-        "logo_visita": "https://a.espncdn.com/i/teamlogos/soccer/500/3385.png",
-        "color_local": "#000000",
-        "color_visita": "#e5370b"
-      },
-      "stats": {
-        "local": {
-          "All Splits": "3-6-10"
-        },
-        "visita": {
-          "All Splits": "7-3-9"
-        }
-      },
-      "metricas_f9": null,
-      "lesiones": null,
-      "mercados": [
-        {
-          "tipo": "Total de Goles",
-          "opciones": [
-            {
-              "label": "Más de 2.5",
-              "linea": 2.5,
-              "cuota": 1.9
-            },
-            {
-              "label": "Menos de 2.5",
-              "linea": 2.5,
-              "cuota": 1.9
-            }
-          ]
-        },
-        {
-          "tipo": "Total de Goles Alternativo",
-          "opciones": [
-            {
-              "label": "Más de 2.0",
-              "linea": 2.0,
-              "cuota": 1.55
-            }
-          ]
-        }
-      ]
-    },
     {
       "id": "401913220",
       "inicio_utc": "2026-12-19T05:55:00Z",
@@ -6588,7 +6496,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 3.85
+              "cuota": 3.75
             }
           ]
         },
@@ -12329,7 +12237,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 3.4
+              "cuota": 3.45
             }
           ]
         },
@@ -12752,7 +12660,7 @@
             {
               "label": "Empate",
               "linea": null,
-              "cuota": 9.0
+              "cuota": 9.5
             }
           ]
         },
@@ -13545,13 +13453,13 @@
           "tipo": "Total de Puntos",
           "opciones": [
             {
-              "label": "Más de 142.5",
-              "linea": 142.5,
+              "label": "Más de 141.5",
+              "linea": 141.5,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 142.5",
-              "linea": 142.5,
+              "label": "Menos de 141.5",
+              "linea": 141.5,
               "cuota": 1.9
             }
           ]
@@ -13560,13 +13468,13 @@
           "tipo": "Total de Puntos Alternativo Seguro",
           "opciones": [
             {
-              "label": "Más de 138.0",
-              "linea": 138.0,
+              "label": "Más de 137.0",
+              "linea": 137.0,
               "cuota": 1.58
             },
             {
-              "label": "Menos de 147.0",
-              "linea": 147.0,
+              "label": "Menos de 146.0",
+              "linea": 146.0,
               "cuota": 1.58
             }
           ]
@@ -13605,13 +13513,13 @@
           "tipo": "Puntos Equipo Local (Wake Forest Demon Deacons)",
           "opciones": [
             {
-              "label": "Más de 68.0",
-              "linea": 68.0,
+              "label": "Más de 67.5",
+              "linea": 67.5,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 68.0",
-              "linea": 68.0,
+              "label": "Menos de 67.5",
+              "linea": 67.5,
               "cuota": 1.88
             }
           ]
@@ -13620,13 +13528,13 @@
           "tipo": "Puntos Equipo Visita (West Virginia Mountaineers)",
           "opciones": [
             {
-              "label": "Más de 74.5",
-              "linea": 74.5,
+              "label": "Más de 74.0",
+              "linea": 74.0,
               "cuota": 1.88
             },
             {
-              "label": "Menos de 74.5",
-              "linea": 74.5,
+              "label": "Menos de 74.0",
+              "linea": 74.0,
               "cuota": 1.88
             }
           ]
@@ -13635,13 +13543,13 @@
           "tipo": "Total de Puntos 1.ª Mitad",
           "opciones": [
             {
-              "label": "Más de 70.5",
-              "linea": 70.5,
+              "label": "Más de 70.0",
+              "linea": 70.0,
               "cuota": 1.9
             },
             {
-              "label": "Menos de 70.5",
-              "linea": 70.5,
+              "label": "Menos de 70.0",
+              "linea": 70.0,
               "cuota": 1.9
             }
           ]
