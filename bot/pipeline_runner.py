@@ -138,7 +138,8 @@ def enviar_tarjeta_decision_telegram(candidato: dict, auditoria: dict, stake_fin
         f"• Mercado: <code>{candidato.get('mercado')}</code>\n"
         f"• Cuota: <code>{candidato.get('cuota')}</code> | Edge: <b>+{edge_pct:.1f}%</b>\n"
         f"• Stake Auditado: <b>${stake_final_cop:,} COP</b> | Riesgo: {badge_riesgo} <b>{riesgo}</b>"
-        f"{linea_tier}{linea_sharp}{linea_alt}{linea_bajas}\n\n"
+             f"{linea_tier}{linea_sharp}{linea_vol}{linea_alt}{linea_bajas}\n\n"
+    
         f"📋 <b>Razonamiento IA:</b>\n<i>{auditoria.get('razonamiento', '')}</i>"
     )
 
