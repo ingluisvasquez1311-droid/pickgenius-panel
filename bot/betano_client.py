@@ -1,24 +1,56 @@
 import json
-import random
 import time
-from datetime import datetime, timezone, timedelta
-from typing import Dict, List, Optional
+import unicodedata
+from datetime import datetime, timezone
 from curl_cffi import requests
 
-COT = timezone(timedelta(hours=-5))
+BETANO_ENDPOINTS = [
+    # --- FÚTBOL ABIERTO (Todas las ligas primarias y secundarias activas) ---
+    ("futbol", "https://www.betano.co/api/sport/futbol/proximos-partidos/"),
+    ("futbol", "https://www.betano.co/api/sport/futbol/partidos-de-hoy/"),
+    # Respaldo directo de ligas primarias
+    ("futbol", "https://www.betano.co/api/sport/futbol/inglaterra/premier-league/1/"),
+    ("futbol", "https://www.betano.co/api/sport/futbol/espana/laliga/5/"),
+    ("futbol", "https://www.betano.co/api/sport/futbol/alemania/bundesliga/216/"),
+    ("futbol", "https://www.betano.co/api/sport/futbol/italia/serie-a/1635/"),
 
-# Rutas principales de ligas Tier-1 y ligas de volumen en Betano Colombia
-BETANO_LEAGUES = {
-    "premier_league": "https://www.betano.co/api/sport/futbol/inglaterra/premier-league/1/",
-    "championship": "https://www.betano.co/api/sport/futbol/inglaterra/championship/2/",
-    "laliga": "https://www.betano.co/api/sport/futbol/espana/laliga/5/",
-    "bundesliga": "https://www.betano.co/api/sport/futbol/alemania/bundesliga/216/",
-    "serie_a": "https://www.betano.co/api/sport/futbol/italia/serie-a/1635/",
-    "eredivisie": "https://www.betano.co/api/sport/futbol/paises-bajos/eredivisie/215/",
-    "belgica": "https://www.betano.co/api/sport/futbol/belgica/first-division-a/1697/",
-    "nba": "https://www.betano.co/api/sport/baloncesto/ee-uu/nba/441g/",
-    "nhl": "https://www.betano.co/api/sport/hockey-sobre-hielo/ee-uu/nhl/10114/",
-}
+    # --- BALONCESTO (NBA + NCAA + Europa) ---
+    ("baloncesto", "https://www.betano.co/api/sport/baloncesto/proximos-partidos/"),
+    ("baloncesto", "https://www.betano.co/api/sport/baloncesto/ee-uu/nba/441g/"),
+
+    # --- HOCKEY SOBRE HIELO (NHL + otras ligas) ---
+    ("nhl", "https://www.betano.co/api/sport/hockey-sobre-hielo/proximos-partidos/"),
+    ("nhl", "https://www.betano.co/api/sport/hockey-sobre-hielo/ee-uu/nhl/10114/"),
+
+    # --- FÚTBOL AMERICANO (NFL + NCAAF) ---
+    ("nfl", "https://www.betano.co/api/sport/futbol-americano/proximos-partidos/"),
+
+    # --- TENIS (ATP, WTA, Challengers) ---
+    ("tenis", "https://www.betano.co/api/sport/tenis/proximos-partidos/"),
+
+    # --- BÉISBOL (MLB y ligas invernales) ---
+    ("beisbol", "https://www.betano.co/api/sport/beisbol/proximos-partidos/"),
+]
+
+# Palabras clave para clasificar ligas de fútbol
+LIGAS_PRIMARIAS_KW = [
+    "premier league", "laliga", "la liga", "bundesliga", "serie a", "ligue 1",
+    "champions league", "europa league", "conference league",
+    "brasileirao", "serie a brasil", "liga mx", "mls", "eredivisie",
+    "liga profesional", "primera division argentina", "liga betplay",
+    "primera a colombia", "primeira liga", "libertadores", "sudamericana",
+]
+
+LIGAS_SECUNDARIAS_GOLES_KW = [
+    "aruba", "curazao", "curacao", "bonaire", "surinam", "jamaica",
+    "trinidad", "haiti", "nicaragua", "el salvador", "guatemala",
+    "honduras", "costa rica", "panama", "bolivia", "venezuela",
+    "islandia", "islas feroe", "estonia", "letonia", "lituania",
+    "gibraltar", "andorra", "san marino", "luxemburgo", "gales",
+    "irlanda del norte", "australia", "nueva zelanda", "singapur",
+    "hong kong", "filipinas", "camboya", "indonesia", "malasia",
+    "oberliga", "regionalliga", "u19", "u20", "u21", "u23", "femenino", "women",
+]
 
 HEADERS = {
     "Accept": "application/json, text/plain, */*",
@@ -28,104 +60,123 @@ HEADERS = {
 }
 
 
-class BetanoClient:
-    def __init__(self, timeout: int = 20):
-        self.timeout = timeout
-        self.session = requests.Session(impersonate="chrome120")
-        self.session.headers.update(HEADERS)
+def normalizar_texto(texto):
+    if not texto:
+        return ""
+    texto = unicodedata.normalize("NFKD", str(texto))
+    return "".join(c for c in texto if not unicodedata.combining(c)).lower().strip()
 
-    def _get_json(self, url: str) -> Optional[dict]:
-        """Petición con jitter natural para evitar rate-limit."""
-        time.sleep(random.uniform(1.5, 3.5))
-        try:
-            resp = self.session.get(url, timeout=self.timeout)
-            if resp.status_code == 200:
-                return resp.json()
-            print(f"[Betano] HTTP {resp.status_code} en {url}")
-            return None
-        except Exception as e:
-            print(f"[Betano] Error consultando {url}: {e}")
-            return None
 
-    def fetch_league_events(self, league_key: str) -> List[Dict]:
-        url = BETANO_LEAGUES.get(league_key)
-        if not url:
-            return []
+def clasificar_liga_futbol(league_name, url_evento=""):
+    ref = f"{normalizar_texto(league_name)} {normalizar_texto(url_evento)}"
 
-        payload = self._get_json(url)
-        if not payload:
-            return []
+    for kw in LIGAS_PRIMARIAS_KW:
+        if kw in ref:
+            return "primaria", "corners_remates_goles"
 
-        eventos_limpios = []
-        blocks = payload.get("data", {}).get("blocks", [])
-        for block in blocks:
-            for ev in block.get("events", []):
-                start_ts = ev.get("startTime", 0) / 1000
-                dt_cot = datetime.fromtimestamp(start_ts, tz=COT).strftime("%Y-%m-%d %H:%M COT")
+    for kw in LIGAS_SECUNDARIAS_GOLES_KW:
+        if kw in ref:
+            return "secundaria", "goles"
 
-                mercados = self._extract_markets(ev.get("markets", []))
-                eventos_limpios.append({
-                    "event_id": ev.get("id"),
-                    "liga": league_key,
-                    "partido": ev.get("name"),
-                    "hora_cot": dt_cot,
-                    "url_evento": f"https://www.betano.co{ev.get('url', '')}",
-                    "mercados": mercados,
-                    "fuente": "BETANO_CO_REAL",
-                })
-        return eventos_limpios
+    # Cualquier otra liga abierta de fútbol entra como secundaria enfocada en goles
+    return "secundaria", "goles"
 
-    def fetch_event_detail(self, event_url_path: str) -> List[Dict]:
-        """Consulta mercados secundarios (Córners, Remates, Rebotes) de un evento específico."""
-        api_url = f"https://www.betano.co/api{event_url_path}"
-        payload = self._get_json(api_url)
-        if not payload:
-            return []
-        event_data = payload.get("data", {}).get("event", {})
-        return self._extract_markets(event_data.get("markets", []))
 
-    @staticmethod
-    def _extract_markets(raw_markets: List[dict]) -> Dict[str, List[dict]]:
-        """Normaliza mercados clave (Córners, Remates, Goles/Puntos) con sus cuotas reales."""
-        resultado = {"corners": [], "remates": [], "totales": []}
-        for m in raw_markets:
-            nombre = (m.get("name") or "").lower()
-            if "córner" in nombre or "corner" in nombre or "esquina" in nombre:
-                bucket = "corners"
-            elif "remate" in nombre or "tiro" in nombre:
-                bucket = "remates"
-            elif "total" in nombre or "goles" in nombre or "puntos" in nombre:
-                bucket = "totales"
-            else:
+def extraer_eventos_de_bloques(data, deporte):
+    eventos = []
+    bloques = data.get("data", {}).get("blocks", [])
+    for bloque in bloques:
+        for ev in bloque.get("events", []):
+            ev_id = str(ev.get("id", ""))
+            if not ev_id:
                 continue
 
-            for sel in m.get("selections", []):
-                resultado[bucket].append({
-                    "mercado": m.get("name"),
-                    "seleccion": sel.get("name"),
-                    "linea": sel.get("handicap"),
-                    "cuota_betano": sel.get("price"),
-                })
-        return resultado
+            mercados = {}
+            for m in ev.get("markets", []):
+                m_name = m.get("name", "")
+                selecciones = []
+                for s in m.get("selections", []):
+                    selecciones.append({
+                        "name": s.get("name", ""),
+                        "price": s.get("price"),
+                        "handicap": s.get("handicap"),
+                    })
+                if m_name and selecciones:
+                    mercados[m_name] = selecciones
+
+            league_name = ev.get("leagueName", bloque.get("name", ""))
+            ev_url = ev.get("url", "")
+
+            if deporte == "futbol":
+                tier, market_focus = clasificar_liga_futbol(league_name, ev_url)
+            else:
+                tier, market_focus = "general", "estadistico"
+
+            eventos.append({
+                "id": ev_id,
+                "sport": deporte,
+                "tier": tier,
+                "market_focus": market_focus,
+                "league": league_name,
+                "name": ev.get("name", ""),
+                "start_time": ev.get("startTime"),
+                "url": f"https://www.betano.co{ev_url}",
+                "markets": mercados,
+            })
+    return eventos
 
 
-def actualizar_cuotas_betano(ligas: List[str], output_path: str = "cuotas-24h.json") -> dict:
-    client = BetanoClient()
-    data = {
-        "actualizado_cot": datetime.now(COT).strftime("%Y-%m-%d %H:%M COT"),
-        "fuente": "BETANO_CO_REAL",
-        "eventos": [],
+def actualizar_cuotas_betano(output_path="cuotas-24h.json"):
+    eventos_por_id = {}
+    conteo_por_deporte = {}
+    conteo_futbol_tier = {"primaria": 0, "secundaria": 0}
+
+    for deporte, url in BETANO_ENDPOINTS:
+        try:
+            resp = requests.get(
+                url,
+                headers=HEADERS,
+                impersonate="chrome120",
+                timeout=20,
+            )
+            if resp.status_code != 200:
+                print(f"[Betano] HTTP {resp.status_code} en {url}")
+                continue
+
+            data = resp.json()
+            encontrados = extraer_eventos_de_bloques(data, deporte)
+            nuevos = 0
+            for ev in encontrados:
+                if ev["id"] not in eventos_por_id:
+                    eventos_por_id[ev["id"]] = ev
+                    conteo_por_deporte[deporte] = conteo_por_deporte.get(deporte, 0) + 1
+                    if deporte == "futbol":
+                        conteo_futbol_tier[ev["tier"]] = conteo_futbol_tier.get(ev["tier"], 0) + 1
+                    nuevos += 1
+
+            print(f"[Betano] OK ({deporte}) -> +{nuevos} eventos desde {url}")
+            time.sleep(0.8)
+        except Exception as e:
+            print(f"[Betano] Error en {url}: {e}")
+
+    lista_final = list(eventos_por_id.values())
+    payload = {
+        "source": "betano_co",
+        "updated_at": datetime.now(timezone.utc).isoformat(),
+        "total_events": len(lista_final),
+        "by_sport": conteo_por_deporte,
+        "futbol_tiers": conteo_futbol_tier,
+        "events": lista_final,
     }
-    for liga in ligas:
-        eventos = client.fetch_league_events(liga)
-        data["eventos"].extend(eventos)
 
     with open(output_path, "w", encoding="utf-8") as f:
-        json.dump(data, f, ensure_ascii=False, indent=2)
+        json.dump(payload, f, ensure_ascii=False, indent=2)
 
-    print(f"[Betano] Guardados {len(data['eventos'])} eventos en {output_path}")
-    return data
+    print(
+        f"[Betano] Guardados {len(lista_final)} eventos en {output_path} | "
+        f"Deportes: {conteo_por_deporte} | Futbol: {conteo_futbol_tier}"
+    )
 
 
 if __name__ == "__main__":
-    actualizar_cuotas_betano(["premier_league", "laliga", "bundesliga", "serie_a", "nba", "nhl"])
+    actualizar_cuotas_betano()
