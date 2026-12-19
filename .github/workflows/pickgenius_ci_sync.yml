@@ -19,16 +19,18 @@ jobs:
         with:
           python-version: '3.11'
 
-            - name: Instalar dependencias
+          - name: Instalar dependencias
         run: |
           python -m pip install --upgrade pip
           pip install requests pytest curl_cffi
-
 
       - name: Ejecutar pruebas unitarias (Fase 9)
         env:
           PYTHONPATH: '.:./bot'
         run: pytest -q
+
+      - name: Actualizar cuotas desde Betano
+        run: python bot/betano_client.py
 
       - name: Ejecutar Motor Pro F9 + Auditor Estratégico IA
         env:
