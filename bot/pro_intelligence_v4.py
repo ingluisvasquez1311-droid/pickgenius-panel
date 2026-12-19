@@ -320,3 +320,119 @@ def evaluar_candidato_pro(candidato: Dict, reglas: Dict, payload: Dict) -> Dict:
             f"P={p_real*100:.1f}% vs Justa={p_justa*100:.1f}% | Edge {edge*100:+.1f}% | {detalle_kelly}"
         )
     }
+    import unicodedata
+from typing import Dict, List, Tuple
+
+def _normalizar_texto(texto: str) -> str:
+    txt = unicodedata.normalize("NFKD", str(texto or "")).encode("ascii", "ignore").decode("ascii")
+    return txt.lower().strip()
+
+# 1. Ligas Tier-1 de GOLES PUROS (Prioridad 1 directa en goles)
+LIGAS_TIER1_GOLES = (
+    "aruba", "division di honor", "aruban division di honor",
+    "curazao", "curacao", "prome divishon", "sekshon paga",
+)
+
+# 2. Ligas de fútbol con feed de REMATES confirmado en Betano Colombia
+LIGAS_CON_REMATES = (
+    # América con remates
+    "mls", "major league soccer",
+    "brasileirao", "serie a brasil", "brazil", "brasil",
+    "liga profesional", "liga argentina", "argentina", "primera division argentina",
+    "liga mx", "mexico",
+    # Europa Tier-1 / Copas / Championship
+    "premier league", "championship", "efl championship",
+    "laliga", "la liga", "serie a", "bundesliga",
+    "ligue 1", "champions league", "europa league", "eredivisie",
+)
+
+# 3. Ligas sudamericanas SIN remates en Betano (SOLO esquinas y goles)
+LIGAS_SOLO_ESQUINAS_Y_GOLES = (
+    "colombia", "liga betplay", "primera a",
+    "chile", "campeonato nacional", "primera division chile",
+    "ecuador", "ligapro", "liga pro",
+    "peru", "liga 1",
+    "bolivia", "division profesional",
+    "venezuela", "liga futve", "futve",
+)
+
+def clasificar_mercado_futbol(mercado: str) -> str:
+    m = _normalizar_texto(mercado)
+    if any(k in m for k in ("remate", "tiros totales", "disparo", "shot")):
+        return "remates"
+    if any(k in m for k in ("esquina", "corner", "tiros de esquina")):
+        return "esquinas"
+    if any(k in m for k in ("gol", "ambos anotan", "ambos equipos", "btts", "over", "under", "mas de", "menos de")):
+        return "goles"
+    return "otro"
+
+def validar_mercado_por_liga(liga: str, mercado: str) -> Tuple[bool, str, int]:
+    """
+    Valida si el mercado existe en Betano para la liga y devuelve su prioridad
+    (1 = máxima prioridad Tier-1).
+    """
+    l_norm = _normalizar_texto(liga)
+    tipo_mercado = clasificar_mercado_futbol(mercado)
+
+    es_tier1_goles = any(k in l_norm for k in LIGAS_TIER1_GOLES)
+    es_solo_esquinas_goles = (not es_tier1_goles) and any(k in l_norm for k in LIGAS_SOLO_ESQUINAS_Y_GOLES)
+    es_con_remates = (not es_tier1_goles) and (not es_solo_esquinas_goles) and any(k in l_norm for k in LIGAS_CON_REMATES)
+
+    # 1. Aruba y Curazao -> Prioridad 1 directa en Goles
+    if es_tier1_goles:
+        if tipo_mercado == "goles":
+            return True, "OK (Tier-1 Prioridad 1 - Goles Aruba/Curazao)", 1
+        return False, "Bloqueado: Aruba/Curazao operan exclusivamente en mercado de Goles", 99
+
+    # 2. Ligas sudamericanas sin remates (CO, CL, EC, PE, BO, VE)
+    if es_solo_esquinas_goles:
+        if tipo_mercado == "remates":
+            return False, "Bloqueado: liga sin mercado de remates en Betano", 99
+        if tipo_mercado == "esquinas":
+            return True, "OK (Prioridad 1 - Esquinas)", 1
+        if tipo_mercado == "goles":
+            return True, "OK (Prioridad 2 - Goles)", 2
+        return False, "Mercado no prioritario en liga sin remates", 99
+
+    # 3. Ligas con remates confirmados (MLS, Brasil, Argentina, México, Europa Tier-1, Championship)
+    if es_con_remates:
+        if tipo_mercado == "remates":
+            return True, "OK (Tier-1 Prioridad 1 - Remates)", 1
+        if tipo_mercado == "esquinas":
+            return True, "OK (Prioridad 2 - Esquinas)", 2
+        if tipo_mercado == "goles":
+            return True, "OK (Prioridad 3 - Goles fallback)", 3
+        return True, "OK (Otro mercado)", 4
+
+    # 4. Otras ligas (NBA, NHL, NCAA, etc.) pasan sin restricción de fútbol
+    return True, "OK (No fútbol / Otra liga)", 1
+
+def filtrar_y_priorizar_candidatos_futbol(candidatos: List[Dict]) -> List[Dict]:
+    """
+    - Aruba y Curazao: entran con Prioridad 1 exclusiva en Goles.
+    - CO, CL, EC, PE, BO, VE: bloquea remates, prioriza Esquinas > Goles.
+    - MLS, Brasil, Argentina, México y Europa Tier-1/Championship: Remates > Esquinas > Goles.
+    """
+    mejores_por_partido: Dict[str, Tuple[int, float, Dict]] = {}
+
+    for cand in candidatos:
+        liga = cand.get("liga", "")
+        mercado = cand.get("mercado", "")
+        partido_key = _normalizar_texto(cand.get("partido", ""))
+
+        valido, motivo, prioridad = validar_mercado_por_liga(liga, mercado)
+        if not valido:
+            continue
+
+        edge = float(cand.get("edge", 0.0))
+        cand["motivo_mercado"] = motivo
+
+        if partido_key not in mejores_por_partido:
+            mejores_por_partido[partido_key] = (prioridad, edge, cand)
+        else:
+            prio_actual, edge_actual, _ = mejores_por_partido[partido_key]
+            if (prioridad < prio_actual) or (prioridad == prio_actual and edge > edge_actual):
+                mejores_por_partido[partido_key] = (prioridad, edge, cand)
+
+    return [item[2] for item in mejores_por_partido.values()]
+
