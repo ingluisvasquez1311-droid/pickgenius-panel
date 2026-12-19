@@ -3,7 +3,9 @@ name: PickGenius CI & Quant Pipeline
 on:
   workflow_dispatch:
   schedule:
-    - cron: '0 13,18,23 * * *' # 08:00, 13:00 y 18:00 COT
+    - cron: '0 5,13,18,23 * * *' # 00:00, 08:00, 13:00 y 18:00 COT
+
+     # 08:00, 13:00 y 18:00 COT
 
 jobs:
   test-and-sync:
