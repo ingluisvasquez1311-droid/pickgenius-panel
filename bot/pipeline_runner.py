@@ -4,6 +4,11 @@ import os
 import re
 import unicodedata
 import requests
+try:
+    from dobles_builder import armar_dobles_automaticos, enviar_doble_telegram
+except ImportError:
+    from bot.dobles_builder import armar_dobles_automaticos, enviar_doble_telegram
+
 from pro_intelligence_v4 import (
     APPS_SCRIPT_WEBHOOK, SYNC_API_KEY,
     obtener_contexto_v4, evaluar_candidato_pro,
@@ -356,6 +361,7 @@ def ejecutar_pipeline_pro():
     candidatos.sort(key=prioridad_mercado_score, reverse=True)
 
     enviados_tg = 0
+    candidatos_cuota_baja = []
     for c in candidatos:
         # Candado previo de Córners (Betano CO + modo Under de seguridad)
         pasa_corners, motivo_corners = aplicar_candado_corners(c)
@@ -421,6 +427,11 @@ def ejecutar_pipeline_pro():
                         motivo = "Aprobado por IA, pero falló el envío de tarjeta a Telegram."
         else:
             estado_cand, motivo = "Rechazado", res.get("motivo", "No supera filtro cuantitativo")
+            cuota_c = float(c.get("cuota", 0) or 0)
+            if 1.30 <= cuota_c < 1.55 and "cuota" in motivo.lower():
+                c_doble = dict(c)
+                c_doble["prob_real"] = max(0.70, min(0.85, (1.0 / cuota_c) * 1.04))
+                candidatos_cuota_baja.append(c_doble)
 
         requests.post(APPS_SCRIPT_WEBHOOK, json={
             "source": "github_pickgenius",
@@ -430,6 +441,14 @@ def ejecutar_pipeline_pro():
             "estado": estado_cand,
             "motivo": motivo
         }, timeout=20)
+
+    # 1.5 Armador automático de Dobles (máx. 2 selecciones con cuota baja)
+    dobles_enviados = 0
+    if len(candidatos_cuota_baja) >= 2 and int(payload.get("exposicion", {}).get("cupoLibre", 0)) >= 500:
+        for doble in armar_dobles_automaticos(candidatos_cuota_baja, cuota_min_doble=1.80, max_dobles=2):
+            if enviar_doble_telegram(doble, stake_cop=500):
+                dobles_enviados += 1
+        print(f"Dobles automáticos enviados a Telegram: {dobles_enviados}")
 
     # 2. Actualizar Calibracion_Quant (Brier Score + Buckets por rango de cuota)
     hist_resp = requests.get(
