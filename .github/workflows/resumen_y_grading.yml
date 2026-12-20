@@ -1,0 +1,37 @@
+﻿name: PickGenius Auto-Grader, CLV & Resumen 11PM
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Cada 2 horas (Auto-Grader + CLV + Sharp Money)
+    - cron: "15 */2 * * *"
+    # Resumen diario exacto a las 11:00 PM COT (04:00 UTC)
+    - cron: "0 4 * * *"
+
+jobs:
+  operacion_automatica:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Instalar dependencias
+        run: pip install requests
+      - name: Ejecutar Auto-Grader, CLV y Detector Sharp
+        env:
+          APPS_SCRIPT_WEBHOOK: ${{ secrets.APPS_SCRIPT_WEBHOOK }}
+          SYNC_API_KEY: ${{ secrets.SYNC_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python bot/auto_grader.py
+          python bot/clv_tracker.py
+          python -c "from bot.sharp_detector import detectar_caidas_sharp, enviar_alertas_sharp_telegram; a = detectar_caidas_sharp(); print('Sharp:', enviar_alertas_sharp_telegram(a))"
+      - name: Enviar Resumen Diario (11:00 PM COT)
+        if: github.event.schedule == '0 4 * * *'
+        env:
+          APPS_SCRIPT_WEBHOOK: ${{ secrets.APPS_SCRIPT_WEBHOOK }}
+          SYNC_API_KEY: ${{ secrets.SYNC_API_KEY }}
+        run: |
+          python -c "import os, requests; r = requests.post(os.environ['APPS_SCRIPT_WEBHOOK'], json={'source':'github_pickgenius','api_key':os.environ['SYNC_API_KEY'],'action':'reporte_diario'}, timeout=25); print('Resumen 11PM:', r.status_code)"
