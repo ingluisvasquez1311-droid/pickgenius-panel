@@ -394,13 +394,20 @@ def ejecutar_pipeline_pro():
                 estado_cand = "Rechazado_IA"
                 motivo = f"IA ({auditoria.get('riesgo_tactico', 'ALTO')}): {razonamiento}"
             else:
+                PISO_BETANO_COP = 500
+                MAX_PICKS_TANDA = 8
                 factor = float(auditoria.get("factor_stake", 1.0))
-                stake_final = int(round(c["stake_cop"] * factor))
+                stake_calc = int(round(c["stake_cop"] * factor))
+                cupo_actual = int(contexto_banca["cupoLibre"])
 
-                if stake_final <= 0 or stake_final > contexto_banca["cupoLibre"]:
+                if enviados_tg >= MAX_PICKS_TANDA:
+                    estado_cand = "Pendiente"
+                    motivo = f"Tope de tanda alcanzado ({MAX_PICKS_TANDA} picks); queda en cola."
+                elif cupo_actual < PISO_BETANO_COP:
                     estado_cand = "Rechazado_IA"
-                    motivo = f"Stake ajustado inválido (${stake_final:,} COP) o supera cupo libre."
+                    motivo = f"Sin cupo suficiente para el piso Betano (${PISO_BETANO_COP:,} COP)."
                 else:
+                    stake_final = min(max(PISO_BETANO_COP, stake_calc), cupo_actual)
                     enviado = enviar_tarjeta_decision_telegram(c, auditoria, stake_final)
                     if enviado:
                         enviados_tg += 1

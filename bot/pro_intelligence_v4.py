@@ -219,6 +219,9 @@ def auditar_reglas_y_escenario(candidato: Dict, reglas: Dict, payload: Dict) -> 
 # ============================================================================
 # 4. KELLY FRACCIONAL EN COP + EVALUACIÓN COMPLETA PRO F9
 # ============================================================================
+PISO_BETANO_COP = 500
+
+
 def calcular_stake_kelly_v4(
     prob_real: float,
     cuota: float,
@@ -250,10 +253,16 @@ def calcular_stake_kelly_v4(
                 tope_u = float(v)
                 break
 
-    tope_cop = round(u1 * tope_u)
-    stake_final = max(0, min(stake_bruto, tope_cop, cupo_libre))
+    tope_cop = max(PISO_BETANO_COP, round(u1 * tope_u))
 
-    return stake_final, f"Kelly {reglas['kelly_fraccion']}x ({kelly_frac*100:.2f}%) | Tope {tope_u}u"
+    # Si hay cupo para al menos $500 COP, garantiza el piso mínimo de Betano CO
+    if cupo_libre < PISO_BETANO_COP:
+        stake_final = 0
+    else:
+        stake_objetivo = max(PISO_BETANO_COP, stake_bruto)
+        stake_final = min(stake_objetivo, tope_cop, cupo_libre)
+
+    return stake_final, f"Kelly {reglas['kelly_fraccion']}x ({kelly_frac*100:.2f}%) | Tope {tope_u}u | Piso ${PISO_BETANO_COP}"
 
 
 def evaluar_candidato_pro(candidato: Dict, reglas: Dict, payload: Dict) -> Dict:
@@ -298,11 +307,10 @@ def evaluar_candidato_pro(candidato: Dict, reglas: Dict, payload: Dict) -> Dict:
         p_real, cuota, str(candidato["liga"]), reglas, payload, factor_enf
     )
 
-    u025 = round(float(payload["banca"]["unidad1u"]) * 0.25)
-    if stake_cop < u025:
+    if stake_cop < PISO_BETANO_COP:
         return {
             "aprobado": False,
-            "motivo": f"Stake Kelly (${stake_cop:,} COP) menor al piso operativo 0.25u (${u025:,}) o sin cupo."
+            "motivo": f"Sin cupo suficiente para el piso operativo Betano (${PISO_BETANO_COP:,} COP)."
         }
 
     score = min(100, round(50 + (edge * 220) + (ev * 80)))
