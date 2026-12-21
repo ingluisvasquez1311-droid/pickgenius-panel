@@ -52,7 +52,7 @@ jobs:
           GEMINI_MODEL: 'gemini-2.5-flash'
           PYTHONPATH: '.:./bot'
         run: python bot/pipeline_runner.py
-              - name: Alertar a Telegram si falla el pipeline
+       - name: Alertar a Telegram si falla el pipeline
         if: failure()
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
