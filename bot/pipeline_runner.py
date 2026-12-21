@@ -69,7 +69,15 @@ def post_sheets(json=None, timeout=45, **kwargs):
         fila = (json or {}).get("fila", "-")
         print(f"🧪 [DRY-RUN] Omitido POST a Sheets ({accion} | fila={fila})")
         return _DryRunResponse()
-    return requests.post(APPS_SCRIPT_WEBHOOK, json=json, timeout=timeout, **kwargs)
+    import time
+    for i in range(1, 4):
+        try:
+            return requests.post(APPS_SCRIPT_WEBHOOK, json=json, timeout=max(timeout, 90), **kwargs)
+        except requests.RequestException as e:
+            print(f"?? post_sheets lento ({i}/3): {e}")
+            if i == 3:
+                raise
+            time.sleep(5)
 
 
 def normalizar_partido(texto: str) -> str:

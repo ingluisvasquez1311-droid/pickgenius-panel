@@ -1,4 +1,4 @@
-name: PickGenius CI & Quant Pipeline
+name: PickGenius CI &amp; Quant Pipeline
 
 on:
   workflow_dispatch:
