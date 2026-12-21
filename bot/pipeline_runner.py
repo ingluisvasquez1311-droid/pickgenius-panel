@@ -49,7 +49,21 @@ class _DryRunResponse:
         return {"ok": True, "dry_run": True}
 
 
-def post_sheets(json=None, timeout=20, **kwargs):
+def get_sheets(params, timeout=60, intentos=3):
+    import time
+    for i in range(1, intentos + 1):
+        try:
+            r = requests.get(APPS_SCRIPT_WEBHOOK, params=params, timeout=timeout)
+            r.raise_for_status()
+            return r.json()
+        except requests.RequestException as e:
+            print(f"?? Apps Script lento (intento {i}/{intentos}): {e}")
+            if i == intentos:
+                raise
+            time.sleep(4)
+
+
+def post_sheets(json=None, timeout=45, **kwargs):
     if IS_DRY_RUN:
         accion = (json or {}).get("action", "sync")
         fila = (json or {}).get("fila", "-")
@@ -347,11 +361,7 @@ def ejecutar_pipeline_pro():
     mapa_f9 = cargar_mapa_f9("cuotas-24h.json")
 
     # 1. Leer candidatos pendientes desde Propuestas_24h
-    cand_resp = requests.get(
-        APPS_SCRIPT_WEBHOOK,
-        params={"key": SYNC_API_KEY, "action": "candidatos"},
-        timeout=25
-    ).json()
+    cand_resp = get_sheets({"key": SYNC_API_KEY, "action": "candidatos"})
 
     candidatos_raw = cand_resp.get("candidatos", [])
 
@@ -388,7 +398,7 @@ def ejecutar_pipeline_pro():
                 "fila": c["fila"],
                 "estado": "Rechazado",
                 "motivo": "Filtro v4: descartado por jerarquía de liga/mercado o dominio territorial"
-            }, timeout=20)
+            }, timeout=45)
 
     candidatos.sort(key=prioridad_mercado_score, reverse=True)
 
@@ -405,7 +415,7 @@ def ejecutar_pipeline_pro():
                 "fila": c["fila"],
                 "estado": "Rechazado",
                 "motivo": motivo_corners
-            }, timeout=20)
+            }, timeout=45)
             continue
 
         res = evaluar_candidato_pro(c, reglas, payload)
@@ -472,7 +482,7 @@ def ejecutar_pipeline_pro():
             "fila": c["fila"],
             "estado": estado_cand,
             "motivo": motivo
-        }, timeout=20)
+        }, timeout=45)
 
     # 1.5 Armador automático de Dobles (máx. 2 selecciones con cuota baja)
     dobles_enviados = 0
@@ -486,11 +496,7 @@ def ejecutar_pipeline_pro():
         print(f"Dobles automáticos enviados a Telegram: {dobles_enviados}")
 
     # 2. Actualizar Calibracion_Quant (Brier Score + Buckets por rango de cuota)
-    hist_resp = requests.get(
-        APPS_SCRIPT_WEBHOOK,
-        params={"key": SYNC_API_KEY, "action": "historial"},
-        timeout=25
-    ).json()
+    hist_resp = get_sheets({"key": SYNC_API_KEY, "action": "historial"})
     cal = calcular_calibracion(hist_resp.get("historial", []), reglas["margen_casa_default"])
     if cal["n"] > 0:
         post_sheets(json={
@@ -498,7 +504,7 @@ def ejecutar_pipeline_pro():
             "api_key": SYNC_API_KEY,
             "action": "guardar_calibracion",
             "calibracion": cal
-        }, timeout=20)
+        }, timeout=45)
 
     # 3. Reporte diario opcional
     if os.getenv("ENVIAR_REPORTE_DIARIO") == "true":
@@ -506,7 +512,7 @@ def ejecutar_pipeline_pro():
             "source": "github_pickgenius",
             "api_key": SYNC_API_KEY,
             "action": "reporte_diario"
-        }, timeout=20)
+        }, timeout=45)
 
     prefijo = "🧪 [DRY-RUN] " if IS_DRY_RUN else ""
     print(
