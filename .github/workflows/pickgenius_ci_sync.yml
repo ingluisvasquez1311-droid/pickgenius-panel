@@ -9,11 +9,10 @@ on:
         default: 'normal'
   schedule:
     - cron: '0 5,13,18,23 * * *' # 00:00, 08:00, 13:00 y 18:00 COT
-  
+
 concurrency:
   group: pickgenius-ci-sync
   cancel-in-progress: false
-
 
 jobs:
   test-and-sync:
@@ -51,9 +50,9 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: 'gemini-2.5-flash'
           PYTHONPATH: '.:./bot'
-          
         run: python bot/pipeline_runner.py
-       - name: Alertar a Telegram si falla el pipeline
+
+      - name: Alertar a Telegram si falla el pipeline
         if: failure()
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
@@ -64,4 +63,3 @@ jobs:
             -d "chat_id=${TELEGRAM_CHAT_ID}" \
             -d "parse_mode=HTML" \
             -d "text=${MSG}"
-
