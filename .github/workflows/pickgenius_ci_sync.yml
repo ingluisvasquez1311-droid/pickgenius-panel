@@ -2,8 +2,14 @@ name: PickGenius CI & Quant Pipeline
 
 on:
   workflow_dispatch:
+    inputs:
+      modo:
+        description: 'normal o dry_run'
+        required: false
+        default: 'normal'
   schedule:
     - cron: '0 5,13,18,23 * * *' # 00:00, 08:00, 13:00 y 18:00 COT
+
 
 jobs:
   test-and-sync:
