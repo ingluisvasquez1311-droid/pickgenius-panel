@@ -41,7 +41,7 @@ jobs:
       # - name: Actualizar cuotas desde Betano
       #   run: python bot/betano_client.py
 
-            - name: Ejecutar Motor Pro F9 + Auditor Estratégico IA
+      - name: Ejecutar Motor Pro F9 + Auditor Estratégico IA
         env:
           MODO: ${{ github.event.inputs.modo || 'normal' }}
           APPS_SCRIPT_WEBHOOK: ${{ secrets.APPS_SCRIPT_WEBHOOK }}
@@ -52,7 +52,6 @@ jobs:
           GEMINI_MODEL: 'gemini-2.5-flash'
           PYTHONPATH: '.:./bot'
         run: python bot/pipeline_runner.py
-
 
       - name: Alertar a Telegram si falla el pipeline
         if: failure()
