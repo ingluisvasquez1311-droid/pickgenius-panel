@@ -84,8 +84,25 @@ def exportar_stats_web(payload: dict) -> None:
     out_dir = Path("docs")
     out_dir.mkdir(parents=True, exist_ok=True)
     out_file = out_dir / "stats.json"
-    out_file.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"[sync_quant] Exportado {out_file} para Vercel")
+    history = []
+    if out_file.exists():
+        try:
+            prev = json.loads(out_file.read_text(encoding="utf-8"))
+            if isinstance(prev.get("history"), list):
+                history = prev["history"]
+        except Exception:
+            pass
+    punto = {
+        "t": payload.get("timestamp"),
+        "banca": payload.get("banca_total", 0),
+        "modo": payload.get("cb_modo", "NORMAL"),
+    }
+    if not history or history[-1].get("t") != punto["t"]:
+        history.append(punto)
+    payload_web = dict(payload)
+    payload_web["history"] = history[-60:]
+    out_file.write_text(json.dumps(payload_web, ensure_ascii=False, indent=2), encoding="utf-8")
+    print(f"[sync_quant] Exportado {out_file} para Vercel ({len(payload_web['history'])} puntos)")
 
 if __name__ == "__main__":
     _pl = construir_payload()

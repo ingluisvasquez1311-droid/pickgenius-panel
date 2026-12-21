@@ -36,3 +36,10 @@ jobs:
           APPS_SCRIPT_WEBHOOK: ${{ secrets.APPS_SCRIPT_WEBHOOK }}
           BANCA_TOTAL_COP: '46918'
         run: python bot/sync_quant_sheets.py
+
+      - name: Publicar stats.json para Vercel
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add docs/stats.json
+          git diff --cached --quiet || (git commit -m "chore(web): actualizar docs/stats.json" && git push)

@@ -141,6 +141,12 @@
     <div id="cb-motivo" style="margin-top:8px; font-size:0.95rem;">Cargando estado...</div>
   </div>
 
+  <div class="card" style="margin-top:16px;">
+    <div class="label">Curva de Capital (COP)</div>
+    <svg id="curva-svg" viewBox="0 0 600 180" style="width:100%; height:180px; margin-top:10px; display:block;"></svg>
+    <div id="curva-info" class="sub">Esperando m?s puntos hist?ricos...</div>
+  </div>
+
   <footer>
     Última sincronización: <span id="updated-at">—</span>
   </footer>
@@ -175,6 +181,31 @@
       } catch (e) {
         document.getElementById('cb-motivo').textContent = 'No se pudo cargar stats.json: ' + e.message;
       }
+    }
+    function dibujarCurva(hist) {
+      const svg = document.getElementById('curva-svg');
+      const info = document.getElementById('curva-info');
+      if (!svg) return;
+      if (!hist || hist.length === 0) {
+        info.textContent = 'Sin datos hist?ricos todav?a.';
+        return;
+      }
+      const vals = hist.map(p => Number(p.banca || 0));
+      const min = Math.min(...vals) * 0.99;
+      const max = Math.max(...vals) * 1.01;
+      const span = (max - min) || 1;
+      const W = 600, H = 160, PAD = 16;
+      const pts = vals.map((v, i) => {
+        const x = vals.length === 1 ? W / 2 : PAD + (i / (vals.length - 1)) * (W - PAD * 2);
+        const y = H - PAD - ((v - min) / span) * (H - PAD * 2);
+        return `${x.toFixed(1)},${y.toFixed(1)}`;
+      });
+      const last = pts[pts.length - 1].split(',');
+      svg.innerHTML = `
+        <polyline fill="none" stroke="#22c55e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" points="${pts.join(' ')}" />
+        <circle cx="${last[0]}" cy="${last[1]}" r="5" fill="#22c55e" />
+      `;
+      info.textContent = `${vals.length} registro(s) ? ?ltimo: ${cop(vals[vals.length - 1])}`;
     }
     cargarStats();
   </script>

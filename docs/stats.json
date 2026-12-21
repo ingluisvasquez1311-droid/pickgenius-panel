@@ -1,6 +1,6 @@
 {
   "action": "sync_quant",
-  "timestamp": "2026-12-21T15:13:01.175565+00:00",
+  "timestamp": "2026-12-21T15:17:59.513113+00:00",
   "banca_total": 46918,
   "boveda_40": 18767,
   "rotacion_60": 28151,
@@ -12,5 +12,12 @@
   "clv_promedio_pct": 0.0,
   "bt_win_rate_pct": 0.0,
   "bt_roi_pct": 0.0,
-  "bt_max_drawdown_pct": 0.0
+  "bt_max_drawdown_pct": 0.0,
+  "history": [
+    {
+      "t": "2026-12-21T15:17:59.513113+00:00",
+      "banca": 46918,
+      "modo": "NORMAL"
+    }
+  ]
 }
