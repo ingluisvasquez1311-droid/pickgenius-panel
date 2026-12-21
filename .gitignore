@@ -2,3 +2,6 @@
 betano_sync.log
 bot/__pycache__/
 actualizar_betano.bat
+betano_sync.log
+bot/__pycache__/
+bot/cache_sheets.json

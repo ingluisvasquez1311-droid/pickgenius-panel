@@ -78,6 +78,21 @@ def find_team(name: str, index: dict) -> dict:
             return info
     return {"logo": "", "color": ""}
 
+
+def make_svg_badge(team_name: str, bg: str = "#1e3a8a") -> str:
+    """Genera un escudo SVG minimalista con iniciales cuando ESPN no tiene logo."""
+    import base64
+    words = [w for w in str(team_name).replace("-", " ").split() if w]
+    initials = "".join(w[0].upper() for w in words[:2]) or "PG"
+    svg = (
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">'
+        f'<circle cx="50" cy="50" r="46" fill="{bg}" stroke="#ffffff" stroke-width="4"/>'
+        f'<text x="50" y="59" text-anchor="middle" font-family="Arial,sans-serif" '
+        f'font-size="36" font-weight="bold" fill="#ffffff">{initials}</text></svg>'
+    )
+    b64 = base64.b64encode(svg.encode("utf-8")).decode("ascii")
+    return f"data:image/svg+xml;base64,{b64}"
+
 def main():
     if not JSON_PATH.exists():
         print("[Visuals] No existe cuotas-24h.json")
@@ -94,10 +109,12 @@ def main():
             continue
         home = find_team(parts[0], index)
         away = find_team(parts[1], index)
-        if home["logo"] or away["logo"]:
+        logo_l = home["logo"] or make_svg_badge(parts[0], home["color"] or "#1d4ed8")
+        logo_v = away["logo"] or make_svg_badge(parts[1], away["color"] or "#0f172a")
+        if logo_l or logo_v:
             ev["visual"] = {
-                "logo_local": home["logo"],
-                "logo_visita": away["logo"],
+                "logo_local": logo_l,
+                "logo_visita": logo_v,
                 "color_local": home["color"] or "#1d4ed8",
                 "color_visita": away["color"] or "#0f172a",
             }
