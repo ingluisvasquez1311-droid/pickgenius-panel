@@ -1,70 +1,74 @@
-﻿import json
-import os
-import re
-import unicodedata
-import requests
+﻿"""
+Tracker de Closing Line Value (CLV) PickGenius - Betano Colombia (COP)
+Mide la ventaja matemática real comparando cuota de apertura vs cuota de cierre.
+"""
+import json
+from pathlib import Path
+from datetime import datetime, timezone
+from collections import defaultdict
 
-APPS_SCRIPT_WEBHOOK = os.getenv("APPS_SCRIPT_WEBHOOK", "").strip()
-SYNC_API_KEY = os.getenv("SYNC_API_KEY", "").strip()
+CLV_PATH = Path("bot/clv_history.json")
 
+def _cargar() -> list:
+    if CLV_PATH.exists():
+        try:
+            return json.loads(CLV_PATH.read_text(encoding="utf-8"))
+        except Exception:
+            return []
+    return []
 
-def _norm(s: str) -> str:
-    s = unicodedata.normalize("NFKD", str(s or ""))
-    s = "".join(c for c in s if not unicodedata.combining(c)).lower()
-    return re.sub(r"[^a-z0-9\s]", " ", s).strip()
+def _guardar(items: list) -> None:
+    CLV_PATH.write_text(json.dumps(items, ensure_ascii=False, indent=2), encoding="utf-8")
 
+def calcular_clv_pct(cuota_apertura: float, cuota_cierre: float) -> float:
+    """CLV% = ((cuota_apertura / cuota_cierre) - 1) * 100"""
+    if cuota_apertura <= 1.0 or cuota_cierre <= 1.0:
+        return 0.0
+    return round(((cuota_apertura / cuota_cierre) - 1.0) * 100.0, 2)
 
-def ejecutar_clv_tracker(ruta_json: str = "cuotas-24h.json"):
-    if not APPS_SCRIPT_WEBHOOK or not SYNC_API_KEY or not os.path.exists(ruta_json):
-        print("CLV Tracker: omitido (faltan credenciales o cuotas-24h.json).")
-        return
+def registrar_apertura(pick_id: str, liga: str, evento: str, mercado: str, cuota_apertura: float) -> dict:
+    items = _cargar()
+    for it in items:
+        if it.get("pick_id") == pick_id:
+            return it
+    nuevo = {
+        "pick_id": str(pick_id),
+        "liga": str(liga or "Otras"),
+        "evento": str(evento),
+        "mercado": str(mercado),
+        "cuota_apertura": float(cuota_apertura),
+        "cuota_cierre": None,
+        "clv_pct": None,
+        "timestamp": datetime.now(timezone.utc).isoformat(),
+    }
+    items.append(nuevo)
+    _guardar(items)
+    return nuevo
 
-    with open(ruta_json, "r", encoding="utf-8") as f:
-        data = json.load(f)
+def actualizar_cierre(pick_id: str, cuota_cierre: float) -> dict | None:
+    items = _cargar()
+    for it in items:
+        if it.get("pick_id") == str(pick_id):
+            it["cuota_cierre"] = float(cuota_cierre)
+            it["clv_pct"] = calcular_clv_pct(it["cuota_apertura"], it["cuota_cierre"])
+            _guardar(items)
+            return it
+    return None
 
-    mapa_cuotas = {}
-    for ev in data.get("events", []):
-        clave = _norm(ev.get("name", ""))
-        if clave and isinstance(ev.get("markets"), dict):
-            mapa_cuotas[clave] = ev["markets"]
-
-    resp = requests.get(
-        APPS_SCRIPT_WEBHOOK,
-        params={"key": SYNC_API_KEY, "action": "dashboard"},
-        timeout=30
-    ).json()
-
-    actualizados = 0
-    for b in resp.get("recientes", []):
-        if str(b.get("estado", "")).strip().lower() != "pendiente":
-            continue
-        cuota_entrada = float(b.get("cuota", 0) or 0)
-        if cuota_entrada <= 1.0:
-            continue
-
-        partido_n = _norm(b.get("partido", ""))
-        merc_n = _norm(b.get("mercado", ""))
-        markets = mapa_cuotas.get(partido_n) or {}
-        for m_k, m_v in markets.items():
-            if _norm(m_k) == merc_n:
-                try:
-                    cuota_cierre = float(m_v)
-                    clv_pct = round(((cuota_entrada / cuota_cierre) - 1.0) * 100.0, 2)
-                    requests.post(APPS_SCRIPT_WEBHOOK, json={
-                        "source": "github_pickgenius",
-                        "api_key": SYNC_API_KEY,
-                        "action": "registrar_clv",
-                        "fila": b.get("fila"),
-                        "cuota_cierre": cuota_cierre,
-                        "clv_pct": clv_pct,
-                    }, timeout=20)
-                    actualizados += 1
-                    break
-                except (TypeError, ValueError):
-                    continue
-
-    print(f"CLV Tracker OK | Cuotas de cierre registradas: {actualizados}")
-
+def resumen_clv() -> dict:
+    items = [it for it in _cargar() if it.get("clv_pct") is not None]
+    if not items:
+        return {"total": 0, "clv_promedio_pct": 0.0, "por_liga": {}}
+    por_liga = defaultdict(list)
+    for it in items:
+        por_liga[it["liga"]].append(it["clv_pct"])
+    return {
+        "total": len(items),
+        "clv_promedio_pct": round(sum(it["clv_pct"] for it in items) / len(items), 2),
+        "por_liga": {k: round(sum(v) / len(v), 2) for k, v in por_liga.items()},
+    }
 
 if __name__ == "__main__":
-    ejecutar_clv_tracker()
+    ejemplo = calcular_clv_pct(1.90, 1.76)
+    print(f"Prueba CLV (apertura 1.90 vs cierre 1.76): {ejemplo:+.2f}%")
+    print("Resumen actual:", resumen_clv())
