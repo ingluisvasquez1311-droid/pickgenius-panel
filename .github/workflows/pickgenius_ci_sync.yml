@@ -52,3 +52,15 @@ jobs:
           GEMINI_MODEL: 'gemini-2.5-flash'
           PYTHONPATH: '.:./bot'
         run: python bot/pipeline_runner.py
+              - name: Alertar a Telegram si falla el pipeline
+        if: failure()
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          MSG="🔴 <b>FALLO EN GITHUB ACTIONS</b>%0A⚙️ Workflow: <b>${{ github.workflow }}</b>%0A🔢 Run: #${{ github.run_number }}%0A🔗 <a href='https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}'>Ver log del error</a>"
+          curl -s -X POST "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" \
+            -d "chat_id=${TELEGRAM_CHAT_ID}" \
+            -d "parse_mode=HTML" \
+            -d "text=${MSG}"
+
