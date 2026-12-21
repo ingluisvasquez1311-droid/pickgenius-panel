@@ -18,6 +18,12 @@ try:
     from proyeccion_volumen import proyectar_volumen_partido
 except ImportError:
     from bot.proyeccion_volumen import proyectar_volumen_partido
+    
+MODO = os.getenv("MODO", "normal").strip().lower()
+IS_DRY_RUN = MODO == "dry_run"
+
+if IS_DRY_RUN:
+    print("🧪 [DRY-RUN] Modo simulación activo: no se escribirá en Google Sheets.")
 
 try:
     from strategic_auditor import auditar_con_ia, LIGAS_SIN_OPTA
