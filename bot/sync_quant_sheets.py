@@ -79,5 +79,19 @@ def enviar_a_sheets(payload: dict) -> None:
                 raise
             time.sleep(5)
 
+
+def exportar_stats_web(payload: dict) -> None:
+    out_dir = Path("docs")
+    out_dir.mkdir(parents=True, exist_ok=True)
+    out_file = out_dir / "stats.json"
+    out_file.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+    print(f"[sync_quant] Exportado {out_file} para Vercel")
+
 if __name__ == "__main__":
+    _pl = construir_payload()
+    exportar_stats_web(_pl)
+    enviar_a_sheets(_pl)
+    raise SystemExit(0)
+
+if False:
     enviar_a_sheets(construir_payload())

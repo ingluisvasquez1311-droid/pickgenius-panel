@@ -1,0 +1,16 @@
+{
+  "action": "sync_quant",
+  "timestamp": "2026-12-21T15:13:01.175565+00:00",
+  "banca_total": 46918,
+  "boveda_40": 18767,
+  "rotacion_60": 28151,
+  "tope_exposicion_cop": 12668,
+  "cb_modo": "NORMAL",
+  "cb_multiplicador": 1.0,
+  "cb_motivo": "Riesgo bajo control. Operación normal 1.0x.",
+  "clv_total": 0,
+  "clv_promedio_pct": 0.0,
+  "bt_win_rate_pct": 0.0,
+  "bt_roi_pct": 0.0,
+  "bt_max_drawdown_pct": 0.0
+}

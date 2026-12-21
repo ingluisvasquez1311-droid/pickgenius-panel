@@ -65,6 +65,12 @@ try:
 except Exception:
     from market_rules import validar_pick
 
+try:
+    from bot.clv_tracker import registrar_apertura
+except Exception:
+    from clv_tracker import registrar_apertura
+
+
 def evaluar_pick_completo(deporte: str, mercado: str, cuota: float, evento: str = "", edge_pct: float = 5.0, exposicion_actual_cop: float = 10000.0, banca_total: float = 46918.0, roi_liga: float = 0.0) -> dict:
     """
     Aplica filtro duro de mercado (NHL/combinadas/cuotas) + Kelly fraccional + tope diario de exposici?n.
@@ -81,6 +87,12 @@ def evaluar_pick_completo(deporte: str, mercado: str, cuota: float, evento: str 
     ok_exp, motivo_exp = puede_abrir_pick(exposicion_actual_cop, stake_cop, banca_total=banca_total)
     if not ok_exp:
         return {"aprobado": False, "fase": "exposicion", "motivo": motivo_exp, "stake_cop": 0}
+
+    try:
+        pick_id = f"{deporte}|{evento}|{mercado}".lower().replace(" ", "_")[:120]
+        registrar_apertura(pick_id=pick_id, liga=deporte, evento=evento, mercado=mercado, cuota_apertura=cuota)
+    except Exception:
+        pass
 
     return {
         "aprobado": True,
