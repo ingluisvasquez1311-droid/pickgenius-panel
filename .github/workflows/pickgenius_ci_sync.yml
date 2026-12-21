@@ -9,6 +9,10 @@ on:
         default: 'normal'
   schedule:
     - cron: '0 5,13,18,23 * * *' # 00:00, 08:00, 13:00 y 18:00 COT
+  
+concurrency:
+  group: pickgenius-ci-sync
+  cancel-in-progress: false
 
 
 jobs:
