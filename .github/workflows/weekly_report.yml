@@ -31,3 +31,8 @@ jobs:
           APPS_SCRIPT_WEBHOOK: ${{ secrets.APPS_SCRIPT_WEBHOOK }}
           BANCA_TOTAL_COP: '46918'
         run: python bot/sync_quant_sheets.py
+      - name: Sincronizar Quant_Dashboard en Google Sheets
+        env:
+          APPS_SCRIPT_WEBHOOK: ${{ secrets.APPS_SCRIPT_WEBHOOK }}
+          BANCA_TOTAL_COP: '46918'
+        run: python bot/sync_quant_sheets.py
