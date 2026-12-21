@@ -58,6 +58,40 @@ try:
 except Exception:
     from risk_guard import calcular_banca, calcular_stake_kelly, puede_abrir_pick
 
+
+# --- GATEKEEPER PRE-IA + GESTION DE RIESGO (40/60) ---
+try:
+    from bot.market_rules import validar_pick
+except Exception:
+    from market_rules import validar_pick
+
+def evaluar_pick_completo(deporte: str, mercado: str, cuota: float, evento: str = "", edge_pct: float = 5.0, exposicion_actual_cop: float = 10000.0, banca_total: float = 46918.0, roi_liga: float = 0.0) -> dict:
+    """
+    Aplica filtro duro de mercado (NHL/combinadas/cuotas) + Kelly fraccional + tope diario de exposici?n.
+    """
+    ok_regla, motivo_regla = validar_pick(deporte, mercado, cuota, evento)
+    if not ok_regla:
+        return {"aprobado": False, "fase": "market_rules", "motivo": motivo_regla, "stake_cop": 0}
+
+    calc = calcular_stake_kelly(cuota=cuota, edge_pct=edge_pct, banca_total=banca_total, roi_liga=roi_liga)
+    if not calc.get("aprobado"):
+        return {"aprobado": False, "fase": "kelly", "motivo": calc.get("motivo", "Sin edge"), "stake_cop": 0}
+
+    stake_cop = calc["stake_cop"]
+    ok_exp, motivo_exp = puede_abrir_pick(exposicion_actual_cop, stake_cop, banca_total=banca_total)
+    if not ok_exp:
+        return {"aprobado": False, "fase": "exposicion", "motivo": motivo_exp, "stake_cop": 0}
+
+    return {
+        "aprobado": True,
+        "fase": "ok",
+        "motivo": motivo_exp,
+        "stake_cop": stake_cop,
+        "unidades": calc["unidades"],
+        "factor_roi": calc["factor_roi"],
+    }
+# --- FIN GATEKEEPER ---
+
 def get_sheets(params, timeout=60, intentos=3):
     clave_cache = str((params or {}).get('action', 'sheets_default'))
     import time
