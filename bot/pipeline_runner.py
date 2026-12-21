@@ -49,16 +49,39 @@ class _DryRunResponse:
         return {"ok": True, "dry_run": True}
 
 
+try:
+    from bot.sheets_cache import guardar_cache, leer_cache
+except Exception:
+    from sheets_cache import guardar_cache, leer_cache
+try:
+    from bot.risk_guard import calcular_banca, calcular_stake_kelly, puede_abrir_pick
+except Exception:
+    from risk_guard import calcular_banca, calcular_stake_kelly, puede_abrir_pick
+
 def get_sheets(params, timeout=60, intentos=3):
+    clave_cache = str((params or {}).get('action', 'sheets_default'))
     import time
     for i in range(1, intentos + 1):
         try:
             r = requests.get(APPS_SCRIPT_WEBHOOK, params=params, timeout=timeout)
             r.raise_for_status()
+            try:
+                guardar_cache(clave_cache, r.json())
+            except Exception:
+                pass
             return r.json()
         except requests.RequestException as e:
             print(f"?? Apps Script lento (intento {i}/{intentos}): {e}")
             if i == intentos:
+                respaldo = leer_cache(clave_cache)
+                if respaldo is not None:
+                    class _CacheResp:
+                        def json(self_inner): return respaldo
+                        def raise_for_status(self_inner): pass
+                        text = str(respaldo)
+                        status_code = 200
+                    print(f"[Cache] Usando respaldo local para {clave_cache}")
+                    return _CacheResp()
                 raise
             time.sleep(4)
 
