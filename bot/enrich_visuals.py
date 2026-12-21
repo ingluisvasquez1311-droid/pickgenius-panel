@@ -88,7 +88,7 @@ def main():
     enriched = 0
 
     for ev in events:
-        raw_name = str(ev.get("name", ""))
+        raw_name = str(ev.get("name", "")).split("+", 1)[0].strip()
         parts = re.split(r"\s+(?:vs\.?|-)\s+", raw_name, maxsplit=1)
         if len(parts) != 2:
             continue
