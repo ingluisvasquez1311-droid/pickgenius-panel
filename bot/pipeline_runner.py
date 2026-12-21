@@ -4,6 +4,7 @@ import os
 import re
 import unicodedata
 import requests
+
 try:
     from dobles_builder import armar_dobles_automaticos, enviar_doble_telegram
 except ImportError:
@@ -14,16 +15,11 @@ from pro_intelligence_v4 import (
     obtener_contexto_v4, evaluar_candidato_pro,
     aplicar_filtros_futbol_v4
 )
+
 try:
     from proyeccion_volumen import proyectar_volumen_partido
 except ImportError:
     from bot.proyeccion_volumen import proyectar_volumen_partido
-    
-MODO = os.getenv("MODO", "normal").strip().lower()
-IS_DRY_RUN = MODO == "dry_run"
-
-if IS_DRY_RUN:
-    print("🧪 [DRY-RUN] Modo simulación activo: no se escribirá en Google Sheets.")
 
 try:
     from strategic_auditor import auditar_con_ia, LIGAS_SIN_OPTA
@@ -37,6 +33,29 @@ except ImportError:
         from bot.auditor_corners import evaluar_mercado_corners
     except ImportError:
         evaluar_mercado_corners = None
+
+MODO = os.getenv("MODO", "normal").strip().lower()
+IS_DRY_RUN = MODO == "dry_run"
+
+if IS_DRY_RUN:
+    print("🧪 [DRY-RUN] Modo simulación activo: no se escribirá en Google Sheets ni se enviarán picks a Telegram.")
+
+
+class _DryRunResponse:
+    status_code = 200
+    text = '{"ok": true, "dry_run": true}'
+
+    def json(self):
+        return {"ok": True, "dry_run": True}
+
+
+def post_sheets(json=None, timeout=20, **kwargs):
+    if IS_DRY_RUN:
+        accion = (json or {}).get("action", "sync")
+        fila = (json or {}).get("fila", "-")
+        print(f"🧪 [DRY-RUN] Omitido POST a Sheets ({accion} | fila={fila})")
+        return _DryRunResponse()
+    return requests.post(APPS_SCRIPT_WEBHOOK, json=json, timeout=timeout, **kwargs)
 
 
 def normalizar_partido(texto: str) -> str:
@@ -189,6 +208,13 @@ def extraer_historial_candidato(candidato: dict, payload: dict) -> dict:
 
 def enviar_tarjeta_decision_telegram(candidato: dict, auditoria: dict, stake_final_cop: int) -> bool:
     """Envía la tarjeta estratégica a Telegram con botones de 1 clic (f9_ok / f9_no)."""
+    if IS_DRY_RUN:
+        print(
+            f"🧪 [DRY-RUN] Omitida tarjeta Telegram: {candidato.get('partido')} | "
+            f"{candidato.get('mercado')} | ${stake_final_cop:,} COP"
+        )
+        return True
+
     token = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
     chat_id = os.getenv("TELEGRAM_CHAT_ID", "").strip()
     if not token or not chat_id:
@@ -355,7 +381,7 @@ def ejecutar_pipeline_pro():
     # Marcar en Sheets los descartados por filtro v4 para no re-procesarlos
     for c in candidatos_raw:
         if c.get("fila") not in filas_aprobadas_v4:
-            requests.post(APPS_SCRIPT_WEBHOOK, json={
+            post_sheets(json={
                 "source": "github_pickgenius",
                 "api_key": SYNC_API_KEY,
                 "action": "marcar_candidato",
@@ -372,7 +398,7 @@ def ejecutar_pipeline_pro():
         # Candado previo de Córners (Betano CO + modo Under de seguridad)
         pasa_corners, motivo_corners = aplicar_candado_corners(c)
         if not pasa_corners:
-            requests.post(APPS_SCRIPT_WEBHOOK, json={
+            post_sheets(json={
                 "source": "github_pickgenius",
                 "api_key": SYNC_API_KEY,
                 "action": "marcar_candidato",
@@ -439,7 +465,7 @@ def ejecutar_pipeline_pro():
                 c_doble["prob_real"] = max(0.70, min(0.85, (1.0 / cuota_c) * 1.04))
                 candidatos_cuota_baja.append(c_doble)
 
-        requests.post(APPS_SCRIPT_WEBHOOK, json={
+        post_sheets(json={
             "source": "github_pickgenius",
             "api_key": SYNC_API_KEY,
             "action": "marcar_candidato",
@@ -452,7 +478,10 @@ def ejecutar_pipeline_pro():
     dobles_enviados = 0
     if len(candidatos_cuota_baja) >= 2 and int(payload.get("exposicion", {}).get("cupoLibre", 0)) >= 500:
         for doble in armar_dobles_automaticos(candidatos_cuota_baja, cuota_min_doble=1.80, max_dobles=2):
-            if enviar_doble_telegram(doble, stake_cop=500):
+            if IS_DRY_RUN:
+                print(f"🧪 [DRY-RUN] Omitido envío de doble a Telegram: {doble}")
+                dobles_enviados += 1
+            elif enviar_doble_telegram(doble, stake_cop=500):
                 dobles_enviados += 1
         print(f"Dobles automáticos enviados a Telegram: {dobles_enviados}")
 
@@ -464,7 +493,7 @@ def ejecutar_pipeline_pro():
     ).json()
     cal = calcular_calibracion(hist_resp.get("historial", []), reglas["margen_casa_default"])
     if cal["n"] > 0:
-        requests.post(APPS_SCRIPT_WEBHOOK, json={
+        post_sheets(json={
             "source": "github_pickgenius",
             "api_key": SYNC_API_KEY,
             "action": "guardar_calibracion",
@@ -473,14 +502,15 @@ def ejecutar_pipeline_pro():
 
     # 3. Reporte diario opcional
     if os.getenv("ENVIAR_REPORTE_DIARIO") == "true":
-        requests.post(APPS_SCRIPT_WEBHOOK, json={
+        post_sheets(json={
             "source": "github_pickgenius",
             "api_key": SYNC_API_KEY,
             "action": "reporte_diario"
         }, timeout=20)
 
+    prefijo = "🧪 [DRY-RUN] " if IS_DRY_RUN else ""
     print(
-        f"Pipeline Pro F9 OK | Candidatos raw: {len(candidatos_raw)} | "
+        f"{prefijo}Pipeline Pro F9 OK | Candidatos raw: {len(candidatos_raw)} | "
         f"Post-Filtro v4: {len(candidatos)} | Eventos Betano/F9 cargados: {len(mapa_f9)} | "
         f"Tarjetas IA enviadas: {enviados_tg} | Calibración N={cal['n']} | Buckets={len(cal['buckets'])}"
     )
