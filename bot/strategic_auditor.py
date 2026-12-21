@@ -13,7 +13,7 @@ LIGAS_SIN_OPTA = ("aruba", "curazao", "curacao", "surinam", "nicaragua", "belice
 TORNEOS_DEFENSIVOS = ("nba cup", "in-season", "playoffs", "final", "semifinal", "copa")
 
 
-def pre_auditoria_dura(candidato: dict) -> tuple[bool, str]:
+def pre_auditoria_dura(candidato: dict, historial_propio: dict | None = None) -> tuple[bool, str]:
     """Filtro determinista previo a la IA: protege la banca antes de gastar tokens."""
     liga = str(candidato.get("liga", "")).lower()
     mercado = str(candidato.get("mercado", "")).lower()
@@ -35,6 +35,12 @@ def pre_auditoria_dura(candidato: dict) -> tuple[bool, str]:
     # Regla Premier League Under 2.5
     if any(k in liga for k in ("premier", "inglaterra", "epl")) and ("menos de 2.5" in mercado or "under 2.5" in mercado):
         return False, "Bloqueo Premier League: prohibido Menos de 2.5 goles."
+
+    hist = historial_propio or {}
+    if int(hist.get("liga_boletos", 0) or 0) >= 8 and float(hist.get("liga_roi", 0) or 0) <= -20.0:
+        return False, f"Stop-Loss autom?tico: liga con {hist.get('liga_boletos')} boletos y ROI {hist.get('liga_roi')}%."
+    if int(hist.get("mercado_boletos", 0) or 0) >= 8 and float(hist.get("mercado_roi", 0) or 0) <= -20.0:
+        return False, f"Stop-Loss autom?tico: mercado con {hist.get('mercado_boletos')} boletos y ROI {hist.get('mercado_roi')}%."
 
     return True, "OK"
 
@@ -114,7 +120,7 @@ def auditar_con_ia(
     historial_propio: dict | None = None
 ) -> dict:
     """Ejecuta pre-auditoría dura y luego razonamiento estratégico con Gemini."""
-    ok_dura, motivo_dura = pre_auditoria_dura(candidato)
+    ok_dura, motivo_dura = pre_auditoria_dura(candidato, historial_propio)
     if not ok_dura:
         return {
             "veredicto": "RECHAZAR",
@@ -157,8 +163,15 @@ def auditar_con_ia(
             raw_text = body["candidates"][0]["content"]["parts"][0]["text"]
             resultado = json.loads(raw_text)
 
-            factor = float(resultado.get("factor_stake", 0.0))
-            resultado["factor_stake"] = max(0.0, min(1.0, factor))
+            factor = max(0.0, min(1.0, float(resultado.get("factor_stake", 0.0))))
+            hist = historial_propio or {}
+            p_l = int(hist.get("liga_boletos", 0) or 0) >= 5 and float(hist.get("liga_roi", 0) or 0) <= -10.0
+            p_m = int(hist.get("mercado_boletos", 0) or 0) >= 5 and float(hist.get("mercado_roi", 0) or 0) <= -10.0
+            if (p_l or p_m) and factor > 0.5:
+                factor = 0.5
+                if resultado.get("veredicto") == "APROBAR": resultado["veredicto"] = "AJUSTAR_STAKE"
+                resultado["razonamiento"] = str(resultado.get("razonamiento", "")).strip() + " [Candado Memoria: stake 0.5x por ROI <= -10%]"
+            resultado["factor_stake"] = factor
             return resultado
     except (urllib.error.URLError, KeyError, json.JSONDecodeError, ValueError) as exc:
         return {
