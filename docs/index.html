@@ -1,0 +1,182 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PickGenius — Quant Dashboard</title>
+  <style>
+    :root {
+      --bg: #0b1020;
+      --card: #121a30;
+      --border: #233055;
+      --text: #e8eefc;
+      --muted: #8ea0c9;
+      --accent: #22c55e;
+      --warn: #f59e0b;
+      --danger: #ef4444;
+      --blue: #3b82f6;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      padding: 20px 14px 40px;
+      max-width: 960px;
+      margin: 0 auto;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 14px;
+    }
+    h1 { font-size: 1.4rem; letter-spacing: 0.3px; }
+    .badge {
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      background: rgba(34,197,94,0.15);
+      color: var(--accent);
+      border: 1px solid rgba(34,197,94,0.35);
+    }
+    .badge.defensa { background: rgba(245,158,11,0.15); color: var(--warn); border-color: rgba(245,158,11,0.35); }
+    .badge.bloqueado { background: rgba(239,68,68,0.15); color: var(--danger); border-color: rgba(239,68,68,0.35); }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px;
+    }
+    .label { font-size: 0.78rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.5px; }
+    .value { font-size: 1.55rem; font-weight: 700; margin-top: 6px; }
+    .sub { font-size: 0.82rem; color: var(--muted); margin-top: 4px; }
+    .bar-wrap {
+      margin-top: 10px;
+      background: #0a1020;
+      border-radius: 999px;
+      height: 10px;
+      overflow: hidden;
+      display: flex;
+      border: 1px solid var(--border);
+    }
+    .bar-boveda { background: var(--blue); width: 40%; }
+    .bar-rotacion { background: var(--accent); width: 60%; }
+    footer {
+      margin-top: 22px;
+      text-align: center;
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>📊 PickGenius — Quant Dashboard</h1>
+      <div class="sub">Betano Colombia (COP) · Banca 40% Bóveda / 60% Rotación</div>
+    </div>
+    <div id="cb-badge" class="badge">Cargando...</div>
+  </header>
+
+  <section class="grid">
+    <div class="card">
+      <div class="label">Banca Total</div>
+      <div id="banca-total" class="value">$—</div>
+      <div class="bar-wrap"><div class="bar-boveda"></div><div class="bar-rotacion"></div></div>
+    </div>
+    <div class="card">
+      <div class="label">🔒 Bóveda Blindada (40%)</div>
+      <div id="boveda-40" class="value">$—</div>
+      <div class="sub">Capital protegido</div>
+    </div>
+    <div class="card">
+      <div class="label">⚡ Rotación Activa (60%)</div>
+      <div id="rotacion-60" class="value">$—</div>
+      <div class="sub">Capital operativo</div>
+    </div>
+    <div class="card">
+      <div class="label">🛡️ Tope Diario (45% rot.)</div>
+      <div id="tope-diario" class="value">$—</div>
+      <div class="sub">Exposición máxima simultánea</div>
+    </div>
+  </section>
+
+  <section class="grid">
+    <div class="card">
+      <div class="label">CLV Promedio</div>
+      <div id="clv-avg" class="value">—%</div>
+      <div id="clv-total" class="sub">0 picks registrados</div>
+    </div>
+    <div class="card">
+      <div class="label">Backtest Win Rate</div>
+      <div id="bt-wr" class="value">—%</div>
+      <div class="sub">Histórico filtrado</div>
+    </div>
+    <div class="card">
+      <div class="label">Backtest ROI</div>
+      <div id="bt-roi" class="value">—%</div>
+      <div class="sub">Retorno sobre stake</div>
+    </div>
+    <div class="card">
+      <div class="label">Max Drawdown</div>
+      <div id="bt-dd" class="value">—%</div>
+      <div id="cb-mult" class="sub">Multiplicador stake: 1.0x</div>
+    </div>
+  </section>
+
+  <div class="card">
+    <div class="label">Estado del Circuit Breaker</div>
+    <div id="cb-motivo" style="margin-top:8px; font-size:0.95rem;">Cargando estado...</div>
+  </div>
+
+  <footer>
+    Última sincronización: <span id="updated-at">—</span>
+  </footer>
+
+  <script>
+    const cop = (n) => '$' + Math.round(Number(n || 0)).toLocaleString('es-CO') + ' COP';
+    async function cargarStats() {
+      try {
+        const res = await fetch('./stats.json?t=' + Date.now());
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        const d = await res.json();
+
+        document.getElementById('banca-total').textContent = cop(d.banca_total);
+        document.getElementById('boveda-40').textContent = cop(d.boveda_40);
+        document.getElementById('rotacion-60').textContent = cop(d.rotacion_60);
+        document.getElementById('tope-diario').textContent = cop(d.tope_exposicion_cop);
+
+        document.getElementById('clv-avg').textContent = Number(d.clv_promedio_pct || 0).toFixed(2) + '%';
+        document.getElementById('clv-total').textContent = (d.clv_total || 0) + ' picks registrados';
+        document.getElementById('bt-wr').textContent = Number(d.bt_win_rate_pct || 0).toFixed(1) + '%';
+        document.getElementById('bt-roi').textContent = (Number(d.bt_roi_pct || 0) >= 0 ? '+' : '') + Number(d.bt_roi_pct || 0).toFixed(2) + '%';
+        document.getElementById('bt-dd').textContent = Number(d.bt_max_drawdown_pct || 0).toFixed(2) + '%';
+        document.getElementById('cb-mult').textContent = 'Multiplicador stake: ' + (d.cb_multiplicador ?? 1) + 'x';
+        document.getElementById('cb-motivo').textContent = d.cb_motivo || 'Sin novedades';
+
+        const badge = document.getElementById('cb-badge');
+        const modo = String(d.cb_modo || 'NORMAL').toUpperCase();
+        badge.textContent = 'MODO: ' + modo;
+        badge.className = 'badge' + (modo === 'DEFENSA' ? ' defensa' : modo === 'BLOQUEADO' ? ' bloqueado' : '');
+
+        document.getElementById('updated-at').textContent = d.timestamp ? new Date(d.timestamp).toLocaleString('es-CO') : '—';
+      } catch (e) {
+        document.getElementById('cb-motivo').textContent = 'No se pudo cargar stats.json: ' + e.message;
+      }
+    }
+    cargarStats();
+  </script>
+</body>
+</html>
