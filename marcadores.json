@@ -1,19 +1,19 @@
 {
-  "actualizado_utc": "2026-12-24T20:23:45Z",
-  "actualizado_cot": "2026-12-24 15:23:45 COT",
+  "actualizado_utc": "2026-12-25T00:28:37Z",
+  "actualizado_cot": "2026-12-24 19:28:37 COT",
   "fuentes": [
     "ESPN Public API",
     "LiveScore Public API",
     "365Scores Public API"
   ],
   "resumen": {
-    "total_partidos": 393,
-    "terminados": 233,
-    "en_curso_o_programados": 160,
+    "total_partidos": 392,
+    "terminados": 231,
+    "en_curso_o_programados": 161,
     "por_fuente": {
       "ESPN": 15,
-      "LiveScore": 215,
-      "365Scores": 163
+      "LiveScore": 219,
+      "365Scores": 158
     },
     "boxscores_nba": 15
   },
@@ -133,10 +133,10 @@
     "[Israel - Copa] Ironi Nesher vs Maccabi Bney Reine | Marcador: 2 - 5 | Terminado: SI (FT) [LiveScore]",
     "[Israel - Copa] Maccabi Ironi Kiryat Malakhi vs Ironi Tiberias | Marcador: 2 - 2 | Terminado: SI (AP) [LiveScore]",
     "[Israel - Copa] Maccabi Yavne vs Maccabi Herzliya | Marcador: 0 - 1 | Terminado: SI (FT) [LiveScore]",
-    "[Premier League] Dunbeholden Fc vs Arnett Gardens | Marcador: 0 - 0 | Terminado: SI (Primer Tiempo) [365Scores]",
-    "[Premier League] Molynes United vs Chapelton | Marcador: 2 - 0 | Terminado: SI (Primer Tiempo) [365Scores]",
-    "[Premier League] Racing United vs Mount Pleasant | Marcador: 0 - 0 | Terminado: SI (Primer Tiempo) [365Scores]",
-    "[Premier League] Tru-Juice FC vs Montego Bay Utd | Marcador: 0 - 0 | Terminado: SI (Primer Tiempo) [365Scores]",
+    "[Jamaica - Premier League] Dunbeholden FC vs Arnett Gardens FC | Marcador: 1 - 0 | Terminado: SI (FT) [LiveScore]",
+    "[Jamaica - Premier League] Molynes vs Chapelton Maroons FC | Marcador: 2 - 3 | Terminado: SI (FT) [LiveScore]",
+    "[Jamaica - Premier League] Racing United vs Mount Pleasant FC | Marcador: 0 - 3 | Terminado: SI (FT) [LiveScore]",
+    "[Jamaica - Premier League] Tru-Juice vs Montego Bay United | Marcador: 1 - 2 | Terminado: SI (FT) [LiveScore]",
     "[Jordania - Pro League 25/26] AL Jazeera Club Amman vs Al Arabi | Marcador: 0 - 1 | Terminado: SI (FT) [LiveScore]",
     "[Libia - Premier League Grp. A] Al-Ahli Tripoli vs Al-Madina | Marcador: 2 - 0 | Terminado: SI (FT) [LiveScore]",
     "[Libia - Premier League Grp. B] Al Ta'awon SC vs Military Union | Marcador: 0 - 2 | Terminado: SI (FT) [LiveScore]",
@@ -334,12 +334,11 @@
     "[Division 3] F.C Kfar Saba 1928 vs MS Dimona | Marcador: 2 - 3 | Terminado: NO (Finalizado) [365Scores]",
     "[Division 4 - Regular Season] Ironi Bet Dagan vs Beitar Ramat Gan | Marcador: 2 - 2 | Terminado: NO (Finalizado) [365Scores]",
     "[Division 4 - Regular Season] MS Tirat HaCarmel vs SC Mashhad | Marcador: 2 - 0 | Terminado: NO (Finalizado) [365Scores]",
+    "[Division 4 - Regular Season] Maccabi Bnei Abu Snan vs MS Tzeirei Kfar Kana | Marcador: 3 - 0 | Terminado: NO (Finalizado) [365Scores]",
     "[Division 4 - Regular Season] Beitar Kfar Saba FC vs Hapoel Kiryat Ono | Marcador: 2 - 3 | Terminado: NO (Finalizado) [365Scores]",
     "[Division 4 - Regular Season] Hapoel Kafr Qasim vs Beitar Tel Aviv Holon F.C. | Marcador: 0 - 1 | Terminado: NO (Finalizado) [365Scores]",
     "[Division 4 - Regular Season] Hapoel Segev Shalom vs Beitar Mevaseret Zion | Marcador: 1 - 1 | Terminado: NO (Finalizado) [365Scores]",
-    "[Ligi Kuu Bara] Simba SC vs Mbeya City | Marcador: 0 - 0 | Terminado: NO (Prog.) [365Scores]",
-    "[Division 4 - Regular Season] Maccabi Bnei Abu Snan vs MS Tzeirei Kfar Kana | Marcador: 3 - 0 | Terminado: SI (Segundo Tiempo) [365Scores]",
-    "[Division 4 - Regular Season] Ironi Ariel vs Tzofi Haifa | Marcador: 0 - 0 | Terminado: SI (Segundo Tiempo) [365Scores]",
+    "[Division 4 - Regular Season] Ironi Ariel vs Tzofi Haifa | Marcador: 1 - 2 | Terminado: NO (Finalizado) [365Scores]",
     "[NCAAB] Hawaii vs Alabama State | Marcador: 79 - 67 | Terminado: NO (Finalizado) [365Scores]",
     "[Korean Basketball League - Temporada Regular] Goyang Orions vs Incheon Elephants | Marcador: 105 - 99 | Terminado: NO (Finalizado) [365Scores]",
     "[CBA] Nanjing Monkey King vs Shanxi Brave Dragons | Marcador: 86 - 98 | Terminado: NO (Finalizado) [365Scores]",
