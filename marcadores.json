@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2026-12-25T23:44:47Z",
-  "actualizado_cot": "2026-12-25 18:44:47 COT",
+  "actualizado_utc": "2026-12-26T03:54:14Z",
+  "actualizado_cot": "2026-12-25 22:54:14 COT",
   "fuentes": [
     "ESPN Public API",
     "LiveScore Public API",
@@ -8,21 +8,21 @@
   ],
   "resumen": {
     "total_partidos": 243,
-    "terminados": 109,
-    "en_curso_o_programados": 134,
+    "terminados": 112,
+    "en_curso_o_programados": 131,
     "por_fuente": {
       "ESPN": 4,
       "LiveScore": 110,
       "365Scores": 129
     },
-    "boxscores_nba": 2
+    "boxscores_nba": 4
   },
   "partidos": [
     "[NBA] New York Knicks vs San Antonio Spurs | Marcador: 91 - 93 | Terminado: SI (Final) [ESPN]",
     "[NBA] Boston Celtics vs Miami Heat | Marcador: 131 - 85 | Terminado: SI (Final) [ESPN]",
-    "[NBA] Los Angeles Lakers vs Philadelphia 76ers | Marcador: 70 - 68 | Terminado: SI (3C) [365Scores]",
-    "[NBA] Minnesota Timberwolves vs Oklahoma City Thunder | Marcador: 0 - 0 | Terminado: NO (12/25 - 8:00 PM EST) [ESPN]",
-    "[NBA] Golden State Warriors vs Denver Nuggets | Marcador: 0 - 0 | Terminado: NO (12/25 - 10:30 PM EST) [ESPN]",
+    "[NBA] Los Angeles Lakers vs Philadelphia 76ers | Marcador: 104 - 126 | Terminado: SI (Final) [ESPN]",
+    "[NBA] Minnesota Timberwolves vs Oklahoma City Thunder | Marcador: 107 - 114 | Terminado: SI (Final) [ESPN]",
+    "[NBA] Golden State Warriors vs Denver Nuggets | Marcador: 9 - 8 | Terminado: SI (1C) [365Scores]",
     "[Egipto - 1ª División] Al Ittihad Al Sakandary vs Zed FC | Marcador: 2 - 0 | Terminado: SI (FT) [LiveScore]",
     "[Egipto - 1ª División] Ceramica Cleopatra vs AL Ahly SC (Egy) | Marcador: 2 - 2 | Terminado: SI (FT) [LiveScore]",
     "[Egipto - 1ª División] Petrojet FC vs Modern Sport FC | Marcador: 0 - 1 | Terminado: SI (FT) [LiveScore]",
@@ -110,7 +110,7 @@
     "[China - CBA] Beijing Royal Fighters vs Qingdao Eagles | Marcador: 96 - 109 | Terminado: SI (FT) [LiveScore]",
     "[Corea del Sur - KBL] KCC Egis vs Dongbu Promy | Marcador: 101 - 84 | Terminado: SI (FT) [LiveScore]",
     "[Corea del Sur - KBL] Sonic Boom vs Anyang | Marcador: 70 - 85 | Terminado: SI (FT) [LiveScore]",
-    "[NBA - NBA] LA Lakers vs Philadelphia 76ers | Marcador: 70 - 68 | Terminado: NO (3Q) [LiveScore]",
+    "[NBA - NBA] LA Lakers vs Philadelphia 76ers | Marcador: 104 - 126 | Terminado: SI (FT) [LiveScore]",
     "[Australia - NBL] Sydney Kings vs Illawarra Hawks | Marcador: 97 - 98 | Terminado: SI (FT) [LiveScore]",
     "[China - CBA] Nanjing Monkey King vs Zhejiang Golden Bulls | Marcador: 66 - 83 | Terminado: SI (FT) [LiveScore]",
     "[China - CBA] Ningbo Rockets vs Jiangsu Dragons | Marcador: 104 - 98 | Terminado: NO (OT) [LiveScore]",
@@ -264,6 +264,8 @@
   ],
   "boxscores_nba": [
     "=== BOX SCORE NBA: New York Knicks (91) vs San Antonio Spurs (93) ===\nJulian Champagnie (SA): 7 PTS, 5 REB, 2 AST, 7 REB+AST, 2 3PM\nVictor Wembanyama (SA): 41 PTS, 13 REB, 0 AST, 13 REB+AST, 2 3PM\nDevin Vassell (SA): 15 PTS, 7 REB, 1 AST, 8 REB+AST, 3 3PM\nStephon Castle (SA): 4 PTS, 3 REB, 7 AST, 10 REB+AST, 1 3PM\nDylan Harper (SA): 4 PTS, 3 REB, 9 AST, 12 REB+AST, 0 3PM\nTobias Harris (SA): 8 PTS, 8 REB, 1 AST, 9 REB+AST, 1 3PM\nCarter Bryant (SA): 5 PTS, 4 REB, 0 AST, 4 REB+AST, 1 3PM\nLuke Kornet (SA): 4 PTS, 3 REB, 0 AST, 3 REB+AST, 0 3PM\nJa'Kobi Gillespie (SA): 5 PTS, 0 REB, 0 AST, 0 REB+AST, 1 3PM\nOG Anunoby (NY): 8 PTS, 6 REB, 3 AST, 9 REB+AST, 0 3PM\nKarl-Anthony Towns (NY): 15 PTS, 11 REB, 2 AST, 13 REB+AST, 1 3PM\nJosh Hart (NY): 17 PTS, 10 REB, 3 AST, 13 REB+AST, 3 3PM\nMikal Bridges (NY): 0 PTS, 6 REB, 5 AST, 11 REB+AST, 0 3PM\nJalen Brunson (NY): 32 PTS, 7 REB, 5 AST, 12 REB+AST, 1 3PM\nPacome Dadiet (NY): 4 PTS, 1 REB, 0 AST, 1 REB+AST, 0 3PM\nJames Wiseman (NY): 2 PTS, 2 REB, 0 AST, 2 REB+AST, 0 3PM\nJordan Clarkson (NY): 4 PTS, 2 REB, 0 AST, 2 REB+AST, 0 3PM\nJose Alvarado (NY): 9 PTS, 3 REB, 1 AST, 4 REB+AST, 1 3PM\nTyler Kolek (NY): 0 PTS, 1 REB, 1 AST, 2 REB+AST, 0 3PM",
-    "=== BOX SCORE NBA: Boston Celtics (131) vs Miami Heat (85) ===\nGiannis Antetokounmpo (MIA): 21 PTS, 7 REB, 1 AST, 8 REB+AST, 2 3PM\nBam Adebayo (MIA): 10 PTS, 7 REB, 2 AST, 9 REB+AST, 0 3PM\nKlay Thompson (MIA): 2 PTS, 2 REB, 2 AST, 4 REB+AST, 0 3PM\nDavion Mitchell (MIA): 4 PTS, 3 REB, 2 AST, 5 REB+AST, 1 3PM\nPelle Larsson (MIA): 4 PTS, 1 REB, 0 AST, 1 REB+AST, 0 3PM\nAndrew Wiggins (MIA): 9 PTS, 3 REB, 0 AST, 3 REB+AST, 1 3PM\nBobby Portis (MIA): 8 PTS, 2 REB, 2 AST, 4 REB+AST, 2 3PM\nSimone Fontecchio (MIA): 0 PTS, 1 REB, 0 AST, 1 REB+AST, 0 3PM\nMyron Gardner (MIA): 6 PTS, 1 REB, 0 AST, 1 REB+AST, 2 3PM\nNikola Jovic (MIA): 5 PTS, 0 REB, 2 AST, 2 REB+AST, 1 3PM\nNick Richards (MIA): 0 PTS, 1 REB, 0 AST, 1 REB+AST, 0 3PM\nTim Hardaway Jr. (MIA): 6 PTS, 0 REB, 0 AST, 0 REB+AST, 2 3PM\nDru Smith (MIA): 7 PTS, 4 REB, 4 AST, 8 REB+AST, 1 3PM\nRyan Conwell (MIA): 3 PTS, 2 REB, 4 AST, 6 REB+AST, 1 3PM\nPaul George (BOS): 6 PTS, 3 REB, 2 AST, 5 REB+AST, 2 3PM\nJayson Tatum (BOS): 30 PTS, 4 REB, 9 AST, 13 REB+AST, 5 3PM\nNeemias Queta (BOS): 15 PTS, 9 REB, 3 AST, 12 REB+AST, 1 3PM\nDerrick White (BOS): 20 PTS, 6 REB, 2 AST, 8 REB+AST, 2 3PM\nJordan Walsh (BOS): 10 PTS, 7 REB, 1 AST, 8 REB+AST, 2 3PM\nSam Hauser (BOS): 3 PTS, 1 REB, 0 AST, 1 REB+AST, 1 3PM\nDillon Mitchell (BOS): 0 PTS, 3 REB, 0 AST, 3 REB+AST, 0 3PM\nChris Cenac Jr. (BOS): 2 PTS, 2 REB, 0 AST, 2 REB+AST, 0 3PM\nLuka Garza (BOS): 10 PTS, 5 REB, 1 AST, 6 REB+AST, 1 3PM\nMitchell Robinson (BOS): 0 PTS, 6 REB, 1 AST, 7 REB+AST, 0 3PM\nMike Conley (BOS): 0 PTS, 1 REB, 2 AST, 3 REB+AST, 0 3PM\nPayton Pritchard (BOS): 19 PTS, 2 REB, 6 AST, 8 REB+AST, 3 3PM\nRon Harper Jr. (BOS): 0 PTS, 1 REB, 1 AST, 2 REB+AST, 0 3PM\nBaylor Scheierman (BOS): 13 PTS, 4 REB, 1 AST, 5 REB+AST, 3 3PM\nHugo Gonzalez (BOS): 3 PTS, 0 REB, 0 AST, 0 REB+AST, 1 3PM"
+    "=== BOX SCORE NBA: Boston Celtics (131) vs Miami Heat (85) ===\nGiannis Antetokounmpo (MIA): 21 PTS, 7 REB, 1 AST, 8 REB+AST, 2 3PM\nBam Adebayo (MIA): 10 PTS, 7 REB, 2 AST, 9 REB+AST, 0 3PM\nKlay Thompson (MIA): 2 PTS, 2 REB, 2 AST, 4 REB+AST, 0 3PM\nDavion Mitchell (MIA): 4 PTS, 3 REB, 2 AST, 5 REB+AST, 1 3PM\nPelle Larsson (MIA): 4 PTS, 1 REB, 0 AST, 1 REB+AST, 0 3PM\nAndrew Wiggins (MIA): 9 PTS, 3 REB, 0 AST, 3 REB+AST, 1 3PM\nBobby Portis (MIA): 8 PTS, 2 REB, 2 AST, 4 REB+AST, 2 3PM\nSimone Fontecchio (MIA): 0 PTS, 1 REB, 0 AST, 1 REB+AST, 0 3PM\nMyron Gardner (MIA): 6 PTS, 1 REB, 0 AST, 1 REB+AST, 2 3PM\nNikola Jovic (MIA): 5 PTS, 0 REB, 2 AST, 2 REB+AST, 1 3PM\nNick Richards (MIA): 0 PTS, 1 REB, 0 AST, 1 REB+AST, 0 3PM\nTim Hardaway Jr. (MIA): 6 PTS, 0 REB, 0 AST, 0 REB+AST, 2 3PM\nDru Smith (MIA): 7 PTS, 4 REB, 4 AST, 8 REB+AST, 1 3PM\nRyan Conwell (MIA): 3 PTS, 2 REB, 4 AST, 6 REB+AST, 1 3PM\nPaul George (BOS): 6 PTS, 3 REB, 2 AST, 5 REB+AST, 2 3PM\nJayson Tatum (BOS): 30 PTS, 4 REB, 9 AST, 13 REB+AST, 5 3PM\nNeemias Queta (BOS): 15 PTS, 9 REB, 3 AST, 12 REB+AST, 1 3PM\nDerrick White (BOS): 20 PTS, 6 REB, 2 AST, 8 REB+AST, 2 3PM\nJordan Walsh (BOS): 10 PTS, 7 REB, 1 AST, 8 REB+AST, 2 3PM\nSam Hauser (BOS): 3 PTS, 1 REB, 0 AST, 1 REB+AST, 1 3PM\nDillon Mitchell (BOS): 0 PTS, 3 REB, 0 AST, 3 REB+AST, 0 3PM\nChris Cenac Jr. (BOS): 2 PTS, 2 REB, 0 AST, 2 REB+AST, 0 3PM\nLuka Garza (BOS): 10 PTS, 5 REB, 1 AST, 6 REB+AST, 1 3PM\nMitchell Robinson (BOS): 0 PTS, 6 REB, 1 AST, 7 REB+AST, 0 3PM\nMike Conley (BOS): 0 PTS, 1 REB, 2 AST, 3 REB+AST, 0 3PM\nPayton Pritchard (BOS): 19 PTS, 2 REB, 6 AST, 8 REB+AST, 3 3PM\nRon Harper Jr. (BOS): 0 PTS, 1 REB, 1 AST, 2 REB+AST, 0 3PM\nBaylor Scheierman (BOS): 13 PTS, 4 REB, 1 AST, 5 REB+AST, 3 3PM\nHugo Gonzalez (BOS): 3 PTS, 0 REB, 0 AST, 0 REB+AST, 1 3PM",
+    "=== BOX SCORE NBA: Los Angeles Lakers (104) vs Philadelphia 76ers (126) ===\nLeBron James (PHI): 24 PTS, 12 REB, 6 AST, 18 REB+AST, 2 3PM\nAdem Bona (PHI): 4 PTS, 2 REB, 1 AST, 3 REB+AST, 0 3PM\nJaylen Brown (PHI): 12 PTS, 3 REB, 3 AST, 6 REB+AST, 0 3PM\nTyrese Maxey (PHI): 29 PTS, 4 REB, 4 AST, 8 REB+AST, 2 3PM\nVJ Edgecombe (PHI): 21 PTS, 6 REB, 4 AST, 10 REB+AST, 1 3PM\nDean Wade (PHI): 5 PTS, 4 REB, 3 AST, 7 REB+AST, 1 3PM\nJabari Walker (PHI): 0 PTS, 3 REB, 1 AST, 4 REB+AST, 0 3PM\nJustin Edwards (PHI): 0 PTS, 1 REB, 0 AST, 1 REB+AST, 0 3PM\nDominick Barlow (PHI): 10 PTS, 4 REB, 0 AST, 4 REB+AST, 0 3PM\nTacko Fall (PHI): 6 PTS, 3 REB, 0 AST, 3 REB+AST, 0 3PM\nKentavious Caldwell-Pope (PHI): 6 PTS, 3 REB, 0 AST, 3 REB+AST, 2 3PM\nAnfernee Simons (PHI): 9 PTS, 1 REB, 4 AST, 5 REB+AST, 3 3PM\nLabaron Philon Jr. (PHI): 0 PTS, 0 REB, 1 AST, 1 REB+AST, 0 3PM\nJake LaRavia (LAL): 5 PTS, 5 REB, 1 AST, 6 REB+AST, 1 3PM\nWalker Kessler (LAL): 7 PTS, 15 REB, 1 AST, 16 REB+AST, 0 3PM\nMatisse Thybulle (LAL): 13 PTS, 2 REB, 0 AST, 2 REB+AST, 3 3PM\nAustin Reaves (LAL): 25 PTS, 7 REB, 6 AST, 13 REB+AST, 1 3PM\nQuentin Grimes (LAL): 18 PTS, 2 REB, 5 AST, 7 REB+AST, 3 3PM\nJarred Vanderbilt (LAL): 2 PTS, 6 REB, 0 AST, 6 REB+AST, 0 3PM\nSandro Mamukelashvili (LAL): 7 PTS, 1 REB, 0 AST, 1 REB+AST, 1 3PM\nZiaire Williams (LAL): 4 PTS, 2 REB, 0 AST, 2 REB+AST, 0 3PM\nAdou Thiero (LAL): 0 PTS, 1 REB, 0 AST, 1 REB+AST, 0 3PM\nCollin Sexton (LAL): 14 PTS, 4 REB, 5 AST, 9 REB+AST, 2 3PM\nBronny James (LAL): 7 PTS, 1 REB, 0 AST, 1 REB+AST, 1 3PM\nJaden Hardy (LAL): 0 PTS, 0 REB, 1 AST, 1 REB+AST, 0 3PM\nCameron Carr (LAL): 2 PTS, 1 REB, 1 AST, 2 REB+AST, 0 3PM",
+    "=== BOX SCORE NBA: Minnesota Timberwolves (107) vs Oklahoma City Thunder (114) ===\nIsaiah Hartenstein (OKC): 8 PTS, 9 REB, 2 AST, 11 REB+AST, 2 3PM\nAlex Caruso (OKC): 7 PTS, 2 REB, 5 AST, 7 REB+AST, 0 3PM\nKenrich Williams (OKC): 2 PTS, 6 REB, 3 AST, 9 REB+AST, 0 3PM\nShai Gilgeous-Alexander (OKC): 38 PTS, 4 REB, 7 AST, 11 REB+AST, 2 3PM\nJared McCain (OKC): 31 PTS, 5 REB, 1 AST, 6 REB+AST, 5 3PM\nAday Mara (OKC): 13 PTS, 10 REB, 0 AST, 10 REB+AST, 0 3PM\nMicah Peavy (OKC): 7 PTS, 2 REB, 1 AST, 3 REB+AST, 2 3PM\nNique Clifford (OKC): 0 PTS, 1 REB, 1 AST, 2 REB+AST, 0 3PM\nNikola Topic (OKC): 6 PTS, 2 REB, 4 AST, 6 REB+AST, 0 3PM\nBennett Stirtz (OKC): 2 PTS, 1 REB, 2 AST, 3 REB+AST, 0 3PM\nJaden McDaniels (MIN): 22 PTS, 5 REB, 3 AST, 8 REB+AST, 2 3PM\nRudy Gobert (MIN): 10 PTS, 13 REB, 5 AST, 18 REB+AST, 0 3PM\nAyo Dosunmu (MIN): 18 PTS, 7 REB, 4 AST, 11 REB+AST, 3 3PM\nJaylen Clark (MIN): 3 PTS, 2 REB, 2 AST, 4 REB+AST, 1 3PM\nLaMelo Ball (MIN): 21 PTS, 6 REB, 4 AST, 10 REB+AST, 3 3PM\nTrey Lyles (MIN): 9 PTS, 6 REB, 3 AST, 9 REB+AST, 1 3PM\nJohni Broome (MIN): 2 PTS, 4 REB, 2 AST, 6 REB+AST, 0 3PM\nDonte DiVincenzo (MIN): 13 PTS, 0 REB, 3 AST, 3 REB+AST, 4 3PM\nZyon Pullin (MIN): 9 PTS, 1 REB, 1 AST, 2 REB+AST, 1 3PM"
   ]
 }
