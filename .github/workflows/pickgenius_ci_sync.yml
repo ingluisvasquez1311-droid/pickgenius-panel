@@ -1,4 +1,4 @@
-name: PickGenius CI &amp; Quant Pipeline
+name: PickGenius CI & Quant Pipeline
 
 on:
   workflow_dispatch:
@@ -20,9 +20,6 @@ jobs:
     permissions:
       contents: write
     steps:
-      - name: Checkout repositorio
-        uses: actions/checkout@v4
-
       - name: Checkout repositorio
         uses: actions/checkout@v4
 
@@ -69,22 +66,8 @@ jobs:
             -d "chat_id=${TELEGRAM_CHAT_ID}" \
             -d "parse_mode=HTML" \
             -d "text=${MSG}"
-      - name: Sincronizar auditoría de acierto desde Apps Script
-        env:
-          WEBAPP_URL: ${{ secrets.WEBAPP_URL }}
-        run: |
-          mkdir -p data
-          curl -sSL -X POST "$WEBAPP_URL" \
-            -H "Content-Type: application/json" \
-            -d '{"action":"auditoria_acierto_json"}' \
-            -o data/auditoria_acierto.json
-          cat data/auditoria_acierto.json
 
-      - name: Commit y push de auditoría
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-                - name: Sincronizar auditoría de acierto desde Apps Script
+      - name: Sincronizar auditoría de acierto desde Apps Script
         env:
           APPS_SCRIPT_WEBHOOK: ${{ secrets.APPS_SCRIPT_WEBHOOK }}
         run: |
@@ -99,10 +82,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/auditoria_acierto.json
-          git diff --cached --quiet || git commit -m "chore: actualizar auditoria_acierto.json"
-          git push
-
           git add data/auditoria_acierto.json
           git diff --cached --quiet || git commit -m "chore: actualizar auditoria_acierto.json"
           git push
