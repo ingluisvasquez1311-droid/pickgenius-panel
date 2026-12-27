@@ -1,6 +1,6 @@
 {
-  "actualizado_utc": "2026-12-27T00:10:08Z",
-  "actualizado_cot": "2026-12-26 19:10:08 COT",
+  "actualizado_utc": "2026-12-27T00:15:22Z",
+  "actualizado_cot": "2026-12-26 19:15:22 COT",
   "fuentes": [
     "ESPN Public API",
     "LiveScore Public API",
@@ -8,12 +8,12 @@
   ],
   "resumen": {
     "total_partidos": 572,
-    "terminados": 339,
-    "en_curso_o_programados": 233,
+    "terminados": 342,
+    "en_curso_o_programados": 230,
     "por_fuente": {
-      "ESPN": 24,
+      "ESPN": 21,
       "LiveScore": 333,
-      "365Scores": 215
+      "365Scores": 218
     },
     "boxscores_nba": 7
   },
@@ -32,19 +32,19 @@
     "[NBA] Golden State Warriors vs Denver Nuggets | Marcador: 108 - 116 | Terminado: SI (Final) [ESPN]",
     "[NBA] Washington Wizards vs Portland Trail Blazers | Marcador: 123 - 113 | Terminado: SI (Final) [ESPN]",
     "[NBA] Atlanta Hawks vs Charlotte Hornets | Marcador: 107 - 111 | Terminado: SI (Final) [ESPN]",
-    "[NBA] Utah Jazz vs Indiana Pacers | Marcador: 98 - 105 | Terminado: SI (4C) [365Scores]",
+    "[NBA] Utah Jazz vs Indiana Pacers | Marcador: 98 - 108 | Terminado: SI (4C) [365Scores]",
     "[NBA] Brooklyn Nets vs New Orleans Pelicans | Marcador: 57 - 55 | Terminado: SI (Entretiempo) [365Scores]",
-    "[NBA] Orlando Magic vs Toronto Raptors | Marcador: 0 - 0 | Terminado: NO (12/26 - 7:00 PM EST) [ESPN]",
+    "[NBA] Orlando Magic vs Toronto Raptors | Marcador: 5 - 0 | Terminado: SI (1C) [365Scores]",
     "[NBA] Chicago Bulls vs Detroit Pistons | Marcador: 0 - 0 | Terminado: NO (12/26 - 8:00 PM EST) [ESPN]",
     "[NBA] Dallas Mavericks vs Phoenix Suns | Marcador: 0 - 0 | Terminado: NO (12/26 - 8:00 PM EST) [ESPN]",
     "[NBA] LA Clippers vs Memphis Grizzlies | Marcador: 0 - 0 | Terminado: NO (12/26 - 10:30 PM EST) [ESPN]",
     "[NHL] Florida Panthers vs Tampa Bay Lightning | Marcador: 2 - 0 | Terminado: SI (P2) [365Scores]",
-    "[NHL] Boston Bruins vs New York Islanders | Marcador: 0 - 0 | Terminado: SI (P1) [365Scores]",
+    "[NHL] Boston Bruins vs New York Islanders | Marcador: 1 - 0 | Terminado: SI (P1) [365Scores]",
     "[NHL] Buffalo Sabres vs New Jersey Devils | Marcador: 0 - 0 | Terminado: SI (P1) [365Scores]",
-    "[NHL] Montreal Canadiens vs Toronto Maple Leafs | Marcador: 0 - 0 | Terminado: NO (12/26 - 7:00 PM EST) [ESPN]",
+    "[NHL] Montreal Canadiens vs Toronto Maple Leafs | Marcador: 0 - 0 | Terminado: SI (P1) [365Scores]",
     "[NHL] Carolina Hurricanes vs Pittsburgh Penguins | Marcador: 0 - 0 | Terminado: SI (P1) [365Scores]",
     "[NHL] Nashville Predators vs Detroit Red Wings | Marcador: 0 - 0 | Terminado: SI (P1) [365Scores]",
-    "[NHL] Minnesota Wild vs Winnipeg Jets | Marcador: 0 - 0 | Terminado: NO (12/26 - 7:00 PM EST) [ESPN]",
+    "[NHL] Minnesota Wild vs Winnipeg Jets | Marcador: 0 - 0 | Terminado: SI (P1) [365Scores]",
     "[NHL] Washington Capitals vs Columbus Blue Jackets | Marcador: 0 - 0 | Terminado: NO (12/26 - 8:00 PM EST) [ESPN]",
     "[NHL] Calgary Flames vs Vancouver Canucks | Marcador: 0 - 0 | Terminado: NO (12/26 - 10:00 PM EST) [ESPN]",
     "[NHL] Los Angeles Kings vs Utah Mammoth | Marcador: 0 - 0 | Terminado: NO (12/26 - 10:00 PM EST) [ESPN]",
