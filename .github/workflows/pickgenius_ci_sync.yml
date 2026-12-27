@@ -71,11 +71,13 @@ jobs:
         env:
           APPS_SCRIPT_WEBHOOK: ${{ secrets.APPS_SCRIPT_WEBHOOK }}
         run: |
+          CLEAN_URL=$(printf '%s' "$APPS_SCRIPT_WEBHOOK" | tr -d '[:space:]"')
+          if [ -z "$CLEAN_URL" ]; then
+            echo "ERROR: APPS_SCRIPT_WEBHOOK está vacío"
+            exit 1
+          fi
           mkdir -p data
-          curl -sSL -X POST "$APPS_SCRIPT_WEBHOOK" \
-            -H "Content-Type: application/json" \
-            -d '{"action":"auditoria_acierto_json"}' \
-            -o data/auditoria_acierto.json
+          curl -sSL -H "Content-Type: application/json" -d '{"action":"auditoria_acierto_json"}' "$CLEAN_URL" -o data/auditoria_acierto.json
           cat data/auditoria_acierto.json
 
       - name: Commit y push de auditoría
