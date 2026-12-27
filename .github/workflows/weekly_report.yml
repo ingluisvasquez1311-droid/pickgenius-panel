@@ -1,4 +1,4 @@
-﻿name: PickGenius Weekly Report
+name: PickGenius Weekly Report
 
 on:
   schedule:
@@ -8,6 +8,8 @@ on:
 jobs:
   weekly-report:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - name: Checkout repositorio
         uses: actions/checkout@v4
@@ -26,11 +28,7 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           BANCA_TOTAL_COP: '46918'
         run: python bot/weekly_report.py
-      - name: Sincronizar Quant_Dashboard en Google Sheets
-        env:
-          APPS_SCRIPT_WEBHOOK: ${{ secrets.APPS_SCRIPT_WEBHOOK }}
-          BANCA_TOTAL_COP: '46918'
-        run: python bot/sync_quant_sheets.py
+
       - name: Sincronizar Quant_Dashboard en Google Sheets
         env:
           APPS_SCRIPT_WEBHOOK: ${{ secrets.APPS_SCRIPT_WEBHOOK }}
@@ -42,4 +40,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add docs/stats.json
-          git diff --cached --quiet || (git commit -m "chore(web): actualizar docs/stats.json" && git push)
+          git diff --cached --quiet || git commit -m "chore(web): actualizar docs/stats.json"
+          git push
