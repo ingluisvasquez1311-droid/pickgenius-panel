@@ -17,7 +17,12 @@ concurrency:
 jobs:
   test-and-sync:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
+      - name: Checkout repositorio
+        uses: actions/checkout@v4
+
       - name: Checkout repositorio
         uses: actions/checkout@v4
 
