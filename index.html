@@ -340,6 +340,31 @@
       </div>
     </section>
 
+    <!-- Auditoría de Acierto Real (data/auditoria_acierto.json) -->
+    <section class="card section-gap">
+      <div class="card-header" style="margin-bottom: 10px;">
+        <div class="card-title">✅ Auditoría de Acierto Real (Google Sheets → GitHub)</div>
+        <span id="auditoriaUpdatedBadge" class="pill pill-muted">Sincronizando JSON...</span>
+      </div>
+      <div class="kpi-grid" style="margin-bottom: 0;">
+        <div class="match-box">
+          <div class="kpi-label">Boletos Auditados</div>
+          <div id="audAuditadosPct" class="kpi-value pos">—</div>
+          <div id="audAuditadosSub" class="kpi-sub">Total: — | G: — | P: — | Pend: —</div>
+        </div>
+        <div class="match-box">
+          <div class="kpi-label">Propuestas 24h</div>
+          <div id="audPropuestasPct" class="kpi-value cyan">—</div>
+          <div id="audPropuestasSub" class="kpi-sub">Total: — | G: — | P: — | Pend: —</div>
+        </div>
+        <div class="match-box">
+          <div class="kpi-label">Boletos IA 24h</div>
+          <div id="audIaPct" class="kpi-value warn">—</div>
+          <div id="audIaSub" class="kpi-sub">Total: — | G: — | P: — | Pend: —</div>
+        </div>
+      </div>
+    </section>
+
     <!-- Agenda Operativa Hoy: NBA Cup Semifinals + Regla de Ajuste -->
     <section class="card section-gap">
       <div class="card-header" style="margin-bottom: 4px;">
@@ -535,6 +560,48 @@
       if (currentData) renderOpps(currentData.opps || []);
     }
 
+    async function cargarAuditoriaAcierto() {
+      const badge = document.getElementById('auditoriaUpdatedBadge');
+      try {
+        const res = await fetch(`./data/auditoria_acierto.json?t=${Date.now()}`, { cache: 'no-store' });
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        const aud = await res.json();
+        const p = aud.pestanas || {};
+
+        const pintar = (item, pctId, subId) => {
+          const d = item || {};
+          const pctEl = document.getElementById(pctId);
+          const subEl = document.getElementById(subId);
+          const tienePct = d.acierto_pct !== null && d.acierto_pct !== undefined;
+
+          pctEl.textContent = tienePct ? `${Number(d.acierto_pct).toFixed(1)}%` : 'En espera';
+          pctEl.className = 'kpi-value ' + (
+            !tienePct ? 'warn' : (Number(d.acierto_pct) >= 55 ? 'pos' : 'neg')
+          );
+
+          subEl.textContent =
+            `Total: ${d.total ?? 0} | ✅ ${d.ganadas ?? 0} | ❌ ${d.perdidas ?? 0} | ⏳ ${d.pendientes ?? 0}`;
+        };
+
+        pintar(p.Boletos_Auditados, 'audAuditadosPct', 'audAuditadosSub');
+        pintar(p.Propuestas_24h, 'audPropuestasPct', 'audPropuestasSub');
+        pintar(p.Boletos_IA_24h, 'audIaPct', 'audIaSub');
+
+        if (aud.updated_at) {
+          const fecha = new Date(aud.updated_at).toLocaleString('es-CO', {
+            dateStyle: 'short',
+            timeStyle: 'short'
+          });
+          badge.className = 'pill pill-green';
+          badge.textContent = `Actualizado: ${fecha}`;
+        }
+      } catch (err) {
+        console.error('Error cargando auditoria_acierto.json:', err);
+        badge.className = 'pill pill-red';
+        badge.textContent = 'Sin conexión con auditoria_acierto.json';
+      }
+    }
+
     async function cargarDatos(resetTimer = false) {
       if (isFetching) return;
       isFetching = true;
@@ -543,6 +610,8 @@
       const pill = document.getElementById('statusPill');
       pill.className = 'status-pill';
       pill.textContent = '⏳ Sincronizando...';
+
+      cargarAuditoriaAcierto();
 
       try {
         const url = getApiUrl() + (getApiUrl().includes('?') ? '&' : '?') + 't=' + Date.now();
