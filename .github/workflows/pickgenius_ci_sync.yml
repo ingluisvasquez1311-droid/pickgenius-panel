@@ -84,6 +84,25 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
+                - name: Sincronizar auditoría de acierto desde Apps Script
+        env:
+          APPS_SCRIPT_WEBHOOK: ${{ secrets.APPS_SCRIPT_WEBHOOK }}
+        run: |
+          mkdir -p data
+          curl -sSL -X POST "$APPS_SCRIPT_WEBHOOK" \
+            -H "Content-Type: application/json" \
+            -d '{"action":"auditoria_acierto_json"}' \
+            -o data/auditoria_acierto.json
+          cat data/auditoria_acierto.json
+
+      - name: Commit y push de auditoría
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/auditoria_acierto.json
+          git diff --cached --quiet || git commit -m "chore: actualizar auditoria_acierto.json"
+          git push
+
           git add data/auditoria_acierto.json
           git diff --cached --quiet || git commit -m "chore: actualizar auditoria_acierto.json"
           git push
