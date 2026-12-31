@@ -1,0 +1,27 @@
+﻿name: Termux Node Watchdog
+
+on:
+  schedule:
+    - cron: '0 */3 * * *'
+  workflow_dispatch:
+
+jobs:
+  check-termux-node:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout con historial
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Verificar salud de cuotas-24h.json
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          WATCHDOG_MAX_HOURS: '3.5'
+        run: python bot/termux_watchdog.py
