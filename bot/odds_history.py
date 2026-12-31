@@ -1,5 +1,4 @@
 ﻿import json
-import os
 import time
 from pathlib import Path
 
@@ -19,7 +18,7 @@ def _extraer_eventos(data) -> list[dict]:
     if isinstance(data, list):
         return [e for e in data if isinstance(e, dict)]
     if isinstance(data, dict):
-        for key in ("eventos", "events", "partidos", "matches", "data"):
+        for key in ("events", "eventos", "partidos", "matches", "data"):
             if isinstance(data.get(key), list):
                 return [e for e in data[key] if isinstance(e, dict)]
         eventos = []
@@ -37,12 +36,23 @@ def _extraer_cuotas_numericas(ev: dict) -> dict[str, float]:
         if isinstance(val, (int, float)) and val > 1.0:
             cuotas[str(k)] = round(float(val), 3)
 
-    for subkey in ("cuotas", "odds", "mercados", "markets"):
+    for subkey in ("markets", "mercados", "cuotas", "odds"):
         sub = ev.get(subkey)
         if isinstance(sub, dict):
-            for k, val in sub.items():
+            for m_name, val in sub.items():
                 if isinstance(val, (int, float)) and val > 1.0:
-                    cuotas[str(k)] = round(float(val), 3)
+                    cuotas[str(m_name)] = round(float(val), 3)
+                elif isinstance(val, list):
+                    for sel in val:
+                        if not isinstance(sel, dict):
+                            continue
+                        price = sel.get("price") or sel.get("odds") or sel.get("cuota")
+                        if isinstance(price, (int, float)) and price > 1.0:
+                            s_name = str(sel.get("name") or sel.get("label") or "").strip()
+                            hcp = sel.get("handicap")
+                            hcp_txt = f" ({hcp})" if isinstance(hcp, (int, float)) and hcp != 0 else ""
+                            key = f"{m_name} | {s_name}{hcp_txt}".strip()
+                            cuotas[key] = round(float(price), 3)
     return cuotas
 
 
@@ -74,6 +84,7 @@ def actualizar_historial(
         ev_id = str(
             ev.get("id")
             or ev.get("event_id")
+            or ev.get("name")
             or ev.get("evento")
             or ev.get("match")
             or f"{ev.get('local', '')}_{ev.get('visitante', '')}"
@@ -85,10 +96,14 @@ def actualizar_historial(
         if not cuotas:
             continue
 
+        nombre = ev.get("name") or ev.get("evento") or ev.get("match") or ev_id
+        liga = ev.get("league") or ev.get("liga") or ""
+
         if ev_id not in history:
             history[ev_id] = {
-                "evento": ev.get("evento") or ev.get("match") or ev_id,
-                "liga": ev.get("liga") or ev.get("league") or "",
+                "evento": nombre,
+                "liga": liga,
+                "sport": ev.get("sport", ""),
                 "primera_vez": now,
                 "ultima_vez": now,
                 "apertura": cuotas,
