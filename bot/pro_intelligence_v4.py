@@ -197,10 +197,10 @@ def auditar_reglas_y_escenario(candidato: Dict, reglas: Dict, payload: Dict) -> 
 
     # 3. NHL Whitelist estricta
     if "nhl" in liga or "hockey" in liga:
-        es_pts = any(k in mercado for k in ("puntos 1+", "1+ punto", "1+ pts"))
-        es_goles = any(k in mercado for k in ("más de 5.5", "mas de 5.5", "over 5.5", "+5.5")) and "gol" in mercado
-        if not (es_pts or es_goles):
-            return False, "BLOQUEADO NHL: Solo se permite Puntos 1+ o Total de goles Más de 5.5."
+        es_prop = any(k in mercado for k in ("puntos 1+", "1+ punto", "1+ pts", "tiros", "shots", "sog", "asistencia", "jugador", "anotador"))
+        es_goles = any(k in mercado for k in ("gol", "goals", "total"))
+        if es_prop or not es_goles:
+            return False, "BLOQUEADO NHL: Prohibido props de jugadores/tiros; solo goles totales o por equipo."
 
     # 4. Filtro Anti-Trampa 0-0 (Under de remates contra bloque bajo o posesión alta)
     if "remate" in categoria and tipo_linea == "under":
@@ -405,7 +405,7 @@ def validar_mercado_por_liga(liga: str, mercado: str) -> Tuple[bool, str, int]:
             return True, "OK (Prioridad 1 - Esquinas)", 1
         if tipo_mercado == "goles":
             return True, "OK (Prioridad 2 - Goles)", 2
-        return False, "Mercado no prioritario en liga sin remates", 99
+        return True, "OK (Alternativo por Valor EV+)", 3
 
     # 3. Ligas con remates confirmados (MLS, Brasil, Argentina, México, Europa Tier-1, Championship)
     if es_con_remates:
@@ -445,7 +445,7 @@ def filtrar_y_priorizar_candidatos_futbol(candidatos: List[Dict]) -> List[Dict]:
             mejores_por_partido[partido_key] = (prioridad, edge, cand)
         else:
             prio_actual, edge_actual, _ = mejores_por_partido[partido_key]
-            if (prioridad < prio_actual) or (prioridad == prio_actual and edge > edge_actual):
+            if (edge > edge_actual) or (edge == edge_actual and prioridad < prio_actual):
                 mejores_por_partido[partido_key] = (prioridad, edge, cand)
 
     return [item[2] for item in mejores_por_partido.values()]
