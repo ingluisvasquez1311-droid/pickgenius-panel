@@ -1,6 +1,9 @@
-name: PickGenius CI & Quant Pipeline
+﻿name: PickGenius CI & Quant Pipeline
 
 on:
+  push:
+    paths:
+      - 'cuotas-24h.json'
   workflow_dispatch:
     inputs:
       modo:
