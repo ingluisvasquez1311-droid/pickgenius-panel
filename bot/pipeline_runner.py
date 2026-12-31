@@ -563,7 +563,7 @@ def ejecutar_pipeline_pro():
 
     # 1.5 Armador automático de Dobles (máx. 2 selecciones con cuota baja)
     dobles_enviados = 0
-    if len(candidatos_cuota_baja) >= 2 and int(payload.get("exposicion", {}).get("cupoLibre", 0)) >= 500:
+    if False:  # Deshabilitado: política estricta de solo boletos simples (EV+ puro)
         for doble in armar_dobles_automaticos(candidatos_cuota_baja, cuota_min_doble=1.80, max_dobles=2):
             if IS_DRY_RUN:
                 print(f"🧪 [DRY-RUN] Omitido envío de doble a Telegram: {doble}")

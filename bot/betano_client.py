@@ -1,3 +1,4 @@
+import os
 import json
 import time
 import unicodedata
@@ -41,6 +42,10 @@ LIGAS_SECUNDARIAS_GOLES_KW = [
     "hong kong", "filipinas", "camboya", "indonesia", "malasia",
     "oberliga", "regionalliga", "u19", "u20", "u21", "u23", "femenino", "women",
 ]
+
+
+BETANO_PROXY_URL = os.getenv("BETANO_PROXY_URL", "").strip()
+BETANO_PROXIES = {"http": BETANO_PROXY_URL, "https": BETANO_PROXY_URL} if BETANO_PROXY_URL else None
 
 HEADERS = {
     "Accept": "application/json, text/plain, */*",
@@ -174,7 +179,7 @@ def actualizar_cuotas_betano(output_path="cuotas-24h.json"):
 
     for deporte, root_url in SPORT_ROOTS:
         try:
-            r_root = requests.get(root_url, headers=HEADERS, impersonate="chrome120", timeout=20)
+            r_root = requests.get(root_url, headers=HEADERS, impersonate="chrome120", timeout=20, proxies=BETANO_PROXIES)
             if r_root.status_code != 200:
                 print(f"[Betano] HTTP {r_root.status_code} en raíz {root_url}")
                 continue
@@ -185,7 +190,7 @@ def actualizar_cuotas_betano(output_path="cuotas-24h.json"):
             for rel_url, liga_nombre in ligas:
                 api_url = f"https://www.betano.co/api{rel_url}"
                 try:
-                    resp = requests.get(api_url, headers=HEADERS, impersonate="chrome120", timeout=15)
+                    resp = requests.get(api_url, headers=HEADERS, impersonate="chrome120", timeout=15, proxies=BETANO_PROXIES)
                     if resp.status_code != 200:
                         continue
                     encontrados = extraer_eventos_de_bloques(resp.json(), deporte)

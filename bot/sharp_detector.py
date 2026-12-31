@@ -12,14 +12,30 @@ def _indexar_cuotas(data: Dict) -> Dict[str, Dict]:
         markets = ev.get("markets") or {}
         if not nombre or not isinstance(markets, dict):
             continue
-        for m_nombre, cuota in markets.items():
-            try:
-                c_val = float(cuota)
-                if c_val > 1.05:
-                    clave = f"{nombre}||{m_nombre}"
-                    indice[clave] = {"partido": nombre, "liga": liga, "mercado": m_nombre, "cuota": c_val}
-            except (TypeError, ValueError):
-                continue
+        for m_nombre, valor in markets.items():
+            # Formato Betano CO: lista de selecciones [{"name": ..., "price": ...}]
+            if isinstance(valor, list):
+                for sel in valor:
+                    if not isinstance(sel, dict):
+                        continue
+                    try:
+                        c_val = float(sel.get("price"))
+                        s_nom = str(sel.get("name", "")).strip()
+                        if c_val > 1.05 and s_nom:
+                            etiqueta = f"{m_nombre} ({s_nom})"
+                            clave = f"{nombre}||{etiqueta}"
+                            indice[clave] = {"partido": nombre, "liga": liga, "mercado": etiqueta, "cuota": c_val}
+                    except (TypeError, ValueError):
+                        continue
+            else:
+                # Formato plano legacy
+                try:
+                    c_val = float(valor)
+                    if c_val > 1.05:
+                        clave = f"{nombre}||{m_nombre}"
+                        indice[clave] = {"partido": nombre, "liga": liga, "mercado": m_nombre, "cuota": c_val}
+                except (TypeError, ValueError):
+                    continue
     return indice
 
 

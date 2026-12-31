@@ -55,17 +55,40 @@ def actualizar_cierre(pick_id: str, cuota_cierre: float) -> dict | None:
             return it
     return None
 
+def clasificar_mercado(mercado: str) -> str:
+    m = str(mercado or "").strip().lower()
+    if any(k in m for k in ("tarjeta", "card", "amarilla")):
+        return "Tarjetas"
+    if any(k in m for k in ("corner", "córner", "esquina")):
+        return "Córners"
+    if any(k in m for k in ("remate", "tiro", "disparo", "shot")):
+        return "Remates"
+    if any(k in m for k in ("gol", "goal", "btts", "ambos marcan")):
+        return "Goles"
+    if any(k in m for k in ("rebote", "rebound")):
+        return "Rebotes NBA"
+    if any(k in m for k in ("asistencia", "assist")):
+        return "Asistencias NBA"
+    if any(k in m for k in ("triple", "3pt", "3-pt")):
+        return "Triples NBA"
+    if any(k in m for k in ("punto", "point", "total", "hándicap", "handicap", "spread")):
+        return "Puntos / Totales"
+    return "Otros"
+
 def resumen_clv() -> dict:
     items = [it for it in _cargar() if it.get("clv_pct") is not None]
     if not items:
-        return {"total": 0, "clv_promedio_pct": 0.0, "por_liga": {}}
+        return {"total": 0, "clv_promedio_pct": 0.0, "por_liga": {}, "por_mercado": {}}
     por_liga = defaultdict(list)
+    por_mercado = defaultdict(list)
     for it in items:
         por_liga[it["liga"]].append(it["clv_pct"])
+        por_mercado[clasificar_mercado(it.get("mercado", ""))].append(it["clv_pct"])
     return {
         "total": len(items),
         "clv_promedio_pct": round(sum(it["clv_pct"] for it in items) / len(items), 2),
         "por_liga": {k: round(sum(v) / len(v), 2) for k, v in por_liga.items()},
+        "por_mercado": {k: round(sum(v) / len(v), 2) for k, v in por_mercado.items()},
     }
 
 if __name__ == "__main__":

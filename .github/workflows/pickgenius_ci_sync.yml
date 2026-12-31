@@ -38,10 +38,12 @@ jobs:
           PYTHONPATH: '.:./bot'
         run: pytest -q
 
-      # Deshabilitado en GitHub Actions por geobloqueo HTTP 403 de Betano CO.
-      # Las cuotas reales se actualizan automáticamente desde PC local (actualizar_betano.bat).
-      # - name: Actualizar cuotas desde Betano
-      #   run: python bot/betano_client.py
+      - name: Actualizar cuotas 100% Betano CO (vía Proxy CO)
+        if: ${{ secrets.BETANO_PROXY_URL != '' }}
+        continue-on-error: true
+        env:
+          BETANO_PROXY_URL: ${{ secrets.BETANO_PROXY_URL }}
+        run: python bot/betano_client.py
 
       - name: Ejecutar Motor Pro F9 + Auditor Estratégico IA
         env:
