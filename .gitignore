@@ -1,0 +1,6 @@
+apps-script-pickgenius/.clasp.json
+**/config.env
+**/.env
+**/.venv/
+**/__pycache__/
+backups/
