@@ -1,276 +1,103 @@
-"""
-Liquidador automático PickGenius:
-Cruza marcadores.json contra data/auditoria_masiva.jsonl,
-marca GANADO / PERDIDO / NULO / PENDIENTE y calcula el ROI real por deporte.
-"""
-import json
-import os
-import requests
-import re
-import unicodedata
+import json, os, re, unicodedata, requests
 from pathlib import Path
 
-MARCADORES_PATH = Path("marcadores.json")
-AUDITORIA_PATH = Path("data/auditoria_masiva.jsonl")
-RESUMEN_PATH = Path("data/resumen_roi.json")
+MARC_P, AUD_P, RES_P = Path("marcadores.json"), Path("data/auditoria_masiva.jsonl"), Path("data/resumen_roi.json")
+FIN = {"ft", "final", "finished", "ended", "terminado", "finalizado", "aot", "ap", "post"}
 
-ESTADOS_FINALES = {"ft", "final", "finished", "ended", "terminado", "finalizado", "aot", "ap", "post"}
+def _n(t):
+    return re.sub(r"[^a-z0-9]+", " ", unicodedata.normalize("NFKD", str(t or "")).encode("ascii", "ignore").decode()).strip().lower()
 
-
-def _norm(texto: str) -> str:
-    t = unicodedata.normalize("NFKD", str(texto or "")).encode("ascii", "ignore").decode("ascii")
-    return re.sub(r"[^a-z0-9]+", " ", t.lower()).strip()
-
-
-def _extraer_marcadores(data) -> list[dict]:
-    if isinstance(data, list):
-        return [x for x in data if isinstance(x, dict)]
-    if isinstance(data, dict):
-        for k in ("eventos", "marcadores", "partidos", "matches", "games", "data"):
-            if isinstance(data.get(k), list):
-                return [x for x in data[k] if isinstance(x, dict)]
-    return []
-
-
-def _parsear_marcador(item: dict) -> dict | None:
-    estado = str(item.get("estado") or item.get("status") or item.get("state") or "").strip().lower()
-    if estado and not any(e in estado for e in ESTADOS_FINALES):
-        return None
-
-    local = item.get("local") or item.get("home") or item.get("equipo_local") or item.get("home_team") or ""
-    visita = item.get("visitante") or item.get("away") or item.get("equipo_visitante") or item.get("away_team") or ""
-    partido = item.get("partido") or item.get("evento") or item.get("match") or (f"{local} vs {visita}" if local and visita else "")
-
-    gl = item.get("goles_local", item.get("score_home", item.get("home_score", item.get("puntos_local"))))
-    gv = item.get("goles_visitante", item.get("score_away", item.get("away_score", item.get("puntos_visitante"))))
-
-    if gl is None or gv is None:
-        marcador_str = str(item.get("marcador") or item.get("score") or "")
-        m = re.search(r"(\d+)\s*[-:]\s*(\d+)", marcador_str)
-        if m:
+def _cargar_marc():
+    if not MARC_P.exists(): return []
+    d = json.loads(MARC_P.read_text(encoding="utf-8"))
+    raw = d if isinstance(d, list) else next((d[k] for k in ("eventos","marcadores","partidos","matches","games","data") if isinstance(d.get(k), list)), [])
+    out = []
+    for x in raw:
+        if not isinstance(x, dict): continue
+        st = str(x.get("estado") or x.get("status") or x.get("state") or "").lower()
+        if st and not any(e in st for e in FIN): continue
+        loc = x.get("local") or x.get("home") or x.get("equipo_local") or x.get("home_team") or ""
+        vis = x.get("visitante") or x.get("away") or x.get("equipo_visitante") or x.get("away_team") or ""
+        evt = x.get("partido") or x.get("evento") or x.get("match") or (f"{loc} vs {vis}" if loc and vis else "")
+        gl = x.get("goles_local", x.get("score_home", x.get("home_score", x.get("puntos_local"))))
+        gv = x.get("goles_visitante", x.get("score_away", x.get("away_score", x.get("puntos_visitante"))))
+        if gl is None or gv is None:
+            m = re.search(r"(\d+)\s*[-:]\s*(\d+)", str(x.get("marcador") or x.get("score") or ""))
+            if not m: continue
             gl, gv = int(m.group(1)), int(m.group(2))
-        else:
-            return None
+        try: gl, gv = float(gl), float(gv)
+        except Exception: continue
+        out.append({"k": _n(evt), "l": _n(loc), "v": _n(vis), "gl": gl, "gv": gv, "tot": gl + gv})
+    return out
 
-    try:
-        gl, gv = float(gl), float(gv)
-    except (TypeError, ValueError):
-        return None
-
-    return {
-        "clave": _norm(partido),
-        "local": _norm(local),
-        "visita": _norm(visita),
-        "gl": gl,
-        "gv": gv,
-        "total": gl + gv,
-    }
-
-
-def _buscar_marcador(pick: dict, marcadores: list[dict]) -> dict | None:
-    p_norm = _norm(pick.get("partido") or pick.get("evento") or "")
-    if not p_norm:
-        return None
-    for m in marcadores:
-        if m["clave"] and (p_norm == m["clave"] or p_norm in m["clave"] or m["clave"] in p_norm):
-            return m
-        if m["local"] and m["visita"] and m["local"] in p_norm and m["visita"] in p_norm:
-            return m
-    return None
-
-
-def _evaluar_pick(mercado: str, m: dict) -> str:
-    mer = _norm(mercado)
-    gl, gv, total = m["gl"], m["gv"], m["total"]
-
-    # 1. Totales (Over / Under)
-    m_over = re.search(r"(?:mas de|over)\s*(\d+(?:\.\d+)?)", mer)
-    if m_over:
-        linea = float(m_over.group(1))
-        if total > linea:
-            return "GANADO"
-        return "NULO" if total == linea else "PERDIDO"
-
-    m_under = re.search(r"(?:menos de|under)\s*(\d+(?:\.\d+)?)", mer)
-    if m_under:
-        linea = float(m_under.group(1))
-        if total < linea:
-            return "GANADO"
-        return "NULO" if total == linea else "PERDIDO"
-
-    # 2. Ambos anotan (BTTS)
-    if "ambos anotan" in mer or "btts" in mer:
-        anotaron = gl > 0 and gv > 0
-        if "no" in mer.split():
-            return "GANADO" if not anotaron else "PERDIDO"
-        return "GANADO" if anotaron else "PERDIDO"
-
-    # 3. Doble oportunidad
-    if "1x" in mer.split():
-        return "GANADO" if gl >= gv else "PERDIDO"
-    if "x2" in mer.split():
-        return "GANADO" if gv >= gl else "PERDIDO"
-
-    # 4. Sin empate (DNB)
-    if "sin empate" in mer or "dnb" in mer:
-        if gl == gv:
-            return "NULO"
-        if "local" in mer or (m["local"] and m["local"] in mer):
-            return "GANADO" if gl > gv else "PERDIDO"
-        if "visitante" in mer or (m["visita"] and m["visita"] in mer):
-            return "GANADO" if gv > gl else "PERDIDO"
-
-    # 5. Ganador directo / Moneyline
-    if any(k in mer for k in ("ganador", "moneyline", "local", "visitante", "empate")):
-        if "empate" in mer:
-            return "GANADO" if gl == gv else "PERDIDO"
-        if "local" in mer or (m["local"] and m["local"] in mer):
-            return "GANADO" if gl > gv else "PERDIDO"
-        if "visitante" in mer or (m["visita"] and m["visita"] in mer):
-            return "GANADO" if gv > gl else "PERDIDO"
-
-    # Mercados de props/estadísticas sin boxscore detallado quedan pendientes
+def _eval(mer, m):
+    s, gl, gv, tot = _n(mer), m["gl"], m["gv"], m["tot"]
+    mo = re.search(r"(?:mas de|over)\s*(\d+(?:\.\d+)?)", s)
+    if mo: l = float(mo.group(1)); return "GANADO" if tot > l else ("NULO" if tot == l else "PERDIDO")
+    mu = re.search(r"(?:menos de|under)\s*(\d+(?:\.\d+)?)", s)
+    if mu: l = float(mu.group(1)); return "GANADO" if tot < l else ("NULO" if tot == l else "PERDIDO")
+    if "ambos anotan" in s or "btts" in s:
+        ok = gl > 0 and gv > 0
+        return ("GANADO" if not ok else "PERDIDO") if "no" in s.split() else ("GANADO" if ok else "PERDIDO")
+    if "1x" in s.split(): return "GANADO" if gl >= gv else "PERDIDO"
+    if "x2" in s.split(): return "GANADO" if gv >= gl else "PERDIDO"
+    if "sin empate" in s or "dnb" in s:
+        if gl == gv: return "NULO"
+        if "local" in s or (m["l"] and m["l"] in s): return "GANADO" if gl > gv else "PERDIDO"
+        if "visitante" in s or (m["v"] and m["v"] in s): return "GANADO" if gv > gl else "PERDIDO"
+    if any(k in s for k in ("ganador", "moneyline", "local", "visitante", "empate")):
+        if "empate" in s: return "GANADO" if gl == gv else "PERDIDO"
+        if "local" in s or (m["l"] and m["l"] in s): return "GANADO" if gl > gv else "PERDIDO"
+        if "visitante" in s or (m["v"] and m["v"] in s): return "GANADO" if gv > gl else "PERDIDO"
     return "PENDIENTE"
 
+def enviar_tg(res):
+    tk, cid = os.getenv("TELEGRAM_BOT_TOKEN", "").strip(), os.getenv("TELEGRAM_CHAT_ID", "").strip()
+    if not tk or not cid or not res.get("total_picks"): return
+    lns = [f"📊 <b>ROI PICKGENIUS</b> | Picks: <b>{res['total_picks']}</b> (✅{res['ganados']} ❌{res['perdidos']} ⏳{res['pendientes']})",
+           f"💰 Neto: <b>{res['beneficio_neto']:+.2f}u</b> | 📈 ROI: <b>{res['roi_global_pct']:+.2f}%</b>"]
+    for d, v in sorted(res["por_deporte"].items(), key=lambda x: x[1]["roi_pct"], reverse=True):
+        ic = "🟢" if v["roi_pct"] > 0 else ("🔴" if v["roi_pct"] < 0 else "⚪")
+        lns.append(f"{ic} <b>{d}:</b> {v['ganados']}G-{v['perdidos']}P | ROI <b>{v['roi_pct']:+.1f}%</b>")
+    try: requests.post(f"https://api.telegram.org/bot{tk}/sendMessage", data={"chat_id": cid, "parse_mode": "HTML", "text": "\n".join(lns)}, timeout=15)
+    except Exception as e: print(f"⚠️ TG: {e}")
 
-def liquidar() -> dict:
-    if not AUDITORIA_PATH.exists():
-        print("⚠️ No existe data/auditoria_masiva.jsonl todavía.")
-        return {}
-
-    marcadores_raw = []
-    if MARCADORES_PATH.exists():
-        try:
-            marcadores_raw = _extraer_marcadores(json.loads(MARCADORES_PATH.read_text(encoding="utf-8")))
-        except Exception as exc:
-            print(f"⚠️ Error leyendo marcadores.json: {exc}")
-
-    marcadores = [p for x in marcadores_raw if (p := _parsear_marcador(x))]
-
-    lineas = [ln for ln in AUDITORIA_PATH.read_text(encoding="utf-8").splitlines() if ln.strip()]
-    registros = []
-    por_deporte: dict[str, dict] = {}
-
-    for ln in lineas:
-        try:
-            reg = json.loads(ln)
-        except json.JSONDecodeError:
-            continue
-
-        estado_actual = str(reg.get("resultado") or "PENDIENTE").upper()
-        if estado_actual == "PENDIENTE":
-            m = _buscar_marcador(reg, marcadores)
-            if m:
-                estado_actual = _evaluar_pick(reg.get("mercado", ""), m)
-                reg["resultado"] = estado_actual
-                reg["marcador_final"] = f"{int(m['gl'])}-{int(m['gv'])}"
-
-        cuota = float(reg.get("cuota") or 0.0)
-        stake = float(reg.get("stake") or 1.0)
-
-        if estado_actual == "GANADO":
-            beneficio = round(stake * (cuota - 1.0), 4)
-        elif estado_actual == "PERDIDO":
-            beneficio = round(-stake, 4)
-        else:
-            beneficio = 0.0
-
-        reg["resultado"] = estado_actual
-        reg["beneficio"] = beneficio
-        registros.append(reg)
-
-        dep = str(reg.get("deporte") or "Otros").strip()
-        st = por_deporte.setdefault(dep, {"total": 0, "ganados": 0, "perdidos": 0, "nulos": 0, "pendientes": 0, "staked": 0.0, "beneficio": 0.0})
+def liquidar():
+    if not AUD_P.exists(): print("⚠️ Sin data/auditoria_masiva.jsonl todavía."); return {}
+    marcs = _cargar_marc()
+    regs, por_dep = [], {}
+    for ln in AUD_P.read_text(encoding="utf-8").splitlines():
+        if not ln.strip(): continue
+        try: r = json.loads(ln)
+        except Exception: continue
+        est = str(r.get("resultado") or "PENDIENTE").upper()
+        if est == "PENDIENTE":
+            pn = _n(r.get("partido") or r.get("evento"))
+            m = next((x for x in marcs if pn and ((x["k"] and (pn in x["k"] or x["k"] in pn)) or (x["l"] and x["v"] and x["l"] in pn and x["v"] in pn))), None)
+            if m: est = _eval(r.get("mercado", ""), m); r["marcador_final"] = f"{int(m['gl'])}-{int(m['gv'])}"
+        c, sk = float(r.get("cuota") or 0), float(r.get("stake") or 1)
+        ben = round(sk * (c - 1), 4) if est == "GANADO" else (round(-sk, 4) if est == "PERDIDO" else 0.0)
+        r["resultado"], r["beneficio"] = est, ben
+        regs.append(r)
+        st = por_dep.setdefault(str(r.get("deporte") or "Otros"), {"total":0,"ganados":0,"perdidos":0,"nulos":0,"pendientes":0,"staked":0.0,"beneficio":0.0})
         st["total"] += 1
-        if estado_actual == "GANADO":
-            st["ganados"] += 1
-            st["staked"] += stake
-            st["beneficio"] += beneficio
-        elif estado_actual == "PERDIDO":
-            st["perdidos"] += 1
-            st["staked"] += stake
-            st["beneficio"] += beneficio
-        elif estado_actual == "NULO":
-            st["nulos"] += 1
-        else:
-            st["pendientes"] += 1
-
-    # Guardar jsonl actualizado
-    AUDITORIA_PATH.write_text(
-        "\n".join(json.dumps(r, ensure_ascii=False) for r in registros) + ("\n" if registros else ""),
-        encoding="utf-8",
-    )
-
-    # Calcular ROI por deporte y global
-    tot_staked = sum(v["staked"] for v in por_deporte.values())
-    tot_ben = sum(v["beneficio"] for v in por_deporte.values())
-    tot_g = sum(v["ganados"] for v in por_deporte.values())
-    tot_p = sum(v["perdidos"] for v in por_deporte.values())
-
-    for v in por_deporte.values():
-        v["staked"] = round(v["staked"], 2)
-        v["beneficio"] = round(v["beneficio"], 2)
-        v["roi_pct"] = round((v["beneficio"] / v["staked"]) * 100.0, 2) if v["staked"] > 0 else 0.0
-        decididos = v["ganados"] + v["perdidos"]
-        v["winrate_pct"] = round((v["ganados"] / decididos) * 100.0, 2) if decididos > 0 else 0.0
-
-    resumen = {
-        "total_picks": len(registros),
-        "ganados": tot_g,
-        "perdidos": tot_p,
-        "pendientes": sum(v["pendientes"] for v in por_deporte.values()),
-        "staked_total": round(tot_staked, 2),
-        "beneficio_neto": round(tot_ben, 2),
-        "roi_global_pct": round((tot_ben / tot_staked) * 100.0, 2) if tot_staked > 0 else 0.0,
-        "por_deporte": por_deporte,
-    }
-
-    RESUMEN_PATH.parent.mkdir(parents=True, exist_ok=True)
-    RESUMEN_PATH.write_text(json.dumps(resumen, indent=2, ensure_ascii=False), encoding="utf-8")
-
-    print(f"📊 Liquidación lista | Picks: {resumen['total_picks']} | G: {tot_g} | P: {tot_p} | Pend: {resumen['pendientes']} | ROI Global: {resumen['roi_global_pct']}%")
-    for dep, v in sorted(por_deporte.items(), key=lambda x: x[1]["roi_pct"], reverse=True):
-        print(f"   • {dep}: G:{v['ganados']} P:{v['perdidos']} Pend:{v['pendientes']} | Beneficio: {v['beneficio']} | ROI: {v['roi_pct']}%")
-    enviar_resumen_telegram(resumen)
-    return resumen
-
-
-
-def enviar_resumen_telegram(resumen: dict) -> None:
-    token = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
-    chat_id = os.getenv("TELEGRAM_CHAT_ID", "").strip()
-    if not token or not chat_id:
-        print("ℹ️ Telegram omitido (faltan TELEGRAM_BOT_TOKEN o TELEGRAM_CHAT_ID).")
-        return
-    if not resumen or resumen.get("total_picks", 0) == 0:
-        print("ℹ️ Sin picks para reportar en Telegram.")
-        return
-
-    lineas = [
-        "📊 <b>RESUMEN ROI PICKGENIUS</b>",
-        f"🎯 Picks: <b>{resumen['total_picks']}</b> (✅ {resumen['ganados']} | ❌ {resumen['perdidos']} | ⏳ {resumen['pendientes']})",
-        f"💰 Beneficio neto: <b>{resumen['beneficio_neto']:+.2f} u</b>",
-        f"📈 ROI Global: <b>{resumen['roi_global_pct']:+.2f}%</b>",
-        "",
-        "<b>Por deporte:</b>",
-    ]
-    for dep, v in sorted(resumen.get("por_deporte", {}).items(), key=lambda x: x[1]["roi_pct"], reverse=True):
-        emoji = "🟢" if v["roi_pct"] > 0 else ("🔴" if v["roi_pct"] < 0 else "⚪")
-        lineas.append(f"{emoji} <b>{dep}:</b> {v['ganados']}G-{v['perdidos']}P | ROI <b>{v['roi_pct']:+.1f}%</b> ({v['beneficio']:+.2f}u)")
-
-    try:
-        resp = requests.post(
-            f"https://api.telegram.org/bot{token}/sendMessage",
-            data={"chat_id": chat_id, "parse_mode": "HTML", "text": "\n".join(lineas)},
-            timeout=15,
-        )
-        if resp.ok:
-            print("📨 Resumen de ROI enviado a Telegram.")
-        else:
-            print(f"⚠️ Telegram respondió {resp.status_code}: {resp.text[:120]}")
-    except Exception as exc:
-        print(f"⚠️ Error enviando resumen a Telegram: {exc}")
-
+        if est == "GANADO": st["ganados"] += 1; st["staked"] += sk; st["beneficio"] += ben
+        elif est == "PERDIDO": st["perdidos"] += 1; st["staked"] += sk; st["beneficio"] += ben
+        elif est == "NULO": st["nulos"] += 1
+        else: st["pendientes"] += 1
+    AUD_P.write_text("\n".join(json.dumps(x, ensure_ascii=False) for x in regs) + ("\n" if regs else ""), encoding="utf-8")
+    ts, tb = sum(v["staked"] for v in por_dep.values()), sum(v["beneficio"] for v in por_dep.values())
+    for v in por_dep.values():
+        v["staked"], v["beneficio"] = round(v["staked"], 2), round(v["beneficio"], 2)
+        v["roi_pct"] = round((v["beneficio"] / v["staked"]) * 100, 2) if v["staked"] > 0 else 0.0
+    res = {"total_picks": len(regs), "ganados": sum(v["ganados"] for v in por_dep.values()), "perdidos": sum(v["perdidos"] for v in por_dep.values()),
+           "pendientes": sum(v["pendientes"] for v in por_dep.values()), "staked_total": round(ts, 2), "beneficio_neto": round(tb, 2),
+           "roi_global_pct": round((tb / ts) * 100, 2) if ts > 0 else 0.0, "por_deporte": por_dep}
+    RES_P.parent.mkdir(parents=True, exist_ok=True)
+    RES_P.write_text(json.dumps(res, indent=2, ensure_ascii=False), encoding="utf-8")
+    print(f"📊 Liquidación OK | Picks:{res['total_picks']} G:{res['ganados']} P:{res['perdidos']} Pend:{res['pendientes']} | ROI:{res['roi_global_pct']}%")
+    enviar_tg(res)
+    return res
 
 if __name__ == "__main__":
     liquidar()
