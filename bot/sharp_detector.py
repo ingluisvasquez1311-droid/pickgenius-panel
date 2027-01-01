@@ -1,4 +1,4 @@
-﻿import json
+import json
 import os
 import requests
 from typing import Dict, List
@@ -7,6 +7,8 @@ from typing import Dict, List
 def _indexar_cuotas(data: Dict) -> Dict[str, Dict]:
     indice = {}
     for ev in data.get("events", []):
+        if ev.get("live") or ev.get("is_live") or str(ev.get("status", "")).lower() in ("live", "inplay", "in_play", "started"):
+            continue
         nombre = str(ev.get("name", "")).strip()
         liga = str(ev.get("league", "")).strip()
         markets = ev.get("markets") or {}
@@ -64,7 +66,7 @@ def detectar_caidas_sharp(
                     c_prev = previo[clave]["cuota"]
                     c_act = info_act["cuota"]
                     caida_pct = ((c_prev - c_act) / c_prev) * 100.0
-                    if caida_pct >= umbral_caida_pct:
+                    if umbral_caida_pct <= caida_pct <= 35.0 and c_act >= 1.25:
                         alertas.append({
                             "partido": info_act["partido"],
                             "liga": info_act["liga"],
