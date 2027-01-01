@@ -16,19 +16,22 @@ function getInitials(name) {
 }
 
 async function fetchTeamLogo(teamName) {
-  const clean = String(teamName || '').trim();
+  const clean = String(teamName || '')
+    .replace(/\b(FC|CF|SC|CD|AC|AS|AFC|BC|EC|UD|SD|RC|CA)\b/gi, '')
+    .replace(/\s+/g, ' ')
+    .trim();
   if (!clean || clean.length < 3) return '';
   try {
     const controller = new AbortController();
-    const timer = setTimeout(() => controller.abort(), 1800);
-    const url = `https://www.thesportsdb.com/api/v1/json/3/searchteams.php?t=${encodeURIComponent(clean)}`;
+    const timer = setTimeout(() => controller.abort(), 2000);
+    const url = `https://site.api.espn.com/apis/common/v3/search?query=${encodeURIComponent(clean)}&limit=3&type=team`;
     const res = await fetch(url, { signal: controller.signal });
     clearTimeout(timer);
     if (!res.ok) return '';
     const data = await res.json();
-    const teams = Array.isArray(data?.teams) ? data.teams : [];
-    const found = teams.find((t) => t && (t.strBadge || t.strTeamBadge));
-    return found ? (found.strBadge || found.strTeamBadge) : '';
+    const items = Array.isArray(data?.items) ? data.items : [];
+    const found = items.find((it) => it && (it.image || (Array.isArray(it.logos) && it.logos[0]?.href)));
+    return found ? (found.image || found.logos[0].href) : '';
   } catch {
     return '';
   }
