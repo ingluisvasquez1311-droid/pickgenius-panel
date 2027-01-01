@@ -1,4 +1,4 @@
-﻿export default async function handler(req, res) {
+export default async function handler(req, res) {
   if (req.method !== "POST") {
     return res.status(200).json({ ok: true, msg: "Webhook PickGenius activo" });
   }
@@ -9,6 +9,28 @@
     APPS_SCRIPT_WEBHOOK,
     GEMINI_API_KEY,
   } = process.env;
+
+  const forwardToAppsScript = async (updateObj) => {
+    const targetUrl =
+      APPS_SCRIPT_WEBHOOK ||
+      "https://script.google.com/macros/s/AKfycbxCiL5UD_82iR2kx2WAe-H64w9sy5vf0Vnefzr-kkYYCC51Waj_AwAywLRJkJSU3VEA/exec";
+    await fetch(targetUrl, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(updateObj),
+      redirect: "follow",
+    });
+  };
+
+  // Reenviar TODOS los botones inline (Auditar Betano, /panel, cierres, GitHub) a Apps Script
+  if (req.body?.callback_query) {
+    try {
+      await forwardToAppsScript(req.body);
+    } catch (err) {
+      console.error("[telegram.js] Error reenviando callback_query:", err);
+    }
+    return res.status(200).json({ ok: true });
+  }
 
   const message = req.body?.message;
   if (!message) return res.status(200).json({ ok: true });
@@ -171,9 +193,12 @@
         }
         await sendTelegram(lineas.join("\n"));
       }
+    } else if (texto.startsWith("/")) {
+      // Reenviar comandos de Apps Script (/panel, /menu, /auditar, /saldo, /run, etc.)
+      await forwardToAppsScript(req.body);
     } else {
       await sendTelegram(
-        `🎙️ Escuché: <i>"${escHtml(texto || "sin texto")}"</i>\n\nComandos disponibles: /banca, /pendientes, /top`
+        `🎙️ Escuché: <i>"${escHtml(texto || "sin texto")}"</i>\n\nComandos disponibles: /panel, /banca, /pendientes, /top`
       );
     }
   } catch (err) {
