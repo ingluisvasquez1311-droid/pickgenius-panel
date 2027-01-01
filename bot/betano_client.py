@@ -172,6 +172,49 @@ def extraer_eventos_de_bloques(data, deporte):
     return eventos
 
 
+
+def enriquecer_mercados_detalle(eventos, max_eventos=50, horas_ventana=36):
+    """Consulta el detalle de cada partido próximo para traer remates, córners, tarjetas y props."""
+    ahora_ms = int(datetime.now(timezone.utc).timestamp() * 1000)
+    limite_ms = ahora_ms + (horas_ventana * 3600 * 1000)
+
+    candidatos = [
+        ev for ev in eventos
+        if ev.get("url")
+        and ev.get("start_time")
+        and ahora_ms <= ev["start_time"] <= limite_ms
+        and (
+            (ev.get("sport") == "futbol" and ev.get("tier") == "primaria")
+            or ev.get("sport") in ("baloncesto", "nhl")
+        )
+    ]
+    candidatos.sort(key=lambda x: (0 if x.get("sport") == "futbol" else 1, x.get("start_time", 0)))
+
+    enriquecidos = 0
+    for ev in candidatos[:max_eventos]:
+        api_ev = ev["url"].replace("https://www.betano.co", "https://www.betano.co/api")
+        try:
+            r = requests.get(api_ev, headers=HEADERS, impersonate="chrome120", timeout=15, proxies=BETANO_PROXIES)
+            if r.status_code != 200:
+                continue
+            d_ev = r.json().get("data", {}).get("event", {})
+            mercados = ev.get("markets", {})
+            for m in d_ev.get("markets", []):
+                m_name = m.get("name", "")
+                selecciones = [
+                    {"name": s.get("name", ""), "price": s.get("price"), "handicap": s.get("handicap")}
+                    for s in m.get("selections", [])
+                ]
+                if m_name and selecciones:
+                    mercados[m_name] = selecciones
+            ev["markets"] = mercados
+            enriquecidos += 1
+            time.sleep(0.2)
+        except Exception:
+            continue
+    print(f"[Betano] Detalle enriquecido en {enriquecidos}/{min(len(candidatos), max_eventos)} eventos próximos.")
+
+
 def actualizar_cuotas_betano(output_path="cuotas-24h.json"):
     eventos_por_id = {}
     conteo_por_deporte = {}
@@ -207,6 +250,7 @@ def actualizar_cuotas_betano(output_path="cuotas-24h.json"):
             print(f"[Betano] Error en raíz {root_url}: {e}")
 
     lista_final = list(eventos_por_id.values())
+    enriquecer_mercados_detalle(lista_final)
     payload = {
         "source": "betano_co",
         "updated_at": datetime.now(timezone.utc).isoformat(),
