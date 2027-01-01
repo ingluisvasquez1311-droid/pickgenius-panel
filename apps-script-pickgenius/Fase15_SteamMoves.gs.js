@@ -67,7 +67,7 @@ function detectarSteamMoves() {
     const liga = idxLiga !== -1 ? String(datos[i][idxLiga] || '').trim() : 'General';
     const cuotaActual = Number(datos[i][idxCuota]) || 0;
 
-    if (!partido || cuotaActual < STEAM_CONFIG.CUOTA_MIN_VALIDA || cuotaActual > STEAM_CONFIG.CUOTA_MAX_VALIDA) {
+    if (!partido || esMercadoRuidoSteam_(mercado) || cuotaActual < STEAM_CONFIG.CUOTA_MIN_VALIDA || cuotaActual > STEAM_CONFIG.CUOTA_MAX_VALIDA) {
       continue;
     }
 
