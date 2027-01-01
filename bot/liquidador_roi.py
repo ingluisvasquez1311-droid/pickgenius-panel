@@ -4,6 +4,8 @@ Cruza marcadores.json contra data/auditoria_masiva.jsonl,
 marca GANADO / PERDIDO / NULO / PENDIENTE y calcula el ROI real por deporte.
 """
 import json
+import os
+import requests
 import re
 import unicodedata
 from pathlib import Path
@@ -229,7 +231,45 @@ def liquidar() -> dict:
     print(f"📊 Liquidación lista | Picks: {resumen['total_picks']} | G: {tot_g} | P: {tot_p} | Pend: {resumen['pendientes']} | ROI Global: {resumen['roi_global_pct']}%")
     for dep, v in sorted(por_deporte.items(), key=lambda x: x[1]["roi_pct"], reverse=True):
         print(f"   • {dep}: G:{v['ganados']} P:{v['perdidos']} Pend:{v['pendientes']} | Beneficio: {v['beneficio']} | ROI: {v['roi_pct']}%")
+    enviar_resumen_telegram(resumen)
     return resumen
+
+
+
+def enviar_resumen_telegram(resumen: dict) -> None:
+    token = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
+    chat_id = os.getenv("TELEGRAM_CHAT_ID", "").strip()
+    if not token or not chat_id:
+        print("ℹ️ Telegram omitido (faltan TELEGRAM_BOT_TOKEN o TELEGRAM_CHAT_ID).")
+        return
+    if not resumen or resumen.get("total_picks", 0) == 0:
+        print("ℹ️ Sin picks para reportar en Telegram.")
+        return
+
+    lineas = [
+        "📊 <b>RESUMEN ROI PICKGENIUS</b>",
+        f"🎯 Picks: <b>{resumen['total_picks']}</b> (✅ {resumen['ganados']} | ❌ {resumen['perdidos']} | ⏳ {resumen['pendientes']})",
+        f"💰 Beneficio neto: <b>{resumen['beneficio_neto']:+.2f} u</b>",
+        f"📈 ROI Global: <b>{resumen['roi_global_pct']:+.2f}%</b>",
+        "",
+        "<b>Por deporte:</b>",
+    ]
+    for dep, v in sorted(resumen.get("por_deporte", {}).items(), key=lambda x: x[1]["roi_pct"], reverse=True):
+        emoji = "🟢" if v["roi_pct"] > 0 else ("🔴" if v["roi_pct"] < 0 else "⚪")
+        lineas.append(f"{emoji} <b>{dep}:</b> {v['ganados']}G-{v['perdidos']}P | ROI <b>{v['roi_pct']:+.1f}%</b> ({v['beneficio']:+.2f}u)")
+
+    try:
+        resp = requests.post(
+            f"https://api.telegram.org/bot{token}/sendMessage",
+            data={"chat_id": chat_id, "parse_mode": "HTML", "text": "\n".join(lineas)},
+            timeout=15,
+        )
+        if resp.ok:
+            print("📨 Resumen de ROI enviado a Telegram.")
+        else:
+            print(f"⚠️ Telegram respondió {resp.status_code}: {resp.text[:120]}")
+    except Exception as exc:
+        print(f"⚠️ Error enviando resumen a Telegram: {exc}")
 
 
 if __name__ == "__main__":
