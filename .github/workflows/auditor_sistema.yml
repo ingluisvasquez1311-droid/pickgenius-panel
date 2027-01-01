@@ -36,4 +36,3 @@ jobs:
         run: |
           printf '%s' "$GOOGLE_CREDENTIALS_JSON_CONTENT" > credenciales_google.json
           python auditor-sistema-telegram/auditor_sistema.py
-          python bot/telegram_menu.py
