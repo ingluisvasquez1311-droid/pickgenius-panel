@@ -1,10 +1,74 @@
-import { ImageResponse } from '@vercel/og';
+﻿import { ImageResponse } from '@vercel/og';
 
 export const config = {
   runtime: 'edge',
 };
 
-export default function handler(req) {
+function getInitials(name) {
+  const words = String(name || '')
+    .replace(/\b(FC|CF|SC|CD|AC|AS|AFC|BC|EC|UD|SD|RC|CA|Club|Team)\b/gi, '')
+    .trim()
+    .split(/\s+/)
+    .filter(Boolean);
+  if (words.length === 0) return 'PG';
+  if (words.length === 1) return words[0].slice(0, 2).toUpperCase();
+  return (words[0][0] + words[1][0]).toUpperCase();
+}
+
+async function fetchTeamLogo(teamName) {
+  const clean = String(teamName || '').trim();
+  if (!clean || clean.length < 3) return '';
+  try {
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 1800);
+    const url = `https://www.thesportsdb.com/api/v1/json/3/searchteams.php?t=${encodeURIComponent(clean)}`;
+    const res = await fetch(url, { signal: controller.signal });
+    clearTimeout(timer);
+    if (!res.ok) return '';
+    const data = await res.json();
+    const teams = Array.isArray(data?.teams) ? data.teams : [];
+    const found = teams.find((t) => t && (t.strBadge || t.strTeamBadge));
+    return found ? (found.strBadge || found.strTeamBadge) : '';
+  } catch {
+    return '';
+  }
+}
+
+function renderTeamBadge(logoUrl, teamName, accentColor) {
+  if (logoUrl) {
+    return {
+      type: 'img',
+      props: {
+        src: logoUrl,
+        width: 145,
+        height: 145,
+        style: { objectFit: 'contain' },
+      },
+    };
+  }
+  return {
+    type: 'div',
+    props: {
+      style: {
+        width: '132px',
+        height: '132px',
+        borderRadius: '999px',
+        display: 'flex',
+        alignItems: 'center',
+        justifyContent: 'center',
+        background: `linear-gradient(135deg, ${accentColor} 0%, #0f172a 100%)`,
+        border: '3px solid rgba(255,255,255,0.28)',
+        fontSize: '46px',
+        fontWeight: 900,
+        color: '#f8fafc',
+        letterSpacing: '2px',
+      },
+      children: getInitials(teamName),
+    },
+  };
+}
+
+export default async function handler(req) {
   const { searchParams } = new URL(req.url);
 
   const modo = (searchParams.get('modo') || 'partido').toLowerCase(); // 'jugador' | 'partido'
@@ -18,11 +82,27 @@ export default function handler(req) {
 
   // Recursos gráficos
   const jugador = searchParams.get('jugador') || '';
-  const foto = searchParams.get('foto') || ''; // Ej: headshot PNG de ESPN
-  const logo1 = searchParams.get('logo1') || '';
-  const logo2 = searchParams.get('logo2') || '';
+  const foto = searchParams.get('foto') || '';
+  let logo1 = searchParams.get('logo1') || '';
+  let logo2 = searchParams.get('logo2') || '';
   const color1 = searchParams.get('color1') || '#1d4ed8';
   const color2 = searchParams.get('color2') || '#0f172a';
+
+  // Extraer nombres de equipos (toma el primer partido si es combinada con '+')
+  const primerPartido = partido.split('+')[0].trim();
+  const partes = primerPartido.split(/\s+(?:vs\.?|-)\s+/i).map((s) => s.trim()).filter(Boolean);
+  const equipo1 = partes[0] || 'Local';
+  const equipo2 = partes[1] || 'Visita';
+
+  // Resolver logos automáticamente si no llegaron por URL
+  if (!logo1 || !logo2) {
+    const [auto1, auto2] = await Promise.all([
+      logo1 ? Promise.resolve(logo1) : fetchTeamLogo(equipo1),
+      logo2 ? Promise.resolve(logo2) : fetchTeamLogo(equipo2),
+    ]);
+    logo1 = auto1;
+    logo2 = auto2;
+  }
 
   const esJugador = modo === 'jugador' && Boolean(foto);
 
@@ -91,7 +171,6 @@ export default function handler(req) {
                 props: {
                   style: { display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '36px' },
                   children: [
-                    // Foto del jugador + escudo
                     {
                       type: 'div',
                       props: {
@@ -131,7 +210,6 @@ export default function handler(req) {
                         ].filter(Boolean),
                       },
                     },
-                    // Datos del prop
                     {
                       type: 'div',
                       props: {
@@ -183,23 +261,19 @@ export default function handler(req) {
                     gap: '22px',
                   },
                   children: [
-                    // Escudos enfrentados
+                    // Escudos enfrentados (reales o iniciales)
                     {
                       type: 'div',
                       props: {
                         style: { display: 'flex', alignItems: 'center', gap: '48px' },
                         children: [
-                          logo1
-                            ? { type: 'img', props: { src: logo1, width: 150, height: 150, style: { objectFit: 'contain' } } }
-                            : null,
+                          renderTeamBadge(logo1, equipo1, color1),
                           {
                             type: 'div',
                             props: { style: { fontSize: '40px', fontWeight: 900, color: '#94a3b8' }, children: 'VS' },
                           },
-                          logo2
-                            ? { type: 'img', props: { src: logo2, width: 150, height: 150, style: { objectFit: 'contain' } } }
-                            : null,
-                        ].filter(Boolean),
+                          renderTeamBadge(logo2, equipo2, '#334155'),
+                        ],
                       },
                     },
                     {
