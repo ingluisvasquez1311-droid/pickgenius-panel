@@ -19,7 +19,7 @@ jobs:
       - name: Instalar dependencias
         run: pip install gspread google-auth python-dotenv requests
 
-      - name: Ejecutar auditor_sistema.py
+      - name: Ejecutar auditor_sistema.py y enviar panel de botones
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
@@ -27,6 +27,13 @@ jobs:
           SHEET_NAME: ${{ secrets.SHEET_NAME }}
           GOOGLE_CREDENTIALS_JSON: credenciales_google.json
           GOOGLE_CREDENTIALS_JSON_CONTENT: ${{ secrets.GOOGLE_CREDENTIALS_JSON_CONTENT }}
+          STAKE_BASE_COP: "2000"
+          DIVISOR_CUENTA: "4"
+          SYSTEM_SIZE: "4"
+          MAX_PICKS_BLOQUE: "6"
+          UMBRAL_CAIDA_RATIO: "0.72"
+          UMBRAL_PICO_RATIO: "1.80"
         run: |
           printf '%s' "$GOOGLE_CREDENTIALS_JSON_CONTENT" > credenciales_google.json
           python auditor-sistema-telegram/auditor_sistema.py
+          python bot/telegram_menu.py
