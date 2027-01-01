@@ -97,7 +97,50 @@ def liquidar():
     RES_P.write_text(json.dumps(res, indent=2, ensure_ascii=False), encoding="utf-8")
     print(f"📊 Liquidación OK | Picks:{res['total_picks']} G:{res['ganados']} P:{res['perdidos']} Pend:{res['pendientes']} | ROI:{res['roi_global_pct']}%")
     enviar_tg(res)
+    sincronizar_roi_sheet(res)
     return res
+
+def sincronizar_roi_sheet(res: dict) -> None:
+    import os, urllib.request
+    from datetime import datetime, timezone
+    url = (
+        os.getenv("WEBAPP_URL")
+        or os.getenv("GOOGLE_SCRIPT_URL")
+        or os.getenv("APPS_SCRIPT_URL")
+        or "https://script.google.com/macros/s/AKfycbxCiL5UD_82iR2kx2WAe-H64w9sy5vf0Vnefzr-kkYYCC51Waj_AwAywLRJkJSU3VEA/exec"
+    )
+    por_dep_out = {}
+    for dep, d in (res.get("por_deporte") or {}).items():
+        por_dep_out[dep] = {
+            "total": d.get("total", 0),
+            "ganados": d.get("ganados", 0),
+            "perdidos": d.get("perdidos", 0),
+            "pendientes": d.get("pendientes", 0),
+            "neto": d.get("beneficio", d.get("neto", 0.0)),
+            "roi_pct": d.get("roi_pct", 0.0),
+        }
+    payload = {
+        "action": "sync_roi",
+        "timestamp": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "total_picks": res.get("total_picks", 0),
+        "ganados": res.get("ganados", 0),
+        "perdidos": res.get("perdidos", 0),
+        "pendientes": res.get("pendientes", 0),
+        "beneficio_neto": res.get("beneficio_neto", 0.0),
+        "roi_global_pct": res.get("roi_global_pct", 0.0),
+        "por_deporte": por_dep_out,
+    }
+    req = urllib.request.Request(
+        url,
+        data=json.dumps(payload).encode("utf-8"),
+        headers={"Content-Type": "application/json"},
+        method="POST",
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            print("[sync_roi] Sheet:", resp.read().decode("utf-8"))
+    except Exception as exc:
+        print(f"[sync_roi] Error enviando a Sheet: {exc}")
 
 if __name__ == "__main__":
     liquidar()
