@@ -42,7 +42,7 @@ def _indexar_cuotas(data: Dict) -> Dict[str, Dict]:
 def detectar_caidas_sharp(
     ruta_actual: str = "cuotas-24h.json",
     ruta_previa: str = "cuotas-prev.json",
-    umbral_caida_pct: float = 8.0
+    umbral_caida_pct: float = 5.0
 ) -> List[Dict]:
     """Compara cuotas-24h.json contra cuotas-prev.json y detecta caídas bruscas (Sharp Money)."""
     if not os.path.exists(ruta_actual):

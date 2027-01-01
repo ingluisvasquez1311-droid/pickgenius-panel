@@ -26,10 +26,10 @@ def validar_pick(deporte: str, mercado: str, cuota: float, evento: str = "") -> 
     if "nhl" in dep or "hockey" in dep:
         if any(k in mer for k in ("tiros", "shots", "sog", "portería", "porteria")):
             return (False, "NHL bloqueado: prohibido tiros a portería")
-        if re.search(r"puntos?\s*1\+|1\+\s*puntos?|points?\s*1\+|over\s*0\.5\s*points?|asistencia|jugador|player|anotador|scorer", mer):
-            return (False, f"NHL bloqueado: prohibido props de jugadores ({mercado})")
-        if not re.search(r"gol|goals|total", mer):
-            return (False, f"NHL bloqueado: solo goles totales o por equipo (recibido: {mercado})")
+        es_puntos_1_mas = bool(re.search(r"puntos?\s*1\+|1\+\s*puntos?|points?\s*1\+|over\s*0\.5\s*points?|m[aá]s\s*de\s*0\.5\s*puntos?", mer))
+        es_goles = bool(re.search(r"gol|goals|total", mer))
+        if not (es_puntos_1_mas or es_goles):
+            return (False, f"NHL bloqueado: solo Puntos 1+ o goles totales (recibido: {mercado})")
 
     # 4. Fútbol y NBA: libertad total por EV+ (remates, córners, tarjetas, puntos, rebotes, asistencias, triples)
     return (True, "OK")
