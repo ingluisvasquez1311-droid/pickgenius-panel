@@ -9,6 +9,8 @@ def _indexar_cuotas(data: Dict) -> Dict[str, Dict]:
     for ev in data.get("events", []):
         if ev.get("live") or ev.get("is_live") or str(ev.get("status", "")).lower() in ("live", "inplay", "in_play", "started"):
             continue
+        if ev.get("live") or ev.get("is_live") or str(ev.get("status", "")).lower() in ("live", "inplay", "in_play", "started"):
+            continue
         nombre = str(ev.get("name", "")).strip()
         liga = str(ev.get("league", "")).strip()
         markets = ev.get("markets") or {}
