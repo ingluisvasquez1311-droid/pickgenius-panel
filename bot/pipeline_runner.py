@@ -494,6 +494,25 @@ def ejecutar_pipeline_pro():
         print(f"📊 Auditoría masiva: {n_reg} candidatos guardados en data/auditoria_masiva.jsonl")
     except Exception as exc:
         print(f"⚠️ Error en auditoría masiva: {exc}")
+    try:
+        try:
+            from blindaje_riesgo import filtrar_correlacion, verificar_movimiento_linea
+        except ImportError:
+            from bot.blindaje_riesgo import filtrar_correlacion, verificar_movimiento_linea
+        candidatos, bloq_corr = filtrar_correlacion(candidatos, max_por_partido=2)
+        filtrados_linea, bloq_sharp = [], []
+        for c in candidatos:
+            c_ap = float(c.get("cuota_apertura") or c.get("cuota_inicial") or 0)
+            c_act = float(c.get("cuota") or 0)
+            ok_l, msg_l = verificar_movimiento_linea(c_ap, c_act, umbral_pct=8.0)
+            if ok_l:
+                filtrados_linea.append(c)
+            else:
+                bloq_sharp.append({**c, "motivo_bloqueo": msg_l})
+        candidatos = filtrados_linea
+        print(f"🛡️ Blindaje riesgo: {len(candidatos)} aprobados | {len(bloq_corr)} bloq. correlación | {len(bloq_sharp)} pausa sharp")
+    except Exception as exc:
+        print(f"⚠️ Error en blindaje de riesgo: {exc}")
 
     enviados_tg = 0
     candidatos_cuota_baja = []
