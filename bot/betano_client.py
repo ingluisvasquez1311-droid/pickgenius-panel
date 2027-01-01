@@ -173,7 +173,7 @@ def extraer_eventos_de_bloques(data, deporte):
 
 
 
-def enriquecer_mercados_detalle(eventos, max_eventos=50, horas_ventana=36):
+def enriquecer_mercados_detalle(eventos, max_eventos=120, horas_ventana=36):
     """Consulta el detalle de cada partido próximo para traer remates, córners, tarjetas y props."""
     ahora_ms = int(datetime.now(timezone.utc).timestamp() * 1000)
     limite_ms = ahora_ms + (horas_ventana * 3600 * 1000)
@@ -183,10 +183,7 @@ def enriquecer_mercados_detalle(eventos, max_eventos=50, horas_ventana=36):
         if ev.get("url")
         and ev.get("start_time")
         and ahora_ms <= ev["start_time"] <= limite_ms
-        and (
-            (ev.get("sport") == "futbol" and ev.get("tier") == "primaria")
-            or ev.get("sport") in ("baloncesto", "nhl")
-        )
+        and ev.get("sport") in ("futbol", "baloncesto", "nhl", "beisbol", "esports", "tenis")
     ]
     candidatos.sort(key=lambda x: (0 if x.get("sport") == "futbol" else 1, x.get("start_time", 0)))
 
