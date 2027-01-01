@@ -1,18 +1,18 @@
 {
   "source": "betano_co",
-  "updated_at": "2027-01-01T18:03:26.321257+00:00",
-  "total_events": 607,
+  "updated_at": "2027-01-01T18:33:23.757345+00:00",
+  "total_events": 608,
   "by_sport": {
-    "futbol": 301,
-    "baloncesto": 118,
+    "futbol": 300,
+    "baloncesto": 122,
     "nhl": 66,
     "nfl": 25,
-    "tenis": 94,
+    "tenis": 92,
     "beisbol": 3
   },
   "futbol_tiers": {
     "primaria": 244,
-    "secundaria": 57
+    "secundaria": 56
   },
   "events": [
     {
@@ -103,7 +103,7 @@
           },
           {
             "name": "No",
-            "price": 3.45,
+            "price": 3.5,
             "handicap": 0.0
           }
         ],
@@ -372,17 +372,17 @@
         "Resultado del partido": [
           {
             "name": "1",
-            "price": 1.8,
+            "price": 1.78,
             "handicap": 0.0
           },
           {
             "name": "X",
-            "price": 4.0,
+            "price": 4.05,
             "handicap": 0.0
           },
           {
             "name": "2",
-            "price": 4.1,
+            "price": 4.15,
             "handicap": 0.0
           }
         ],
@@ -401,7 +401,7 @@
         "Ganar el partido o liderar por 2 goles": [
           {
             "name": "Brighton & Hove Albion",
-            "price": 1.72,
+            "price": 1.7,
             "handicap": 0.0
           },
           {
@@ -418,7 +418,7 @@
           },
           {
             "name": "Manchester United o Empate",
-            "price": 2.05,
+            "price": 2.07,
             "handicap": 0.0
           },
           {
@@ -435,7 +435,7 @@
           },
           {
             "name": "No",
-            "price": 2.45,
+            "price": 2.42,
             "handicap": 0.0
           }
         ],
@@ -454,7 +454,7 @@
         "Resultado Primer Tiempo": [
           {
             "name": "Brighton & Hove Albion",
-            "price": 2.3,
+            "price": 2.27,
             "handicap": 0.0
           },
           {
@@ -464,43 +464,43 @@
           },
           {
             "name": "Manchester United",
-            "price": 4.3,
+            "price": 4.35,
             "handicap": 0.0
           }
         ],
         "Ambos equipos anotan o Más de 2.5": [
           {
             "name": "Sí",
-            "price": 1.32,
+            "price": 1.33,
             "handicap": 0.0
           },
           {
             "name": "No (2-0, 1-0, 0-0, 0-1 o 0-2)",
-            "price": 3.2,
+            "price": 3.15,
             "handicap": 0.0
           }
         ],
         "Apuesta sin Empate": [
           {
             "name": "Brighton & Hove Albion",
-            "price": 1.37,
+            "price": 1.36,
             "handicap": 0.0
           },
           {
             "name": "Manchester United",
-            "price": 2.95,
+            "price": 3.0,
             "handicap": 0.0
           }
         ],
         "Medio Tiempo/Τiempo Completo": [
           {
             "name": "Brighton & Hove Albion / Brighton & Hove Albion",
-            "price": 2.75,
+            "price": 2.72,
             "handicap": 0.0
           },
           {
             "name": "Brighton & Hove Albion / Empate",
-            "price": 13.5,
+            "price": 14.0,
             "handicap": 0.0
           },
           {
@@ -515,7 +515,7 @@
           },
           {
             "name": "Empate / Empate",
-            "price": 6.4,
+            "price": 6.5,
             "handicap": 0.0
           },
           {
@@ -547,7 +547,7 @@
           },
           {
             "name": "2 - 0",
-            "price": 11.75,
+            "price": 11.5,
             "handicap": 0.0
           },
           {
@@ -557,7 +557,7 @@
           },
           {
             "name": "3 - 0",
-            "price": 17.5,
+            "price": 17.0,
             "handicap": 0.0
           },
           {
@@ -572,12 +572,12 @@
           },
           {
             "name": "4 - 0",
-            "price": 35.0,
+            "price": 32.0,
             "handicap": 0.0
           },
           {
             "name": "4 - 1",
-            "price": 26.0,
+            "price": 25.0,
             "handicap": 0.0
           },
           {
@@ -587,7 +587,7 @@
           },
           {
             "name": "4 - 3",
-            "price": 80.0,
+            "price": 90.0,
             "handicap": 0.0
           },
           {
@@ -657,7 +657,7 @@
           },
           {
             "name": "1 - 1",
-            "price": 8.25,
+            "price": 8.5,
             "handicap": 0.0
           },
           {
@@ -3341,35 +3341,6 @@
       }
     },
     {
-      "id": "95455286",
-      "sport": "futbol",
-      "tier": "secundaria",
-      "market_focus": "goles",
-      "league": "Professional League",
-      "name": "Al-Nassr FC - Al-Hilal SFC",
-      "start_time": 1798821000000,
-      "url": "https://www.betano.co/live/al-nassr-fc-al-hilal-sfc/95455286/",
-      "markets": {
-        "Resultado del partido": [
-          {
-            "name": "1",
-            "price": 12.0,
-            "handicap": 0.0
-          },
-          {
-            "name": "X",
-            "price": 4.35,
-            "handicap": 0.0
-          },
-          {
-            "name": "2",
-            "price": 1.33,
-            "handicap": 0.0
-          }
-        ]
-      }
-    },
-    {
       "id": "95455283",
       "sport": "futbol",
       "tier": "secundaria",
@@ -4622,17 +4593,17 @@
         "Resultado del partido": [
           {
             "name": "1",
-            "price": 8.25,
+            "price": 9.5,
             "handicap": 0.0
           },
           {
             "name": "X",
-            "price": 5.9,
+            "price": 6.4,
             "handicap": 0.0
           },
           {
             "name": "2",
-            "price": 1.32,
+            "price": 1.27,
             "handicap": 0.0
           }
         ]
@@ -4651,17 +4622,17 @@
         "Resultado del partido": [
           {
             "name": "1",
-            "price": 13.5,
+            "price": 25.0,
             "handicap": 0.0
           },
           {
             "name": "X",
-            "price": 6.6,
+            "price": 7.7,
             "handicap": 0.0
           },
           {
             "name": "2",
-            "price": 1.19,
+            "price": 1.12,
             "handicap": 0.0
           }
         ]
@@ -11302,12 +11273,12 @@
           },
           {
             "name": "X",
-            "price": 5.1,
+            "price": 5.0,
             "handicap": 0.0
           },
           {
             "name": "2",
-            "price": 8.25,
+            "price": 8.5,
             "handicap": 0.0
           }
         ]
@@ -15395,12 +15366,12 @@
         "Resultado del partido": [
           {
             "name": "1",
-            "price": 3.4,
+            "price": 3.45,
             "handicap": 0.0
           },
           {
             "name": "X",
-            "price": 3.5,
+            "price": 3.45,
             "handicap": 0.0
           },
           {
@@ -15830,17 +15801,17 @@
         "Resultado del partido": [
           {
             "name": "1",
-            "price": 1.09,
+            "price": 1.06,
             "handicap": 0.0
           },
           {
             "name": "X",
-            "price": 8.25,
+            "price": 9.5,
             "handicap": 0.0
           },
           {
             "name": "2",
-            "price": 21.0,
+            "price": 30.0,
             "handicap": 0.0
           }
         ]
@@ -21935,6 +21906,18 @@
             "handicap": 0.0
           }
         ],
+        "Tiros de esquina Menos/Más": [
+          {
+            "name": "Más de 8.5",
+            "price": 1.87,
+            "handicap": 8.5
+          },
+          {
+            "name": "Menos 8.5",
+            "price": 1.87,
+            "handicap": 8.5
+          }
+        ],
         "Resultado Primer Tiempo": [
           {
             "name": "Bangor FC",
@@ -21950,6 +21933,18 @@
             "name": "Portadown FC",
             "price": 4.05,
             "handicap": 0.0
+          }
+        ],
+        "Tiros de esquina en Primer Tiempo": [
+          {
+            "name": "Más de 4.5",
+            "price": 2.27,
+            "handicap": 4.5
+          },
+          {
+            "name": "Menos 4.5",
+            "price": 1.6,
+            "handicap": 4.5
           }
         ],
         "Apuesta sin Empate": [
@@ -21972,7 +21967,7 @@
           },
           {
             "name": "Bangor FC / Empate",
-            "price": 13.0,
+            "price": 13.5,
             "handicap": 0.0
           },
           {
@@ -21987,7 +21982,7 @@
           },
           {
             "name": "Empate / Empate",
-            "price": 5.0,
+            "price": 5.1,
             "handicap": 0.0
           },
           {
@@ -22007,14 +22002,14 @@
           },
           {
             "name": "Portadown FC / Portadown FC",
-            "price": 6.0,
+            "price": 5.9,
             "handicap": 0.0
           }
         ],
         "Marcador Correcto": [
           {
             "name": "1 - 0",
-            "price": 6.0,
+            "price": 5.9,
             "handicap": 0.0
           },
           {
@@ -22029,7 +22024,7 @@
           },
           {
             "name": "3 - 0",
-            "price": 11.75,
+            "price": 11.5,
             "handicap": 0.0
           },
           {
@@ -22039,12 +22034,12 @@
           },
           {
             "name": "3 - 2",
-            "price": 15.0,
+            "price": 15.5,
             "handicap": 0.0
           },
           {
             "name": "4 - 0",
-            "price": 22.0,
+            "price": 21.0,
             "handicap": 0.0
           },
           {
@@ -22099,12 +22094,12 @@
           },
           {
             "name": "0 - 0",
-            "price": 6.9,
+            "price": 7.0,
             "handicap": 0.0
           },
           {
             "name": "1 - 1",
-            "price": 5.2,
+            "price": 5.3,
             "handicap": 0.0
           },
           {
@@ -22159,7 +22154,7 @@
           },
           {
             "name": "1 - 4",
-            "price": 40.0,
+            "price": 37.0,
             "handicap": 0.0
           },
           {
@@ -22251,6 +22246,18 @@
             "handicap": 0.0
           }
         ],
+        "Tiros de esquina Menos/Más": [
+          {
+            "name": "Más de 9.5",
+            "price": 1.82,
+            "handicap": 9.5
+          },
+          {
+            "name": "Menos 9.5",
+            "price": 1.93,
+            "handicap": 9.5
+          }
+        ],
         "Resultado Primer Tiempo": [
           {
             "name": "Crusaders FC",
@@ -22266,6 +22273,18 @@
             "name": "Linfield FC",
             "price": 1.8,
             "handicap": 0.0
+          }
+        ],
+        "Tiros de esquina en Primer Tiempo": [
+          {
+            "name": "Más de 4.5",
+            "price": 1.88,
+            "handicap": 4.5
+          },
+          {
+            "name": "Menos 4.5",
+            "price": 1.87,
+            "handicap": 4.5
           }
         ],
         "Apuesta sin Empate": [
@@ -27181,12 +27200,12 @@
           },
           {
             "name": "X",
-            "price": 4.25,
+            "price": 4.2,
             "handicap": 0.0
           },
           {
             "name": "2",
-            "price": 3.2,
+            "price": 3.25,
             "handicap": 0.0
           }
         ],
@@ -27210,14 +27229,14 @@
           },
           {
             "name": "Newcastle Jets",
-            "price": 2.85,
+            "price": 2.87,
             "handicap": 0.0
           }
         ],
         "Doble oportunidad": [
           {
             "name": "Wellington Phoenix o Empate",
-            "price": 1.38,
+            "price": 1.37,
             "handicap": 0.0
           },
           {
@@ -27227,19 +27246,19 @@
           },
           {
             "name": "Wellington Phoenix o Newcastle Jets",
-            "price": 1.22,
+            "price": 1.23,
             "handicap": 0.0
           }
         ],
         "Ambos equipos anotan": [
           {
             "name": "Sí",
-            "price": 1.38,
+            "price": 1.37,
             "handicap": 0.0
           },
           {
             "name": "No",
-            "price": 2.9,
+            "price": 2.95,
             "handicap": 0.0
           }
         ],
@@ -27258,7 +27277,7 @@
         "Resultado Primer Tiempo": [
           {
             "name": "Wellington Phoenix",
-            "price": 2.45,
+            "price": 2.42,
             "handicap": 0.0
           },
           {
@@ -27268,19 +27287,19 @@
           },
           {
             "name": "Newcastle Jets",
-            "price": 3.45,
+            "price": 3.5,
             "handicap": 0.0
           }
         ],
         "Ambos equipos anotan o Más de 2.5": [
           {
             "name": "Sí",
-            "price": 1.23,
+            "price": 1.22,
             "handicap": 0.0
           },
           {
             "name": "No (2-0, 1-0, 0-0, 0-1 o 0-2)",
-            "price": 3.9,
+            "price": 4.0,
             "handicap": 0.0
           }
         ],
@@ -27309,7 +27328,7 @@
           },
           {
             "name": "Wellington Phoenix / Newcastle Jets",
-            "price": 27.0,
+            "price": 26.0,
             "handicap": 0.0
           },
           {
@@ -27319,7 +27338,7 @@
           },
           {
             "name": "Empate / Empate",
-            "price": 7.4,
+            "price": 7.3,
             "handicap": 0.0
           },
           {
@@ -27339,7 +27358,7 @@
           },
           {
             "name": "Newcastle Jets / Newcastle Jets",
-            "price": 5.0,
+            "price": 5.1,
             "handicap": 0.0
           }
         ],
@@ -27351,7 +27370,7 @@
           },
           {
             "name": "2 - 0",
-            "price": 15.5,
+            "price": 16.0,
             "handicap": 0.0
           },
           {
@@ -27371,7 +27390,7 @@
           },
           {
             "name": "3 - 2",
-            "price": 17.5,
+            "price": 17.0,
             "handicap": 0.0
           },
           {
@@ -27391,7 +27410,7 @@
           },
           {
             "name": "4 - 3",
-            "price": 60.0,
+            "price": 55.0,
             "handicap": 0.0
           },
           {
@@ -27401,7 +27420,7 @@
           },
           {
             "name": "5 - 1",
-            "price": 65.0,
+            "price": 60.0,
             "handicap": 0.0
           },
           {
@@ -27411,12 +27430,12 @@
           },
           {
             "name": "5 - 3",
-            "price": 150.0,
+            "price": 120.0,
             "handicap": 0.0
           },
           {
             "name": "5 - 4",
-            "price": 350.0,
+            "price": 300.0,
             "handicap": 0.0
           },
           {
@@ -27436,7 +27455,7 @@
           },
           {
             "name": "6 - 3",
-            "price": 400.0,
+            "price": 350.0,
             "handicap": 0.0
           },
           {
@@ -27476,12 +27495,12 @@
           },
           {
             "name": "2 - 2",
-            "price": 12.0,
+            "price": 11.75,
             "handicap": 0.0
           },
           {
             "name": "3 - 3",
-            "price": 32.0,
+            "price": 30.0,
             "handicap": 0.0
           },
           {
@@ -27491,7 +27510,7 @@
           },
           {
             "name": "5 - 5",
-            "price": 1000.0,
+            "price": 900.0,
             "handicap": 0.0
           },
           {
@@ -27501,7 +27520,7 @@
           },
           {
             "name": "0 - 2",
-            "price": 25.0,
+            "price": 26.0,
             "handicap": 0.0
           },
           {
@@ -27511,7 +27530,7 @@
           },
           {
             "name": "0 - 3",
-            "price": 45.0,
+            "price": 50.0,
             "handicap": 0.0
           },
           {
@@ -27521,12 +27540,12 @@
           },
           {
             "name": "2 - 3",
-            "price": 23.0,
+            "price": 22.0,
             "handicap": 0.0
           },
           {
             "name": "0 - 4",
-            "price": 110.0,
+            "price": 120.0,
             "handicap": 0.0
           },
           {
@@ -27541,7 +27560,7 @@
           },
           {
             "name": "3 - 4",
-            "price": 80.0,
+            "price": 75.0,
             "handicap": 0.0
           },
           {
@@ -27570,13 +27589,8 @@
             "handicap": 0.0
           },
           {
-            "name": "0 - 6",
-            "price": 1250.0,
-            "handicap": 0.0
-          },
-          {
             "name": "1 - 6",
-            "price": 600.0,
+            "price": 700.0,
             "handicap": 0.0
           },
           {
@@ -28443,12 +28457,12 @@
         "Tiros de esquina Menos/Más": [
           {
             "name": "Más de 8.5",
-            "price": 1.8,
+            "price": 1.82,
             "handicap": 8.5
           },
           {
             "name": "Menos 8.5",
-            "price": 1.95,
+            "price": 1.93,
             "handicap": 8.5
           }
         ],
@@ -29437,7 +29451,7 @@
         "Resultado del partido": [
           {
             "name": "1",
-            "price": 2.6,
+            "price": 2.65,
             "handicap": 0.0
           },
           {
@@ -29447,7 +29461,7 @@
           },
           {
             "name": "2",
-            "price": 2.27,
+            "price": 2.25,
             "handicap": 0.0
           }
         ],
@@ -29459,7 +29473,7 @@
           },
           {
             "name": "Menos 2.5",
-            "price": 2.05,
+            "price": 2.07,
             "handicap": 2.5
           }
         ],
@@ -29471,7 +29485,7 @@
           },
           {
             "name": "Fortis FC Limited o Empate",
-            "price": 1.4,
+            "price": 1.39,
             "handicap": 0.0
           },
           {
@@ -29480,10 +29494,22 @@
             "handicap": 0.0
           }
         ],
+        "Tiros de esquina Menos/Más": [
+          {
+            "name": "Más de 8.5",
+            "price": 1.93,
+            "handicap": 8.5
+          },
+          {
+            "name": "Menos 8.5",
+            "price": 1.82,
+            "handicap": 8.5
+          }
+        ],
         "Resultado Primer Tiempo": [
           {
             "name": "Dhaka Abahani LTD",
-            "price": 3.05,
+            "price": 3.1,
             "handicap": 0.0
           },
           {
@@ -29493,26 +29519,38 @@
           },
           {
             "name": "Fortis FC Limited",
-            "price": 2.77,
+            "price": 2.75,
             "handicap": 0.0
+          }
+        ],
+        "Tiros de esquina en Primer Tiempo": [
+          {
+            "name": "Más de 3.5",
+            "price": 1.62,
+            "handicap": 3.5
+          },
+          {
+            "name": "Menos 3.5",
+            "price": 2.2,
+            "handicap": 3.5
           }
         ],
         "Apuesta sin Empate": [
           {
             "name": "Dhaka Abahani LTD",
-            "price": 1.95,
+            "price": 1.98,
             "handicap": 0.0
           },
           {
             "name": "Fortis FC Limited",
-            "price": 1.7,
+            "price": 1.67,
             "handicap": 0.0
           }
         ],
         "Medio Tiempo/Τiempo Completo": [
           {
             "name": "Dhaka Abahani LTD / Dhaka Abahani LTD",
-            "price": 4.15,
+            "price": 4.25,
             "handicap": 0.0
           },
           {
@@ -29527,7 +29565,7 @@
           },
           {
             "name": "Empate / Dhaka Abahani LTD",
-            "price": 6.4,
+            "price": 6.5,
             "handicap": 0.0
           },
           {
@@ -29537,7 +29575,7 @@
           },
           {
             "name": "Empate / Fortis FC Limited",
-            "price": 5.8,
+            "price": 5.7,
             "handicap": 0.0
           },
           {
@@ -29547,12 +29585,12 @@
           },
           {
             "name": "Fortis FC Limited / Empate",
-            "price": 13.5,
+            "price": 13.0,
             "handicap": 0.0
           },
           {
             "name": "Fortis FC Limited / Fortis FC Limited",
-            "price": 3.6,
+            "price": 3.55,
             "handicap": 0.0
           }
         ],
@@ -29564,22 +29602,22 @@
           },
           {
             "name": "2 - 0",
-            "price": 10.5,
+            "price": 10.75,
             "handicap": 0.0
           },
           {
             "name": "2 - 1",
-            "price": 7.3,
+            "price": 7.4,
             "handicap": 0.0
           },
           {
             "name": "3 - 0",
-            "price": 17.5,
+            "price": 18.0,
             "handicap": 0.0
           },
           {
             "name": "3 - 1",
-            "price": 12.5,
+            "price": 13.0,
             "handicap": 0.0
           },
           {
@@ -29594,7 +29632,7 @@
           },
           {
             "name": "4 - 1",
-            "price": 24.0,
+            "price": 25.0,
             "handicap": 0.0
           },
           {
@@ -29609,7 +29647,7 @@
           },
           {
             "name": "5 - 0",
-            "price": 50.0,
+            "price": 55.0,
             "handicap": 0.0
           },
           {
@@ -29669,22 +29707,22 @@
           },
           {
             "name": "4 - 4",
-            "price": 55.0,
+            "price": 50.0,
             "handicap": 0.0
           },
           {
             "name": "0 - 1",
-            "price": 7.5,
+            "price": 7.6,
             "handicap": 0.0
           },
           {
             "name": "0 - 2",
-            "price": 9.0,
+            "price": 9.25,
             "handicap": 0.0
           },
           {
             "name": "1 - 2",
-            "price": 6.9,
+            "price": 6.8,
             "handicap": 0.0
           },
           {
@@ -29694,12 +29732,12 @@
           },
           {
             "name": "1 - 3",
-            "price": 11.25,
+            "price": 11.0,
             "handicap": 0.0
           },
           {
             "name": "2 - 3",
-            "price": 14.0,
+            "price": 13.5,
             "handicap": 0.0
           },
           {
@@ -29714,7 +29752,7 @@
           },
           {
             "name": "2 - 4",
-            "price": 26.0,
+            "price": 25.0,
             "handicap": 0.0
           },
           {
@@ -29729,7 +29767,7 @@
           },
           {
             "name": "1 - 5",
-            "price": 40.0,
+            "price": 37.0,
             "handicap": 0.0
           },
           {
@@ -29760,6 +29798,11 @@
           {
             "name": "2 - 6",
             "price": 65.0,
+            "handicap": 0.0
+          },
+          {
+            "name": "3 - 6",
+            "price": 70.0,
             "handicap": 0.0
           }
         ]
@@ -30468,6 +30511,18 @@
             "handicap": 0.0
           }
         ],
+        "Tiros de esquina Menos/Más": [
+          {
+            "name": "Más de 9.5",
+            "price": 1.75,
+            "handicap": 9.5
+          },
+          {
+            "name": "Menos 9.5",
+            "price": 2.02,
+            "handicap": 9.5
+          }
+        ],
         "Resultado Primer Tiempo": [
           {
             "name": "Life FC SihanoukVille",
@@ -30483,6 +30538,18 @@
             "name": "Ministry of Interior FA",
             "price": 2.55,
             "handicap": 0.0
+          }
+        ],
+        "Tiros de esquina en Primer Tiempo": [
+          {
+            "name": "Más de 4.5",
+            "price": 1.8,
+            "handicap": 4.5
+          },
+          {
+            "name": "Menos 4.5",
+            "price": 1.93,
+            "handicap": 4.5
           }
         ],
         "Apuesta sin Empate": [
@@ -30770,24 +30837,24 @@
         "Total de Puntos": [
           {
             "name": "Más de 216.5",
-            "price": 1.88,
+            "price": 1.87,
             "handicap": 216.5
           },
           {
             "name": "Menos 216.5",
-            "price": 1.93,
+            "price": 1.95,
             "handicap": 216.5
           }
         ],
         "Primer Periodo - Ganador": [
           {
             "name": "Washington Wizards",
-            "price": 3.15,
+            "price": 3.1,
             "handicap": 0.0
           },
           {
             "name": "San Antonio Spurs",
-            "price": 1.37,
+            "price": 1.38,
             "handicap": 0.0
           }
         ],
@@ -30816,12 +30883,12 @@
           },
           {
             "name": "Empate/Washington Wizards",
-            "price": 75.0,
+            "price": 80.0,
             "handicap": 0.0
           },
           {
             "name": "San Antonio Spurs/Washington Wizards",
-            "price": 11.75,
+            "price": 11.5,
             "handicap": 0.0
           },
           {
@@ -30831,12 +30898,12 @@
           },
           {
             "name": "Empate/San Antonio Spurs",
-            "price": 27.0,
+            "price": 24.0,
             "handicap": 0.0
           },
           {
             "name": "San Antonio Spurs/San Antonio Spurs",
-            "price": 1.45,
+            "price": 1.47,
             "handicap": 0.0
           }
         ],
@@ -30855,12 +30922,12 @@
         "Ganador del partido y Más/Menos": [
           {
             "name": "Washington Wizards y Más de 216.5",
-            "price": 9.75,
+            "price": 9.5,
             "handicap": 216.5
           },
           {
             "name": "Washington Wizards y Menos 216.5",
-            "price": 10.0,
+            "price": 10.25,
             "handicap": 216.5
           },
           {
@@ -30870,19 +30937,19 @@
           },
           {
             "name": "San Antonio Spurs y Menos 216.5",
-            "price": 2.32,
+            "price": 2.3,
             "handicap": 216.5
           }
         ],
         "Margen del Triunfo 7-Way": [
           {
             "name": "1-5",
-            "price": 3.95,
+            "price": 4.0,
             "handicap": 0.0
           },
           {
             "name": "6-10",
-            "price": 4.35,
+            "price": 4.25,
             "handicap": 0.0
           },
           {
@@ -30892,12 +30959,12 @@
           },
           {
             "name": "16-20",
-            "price": 5.8,
+            "price": 5.7,
             "handicap": 0.0
           },
           {
             "name": "21-25",
-            "price": 7.3,
+            "price": 7.4,
             "handicap": 0.0
           },
           {
@@ -30907,7 +30974,7 @@
           },
           {
             "name": "31+",
-            "price": 10.5,
+            "price": 10.25,
             "handicap": 0.0
           }
         ],
@@ -30919,7 +30986,7 @@
           },
           {
             "name": "No",
-            "price": 1.015,
+            "price": 1.01,
             "handicap": 0.0
           }
         ]
@@ -30938,25 +31005,25 @@
         "Ganador": [
           {
             "name": "Toronto Raptors",
-            "price": 1.2,
+            "price": 1.24,
             "handicap": 0.0
           },
           {
             "name": "Los Angeles Clippers",
-            "price": 4.8,
+            "price": 4.2,
             "handicap": 0.0
           }
         ],
         "Hándicap": [
           {
-            "name": "Toronto Raptors -11.5",
-            "price": 1.93,
-            "handicap": -11.5
+            "name": "Toronto Raptors -10.5",
+            "price": 1.95,
+            "handicap": -10.5
           },
           {
-            "name": "Los Angeles Clippers +11.5",
-            "price": 1.88,
-            "handicap": 11.5
+            "name": "Los Angeles Clippers +10.5",
+            "price": 1.85,
+            "handicap": 10.5
           }
         ],
         "Total de Puntos": [
@@ -30967,7 +31034,7 @@
           },
           {
             "name": "Menos 219.5",
-            "price": 1.88,
+            "price": 1.87,
             "handicap": 219.5
           }
         ],
@@ -30986,12 +31053,12 @@
         "Resultado - Fin Tiempo Reg.": [
           {
             "name": "Toronto Raptors",
-            "price": 1.25,
+            "price": 1.26,
             "handicap": 0.0
           },
           {
             "name": "Empate",
-            "price": 12.0,
+            "price": 11.75,
             "handicap": 0.0
           },
           {
@@ -31003,7 +31070,7 @@
         "Medio Tiempo/Τiempo Completo": [
           {
             "name": "Toronto Raptors/Toronto Raptors",
-            "price": 1.52,
+            "price": 1.53,
             "handicap": 0.0
           },
           {
@@ -31013,12 +31080,12 @@
           },
           {
             "name": "Los Angeles Clippers/Toronto Raptors",
-            "price": 5.5,
+            "price": 5.4,
             "handicap": 0.0
           },
           {
             "name": "Toronto Raptors/Los Angeles Clippers",
-            "price": 9.0,
+            "price": 8.75,
             "handicap": 0.0
           },
           {
@@ -31028,48 +31095,48 @@
           },
           {
             "name": "Los Angeles Clippers/Los Angeles Clippers",
-            "price": 6.8,
+            "price": 6.9,
             "handicap": 0.0
           }
         ],
         "Primer Tiempo - Ganador": [
           {
             "name": "Toronto Raptors",
-            "price": 1.33,
+            "price": 1.34,
             "handicap": 0.0
           },
           {
             "name": "Los Angeles Clippers",
-            "price": 3.35,
+            "price": 3.3,
             "handicap": 0.0
           }
         ],
         "Ganador del partido y Más/Menos": [
           {
-            "name": "Toronto Raptors y Más de 219.5",
-            "price": 2.42,
-            "handicap": 219.5
-          },
-          {
-            "name": "Toronto Raptors y Menos 219.5",
+            "name": "Toronto Raptors y Más de 218.5",
             "price": 2.37,
-            "handicap": 219.5
+            "handicap": 218.5
           },
           {
-            "name": "Los Angeles Clippers y Más de 219.5",
-            "price": 8.0,
-            "handicap": 219.5
+            "name": "Toronto Raptors y Menos 218.5",
+            "price": 2.45,
+            "handicap": 218.5
           },
           {
-            "name": "Los Angeles Clippers y Menos 219.5",
-            "price": 8.25,
-            "handicap": 219.5
+            "name": "Los Angeles Clippers y Más de 218.5",
+            "price": 7.7,
+            "handicap": 218.5
+          },
+          {
+            "name": "Los Angeles Clippers y Menos 218.5",
+            "price": 8.5,
+            "handicap": 218.5
           }
         ],
         "Margen del Triunfo 7-Way": [
           {
             "name": "1-5",
-            "price": 3.7,
+            "price": 3.65,
             "handicap": 0.0
           },
           {
@@ -31079,17 +31146,17 @@
           },
           {
             "name": "11-15",
-            "price": 4.8,
+            "price": 4.85,
             "handicap": 0.0
           },
           {
             "name": "16-20",
-            "price": 6.1,
+            "price": 6.0,
             "handicap": 0.0
           },
           {
             "name": "21-25",
-            "price": 7.8,
+            "price": 7.9,
             "handicap": 0.0
           },
           {
@@ -31099,14 +31166,14 @@
           },
           {
             "name": "31+",
-            "price": 11.25,
+            "price": 11.5,
             "handicap": 0.0
           }
         ],
         "El partido irá a Tiempo Suplementario": [
           {
             "name": "Sí",
-            "price": 12.0,
+            "price": 11.75,
             "handicap": 0.0
           },
           {
@@ -31135,32 +31202,176 @@
           },
           {
             "name": "Orlando Magic",
-            "price": 3.05,
+            "price": 3.1,
             "handicap": 0.0
           }
         ],
         "Hándicap": [
           {
             "name": "Detroit Pistons -6.5",
-            "price": 1.85,
+            "price": 1.88,
             "handicap": -6.5
           },
           {
             "name": "Orlando Magic +6.5",
-            "price": 1.95,
+            "price": 1.93,
             "handicap": 6.5
           }
         ],
         "Total de Puntos": [
           {
-            "name": "Más de 210.5",
-            "price": 1.87,
-            "handicap": 210.5
+            "name": "Más de 212.5",
+            "price": 1.93,
+            "handicap": 212.5
           },
           {
-            "name": "Menos 210.5",
-            "price": 1.95,
-            "handicap": 210.5
+            "name": "Menos 212.5",
+            "price": 1.88,
+            "handicap": 212.5
+          }
+        ],
+        "Primer Periodo - Ganador": [
+          {
+            "name": "Detroit Pistons",
+            "price": 1.65,
+            "handicap": 0.0
+          },
+          {
+            "name": "Orlando Magic",
+            "price": 2.25,
+            "handicap": 0.0
+          }
+        ],
+        "Resultado - Fin Tiempo Reg.": [
+          {
+            "name": "Detroit Pistons",
+            "price": 1.42,
+            "handicap": 0.0
+          },
+          {
+            "name": "Empate",
+            "price": 11.0,
+            "handicap": 0.0
+          },
+          {
+            "name": "Orlando Magic",
+            "price": 3.2,
+            "handicap": 0.0
+          }
+        ],
+        "Medio Tiempo/Τiempo Completo": [
+          {
+            "name": "Detroit Pistons/Detroit Pistons",
+            "price": 1.83,
+            "handicap": 0.0
+          },
+          {
+            "name": "Empate/Detroit Pistons",
+            "price": 29.0,
+            "handicap": 0.0
+          },
+          {
+            "name": "Orlando Magic/Detroit Pistons",
+            "price": 4.85,
+            "handicap": 0.0
+          },
+          {
+            "name": "Detroit Pistons/Orlando Magic",
+            "price": 7.9,
+            "handicap": 0.0
+          },
+          {
+            "name": "Empate/Orlando Magic",
+            "price": 50.0,
+            "handicap": 0.0
+          },
+          {
+            "name": "Orlando Magic/Orlando Magic",
+            "price": 4.6,
+            "handicap": 0.0
+          }
+        ],
+        "Primer Tiempo - Ganador": [
+          {
+            "name": "Detroit Pistons",
+            "price": 1.53,
+            "handicap": 0.0
+          },
+          {
+            "name": "Orlando Magic",
+            "price": 2.52,
+            "handicap": 0.0
+          }
+        ],
+        "Ganador del partido y Más/Menos": [
+          {
+            "name": "Detroit Pistons y Más de 212.5",
+            "price": 2.75,
+            "handicap": 212.5
+          },
+          {
+            "name": "Detroit Pistons y Menos 212.5",
+            "price": 2.65,
+            "handicap": 212.5
+          },
+          {
+            "name": "Orlando Magic y Más de 212.5",
+            "price": 6.0,
+            "handicap": 212.5
+          },
+          {
+            "name": "Orlando Magic y Menos 212.5",
+            "price": 5.9,
+            "handicap": 212.5
+          }
+        ],
+        "Margen del Triunfo 7-Way": [
+          {
+            "name": "1-5",
+            "price": 3.1,
+            "handicap": 0.0
+          },
+          {
+            "name": "6-10",
+            "price": 3.7,
+            "handicap": 0.0
+          },
+          {
+            "name": "11-15",
+            "price": 4.8,
+            "handicap": 0.0
+          },
+          {
+            "name": "16-20",
+            "price": 6.6,
+            "handicap": 0.0
+          },
+          {
+            "name": "21-25",
+            "price": 9.5,
+            "handicap": 0.0
+          },
+          {
+            "name": "26-30",
+            "price": 13.0,
+            "handicap": 0.0
+          },
+          {
+            "name": "31+",
+            "price": 15.0,
+            "handicap": 0.0
+          }
+        ],
+        "El partido irá a Tiempo Suplementario": [
+          {
+            "name": "Sí",
+            "price": 11.0,
+            "handicap": 0.0
+          },
+          {
+            "name": "No",
+            "price": 1.02,
+            "handicap": 0.0
           }
         ]
       }
@@ -31706,73 +31917,37 @@
         "Ganador": [
           {
             "name": "Barcelona",
-            "price": 1.47,
+            "price": 1.5,
             "handicap": 0.0
           },
           {
             "name": "Baskonia",
-            "price": 2.5,
+            "price": 2.57,
             "handicap": 0.0
           }
         ],
         "Hándicap": [
           {
             "name": "Barcelona -4.5",
-            "price": 1.85,
+            "price": 1.87,
             "handicap": -4.5
           },
           {
             "name": "Baskonia +4.5",
-            "price": 1.85,
+            "price": 1.87,
             "handicap": 4.5
           }
         ],
         "Total de Puntos": [
           {
             "name": "Más de 181.5",
-            "price": 1.83,
+            "price": 1.87,
             "handicap": 181.5
           },
           {
             "name": "Menos 181.5",
-            "price": 1.85,
+            "price": 1.88,
             "handicap": 181.5
-          }
-        ]
-      }
-    },
-    {
-      "id": "98055352",
-      "sport": "baloncesto",
-      "tier": "general",
-      "market_focus": "estadistico",
-      "league": "Super Division",
-      "name": "NB Staoueli - CRB Dar Beida",
-      "start_time": 1798822800000,
-      "url": "https://www.betano.co/live/nb-staoueli-crb-dar-beida/98055352/",
-      "markets": {
-        "Hándicap": [
-          {
-            "name": "NB Staoueli -33.5",
-            "price": 1.8,
-            "handicap": -33.5
-          },
-          {
-            "name": "CRB Dar Beida +33.5",
-            "price": 1.83,
-            "handicap": 33.5
-          }
-        ],
-        "Total de Puntos": [
-          {
-            "name": "Más de 136.5",
-            "price": 1.78,
-            "handicap": 136.5
-          },
-          {
-            "name": "Menos 136.5",
-            "price": 1.87,
-            "handicap": 136.5
           }
         ]
       }
@@ -31897,25 +32072,25 @@
         ],
         "Hándicap": [
           {
-            "name": "Bayern Munchen -16.5",
-            "price": 1.9,
-            "handicap": -16.5
+            "name": "Bayern Munchen -17.5",
+            "price": 1.85,
+            "handicap": -17.5
           },
           {
-            "name": "Ulm +16.5",
-            "price": 1.85,
-            "handicap": 16.5
+            "name": "Ulm +17.5",
+            "price": 1.9,
+            "handicap": 17.5
           }
         ],
         "Total de Puntos": [
           {
             "name": "Más de 168.5",
-            "price": 1.88,
+            "price": 1.87,
             "handicap": 168.5
           },
           {
             "name": "Menos 168.5",
-            "price": 1.85,
+            "price": 1.87,
             "handicap": 168.5
           }
         ]
@@ -31982,24 +32157,24 @@
         "Ganador": [
           {
             "name": "Ludwigsburg",
-            "price": 1.52,
+            "price": 1.47,
             "handicap": 0.0
           },
           {
             "name": "Rasta Vechta",
-            "price": 2.47,
+            "price": 2.6,
             "handicap": 0.0
           }
         ],
         "Hándicap": [
           {
             "name": "Ludwigsburg -4.5",
-            "price": 1.87,
+            "price": 1.82,
             "handicap": -4.5
           },
           {
             "name": "Rasta Vechta +4.5",
-            "price": 1.87,
+            "price": 1.93,
             "handicap": 4.5
           }
         ],
@@ -32755,38 +32930,38 @@
           },
           {
             "name": "Niagara Purple Eagles",
-            "price": 2.92,
+            "price": 2.9,
             "handicap": 0.0
           }
         ],
         "Hándicap": [
           {
             "name": "Sacred Heart Pioneers -5.5",
-            "price": 1.83,
+            "price": 1.85,
             "handicap": -5.5
           },
           {
             "name": "Niagara Purple Eagles +5.5",
-            "price": 1.87,
+            "price": 1.91,
             "handicap": 5.5
           }
         ],
         "Total de Puntos": [
           {
-            "name": "Más de 155.5",
-            "price": 1.93,
-            "handicap": 155.5
+            "name": "Más de 154.5",
+            "price": 1.88,
+            "handicap": 154.5
           },
           {
-            "name": "Menos 155.5",
-            "price": 1.85,
-            "handicap": 155.5
+            "name": "Menos 154.5",
+            "price": 1.9,
+            "handicap": 154.5
           }
         ],
         "Resultado - Fin Tiempo Reg.": [
           {
             "name": "Sacred Heart Pioneers",
-            "price": 1.44,
+            "price": 1.45,
             "handicap": 0.0
           },
           {
@@ -32796,7 +32971,7 @@
           },
           {
             "name": "Niagara Purple Eagles",
-            "price": 3.0,
+            "price": 2.95,
             "handicap": 0.0
           }
         ],
@@ -32808,7 +32983,7 @@
           },
           {
             "name": "Empate/Sacred Heart Pioneers",
-            "price": 23.0,
+            "price": 24.0,
             "handicap": 0.0
           },
           {
@@ -32818,52 +32993,52 @@
           },
           {
             "name": "Sacred Heart Pioneers/Niagara Purple Eagles",
-            "price": 7.2,
+            "price": 7.4,
             "handicap": 0.0
           },
           {
             "name": "Empate/Niagara Purple Eagles",
-            "price": 37.0,
+            "price": 40.0,
             "handicap": 0.0
           },
           {
             "name": "Niagara Purple Eagles/Niagara Purple Eagles",
-            "price": 4.1,
+            "price": 4.0,
             "handicap": 0.0
           }
         ],
         "Primer Tiempo - Ganador": [
           {
             "name": "Sacred Heart Pioneers",
-            "price": 1.5,
+            "price": 1.52,
             "handicap": 0.0
           },
           {
             "name": "Niagara Purple Eagles",
-            "price": 2.6,
+            "price": 2.57,
             "handicap": 0.0
           }
         ],
         "Ganador del partido y Más/Menos": [
           {
-            "name": "Sacred Heart Pioneers y Más de 155.5",
-            "price": 2.75,
-            "handicap": 155.5
+            "name": "Sacred Heart Pioneers y Más de 154.5",
+            "price": 2.67,
+            "handicap": 154.5
           },
           {
-            "name": "Sacred Heart Pioneers y Menos 155.5",
-            "price": 2.6,
-            "handicap": 155.5
+            "name": "Sacred Heart Pioneers y Menos 154.5",
+            "price": 2.67,
+            "handicap": 154.5
           },
           {
-            "name": "Niagara Purple Eagles y Más de 155.5",
-            "price": 5.4,
-            "handicap": 155.5
-          },
-          {
-            "name": "Niagara Purple Eagles y Menos 155.5",
+            "name": "Niagara Purple Eagles y Más de 154.5",
             "price": 5.3,
-            "handicap": 155.5
+            "handicap": 154.5
+          },
+          {
+            "name": "Niagara Purple Eagles y Menos 154.5",
+            "price": 5.4,
+            "handicap": 154.5
           }
         ],
         "El partido irá a Tiempo Suplementario": [
@@ -32893,7 +33068,7 @@
         "Ganador": [
           {
             "name": "Manhattan Jaspers",
-            "price": 2.45,
+            "price": 2.42,
             "handicap": 0.0
           },
           {
@@ -32904,14 +33079,14 @@
         ],
         "Hándicap": [
           {
-            "name": "Manhattan Jaspers +3.5",
-            "price": 1.95,
-            "handicap": 3.5
+            "name": "Manhattan Jaspers +4.5",
+            "price": 1.83,
+            "handicap": 4.5
           },
           {
-            "name": "Merrimack Warriors -3.5",
-            "price": 1.83,
-            "handicap": -3.5
+            "name": "Merrimack Warriors -4.5",
+            "price": 1.95,
+            "handicap": -4.5
           }
         ],
         "Total de Puntos": [
@@ -32929,7 +33104,7 @@
         "Resultado - Fin Tiempo Reg.": [
           {
             "name": "Manhattan Jaspers",
-            "price": 2.5,
+            "price": 2.47,
             "handicap": 0.0
           },
           {
@@ -32946,22 +33121,22 @@
         "Medio Tiempo/Τiempo Completo": [
           {
             "name": "Manhattan Jaspers/Manhattan Jaspers",
-            "price": 3.3,
+            "price": 3.2,
             "handicap": 0.0
           },
           {
             "name": "Empate/Manhattan Jaspers",
-            "price": 30.0,
+            "price": 35.0,
             "handicap": 0.0
           },
           {
             "name": "Merrimack Warriors/Manhattan Jaspers",
-            "price": 6.9,
+            "price": 7.2,
             "handicap": 0.0
           },
           {
             "name": "Manhattan Jaspers/Merrimack Warriors",
-            "price": 5.7,
+            "price": 5.8,
             "handicap": 0.0
           },
           {
@@ -32978,12 +33153,12 @@
         "Primer Tiempo - Ganador": [
           {
             "name": "Manhattan Jaspers",
-            "price": 2.3,
+            "price": 2.27,
             "handicap": 0.0
           },
           {
             "name": "Merrimack Warriors",
-            "price": 1.62,
+            "price": 1.65,
             "handicap": 0.0
           }
         ],
@@ -32995,7 +33170,7 @@
           },
           {
             "name": "Manhattan Jaspers y Menos 133.5",
-            "price": 4.55,
+            "price": 4.5,
             "handicap": 133.5
           },
           {
@@ -33036,25 +33211,25 @@
         "Ganador": [
           {
             "name": "South Carolina Upstate Spartans",
-            "price": 1.95,
+            "price": 1.9,
             "handicap": 0.0
           },
           {
             "name": "North Carolina Asheville Bulldogs",
-            "price": 1.85,
+            "price": 1.91,
             "handicap": 0.0
           }
         ],
         "Hándicap": [
           {
-            "name": "South Carolina Upstate Spartans +1.5",
-            "price": 1.82,
-            "handicap": 1.5
+            "name": "South Carolina Upstate Spartans -1.5",
+            "price": 2.0,
+            "handicap": -1.5
           },
           {
-            "name": "North Carolina Asheville Bulldogs -1.5",
-            "price": 1.95,
-            "handicap": -1.5
+            "name": "North Carolina Asheville Bulldogs +1.5",
+            "price": 1.78,
+            "handicap": 1.5
           }
         ],
         "Total de Puntos": [
@@ -33065,41 +33240,41 @@
           },
           {
             "name": "Menos 143.5",
-            "price": 1.88,
+            "price": 1.9,
             "handicap": 143.5
           }
         ],
         "Resultado - Fin Tiempo Reg.": [
           {
             "name": "South Carolina Upstate Spartans",
-            "price": 2.0,
+            "price": 1.95,
             "handicap": 0.0
           },
           {
             "name": "Empate",
-            "price": 10.5,
+            "price": 10.25,
             "handicap": 0.0
           },
           {
             "name": "North Carolina Asheville Bulldogs",
-            "price": 1.91,
+            "price": 1.98,
             "handicap": 0.0
           }
         ],
         "Medio Tiempo/Τiempo Completo": [
           {
             "name": "South Carolina Upstate Spartans/South Carolina Upstate Spartans",
-            "price": 2.65,
+            "price": 2.57,
             "handicap": 0.0
           },
           {
             "name": "Empate/South Carolina Upstate Spartans",
-            "price": 27.0,
+            "price": 26.0,
             "handicap": 0.0
           },
           {
             "name": "North Carolina Asheville Bulldogs/South Carolina Upstate Spartans",
-            "price": 5.9,
+            "price": 5.7,
             "handicap": 0.0
           },
           {
@@ -33109,58 +33284,58 @@
           },
           {
             "name": "Empate/North Carolina Asheville Bulldogs",
-            "price": 26.0,
+            "price": 27.0,
             "handicap": 0.0
           },
           {
             "name": "North Carolina Asheville Bulldogs/North Carolina Asheville Bulldogs",
-            "price": 2.5,
+            "price": 2.6,
             "handicap": 0.0
           }
         ],
         "Primer Tiempo - Ganador": [
           {
             "name": "South Carolina Upstate Spartans",
-            "price": 1.95,
+            "price": 1.9,
             "handicap": 0.0
           },
           {
             "name": "North Carolina Asheville Bulldogs",
-            "price": 1.87,
+            "price": 1.91,
             "handicap": 0.0
           }
         ],
         "Ganador del partido y Más/Menos": [
           {
             "name": "South Carolina Upstate Spartans y Más de 143.5",
-            "price": 3.65,
+            "price": 3.55,
             "handicap": 143.5
           },
           {
             "name": "South Carolina Upstate Spartans y Menos 143.5",
-            "price": 3.65,
+            "price": 3.55,
             "handicap": 143.5
           },
           {
             "name": "North Carolina Asheville Bulldogs y Más de 143.5",
-            "price": 3.5,
+            "price": 3.6,
             "handicap": 143.5
           },
           {
             "name": "North Carolina Asheville Bulldogs y Menos 143.5",
-            "price": 3.5,
+            "price": 3.6,
             "handicap": 143.5
           }
         ],
         "El partido irá a Tiempo Suplementario": [
           {
             "name": "Sí",
-            "price": 10.5,
+            "price": 10.25,
             "handicap": 0.0
           },
           {
             "name": "No",
-            "price": 1.025,
+            "price": 1.03,
             "handicap": 0.0
           }
         ]
@@ -33184,14 +33359,14 @@
           },
           {
             "name": "Saint Peters Peacocks",
-            "price": 2.42,
+            "price": 2.45,
             "handicap": 0.0
           }
         ],
         "Hándicap": [
           {
             "name": "Quinnipiac Bobcats -3.5",
-            "price": 1.9,
+            "price": 1.88,
             "handicap": -3.5
           },
           {
@@ -33203,7 +33378,7 @@
         "Total de Puntos": [
           {
             "name": "Más de 130.5",
-            "price": 1.9,
+            "price": 1.88,
             "handicap": 130.5
           },
           {
@@ -33220,7 +33395,7 @@
           },
           {
             "name": "Empate",
-            "price": 10.5,
+            "price": 10.75,
             "handicap": 0.0
           },
           {
@@ -33232,12 +33407,12 @@
         "Medio Tiempo/Τiempo Completo": [
           {
             "name": "Quinnipiac Bobcats/Quinnipiac Bobcats",
-            "price": 2.05,
+            "price": 2.02,
             "handicap": 0.0
           },
           {
             "name": "Empate/Quinnipiac Bobcats",
-            "price": 23.0,
+            "price": 24.0,
             "handicap": 0.0
           },
           {
@@ -33247,7 +33422,7 @@
           },
           {
             "name": "Quinnipiac Bobcats/Saint Peters Peacocks",
-            "price": 6.5,
+            "price": 6.4,
             "handicap": 0.0
           },
           {
@@ -33257,19 +33432,19 @@
           },
           {
             "name": "Saint Peters Peacocks/Saint Peters Peacocks",
-            "price": 3.4,
+            "price": 3.45,
             "handicap": 0.0
           }
         ],
         "Primer Tiempo - Ganador": [
           {
             "name": "Quinnipiac Bobcats",
-            "price": 1.65,
+            "price": 1.62,
             "handicap": 0.0
           },
           {
             "name": "Saint Peters Peacocks",
-            "price": 2.27,
+            "price": 2.3,
             "handicap": 0.0
           }
         ],
@@ -33298,7 +33473,7 @@
         "El partido irá a Tiempo Suplementario": [
           {
             "name": "Sí",
-            "price": 10.5,
+            "price": 10.75,
             "handicap": 0.0
           },
           {
@@ -33322,131 +33497,131 @@
         "Ganador": [
           {
             "name": "Winthrop Eagles",
-            "price": 1.4,
+            "price": 1.44,
             "handicap": 0.0
           },
           {
             "name": "Gardner Webb Runnin' Bulldogs",
-            "price": 3.0,
+            "price": 2.82,
             "handicap": 0.0
           }
         ],
         "Hándicap": [
           {
             "name": "Winthrop Eagles -5.5",
-            "price": 1.85,
+            "price": 1.91,
             "handicap": -5.5
           },
           {
             "name": "Gardner Webb Runnin' Bulldogs +5.5",
-            "price": 1.93,
+            "price": 1.87,
             "handicap": 5.5
           }
         ],
         "Total de Puntos": [
           {
-            "name": "Más de 154.5",
-            "price": 1.93,
-            "handicap": 154.5
+            "name": "Más de 156.5",
+            "price": 1.88,
+            "handicap": 156.5
           },
           {
-            "name": "Menos 154.5",
-            "price": 1.85,
-            "handicap": 154.5
+            "name": "Menos 156.5",
+            "price": 1.8,
+            "handicap": 156.5
           }
         ],
         "Resultado - Fin Tiempo Reg.": [
           {
             "name": "Winthrop Eagles",
-            "price": 1.42,
+            "price": 1.47,
             "handicap": 0.0
           },
           {
             "name": "Empate",
-            "price": 11.0,
+            "price": 10.75,
             "handicap": 0.0
           },
           {
             "name": "Gardner Webb Runnin' Bulldogs",
-            "price": 3.05,
+            "price": 2.92,
             "handicap": 0.0
           }
         ],
         "Medio Tiempo/Τiempo Completo": [
           {
             "name": "Winthrop Eagles/Winthrop Eagles",
-            "price": 1.78,
+            "price": 1.83,
             "handicap": 0.0
           },
           {
             "name": "Empate/Winthrop Eagles",
-            "price": 22.0,
+            "price": 23.0,
             "handicap": 0.0
           },
           {
             "name": "Gardner Webb Runnin' Bulldogs/Winthrop Eagles",
-            "price": 5.3,
+            "price": 5.2,
             "handicap": 0.0
           },
           {
             "name": "Winthrop Eagles/Gardner Webb Runnin' Bulldogs",
-            "price": 7.4,
+            "price": 7.2,
             "handicap": 0.0
           },
           {
             "name": "Empate/Gardner Webb Runnin' Bulldogs",
-            "price": 37.0,
+            "price": 32.0,
             "handicap": 0.0
           },
           {
             "name": "Gardner Webb Runnin' Bulldogs/Gardner Webb Runnin' Bulldogs",
-            "price": 4.2,
+            "price": 4.05,
             "handicap": 0.0
           }
         ],
         "Primer Tiempo - Ganador": [
           {
             "name": "Winthrop Eagles",
-            "price": 1.5,
+            "price": 1.53,
             "handicap": 0.0
           },
           {
             "name": "Gardner Webb Runnin' Bulldogs",
-            "price": 2.62,
+            "price": 2.52,
             "handicap": 0.0
           }
         ],
         "Ganador del partido y Más/Menos": [
           {
-            "name": "Winthrop Eagles y Más de 154.5",
-            "price": 2.7,
-            "handicap": 154.5
+            "name": "Winthrop Eagles y Más de 156.5",
+            "price": 2.75,
+            "handicap": 156.5
           },
           {
-            "name": "Winthrop Eagles y Menos 154.5",
-            "price": 2.6,
-            "handicap": 154.5
+            "name": "Winthrop Eagles y Menos 156.5",
+            "price": 2.65,
+            "handicap": 156.5
           },
           {
-            "name": "Gardner Webb Runnin' Bulldogs y Más de 154.5",
-            "price": 5.6,
-            "handicap": 154.5
-          },
-          {
-            "name": "Gardner Webb Runnin' Bulldogs y Menos 154.5",
+            "name": "Gardner Webb Runnin' Bulldogs y Más de 156.5",
             "price": 5.4,
-            "handicap": 154.5
+            "handicap": 156.5
+          },
+          {
+            "name": "Gardner Webb Runnin' Bulldogs y Menos 156.5",
+            "price": 5.1,
+            "handicap": 156.5
           }
         ],
         "El partido irá a Tiempo Suplementario": [
           {
             "name": "Sí",
-            "price": 11.0,
+            "price": 10.75,
             "handicap": 0.0
           },
           {
             "name": "No",
-            "price": 1.02,
+            "price": 1.025,
             "handicap": 0.0
           }
         ]
@@ -33465,12 +33640,12 @@
         "Ganador": [
           {
             "name": "Marist Red Foxes",
-            "price": 1.1,
+            "price": 1.09,
             "handicap": 0.0
           },
           {
             "name": "Canisius Golden Griffins",
-            "price": 7.1,
+            "price": 7.8,
             "handicap": 0.0
           }
         ],
@@ -33488,20 +33663,20 @@
         ],
         "Total de Puntos": [
           {
-            "name": "Más de 130.5",
-            "price": 1.85,
-            "handicap": 130.5
+            "name": "Más de 133.5",
+            "price": 1.9,
+            "handicap": 133.5
           },
           {
-            "name": "Menos 130.5",
-            "price": 1.93,
-            "handicap": 130.5
+            "name": "Menos 133.5",
+            "price": 1.87,
+            "handicap": 133.5
           }
         ],
         "Resultado - Fin Tiempo Reg.": [
           {
             "name": "Marist Red Foxes",
-            "price": 1.11,
+            "price": 1.1,
             "handicap": 0.0
           },
           {
@@ -33511,24 +33686,24 @@
           },
           {
             "name": "Canisius Golden Griffins",
-            "price": 7.3,
+            "price": 7.9,
             "handicap": 0.0
           }
         ],
         "Medio Tiempo/Τiempo Completo": [
           {
             "name": "Marist Red Foxes/Marist Red Foxes",
-            "price": 1.25,
+            "price": 1.23,
             "handicap": 0.0
           },
           {
             "name": "Empate/Marist Red Foxes",
-            "price": 19.0,
+            "price": 19.5,
             "handicap": 0.0
           },
           {
             "name": "Canisius Golden Griffins/Marist Red Foxes",
-            "price": 6.0,
+            "price": 6.1,
             "handicap": 0.0
           },
           {
@@ -33538,47 +33713,47 @@
           },
           {
             "name": "Empate/Canisius Golden Griffins",
-            "price": 70.0,
+            "price": 65.0,
             "handicap": 0.0
           },
           {
             "name": "Canisius Golden Griffins/Canisius Golden Griffins",
-            "price": 11.0,
+            "price": 12.5,
             "handicap": 0.0
           }
         ],
         "Primer Tiempo - Ganador": [
           {
             "name": "Marist Red Foxes",
-            "price": 1.18,
+            "price": 1.16,
             "handicap": 0.0
           },
           {
             "name": "Canisius Golden Griffins",
-            "price": 4.9,
+            "price": 5.2,
             "handicap": 0.0
           }
         ],
         "Ganador del partido y Más/Menos": [
           {
-            "name": "Marist Red Foxes y Más de 131.5",
+            "name": "Marist Red Foxes y Más de 133.5",
             "price": 2.05,
-            "handicap": 131.5
+            "handicap": 133.5
           },
           {
-            "name": "Marist Red Foxes y Menos 131.5",
-            "price": 2.1,
-            "handicap": 131.5
+            "name": "Marist Red Foxes y Menos 133.5",
+            "price": 2.05,
+            "handicap": 133.5
           },
           {
-            "name": "Canisius Golden Griffins y Más de 131.5",
-            "price": 13.0,
-            "handicap": 131.5
+            "name": "Canisius Golden Griffins y Más de 133.5",
+            "price": 14.5,
+            "handicap": 133.5
           },
           {
-            "name": "Canisius Golden Griffins y Menos 131.5",
-            "price": 13.0,
-            "handicap": 131.5
+            "name": "Canisius Golden Griffins y Menos 133.5",
+            "price": 13.5,
+            "handicap": 133.5
           }
         ],
         "El partido irá a Tiempo Suplementario": [
@@ -33639,6 +33814,23 @@
             "name": "Menos 164.5",
             "price": 1.93,
             "handicap": 164.5
+          }
+        ],
+        "Resultado - Fin Tiempo Reg.": [
+          {
+            "name": "Siena Saints",
+            "price": 1.3,
+            "handicap": 0.0
+          },
+          {
+            "name": "Empate",
+            "price": 11.25,
+            "handicap": 0.0
+          },
+          {
+            "name": "Iona Gaels",
+            "price": 3.8,
+            "handicap": 0.0
           }
         ],
         "Medio Tiempo/Τiempo Completo": [
@@ -34031,25 +34223,25 @@
         ],
         "Total de Puntos": [
           {
-            "name": "Más de 135.5",
-            "price": 1.9,
-            "handicap": 135.5
+            "name": "Más de 136.5",
+            "price": 1.91,
+            "handicap": 136.5
           },
           {
-            "name": "Menos 135.5",
-            "price": 1.88,
-            "handicap": 135.5
+            "name": "Menos 136.5",
+            "price": 1.87,
+            "handicap": 136.5
           }
         ],
         "Resultado - Fin Tiempo Reg.": [
           {
             "name": "Belmont Bruins",
-            "price": 2.05,
+            "price": 2.07,
             "handicap": 0.0
           },
           {
             "name": "Empate",
-            "price": 10.5,
+            "price": 10.25,
             "handicap": 0.0
           },
           {
@@ -34066,22 +34258,22 @@
           },
           {
             "name": "Empate/Belmont Bruins",
-            "price": 27.0,
+            "price": 28.0,
             "handicap": 0.0
           },
           {
             "name": "UIC Flames/Belmont Bruins",
-            "price": 5.9,
+            "price": 6.0,
             "handicap": 0.0
           },
           {
             "name": "Belmont Bruins/UIC Flames",
-            "price": 5.7,
+            "price": 5.6,
             "handicap": 0.0
           },
           {
             "name": "Empate/UIC Flames",
-            "price": 27.0,
+            "price": 26.0,
             "handicap": 0.0
           },
           {
@@ -34093,41 +34285,41 @@
         "Primer Tiempo - Ganador": [
           {
             "name": "Belmont Bruins",
-            "price": 2.0,
+            "price": 1.98,
             "handicap": 0.0
           },
           {
             "name": "UIC Flames",
-            "price": 1.83,
+            "price": 1.85,
             "handicap": 0.0
           }
         ],
         "Ganador del partido y Más/Menos": [
           {
-            "name": "Belmont Bruins y Más de 135.5",
-            "price": 3.75,
-            "handicap": 135.5
+            "name": "Belmont Bruins y Más de 136.5",
+            "price": 3.8,
+            "handicap": 136.5
           },
           {
-            "name": "Belmont Bruins y Menos 135.5",
-            "price": 3.75,
-            "handicap": 135.5
+            "name": "Belmont Bruins y Menos 136.5",
+            "price": 3.7,
+            "handicap": 136.5
           },
           {
-            "name": "UIC Flames y Más de 135.5",
-            "price": 3.45,
-            "handicap": 135.5
-          },
-          {
-            "name": "UIC Flames y Menos 135.5",
+            "name": "UIC Flames y Más de 136.5",
             "price": 3.4,
-            "handicap": 135.5
+            "handicap": 136.5
+          },
+          {
+            "name": "UIC Flames y Menos 136.5",
+            "price": 3.4,
+            "handicap": 136.5
           }
         ],
         "El partido irá a Tiempo Suplementario": [
           {
             "name": "Sí",
-            "price": 10.5,
+            "price": 10.25,
             "handicap": 0.0
           },
           {
@@ -34294,12 +34486,12 @@
         "Ganador": [
           {
             "name": "Rider Broncs",
-            "price": 4.25,
+            "price": 4.3,
             "handicap": 0.0
           },
           {
             "name": "Fairfield Stags",
-            "price": 1.23,
+            "price": 1.22,
             "handicap": 0.0
           }
         ],
@@ -34318,19 +34510,19 @@
         "Total de Puntos": [
           {
             "name": "Más de 138.5",
-            "price": 1.85,
+            "price": 1.88,
             "handicap": 138.5
           },
           {
             "name": "Menos 138.5",
-            "price": 1.91,
+            "price": 1.9,
             "handicap": 138.5
           }
         ],
         "Resultado - Fin Tiempo Reg.": [
           {
             "name": "Rider Broncs",
-            "price": 4.35,
+            "price": 4.45,
             "handicap": 0.0
           },
           {
@@ -34340,14 +34532,14 @@
           },
           {
             "name": "Fairfield Stags",
-            "price": 1.25,
+            "price": 1.24,
             "handicap": 0.0
           }
         ],
         "Medio Tiempo/Τiempo Completo": [
           {
             "name": "Rider Broncs/Rider Broncs",
-            "price": 6.0,
+            "price": 6.3,
             "handicap": 0.0
           },
           {
@@ -34362,12 +34554,12 @@
           },
           {
             "name": "Rider Broncs/Fairfield Stags",
-            "price": 5.4,
+            "price": 5.3,
             "handicap": 0.0
           },
           {
             "name": "Empate/Fairfield Stags",
-            "price": 22.0,
+            "price": 20.0,
             "handicap": 0.0
           },
           {
@@ -34391,12 +34583,12 @@
         "Ganador del partido y Más/Menos": [
           {
             "name": "Rider Broncs y Más de 138.5",
-            "price": 7.7,
+            "price": 8.0,
             "handicap": 138.5
           },
           {
             "name": "Rider Broncs y Menos 138.5",
-            "price": 7.8,
+            "price": 7.7,
             "handicap": 138.5
           },
           {
@@ -34406,7 +34598,7 @@
           },
           {
             "name": "Fairfield Stags y Menos 138.5",
-            "price": 2.37,
+            "price": 2.35,
             "handicap": 138.5
           }
         ],
@@ -34418,7 +34610,7 @@
           },
           {
             "name": "No",
-            "price": 1.015,
+            "price": 1.02,
             "handicap": 0.0
           }
         ]
@@ -34485,24 +34677,24 @@
         "Ganador": [
           {
             "name": "Baylor Bears",
-            "price": 1.06,
+            "price": 1.07,
             "handicap": 0.0
           },
           {
             "name": "Kansas State Wildcats",
-            "price": 8.25,
+            "price": 8.75,
             "handicap": 0.0
           }
         ],
         "Hándicap": [
           {
             "name": "Baylor Bears -15.5",
-            "price": 1.87,
+            "price": 1.88,
             "handicap": -15.5
           },
           {
             "name": "Kansas State Wildcats +15.5",
-            "price": 1.85,
+            "price": 1.9,
             "handicap": 15.5
           }
         ],
@@ -34514,7 +34706,7 @@
           },
           {
             "name": "Menos 151.5",
-            "price": 1.83,
+            "price": 1.9,
             "handicap": 151.5
           }
         ]
@@ -34586,31 +34778,31 @@
           },
           {
             "name": "Georgia Bulldogs",
-            "price": 3.95,
+            "price": 4.1,
             "handicap": 0.0
           }
         ],
         "Hándicap": [
           {
             "name": "Ole Miss Rebels -8.5",
-            "price": 1.83,
+            "price": 1.85,
             "handicap": -8.5
           },
           {
             "name": "Georgia Bulldogs +8.5",
-            "price": 1.9,
+            "price": 1.93,
             "handicap": 8.5
           }
         ],
         "Total de Puntos": [
           {
             "name": "Más de 147.5",
-            "price": 1.85,
+            "price": 1.87,
             "handicap": 147.5
           },
           {
             "name": "Menos 147.5",
-            "price": 1.88,
+            "price": 1.91,
             "handicap": 147.5
           }
         ]
@@ -34737,24 +34929,24 @@
         "Hándicap": [
           {
             "name": "Duke Blue Devils -16.5",
-            "price": 1.91,
+            "price": 1.85,
             "handicap": -16.5
           },
           {
             "name": "California Golden Bears +16.5",
-            "price": 1.82,
+            "price": 1.87,
             "handicap": 16.5
           }
         ],
         "Total de Puntos": [
           {
             "name": "Más de 145.5",
-            "price": 1.85,
+            "price": 1.83,
             "handicap": 145.5
           },
           {
             "name": "Menos 145.5",
-            "price": 1.87,
+            "price": 1.88,
             "handicap": 145.5
           }
         ]
@@ -35133,13 +35325,61 @@
         "Total de Puntos": [
           {
             "name": "Más de 144.5",
-            "price": 1.87,
+            "price": 1.82,
             "handicap": 144.5
           },
           {
             "name": "Menos 144.5",
-            "price": 1.85,
+            "price": 1.9,
             "handicap": 144.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "97684010",
+      "sport": "baloncesto",
+      "tier": "general",
+      "market_focus": "estadistico",
+      "league": "NCAA",
+      "name": "Wisconsin Badgers - Illinois Fighting Illini",
+      "start_time": 1798938000000,
+      "url": "https://www.betano.co/cuotas-de-partido/wisconsin-badgers-illinois-fighting-illini/97684010/",
+      "markets": {
+        "Ganador": [
+          {
+            "name": "Wisconsin Badgers",
+            "price": 8.25,
+            "handicap": 0.0
+          },
+          {
+            "name": "Illinois Fighting Illini",
+            "price": 1.06,
+            "handicap": 0.0
+          }
+        ],
+        "Hándicap": [
+          {
+            "name": "Wisconsin Badgers +15.5",
+            "price": 1.87,
+            "handicap": 15.5
+          },
+          {
+            "name": "Illinois Fighting Illini -15.5",
+            "price": 1.85,
+            "handicap": -15.5
+          }
+        ],
+        "Total de Puntos": [
+          {
+            "name": "Más de 167.5",
+            "price": 1.83,
+            "handicap": 167.5
+          },
+          {
+            "name": "Menos 167.5",
+            "price": 1.9,
+            "handicap": 167.5
           }
         ]
       }
@@ -35408,25 +35648,217 @@
         "Hándicap": [
           {
             "name": "Purdue Boilermakers (F) +29.5",
-            "price": 1.75,
+            "price": 1.72,
             "handicap": 29.5
           },
           {
             "name": "Michigan Wolverines (F) -29.5",
-            "price": 1.9,
+            "price": 1.91,
             "handicap": -29.5
           }
         ],
         "Total de Puntos": [
           {
-            "name": "Más de 126.5",
+            "name": "Más de 134.5",
+            "price": 1.82,
+            "handicap": 134.5
+          },
+          {
+            "name": "Menos 134.5",
+            "price": 1.83,
+            "handicap": 134.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "97709312",
+      "sport": "baloncesto",
+      "tier": "general",
+      "market_focus": "estadistico",
+      "league": "WNCAA",
+      "name": "Princeton Tigers (F) - Oregon State Beavers (F)",
+      "start_time": 1798826400000,
+      "url": "https://www.betano.co/live/princeton-tigers-f-oregon-state-beavers-f/97709312/",
+      "markets": {
+        "Ganador": [
+          {
+            "name": "Princeton Tigers (F)",
+            "price": 1.22,
+            "handicap": 0.0
+          },
+          {
+            "name": "Oregon State Beavers (F)",
+            "price": 3.65,
+            "handicap": 0.0
+          }
+        ],
+        "Hándicap": [
+          {
+            "name": "Princeton Tigers (F) -7.5",
+            "price": 1.75,
+            "handicap": -7.5
+          },
+          {
+            "name": "Oregon State Beavers (F) +7.5",
+            "price": 1.88,
+            "handicap": 7.5
+          }
+        ],
+        "Total de Puntos": [
+          {
+            "name": "Más de 118.5",
+            "price": 1.78,
+            "handicap": 118.5
+          },
+          {
+            "name": "Menos 118.5",
+            "price": 1.85,
+            "handicap": 118.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "97709591",
+      "sport": "baloncesto",
+      "tier": "general",
+      "market_focus": "estadistico",
+      "league": "WNCAA",
+      "name": "Drexel Dragons (F) - Elon Phoenix (F)",
+      "start_time": 1798826400000,
+      "url": "https://www.betano.co/live/drexel-dragons-f-elon-phoenix-f/97709591/",
+      "markets": {
+        "Ganador": [
+          {
+            "name": "Drexel Dragons (F)",
+            "price": 1.67,
+            "handicap": 0.0
+          },
+          {
+            "name": "Elon Phoenix (F)",
+            "price": 2.05,
+            "handicap": 0.0
+          }
+        ],
+        "Hándicap": [
+          {
+            "name": "Drexel Dragons (F) -2.5",
+            "price": 1.85,
+            "handicap": -2.5
+          },
+          {
+            "name": "Elon Phoenix (F) +2.5",
             "price": 1.8,
+            "handicap": 2.5
+          }
+        ],
+        "Total de Puntos": [
+          {
+            "name": "Más de 126.5",
+            "price": 1.87,
             "handicap": 126.5
           },
           {
             "name": "Menos 126.5",
-            "price": 1.83,
+            "price": 1.78,
             "handicap": 126.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "97709612",
+      "sport": "baloncesto",
+      "tier": "general",
+      "market_focus": "estadistico",
+      "league": "WNCAA",
+      "name": "William & Mary Tribe (F) - Campbell Lady Camels (F)",
+      "start_time": 1798826400000,
+      "url": "https://www.betano.co/live/william-mary-tribe-f-campbell-lady-camels-f/97709612/",
+      "markets": {
+        "Ganador": [
+          {
+            "name": "William & Mary Tribe (F)",
+            "price": 1.17,
+            "handicap": 0.0
+          },
+          {
+            "name": "Campbell Lady Camels (F)",
+            "price": 4.2,
+            "handicap": 0.0
+          }
+        ],
+        "Hándicap": [
+          {
+            "name": "William & Mary Tribe (F) -9.5",
+            "price": 1.82,
+            "handicap": -9.5
+          },
+          {
+            "name": "Campbell Lady Camels (F) +9.5",
+            "price": 1.82,
+            "handicap": 9.5
+          }
+        ],
+        "Total de Puntos": [
+          {
+            "name": "Más de 126.5",
+            "price": 1.85,
+            "handicap": 126.5
+          },
+          {
+            "name": "Menos 126.5",
+            "price": 1.78,
+            "handicap": 126.5
+          }
+        ]
+      }
+    },
+    {
+      "id": "97709743",
+      "sport": "baloncesto",
+      "tier": "general",
+      "market_focus": "estadistico",
+      "league": "WNCAA",
+      "name": "Canisius Golden Griffins (F) - Marist Red Foxes (F)",
+      "start_time": 1798826400000,
+      "url": "https://www.betano.co/live/canisius-golden-griffins-f-marist-red-foxes-f/97709743/",
+      "markets": {
+        "Ganador": [
+          {
+            "name": "Canisius Golden Griffins (F)",
+            "price": 2.15,
+            "handicap": 0.0
+          },
+          {
+            "name": "Marist Red Foxes (F)",
+            "price": 1.6,
+            "handicap": 0.0
+          }
+        ],
+        "Hándicap": [
+          {
+            "name": "Canisius Golden Griffins (F) +2.5",
+            "price": 1.85,
+            "handicap": 2.5
+          },
+          {
+            "name": "Marist Red Foxes (F) -2.5",
+            "price": 1.78,
+            "handicap": -2.5
+          }
+        ],
+        "Total de Puntos": [
+          {
+            "name": "Más de 118.5",
+            "price": 1.8,
+            "handicap": 118.5
+          },
+          {
+            "name": "Menos 118.5",
+            "price": 1.83,
+            "handicap": 118.5
           }
         ]
       }
@@ -35439,42 +35871,42 @@
       "league": "WNCAA",
       "name": "Iona Gaels (F) - Siena Saints (F)",
       "start_time": 1798826400000,
-      "url": "https://www.betano.co/cuotas-de-partido/iona-gaels-f-siena-saints-f/97709892/",
+      "url": "https://www.betano.co/live/iona-gaels-f-siena-saints-f/97709892/",
       "markets": {
         "Ganador": [
           {
             "name": "Iona Gaels (F)",
-            "price": 1.19,
+            "price": 1.1,
             "handicap": 0.0
           },
           {
             "name": "Siena Saints (F)",
-            "price": 4.0,
+            "price": 5.6,
             "handicap": 0.0
           }
         ],
         "Hándicap": [
           {
-            "name": "Iona Gaels (F) -9.5",
-            "price": 1.83,
-            "handicap": -9.5
+            "name": "Iona Gaels (F) -12.5",
+            "price": 1.82,
+            "handicap": -12.5
           },
           {
-            "name": "Siena Saints (F) +9.5",
-            "price": 1.8,
-            "handicap": 9.5
+            "name": "Siena Saints (F) +12.5",
+            "price": 1.82,
+            "handicap": 12.5
           }
         ],
         "Total de Puntos": [
           {
-            "name": "Más de 130.5",
-            "price": 1.82,
-            "handicap": 130.5
+            "name": "Más de 132.5",
+            "price": 1.85,
+            "handicap": 132.5
           },
           {
-            "name": "Menos 130.5",
-            "price": 1.83,
-            "handicap": 130.5
+            "name": "Menos 132.5",
+            "price": 1.78,
+            "handicap": 132.5
           }
         ]
       }
@@ -35492,12 +35924,12 @@
         "Ganador": [
           {
             "name": "Michigan State Spartans (F)",
-            "price": 2.77,
+            "price": 2.75,
             "handicap": 0.0
           },
           {
             "name": "Iowa Hawkeyes (F)",
-            "price": 1.37,
+            "price": 1.38,
             "handicap": 0.0
           }
         ],
@@ -35509,7 +35941,7 @@
           },
           {
             "name": "Iowa Hawkeyes (F) -6.5",
-            "price": 1.83,
+            "price": 1.85,
             "handicap": -6.5
           }
         ],
@@ -35521,36 +35953,36 @@
           },
           {
             "name": "Menos 143.5",
-            "price": 1.82,
+            "price": 1.8,
             "handicap": 143.5
           }
         ],
         "Primer Periodo - Ganador": [
           {
             "name": "Michigan State Spartans (F)",
-            "price": 2.27,
+            "price": 2.3,
             "handicap": 0.0
           },
           {
             "name": "Iowa Hawkeyes (F)",
-            "price": 1.57,
+            "price": 1.55,
             "handicap": 0.0
           }
         ],
         "Medio Tiempo/Τiempo Completo": [
           {
             "name": "Michigan State Spartans (F)/Michigan State Spartans (F)",
-            "price": 4.0,
+            "price": 4.05,
             "handicap": 0.0
           },
           {
             "name": "Empate/Michigan State Spartans (F)",
-            "price": 37.0,
+            "price": 40.0,
             "handicap": 0.0
           },
           {
             "name": "Iowa Hawkeyes (F)/Michigan State Spartans (F)",
-            "price": 8.0,
+            "price": 7.6,
             "handicap": 0.0
           },
           {
@@ -35589,7 +36021,7 @@
           },
           {
             "name": "Michigan State Spartans (F) y Menos 143.5",
-            "price": 5.5,
+            "price": 5.4,
             "handicap": 143.5
           },
           {
@@ -35599,7 +36031,7 @@
           },
           {
             "name": "Iowa Hawkeyes (F) y Menos 143.5",
-            "price": 2.62,
+            "price": 2.65,
             "handicap": 143.5
           }
         ],
@@ -37916,43 +38348,43 @@
         "Ganador": [
           {
             "name": "Nashville Predators",
-            "price": 2.12,
+            "price": 2.15,
             "handicap": 0.0
           },
           {
             "name": "Florida Panthers",
-            "price": 1.7,
+            "price": 1.67,
             "handicap": 0.0
           }
         ],
         "Hándicap": [
           {
             "name": "Nashville Predators +1.5",
-            "price": 1.45,
+            "price": 1.47,
             "handicap": 1.5
           },
           {
             "name": "Florida Panthers -1.5",
-            "price": 2.75,
+            "price": 2.72,
             "handicap": -1.5
           }
         ],
         "Total de goles": [
           {
             "name": "Más de 6.5",
-            "price": 1.95,
+            "price": 1.87,
             "handicap": 6.5
           },
           {
             "name": "Menos 6.5",
-            "price": 1.85,
+            "price": 1.95,
             "handicap": 6.5
           }
         ],
         "Resultado - Fin Tiempo Reg.": [
           {
             "name": "1",
-            "price": 2.82,
+            "price": 2.85,
             "handicap": 0.0
           },
           {
@@ -37962,7 +38394,7 @@
           },
           {
             "name": "2",
-            "price": 2.12,
+            "price": 2.1,
             "handicap": 0.0
           }
         ],
@@ -37974,7 +38406,7 @@
           },
           {
             "name": "Nashville Predators/Florida Panthers",
-            "price": 1.24,
+            "price": 1.23,
             "handicap": 0.0
           },
           {
@@ -37986,31 +38418,31 @@
         "Nashville Predators Total de goles (Tiempo Reg.)": [
           {
             "name": "Más de 2.5",
-            "price": 1.7,
+            "price": 1.65,
             "handicap": 2.5
           },
           {
             "name": "Menos 2.5",
-            "price": 2.07,
+            "price": 2.15,
             "handicap": 2.5
           }
         ],
         "Florida Panthers Total de goles (Tiempo Reg.)": [
           {
             "name": "Más de 3.5",
-            "price": 2.15,
+            "price": 2.07,
             "handicap": 3.5
           },
           {
             "name": "Menos 3.5",
-            "price": 1.65,
+            "price": 1.7,
             "handicap": 3.5
           }
         ],
         "Periodo 1 - Resultado": [
           {
             "name": "Nashville Predators",
-            "price": 2.95,
+            "price": 3.05,
             "handicap": 0.0
           },
           {
@@ -38020,7 +38452,7 @@
           },
           {
             "name": "Florida Panthers",
-            "price": 2.65,
+            "price": 2.57,
             "handicap": 0.0
           }
         ],
@@ -38049,125 +38481,125 @@
         "Resultado & Total de goles (Tiempo Reg.) (5.5)": [
           {
             "name": "Nashville Predators & Más de 5.5",
-            "price": 4.65,
+            "price": 4.5,
             "handicap": 5.5
           },
           {
             "name": "Nashville Predators & Menos 5.5",
-            "price": 6.4,
+            "price": 6.8,
             "handicap": 5.5
           },
           {
             "name": "Empate & Más de 5.5",
-            "price": 6.7,
+            "price": 6.5,
             "handicap": 5.5
           },
           {
             "name": "Empate & Menos 5.5",
-            "price": 8.5,
+            "price": 9.0,
             "handicap": 5.5
           },
           {
             "name": "Florida Panthers & Más de 5.5",
-            "price": 3.4,
+            "price": 3.25,
             "handicap": 5.5
           },
           {
             "name": "Florida Panthers & Menos 5.5",
-            "price": 5.0,
+            "price": 5.3,
             "handicap": 5.5
           }
         ],
         "Resultado & Total de goles (Tiempo Reg.) (6.5)": [
           {
             "name": "Nashville Predators & Más de 6.5",
-            "price": 5.9,
+            "price": 5.6,
             "handicap": 6.5
           },
           {
             "name": "Nashville Predators & Menos 6.5",
-            "price": 5.0,
-            "handicap": 6.5
-          },
-          {
-            "name": "Empate & Más de 6.5",
-            "price": 14.0,
-            "handicap": 6.5
-          },
-          {
-            "name": "Empate & Menos 6.5",
             "price": 5.2,
             "handicap": 6.5
           },
           {
+            "name": "Empate & Más de 6.5",
+            "price": 13.0,
+            "handicap": 6.5
+          },
+          {
+            "name": "Empate & Menos 6.5",
+            "price": 5.3,
+            "handicap": 6.5
+          },
+          {
             "name": "Florida Panthers & Más de 6.5",
-            "price": 4.25,
+            "price": 4.05,
             "handicap": 6.5
           },
           {
             "name": "Florida Panthers & Menos 6.5",
-            "price": 3.8,
+            "price": 4.0,
             "handicap": 6.5
           }
         ],
         "Resultado & Total de goles (Tiempo Reg.) (7.5)": [
           {
             "name": "Nashville Predators & Más de 7.5",
-            "price": 9.5,
+            "price": 8.75,
             "handicap": 7.5
           },
           {
             "name": "Nashville Predators & Menos 7.5",
-            "price": 3.8,
+            "price": 3.95,
             "handicap": 7.5
           },
           {
             "name": "Empate & Más de 7.5",
-            "price": 14.0,
+            "price": 13.0,
             "handicap": 7.5
           },
           {
             "name": "Empate & Menos 7.5",
-            "price": 5.2,
+            "price": 5.3,
             "handicap": 7.5
           },
           {
             "name": "Florida Panthers & Más de 7.5",
-            "price": 6.7,
+            "price": 6.2,
             "handicap": 7.5
           },
           {
             "name": "Florida Panthers & Menos 7.5",
-            "price": 2.9,
+            "price": 2.95,
             "handicap": 7.5
           }
         ],
         "Próximo gol (Gol 1)": [
           {
             "name": "Nashville Predators",
-            "price": 1.98,
+            "price": 2.0,
             "handicap": 0.0
           },
           {
             "name": "Florida Panthers",
-            "price": 1.82,
+            "price": 1.8,
             "handicap": 0.0
           },
           {
             "name": "Sin Goles",
-            "price": 200.0,
+            "price": 250.0,
             "handicap": 0.0
           }
         ],
         "Ambos equipos anotan  2+ Goles": [
           {
             "name": "Sí",
-            "price": 1.42,
+            "price": 1.4,
             "handicap": 0.0
           },
           {
             "name": "No",
-            "price": 2.87,
+            "price": 3.0,
             "handicap": 0.0
           }
         ]
@@ -38222,7 +38654,7 @@
         "Resultado - Fin Tiempo Reg.": [
           {
             "name": "1",
-            "price": 2.87,
+            "price": 2.85,
             "handicap": 0.0
           },
           {
@@ -38232,7 +38664,7 @@
           },
           {
             "name": "2",
-            "price": 2.1,
+            "price": 2.12,
             "handicap": 0.0
           }
         ],
@@ -38249,7 +38681,7 @@
           },
           {
             "name": "Boston Bruins/Empate",
-            "price": 1.37,
+            "price": 1.38,
             "handicap": 0.0
           }
         ],
@@ -38268,51 +38700,51 @@
         "Boston Bruins Total de goles (Tiempo Reg.)": [
           {
             "name": "Más de 3.5",
-            "price": 2.22,
+            "price": 2.25,
             "handicap": 3.5
           },
           {
             "name": "Menos 3.5",
-            "price": 1.62,
+            "price": 1.6,
             "handicap": 3.5
           }
         ],
         "Periodo 1 - Resultado": [
           {
             "name": "Chicago Blackhawks",
-            "price": 2.92,
+            "price": 2.85,
             "handicap": 0.0
           },
           {
             "name": "Empate",
-            "price": 2.8,
+            "price": 2.82,
             "handicap": 0.0
           },
           {
             "name": "Boston Bruins",
-            "price": 2.7,
+            "price": 2.75,
             "handicap": 0.0
           }
         ],
         "Periodo 1 - Total de goles": [
           {
             "name": "Más de 1.5",
-            "price": 1.67,
+            "price": 1.65,
             "handicap": 1.5
           },
           {
             "name": "Menos 1.5",
-            "price": 2.15,
+            "price": 2.18,
             "handicap": 1.5
           },
           {
             "name": "Más de 2.5",
-            "price": 3.0,
+            "price": 2.95,
             "handicap": 2.5
           },
           {
             "name": "Menos 2.5",
-            "price": 1.36,
+            "price": 1.37,
             "handicap": 2.5
           }
         ],
@@ -38324,7 +38756,7 @@
           },
           {
             "name": "Chicago Blackhawks & Menos 5.5",
-            "price": 6.2,
+            "price": 6.1,
             "handicap": 5.5
           },
           {
@@ -38339,7 +38771,7 @@
           },
           {
             "name": "Boston Bruins & Más de 5.5",
-            "price": 3.45,
+            "price": 3.55,
             "handicap": 5.5
           },
           {
@@ -38356,7 +38788,7 @@
           },
           {
             "name": "Chicago Blackhawks & Menos 6.5",
-            "price": 4.9,
+            "price": 4.75,
             "handicap": 6.5
           },
           {
@@ -38371,7 +38803,7 @@
           },
           {
             "name": "Boston Bruins & Más de 6.5",
-            "price": 4.4,
+            "price": 4.5,
             "handicap": 6.5
           },
           {
@@ -38388,7 +38820,7 @@
           },
           {
             "name": "Chicago Blackhawks & Menos 7.5",
-            "price": 3.75,
+            "price": 3.7,
             "handicap": 7.5
           },
           {
@@ -38403,7 +38835,7 @@
           },
           {
             "name": "Boston Bruins & Más de 7.5",
-            "price": 7.0,
+            "price": 7.2,
             "handicap": 7.5
           },
           {
@@ -38415,12 +38847,12 @@
         "Próximo gol (Gol 1)": [
           {
             "name": "Chicago Blackhawks",
-            "price": 1.95,
+            "price": 1.93,
             "handicap": 0.0
           },
           {
             "name": "Boston Bruins",
-            "price": 1.85,
+            "price": 1.87,
             "handicap": 0.0
           },
           {
@@ -38432,12 +38864,12 @@
         "Ambos equipos anotan  2+ Goles": [
           {
             "name": "Sí",
-            "price": 1.45,
+            "price": 1.47,
             "handicap": 0.0
           },
           {
             "name": "No",
-            "price": 2.75,
+            "price": 2.72,
             "handicap": 0.0
           }
         ]
@@ -38726,24 +39158,24 @@
         "Ganador": [
           {
             "name": "San Jose Sharks",
-            "price": 1.85,
+            "price": 1.82,
             "handicap": 0.0
           },
           {
             "name": "Philadelphia Flyers",
-            "price": 1.93,
+            "price": 1.95,
             "handicap": 0.0
           }
         ],
         "Hándicap": [
           {
             "name": "San Jose Sharks -1.5",
-            "price": 3.05,
+            "price": 3.0,
             "handicap": -1.5
           },
           {
             "name": "Philadelphia Flyers +1.5",
-            "price": 1.38,
+            "price": 1.4,
             "handicap": 1.5
           }
         ],
@@ -38762,7 +39194,7 @@
         "Resultado - Fin Tiempo Reg.": [
           {
             "name": "1",
-            "price": 2.35,
+            "price": 2.27,
             "handicap": 0.0
           },
           {
@@ -38772,14 +39204,14 @@
           },
           {
             "name": "2",
-            "price": 2.5,
+            "price": 2.55,
             "handicap": 0.0
           }
         ],
         "Doble oportunidad (Tiempo Reg.)": [
           {
             "name": "San Jose Sharks/Empate",
-            "price": 1.45,
+            "price": 1.44,
             "handicap": 0.0
           },
           {
@@ -38789,20 +39221,20 @@
           },
           {
             "name": "Philadelphia Flyers/Empate",
-            "price": 1.53,
+            "price": 1.55,
             "handicap": 0.0
           }
         ],
         "San Jose Sharks Total de goles (Tiempo Reg.)": [
           {
-            "name": "Más de 2.5",
-            "price": 1.57,
-            "handicap": 2.5
+            "name": "Más de 3.5",
+            "price": 2.32,
+            "handicap": 3.5
           },
           {
-            "name": "Menos 2.5",
-            "price": 2.32,
-            "handicap": 2.5
+            "name": "Menos 3.5",
+            "price": 1.57,
+            "handicap": 3.5
           }
         ],
         "Philadelphia Flyers Total de goles (Tiempo Reg.)": [
@@ -38825,12 +39257,12 @@
           },
           {
             "name": "Empate",
-            "price": 2.72,
+            "price": 2.75,
             "handicap": 0.0
           },
           {
             "name": "Philadelphia Flyers",
-            "price": 2.92,
+            "price": 2.9,
             "handicap": 0.0
           }
         ],
@@ -38869,7 +39301,7 @@
         "Resultado & Total de goles (Tiempo Reg.) (5.5)": [
           {
             "name": "San Jose Sharks & Más de 5.5",
-            "price": 3.8,
+            "price": 3.7,
             "handicap": 5.5
           },
           {
@@ -38879,7 +39311,7 @@
           },
           {
             "name": "Empate & Más de 5.5",
-            "price": 6.9,
+            "price": 6.8,
             "handicap": 5.5
           },
           {
@@ -38889,24 +39321,24 @@
           },
           {
             "name": "Philadelphia Flyers & Más de 5.5",
-            "price": 4.25,
+            "price": 4.35,
             "handicap": 5.5
           },
           {
             "name": "Philadelphia Flyers & Menos 5.5",
-            "price": 5.7,
+            "price": 5.9,
             "handicap": 5.5
           }
         ],
         "Resultado & Total de goles (Tiempo Reg.) (6.5)": [
           {
             "name": "San Jose Sharks & Más de 6.5",
-            "price": 4.85,
+            "price": 4.7,
             "handicap": 6.5
           },
           {
             "name": "San Jose Sharks & Menos 6.5",
-            "price": 4.05,
+            "price": 4.0,
             "handicap": 6.5
           },
           {
@@ -38921,24 +39353,24 @@
           },
           {
             "name": "Philadelphia Flyers & Más de 6.5",
-            "price": 5.4,
+            "price": 5.5,
             "handicap": 6.5
           },
           {
             "name": "Philadelphia Flyers & Menos 6.5",
-            "price": 4.45,
+            "price": 4.55,
             "handicap": 6.5
           }
         ],
         "Resultado & Total de goles (Tiempo Reg.) (7.5)": [
           {
             "name": "San Jose Sharks & Más de 7.5",
-            "price": 7.7,
+            "price": 7.5,
             "handicap": 7.5
           },
           {
             "name": "San Jose Sharks & Menos 7.5",
-            "price": 3.1,
+            "price": 3.05,
             "handicap": 7.5
           },
           {
@@ -38948,7 +39380,7 @@
           },
           {
             "name": "Empate & Menos 7.5",
-            "price": 5.0,
+            "price": 5.1,
             "handicap": 7.5
           },
           {
@@ -38958,7 +39390,7 @@
           },
           {
             "name": "Philadelphia Flyers & Menos 7.5",
-            "price": 3.4,
+            "price": 3.5,
             "handicap": 7.5
           }
         ],
@@ -38982,7 +39414,7 @@
         "Ambos equipos anotan  2+ Goles": [
           {
             "name": "Sí",
-            "price": 1.45,
+            "price": 1.44,
             "handicap": 0.0
           },
           {
@@ -39298,24 +39730,24 @@
         "Hándicap": [
           {
             "name": "Florida Panthers -1.5",
-            "price": 2.72,
+            "price": 2.82,
             "handicap": -1.5
           },
           {
             "name": "Montréal Canadiens +1.5",
-            "price": 1.42,
+            "price": 1.44,
             "handicap": 1.5
           }
         ],
         "Total de goles": [
           {
             "name": "Más de 6.5",
-            "price": 1.98,
+            "price": 2.02,
             "handicap": 6.5
           },
           {
             "name": "Menos 6.5",
-            "price": 1.78,
+            "price": 1.8,
             "handicap": 6.5
           }
         ]
@@ -41338,12 +41770,12 @@
         "Total de goles": [
           {
             "name": "Más de 5.5",
-            "price": 1.82,
+            "price": 1.85,
             "handicap": 5.5
           },
           {
             "name": "Menos 5.5",
-            "price": 1.93,
+            "price": 1.9,
             "handicap": 5.5
           }
         ]
@@ -41458,37 +41890,13 @@
         "Ganador": [
           {
             "name": "Vienna Capitals",
-            "price": 2.32,
+            "price": 6.0,
             "handicap": 0.0
           },
           {
             "name": "Fehérvár AV19",
-            "price": 1.57,
+            "price": 1.11,
             "handicap": 0.0
-          }
-        ],
-        "Hándicap": [
-          {
-            "name": "Vienna Capitals +1.5",
-            "price": 1.25,
-            "handicap": 1.5
-          },
-          {
-            "name": "Fehérvár AV19 -1.5",
-            "price": 3.65,
-            "handicap": -1.5
-          }
-        ],
-        "Total de goles": [
-          {
-            "name": "Más de 3.5",
-            "price": 2.35,
-            "handicap": 3.5
-          },
-          {
-            "name": "Menos 3.5",
-            "price": 1.55,
-            "handicap": 3.5
           }
         ]
       }
@@ -41505,26 +41913,26 @@
       "markets": {
         "Hándicap": [
           {
-            "name": "HC TWK Innsbruck +5.5",
-            "price": 1.78,
-            "handicap": 5.5
+            "name": "HC TWK Innsbruck +7.5",
+            "price": 1.42,
+            "handicap": 7.5
           },
           {
-            "name": "Black Wings Linz -5.5",
-            "price": 1.95,
-            "handicap": -5.5
+            "name": "Black Wings Linz -7.5",
+            "price": 2.75,
+            "handicap": -7.5
           }
         ],
         "Total de goles": [
           {
-            "name": "Más de 8.5",
-            "price": 1.67,
-            "handicap": 8.5
+            "name": "Más de 9.5",
+            "price": 1.57,
+            "handicap": 9.5
           },
           {
-            "name": "Menos 8.5",
-            "price": 2.12,
-            "handicap": 8.5
+            "name": "Menos 9.5",
+            "price": 2.32,
+            "handicap": 9.5
           }
         ]
       }
@@ -41539,40 +41947,28 @@
       "start_time": 1798821000000,
       "url": "https://www.betano.co/live/ec-graz-99ers-red-bull-salzburg/97250071/",
       "markets": {
-        "Ganador": [
-          {
-            "name": "EC Graz 99ers",
-            "price": 3.8,
-            "handicap": 0.0
-          },
-          {
-            "name": "Red Bull Salzburg",
-            "price": 1.24,
-            "handicap": 0.0
-          }
-        ],
         "Hándicap": [
           {
-            "name": "EC Graz 99ers +1.5",
-            "price": 1.7,
-            "handicap": 1.5
+            "name": "EC Graz 99ers +3.5",
+            "price": 1.42,
+            "handicap": 3.5
           },
           {
-            "name": "Red Bull Salzburg -1.5",
-            "price": 2.07,
-            "handicap": -1.5
+            "name": "Red Bull Salzburg -3.5",
+            "price": 2.72,
+            "handicap": -3.5
           }
         ],
         "Total de goles": [
           {
-            "name": "Más de 7.5",
-            "price": 2.32,
-            "handicap": 7.5
+            "name": "Más de 8.5",
+            "price": 2.4,
+            "handicap": 8.5
           },
           {
-            "name": "Menos 7.5",
-            "price": 1.57,
-            "handicap": 7.5
+            "name": "Menos 8.5",
+            "price": 1.53,
+            "handicap": 8.5
           }
         ]
       }
@@ -41590,7 +41986,7 @@
         "Ganador": [
           {
             "name": "VSV",
-            "price": 1.9,
+            "price": 1.88,
             "handicap": 0.0
           },
           {
@@ -41602,25 +41998,25 @@
         "Hándicap": [
           {
             "name": "VSV +1.5",
-            "price": 1.25,
+            "price": 1.17,
             "handicap": 1.5
           },
           {
             "name": "Ferencvaros -1.5",
-            "price": 3.65,
+            "price": 4.65,
             "handicap": -1.5
           }
         ],
         "Total de goles": [
           {
-            "name": "Más de 5.5",
-            "price": 1.82,
-            "handicap": 5.5
+            "name": "Más de 4.5",
+            "price": 1.7,
+            "handicap": 4.5
           },
           {
-            "name": "Menos 5.5",
-            "price": 1.93,
-            "handicap": 5.5
+            "name": "Menos 4.5",
+            "price": 2.07,
+            "handicap": 4.5
           }
         ]
       }
@@ -41638,37 +42034,37 @@
         "Ganador": [
           {
             "name": "HC Pustertal",
-            "price": 1.62,
+            "price": 1.03,
             "handicap": 0.0
           },
           {
             "name": "HC Bozen-Bolzano Foxes",
-            "price": 2.2,
+            "price": 9.75,
             "handicap": 0.0
           }
         ],
         "Hándicap": [
           {
-            "name": "HC Pustertal -1.5",
-            "price": 2.95,
-            "handicap": -1.5
+            "name": "HC Pustertal -2.5",
+            "price": 1.75,
+            "handicap": -2.5
           },
           {
-            "name": "HC Bozen-Bolzano Foxes +1.5",
-            "price": 1.37,
-            "handicap": 1.5
+            "name": "HC Bozen-Bolzano Foxes +2.5",
+            "price": 2.02,
+            "handicap": 2.5
           }
         ],
         "Total de goles": [
           {
-            "name": "Más de 7.5",
-            "price": 1.7,
-            "handicap": 7.5
+            "name": "Más de 8.5",
+            "price": 2.3,
+            "handicap": 8.5
           },
           {
-            "name": "Menos 7.5",
-            "price": 2.07,
-            "handicap": 7.5
+            "name": "Menos 8.5",
+            "price": 1.57,
+            "handicap": 8.5
           }
         ]
       }
@@ -41681,190 +42077,42 @@
       "league": "ICE Hockey League",
       "name": "KAC Klagenfurt - Olimpija Ljubljana",
       "start_time": 1798827300000,
-      "url": "https://www.betano.co/cuotas-de-partido/kac-klagenfurt-olimpija-ljubljana/97250082/",
+      "url": "https://www.betano.co/live/kac-klagenfurt-olimpija-ljubljana/97250082/",
       "markets": {
         "Ganador": [
           {
             "name": "KAC Klagenfurt",
-            "price": 1.62,
+            "price": 1.27,
             "handicap": 0.0
           },
           {
             "name": "Olimpija Ljubljana",
-            "price": 2.22,
+            "price": 3.5,
             "handicap": 0.0
           }
         ],
         "Hándicap": [
           {
             "name": "KAC Klagenfurt -1.5",
-            "price": 2.55,
+            "price": 1.8,
             "handicap": -1.5
           },
           {
             "name": "Olimpija Ljubljana +1.5",
-            "price": 1.47,
+            "price": 1.95,
             "handicap": 1.5
           }
         ],
         "Total de goles": [
           {
-            "name": "Más de 6.5",
+            "name": "Más de 5.5",
+            "price": 1.7,
+            "handicap": 5.5
+          },
+          {
+            "name": "Menos 5.5",
             "price": 2.07,
-            "handicap": 6.5
-          },
-          {
-            "name": "Menos 6.5",
-            "price": 1.7,
-            "handicap": 6.5
-          }
-        ],
-        "Resultado - Fin Tiempo Reg.": [
-          {
-            "name": "1",
-            "price": 1.98,
-            "handicap": 0.0
-          },
-          {
-            "name": "X",
-            "price": 4.3,
-            "handicap": 0.0
-          },
-          {
-            "name": "2",
-            "price": 2.92,
-            "handicap": 0.0
-          }
-        ],
-        "Doble oportunidad (Tiempo Reg.)": [
-          {
-            "name": "KAC Klagenfurt/Empate",
-            "price": 1.35,
-            "handicap": 0.0
-          },
-          {
-            "name": "KAC Klagenfurt/Olimpija Ljubljana",
-            "price": 1.2,
-            "handicap": 0.0
-          },
-          {
-            "name": "Olimpija Ljubljana/Empate",
-            "price": 1.67,
-            "handicap": 0.0
-          }
-        ],
-        "KAC Klagenfurt Total de goles (Tiempo Reg.)": [
-          {
-            "name": "Más de 3.5",
-            "price": 2.22,
-            "handicap": 3.5
-          },
-          {
-            "name": "Menos 3.5",
-            "price": 1.62,
-            "handicap": 3.5
-          }
-        ],
-        "Olimpija Ljubljana Total de goles (Tiempo Reg.)": [
-          {
-            "name": "Más de 2.5",
-            "price": 1.85,
-            "handicap": 2.5
-          },
-          {
-            "name": "Menos 2.5",
-            "price": 1.9,
-            "handicap": 2.5
-          }
-        ],
-        "Periodo 1 - Resultado": [
-          {
-            "name": "KAC Klagenfurt",
-            "price": 2.47,
-            "handicap": 0.0
-          },
-          {
-            "name": "Empate",
-            "price": 2.67,
-            "handicap": 0.0
-          },
-          {
-            "name": "Olimpija Ljubljana",
-            "price": 3.2,
-            "handicap": 0.0
-          }
-        ],
-        "Periodo 1 - Total de goles": [
-          {
-            "name": "Más de 1.5",
-            "price": 1.78,
-            "handicap": 1.5
-          },
-          {
-            "name": "Menos 1.5",
-            "price": 1.95,
-            "handicap": 1.5
-          }
-        ],
-        "Resultado & Total de goles (Tiempo Reg.) (5.5)": [
-          {
-            "name": "KAC Klagenfurt & Más de 5.5",
-            "price": 3.25,
             "handicap": 5.5
-          },
-          {
-            "name": "KAC Klagenfurt & Menos 5.5",
-            "price": 4.35,
-            "handicap": 5.5
-          },
-          {
-            "name": "Empate & Más de 5.5",
-            "price": 7.8,
-            "handicap": 5.5
-          },
-          {
-            "name": "Empate & Menos 5.5",
-            "price": 8.5,
-            "handicap": 5.5
-          },
-          {
-            "name": "Olimpija Ljubljana & Más de 5.5",
-            "price": 5.0,
-            "handicap": 5.5
-          },
-          {
-            "name": "Olimpija Ljubljana & Menos 5.5",
-            "price": 6.0,
-            "handicap": 5.5
-          }
-        ],
-        "Próximo gol (Gol 1)": [
-          {
-            "name": "KAC Klagenfurt",
-            "price": 1.7,
-            "handicap": 0.0
-          },
-          {
-            "name": "Olimpija Ljubljana",
-            "price": 2.0,
-            "handicap": 0.0
-          },
-          {
-            "name": "Sin Goles",
-            "price": 120.0,
-            "handicap": 0.0
-          }
-        ],
-        "Ambos equipos anotan  2+ Goles": [
-          {
-            "name": "Sí",
-            "price": 1.52,
-            "handicap": 0.0
-          },
-          {
-            "name": "No",
-            "price": 2.45,
-            "handicap": 0.0
           }
         ]
       }
@@ -42550,31 +42798,31 @@
         "Hándicap": [
           {
             "name": "Yale Bulldogs +1.5",
-            "price": 1.39,
+            "price": 1.4,
             "handicap": 1.5
           },
           {
             "name": "Harvard Crimson -1.5",
-            "price": 2.77,
+            "price": 2.75,
             "handicap": -1.5
           }
         ],
         "Total de goles": [
           {
             "name": "Más de 5.5",
-            "price": 1.88,
+            "price": 1.9,
             "handicap": 5.5
           },
           {
             "name": "Menos 5.5",
-            "price": 1.82,
+            "price": 1.8,
             "handicap": 5.5
           }
         ],
         "Resultado - Fin Tiempo Reg.": [
           {
             "name": "1",
-            "price": 2.95,
+            "price": 3.0,
             "handicap": 0.0
           },
           {
@@ -42591,12 +42839,12 @@
         "Doble oportunidad (Tiempo Reg.)": [
           {
             "name": "Yale Bulldogs/Empate",
-            "price": 1.65,
+            "price": 1.62,
             "handicap": 0.0
           },
           {
             "name": "Yale Bulldogs/Harvard Crimson",
-            "price": 1.24,
+            "price": 1.25,
             "handicap": 0.0
           },
           {
@@ -42632,12 +42880,12 @@
         "Periodo 1 - Resultado": [
           {
             "name": "Yale Bulldogs",
-            "price": 3.0,
+            "price": 3.05,
             "handicap": 0.0
           },
           {
             "name": "Empate",
-            "price": 2.47,
+            "price": 2.45,
             "handicap": 0.0
           },
           {
@@ -42649,19 +42897,19 @@
         "Periodo 1 - Total de goles": [
           {
             "name": "Más de 1.5",
-            "price": 1.91,
+            "price": 1.93,
             "handicap": 1.5
           },
           {
             "name": "Menos 1.5",
-            "price": 1.8,
+            "price": 1.78,
             "handicap": 1.5
           }
         ],
         "Próximo gol (Gol 1)": [
           {
             "name": "Yale Bulldogs",
-            "price": 1.91,
+            "price": 1.9,
             "handicap": 0.0
           },
           {
@@ -42690,43 +42938,43 @@
         "Ganador": [
           {
             "name": "Maine Black Bears",
-            "price": 1.82,
+            "price": 1.8,
             "handicap": 0.0
           },
           {
             "name": "Miami Ohio Redhawks",
-            "price": 1.88,
+            "price": 1.91,
             "handicap": 0.0
           }
         ],
         "Hándicap": [
           {
             "name": "Maine Black Bears -1.5",
-            "price": 3.15,
+            "price": 3.1,
             "handicap": -1.5
           },
           {
             "name": "Miami Ohio Redhawks +1.5",
-            "price": 1.31,
+            "price": 1.32,
             "handicap": 1.5
           }
         ],
         "Total de goles": [
           {
             "name": "Más de 5.5",
-            "price": 1.93,
+            "price": 1.98,
             "handicap": 5.5
           },
           {
             "name": "Menos 5.5",
-            "price": 1.78,
+            "price": 1.75,
             "handicap": 5.5
           }
         ],
         "Resultado - Fin Tiempo Reg.": [
           {
             "name": "1",
-            "price": 2.35,
+            "price": 2.32,
             "handicap": 0.0
           },
           {
@@ -42736,19 +42984,19 @@
           },
           {
             "name": "2",
-            "price": 2.47,
+            "price": 2.5,
             "handicap": 0.0
           }
         ],
         "Doble oportunidad (Tiempo Reg.)": [
           {
             "name": "Maine Black Bears/Empate",
-            "price": 1.47,
+            "price": 1.45,
             "handicap": 0.0
           },
           {
             "name": "Maine Black Bears/Miami Ohio Redhawks",
-            "price": 1.23,
+            "price": 1.24,
             "handicap": 0.0
           },
           {
@@ -42772,12 +43020,12 @@
         "Miami Ohio Redhawks Total de goles (Tiempo Reg.)": [
           {
             "name": "Más de 2.5",
-            "price": 1.82,
+            "price": 1.85,
             "handicap": 2.5
           },
           {
             "name": "Menos 2.5",
-            "price": 1.88,
+            "price": 1.85,
             "handicap": 2.5
           }
         ],
@@ -42794,19 +43042,19 @@
           },
           {
             "name": "Miami Ohio Redhawks",
-            "price": 2.75,
+            "price": 2.72,
             "handicap": 0.0
           }
         ],
         "Periodo 1 - Total de goles": [
           {
             "name": "Más de 1.5",
-            "price": 1.95,
+            "price": 1.93,
             "handicap": 1.5
           },
           {
             "name": "Menos 1.5",
-            "price": 1.75,
+            "price": 1.78,
             "handicap": 1.5
           }
         ],
@@ -42818,12 +43066,12 @@
           },
           {
             "name": "Miami Ohio Redhawks",
-            "price": 1.8,
+            "price": 1.78,
             "handicap": 0.0
           },
           {
             "name": "Sin Goles",
-            "price": 90.0,
+            "price": 80.0,
             "handicap": 0.0
           }
         ]
@@ -43035,19 +43283,19 @@
           },
           {
             "name": "X",
-            "price": 6.3,
+            "price": 6.2,
             "handicap": 0.0
           },
           {
             "name": "2",
-            "price": 1.2,
+            "price": 1.21,
             "handicap": 0.0
           }
         ],
         "Doble oportunidad (Tiempo Reg.)": [
           {
             "name": "Alaska Anchorage Seawolves/Empate",
-            "price": 3.35,
+            "price": 3.3,
             "handicap": 0.0
           },
           {
@@ -43057,19 +43305,19 @@
           },
           {
             "name": "Colorado College Tigers/Empate",
-            "price": 1.05,
+            "price": 1.06,
             "handicap": 0.0
           }
         ],
         "Alaska Anchorage Seawolves Total de goles (Tiempo Reg.)": [
           {
             "name": "Más de 1.5",
-            "price": 2.07,
+            "price": 2.05,
             "handicap": 1.5
           },
           {
             "name": "Menos 1.5",
-            "price": 1.67,
+            "price": 1.7,
             "handicap": 1.5
           }
         ],
@@ -43110,19 +43358,19 @@
           },
           {
             "name": "Menos 1.5",
-            "price": 1.88,
+            "price": 1.87,
             "handicap": 1.5
           }
         ],
         "Próximo gol (Gol 1)": [
           {
             "name": "Alaska Anchorage Seawolves",
-            "price": 2.95,
+            "price": 2.92,
             "handicap": 0.0
           },
           {
             "name": "Colorado College Tigers",
-            "price": 1.31,
+            "price": 1.32,
             "handicap": 0.0
           },
           {
@@ -43394,37 +43642,37 @@
         "Ganador": [
           {
             "name": "Providence Friars (F)",
-            "price": 2.12,
+            "price": 2.07,
             "handicap": 0.0
           },
           {
             "name": "St. Thomas (Min) Tommies (F)",
-            "price": 1.6,
+            "price": 1.62,
             "handicap": 0.0
           }
         ],
         "Hándicap": [
           {
             "name": "Providence Friars (F) +1.5",
-            "price": 1.26,
+            "price": 1.17,
             "handicap": 1.5
           },
           {
             "name": "St. Thomas (Min) Tommies (F) -1.5",
-            "price": 3.25,
+            "price": 4.05,
             "handicap": -1.5
           }
         ],
         "Total de goles": [
           {
-            "name": "Más de 4.5",
-            "price": 1.44,
-            "handicap": 4.5
+            "name": "Más de 5.5",
+            "price": 1.7,
+            "handicap": 5.5
           },
           {
-            "name": "Menos 4.5",
-            "price": 2.47,
-            "handicap": 4.5
+            "name": "Menos 5.5",
+            "price": 1.95,
+            "handicap": 5.5
           }
         ]
       }
@@ -43974,12 +44222,12 @@
         "Ganador": [
           {
             "name": "Jacksonville Jaguars",
-            "price": 1.35,
+            "price": 1.32,
             "handicap": 0.0
           },
           {
             "name": "Washington Commanders",
-            "price": 3.3,
+            "price": 3.5,
             "handicap": 0.0
           }
         ],
@@ -44310,24 +44558,24 @@
         "Ganador": [
           {
             "name": "Tennessee Titans",
-            "price": 2.15,
+            "price": 2.27,
             "handicap": 0.0
           },
           {
             "name": "Pittsburgh Steelers",
-            "price": 1.72,
+            "price": 1.65,
             "handicap": 0.0
           }
         ],
         "Hándicap": [
           {
             "name": "Tennessee Titans +2.5",
-            "price": 1.91,
+            "price": 1.95,
             "handicap": 2.5
           },
           {
             "name": "Pittsburgh Steelers -2.5",
-            "price": 1.83,
+            "price": 1.78,
             "handicap": -2.5
           }
         ],
@@ -44550,12 +44798,12 @@
         "Ganador": [
           {
             "name": "San Francisco 49ers",
-            "price": 1.07,
+            "price": 1.04,
             "handicap": 0.0
           },
           {
             "name": "Philadelphia Eagles",
-            "price": 8.75,
+            "price": 12.5,
             "handicap": 0.0
           }
         ],
@@ -44699,32 +44947,32 @@
           },
           {
             "name": "Iowa Hawkeyes",
-            "price": 7.6,
+            "price": 7.5,
             "handicap": 0.0
           }
         ],
         "Hándicap": [
           {
-            "name": "Notre Dame Fighting Irish -17.5",
-            "price": 1.85,
-            "handicap": -17.5
+            "name": "Notre Dame Fighting Irish -14.5",
+            "price": 2.0,
+            "handicap": -14.5
           },
           {
-            "name": "Iowa Hawkeyes +17.5",
-            "price": 1.93,
-            "handicap": 17.5
+            "name": "Iowa Hawkeyes +14.5",
+            "price": 1.78,
+            "handicap": 14.5
           }
         ],
         "Total de Puntos": [
           {
-            "name": "Más de 51.5",
-            "price": 1.91,
-            "handicap": 51.5
+            "name": "Más de 62.5",
+            "price": 1.95,
+            "handicap": 62.5
           },
           {
-            "name": "Menos 51.5",
-            "price": 1.87,
-            "handicap": 51.5
+            "name": "Menos 62.5",
+            "price": 1.83,
+            "handicap": 62.5
           }
         ]
       }
@@ -45277,7 +45525,7 @@
         "Ganador": [
           {
             "name": "Diane Parry",
-            "price": 2.62,
+            "price": 2.6,
             "handicap": 0.0
           },
           {
@@ -45294,14 +45542,14 @@
           },
           {
             "name": "Menos 21.5",
-            "price": 1.95,
+            "price": 1.98,
             "handicap": 21.5
           }
         ],
         "Apuesta de Set": [
           {
             "name": "0 - 2",
-            "price": 2.22,
+            "price": 2.25,
             "handicap": 0.0
           },
           {
@@ -45311,19 +45559,19 @@
           },
           {
             "name": "2 - 0",
-            "price": 4.8,
+            "price": 4.65,
             "handicap": 0.0
           },
           {
             "name": "2 - 1",
-            "price": 5.1,
+            "price": 5.0,
             "handicap": 0.0
           }
         ],
         "Total de Juegos por Set (Set 1)": [
           {
             "name": "Más de 6.5",
-            "price": 1.02,
+            "price": 1.015,
             "handicap": 6.5
           },
           {
@@ -45353,7 +45601,7 @@
           },
           {
             "name": "Más de 9.5",
-            "price": 1.9,
+            "price": 1.88,
             "handicap": 9.5
           },
           {
@@ -45363,7 +45611,7 @@
           },
           {
             "name": "Más de 10.5",
-            "price": 3.45,
+            "price": 3.4,
             "handicap": 10.5
           },
           {
@@ -45385,7 +45633,7 @@
         "Total de Juegos por Set (Set 2)": [
           {
             "name": "Más de 6.5",
-            "price": 1.02,
+            "price": 1.015,
             "handicap": 6.5
           },
           {
@@ -45425,7 +45673,7 @@
           },
           {
             "name": "Más de 10.5",
-            "price": 3.45,
+            "price": 3.4,
             "handicap": 10.5
           },
           {
@@ -45447,24 +45695,24 @@
         "Diane Parry Gana un Set": [
           {
             "name": "Sí",
-            "price": 1.62,
+            "price": 1.6,
             "handicap": 0.0
           },
           {
             "name": "No",
-            "price": 2.22,
+            "price": 2.25,
             "handicap": 0.0
           }
         ],
         "Emma Raducanu Gana un Set": [
           {
             "name": "Sí",
-            "price": 1.18,
+            "price": 1.19,
             "handicap": 0.0
           },
           {
             "name": "No",
-            "price": 4.8,
+            "price": 4.65,
             "handicap": 0.0
           }
         ],
@@ -45483,92 +45731,92 @@
         "Ganador y Total de Juegos": [
           {
             "name": "Diane Parry y Más de 15.5",
-            "price": 2.55,
+            "price": 2.5,
             "handicap": 15.5
           },
           {
             "name": "Diane Parry y Menos 15.5",
-            "price": 40.0,
+            "price": 37.0,
             "handicap": 15.5
           },
           {
             "name": "Emma Raducanu y Más de 15.5",
-            "price": 1.53,
+            "price": 1.55,
             "handicap": 15.5
           },
           {
             "name": "Emma Raducanu y Menos 15.5",
-            "price": 15.0,
+            "price": 15.5,
             "handicap": 15.5
           },
           {
             "name": "Diane Parry y Más de 16.5",
-            "price": 2.65,
+            "price": 2.6,
             "handicap": 16.5
           },
           {
             "name": "Diane Parry y Menos 16.5",
-            "price": 26.0,
+            "price": 25.0,
             "handicap": 16.5
           },
           {
             "name": "Emma Raducanu y Más de 16.5",
-            "price": 1.65,
+            "price": 1.67,
             "handicap": 16.5
           },
           {
             "name": "Emma Raducanu y Menos 16.5",
-            "price": 8.5,
+            "price": 8.75,
             "handicap": 16.5
           },
           {
             "name": "Diane Parry y Más de 17.5",
-            "price": 2.85,
+            "price": 2.8,
             "handicap": 17.5
           },
           {
             "name": "Diane Parry y Menos 17.5",
-            "price": 15.5,
+            "price": 15.0,
             "handicap": 17.5
           },
           {
             "name": "Emma Raducanu y Más de 17.5",
-            "price": 1.8,
+            "price": 1.82,
             "handicap": 17.5
           },
           {
             "name": "Emma Raducanu y Menos 17.5",
-            "price": 5.8,
+            "price": 6.0,
             "handicap": 17.5
           },
           {
             "name": "Diane Parry y Más de 18.5",
-            "price": 3.05,
+            "price": 3.0,
             "handicap": 18.5
           },
           {
             "name": "Diane Parry y Menos 18.5",
-            "price": 11.25,
+            "price": 11.0,
             "handicap": 18.5
           },
           {
             "name": "Emma Raducanu y Más de 18.5",
-            "price": 2.05,
+            "price": 2.07,
             "handicap": 18.5
           },
           {
             "name": "Emma Raducanu y Menos 18.5",
-            "price": 4.2,
+            "price": 4.3,
             "handicap": 18.5
           },
           {
             "name": "Diane Parry y Más de 19.5",
-            "price": 3.4,
+            "price": 3.35,
             "handicap": 19.5
           },
           {
             "name": "Diane Parry y Menos 19.5",
-            "price": 8.5,
+            "price": 8.25,
             "handicap": 19.5
           },
           {
@@ -45578,17 +45826,17 @@
           },
           {
             "name": "Emma Raducanu y Menos 19.5",
-            "price": 3.45,
+            "price": 3.55,
             "handicap": 19.5
           },
           {
             "name": "Diane Parry y Más de 20.5",
-            "price": 3.65,
+            "price": 3.6,
             "handicap": 20.5
           },
           {
             "name": "Diane Parry y Menos 20.5",
-            "price": 7.1,
+            "price": 6.9,
             "handicap": 20.5
           },
           {
@@ -45598,17 +45846,17 @@
           },
           {
             "name": "Emma Raducanu y Menos 20.5",
-            "price": 2.92,
+            "price": 3.0,
             "handicap": 20.5
           },
           {
             "name": "Diane Parry y Más de 21.5",
-            "price": 3.95,
+            "price": 3.9,
             "handicap": 21.5
           },
           {
             "name": "Diane Parry y Menos 21.5",
-            "price": 6.2,
+            "price": 6.0,
             "handicap": 21.5
           },
           {
@@ -45618,17 +45866,17 @@
           },
           {
             "name": "Emma Raducanu y Menos 21.5",
-            "price": 2.67,
+            "price": 2.72,
             "handicap": 21.5
           },
           {
             "name": "Diane Parry y Más de 22.5",
-            "price": 4.35,
+            "price": 4.3,
             "handicap": 22.5
           },
           {
             "name": "Diane Parry y Menos 22.5",
-            "price": 5.4,
+            "price": 5.2,
             "handicap": 22.5
           },
           {
@@ -45638,17 +45886,17 @@
           },
           {
             "name": "Emma Raducanu y Menos 22.5",
-            "price": 2.4,
+            "price": 2.42,
             "handicap": 22.5
           },
           {
             "name": "Diane Parry y Más de 23.5",
-            "price": 4.7,
+            "price": 4.65,
             "handicap": 23.5
           },
           {
             "name": "Diane Parry y Menos 23.5",
-            "price": 4.9,
+            "price": 4.75,
             "handicap": 23.5
           },
           {
@@ -45658,17 +45906,17 @@
           },
           {
             "name": "Emma Raducanu y Menos 23.5",
-            "price": 2.25,
+            "price": 2.3,
             "handicap": 23.5
           },
           {
             "name": "Diane Parry y Más de 24.5",
-            "price": 4.9,
+            "price": 4.8,
             "handicap": 24.5
           },
           {
             "name": "Diane Parry y Menos 24.5",
-            "price": 4.7,
+            "price": 4.6,
             "handicap": 24.5
           },
           {
@@ -45678,7 +45926,7 @@
           },
           {
             "name": "Emma Raducanu y Menos 24.5",
-            "price": 2.18,
+            "price": 2.22,
             "handicap": 24.5
           },
           {
@@ -45688,7 +45936,7 @@
           },
           {
             "name": "Diane Parry y Menos 25.5",
-            "price": 4.35,
+            "price": 4.25,
             "handicap": 25.5
           },
           {
@@ -45698,7 +45946,7 @@
           },
           {
             "name": "Emma Raducanu y Menos 25.5",
-            "price": 2.07,
+            "price": 2.12,
             "handicap": 25.5
           },
           {
@@ -45708,7 +45956,7 @@
           },
           {
             "name": "Diane Parry y Menos 26.5",
-            "price": 4.05,
+            "price": 3.95,
             "handicap": 26.5
           },
           {
@@ -45718,7 +45966,7 @@
           },
           {
             "name": "Emma Raducanu y Menos 26.5",
-            "price": 1.98,
+            "price": 2.0,
             "handicap": 26.5
           },
           {
@@ -45728,7 +45976,7 @@
           },
           {
             "name": "Diane Parry y Menos 27.5",
-            "price": 3.75,
+            "price": 3.7,
             "handicap": 27.5
           },
           {
@@ -45738,17 +45986,17 @@
           },
           {
             "name": "Emma Raducanu y Menos 27.5",
-            "price": 1.88,
+            "price": 1.91,
             "handicap": 27.5
           },
           {
             "name": "Diane Parry y Más de 28.5",
-            "price": 7.4,
+            "price": 7.3,
             "handicap": 28.5
           },
           {
             "name": "Diane Parry y Menos 28.5",
-            "price": 3.5,
+            "price": 3.45,
             "handicap": 28.5
           },
           {
@@ -45758,7 +46006,7 @@
           },
           {
             "name": "Emma Raducanu y Menos 28.5",
-            "price": 1.8,
+            "price": 1.82,
             "handicap": 28.5
           },
           {
@@ -45768,7 +46016,7 @@
           },
           {
             "name": "Diane Parry y Menos 29.5",
-            "price": 3.25,
+            "price": 3.2,
             "handicap": 29.5
           },
           {
@@ -45778,7 +46026,7 @@
           },
           {
             "name": "Emma Raducanu y Menos 29.5",
-            "price": 1.72,
+            "price": 1.75,
             "handicap": 29.5
           },
           {
@@ -45788,7 +46036,7 @@
           },
           {
             "name": "Diane Parry y Menos 30.5",
-            "price": 3.05,
+            "price": 3.0,
             "handicap": 30.5
           },
           {
@@ -45798,7 +46046,7 @@
           },
           {
             "name": "Emma Raducanu y Menos 30.5",
-            "price": 1.65,
+            "price": 1.67,
             "handicap": 30.5
           },
           {
@@ -45808,7 +46056,7 @@
           },
           {
             "name": "Diane Parry y Menos 31.5",
-            "price": 2.87,
+            "price": 2.82,
             "handicap": 31.5
           },
           {
@@ -45818,7 +46066,7 @@
           },
           {
             "name": "Emma Raducanu y Menos 31.5",
-            "price": 1.57,
+            "price": 1.6,
             "handicap": 31.5
           },
           {
@@ -45828,7 +46076,7 @@
           },
           {
             "name": "Diane Parry y Menos 32.5",
-            "price": 2.72,
+            "price": 2.67,
             "handicap": 32.5
           },
           {
@@ -45838,7 +46086,7 @@
           },
           {
             "name": "Emma Raducanu y Menos 32.5",
-            "price": 1.53,
+            "price": 1.55,
             "handicap": 32.5
           },
           {
@@ -45848,7 +46096,7 @@
           },
           {
             "name": "Diane Parry y Menos 33.5",
-            "price": 2.62,
+            "price": 2.57,
             "handicap": 33.5
           },
           {
@@ -45858,17 +46106,17 @@
           },
           {
             "name": "Emma Raducanu y Menos 33.5",
-            "price": 1.5,
+            "price": 1.52,
             "handicap": 33.5
           },
           {
             "name": "Diane Parry y Más de 34.5",
-            "price": 30.0,
+            "price": 29.0,
             "handicap": 34.5
           },
           {
             "name": "Diane Parry y Menos 34.5",
-            "price": 2.55,
+            "price": 2.5,
             "handicap": 34.5
           },
           {
@@ -45878,14 +46126,14 @@
           },
           {
             "name": "Emma Raducanu y Menos 34.5",
-            "price": 1.47,
+            "price": 1.5,
             "handicap": 34.5
           }
         ],
         "Puntuación luego de 2 Juegos (Set 1)": [
           {
             "name": "2-0",
-            "price": 4.45,
+            "price": 4.35,
             "handicap": 0.0
           },
           {
@@ -45895,14 +46143,14 @@
           },
           {
             "name": "0-2",
-            "price": 3.15,
+            "price": 3.2,
             "handicap": 0.0
           }
         ],
         "Puntuación luego de 2 Juegos (Set 2)": [
           {
             "name": "2-0",
-            "price": 4.45,
+            "price": 4.35,
             "handicap": 0.0
           },
           {
@@ -45912,7 +46160,7 @@
           },
           {
             "name": "0-2",
-            "price": 3.15,
+            "price": 3.2,
             "handicap": 0.0
           }
         ]
@@ -45955,12 +46203,12 @@
         "Ganador": [
           {
             "name": "Laura Samson",
-            "price": 4.0,
+            "price": 3.85,
             "handicap": 0.0
           },
           {
             "name": "Maria Sakkari",
-            "price": 1.25,
+            "price": 1.27,
             "handicap": 0.0
           }
         ]
@@ -46051,12 +46299,12 @@
         "Ganador": [
           {
             "name": "Francia",
-            "price": 1.98,
+            "price": 1.85,
             "handicap": 0.0
           },
           {
             "name": "Gran Bretaña",
-            "price": 1.83,
+            "price": 1.95,
             "handicap": 0.0
           }
         ]
@@ -46099,12 +46347,12 @@
         "Ganador": [
           {
             "name": "República Checa",
-            "price": 1.9,
+            "price": 1.87,
             "handicap": 0.0
           },
           {
             "name": "Grecia",
-            "price": 1.91,
+            "price": 1.95,
             "handicap": 0.0
           }
         ]
@@ -46875,25 +47123,25 @@
         "Ganador": [
           {
             "name": "Toby Samuel",
-            "price": 1.32,
+            "price": 1.31,
             "handicap": 0.0
           },
           {
             "name": "Stefano Travaglia",
-            "price": 3.2,
+            "price": 3.25,
             "handicap": 0.0
           }
         ],
         "Juegos": [
           {
-            "name": "Más de 22.5",
-            "price": 2.0,
-            "handicap": 22.5
+            "name": "Más de 21.5",
+            "price": 1.75,
+            "handicap": 21.5
           },
           {
-            "name": "Menos 22.5",
-            "price": 1.75,
-            "handicap": 22.5
+            "name": "Menos 21.5",
+            "price": 2.0,
+            "handicap": 21.5
           }
         ],
         "Total de Juegos por Set (Set 1)": [
@@ -46924,7 +47172,7 @@
           },
           {
             "name": "Menos 8.5",
-            "price": 3.55,
+            "price": 3.5,
             "handicap": 8.5
           },
           {
@@ -46976,7 +47224,7 @@
           },
           {
             "name": "Menos 7.5",
-            "price": 7.0,
+            "price": 6.9,
             "handicap": 7.5
           },
           {
@@ -46986,7 +47234,7 @@
           },
           {
             "name": "Menos 8.5",
-            "price": 3.55,
+            "price": 3.5,
             "handicap": 8.5
           },
           {
@@ -47028,31 +47276,31 @@
           },
           {
             "name": "No",
-            "price": 5.5,
+            "price": 5.7,
             "handicap": 0.0
           }
         ],
         "Stefano Travaglia Gana un Set": [
           {
             "name": "Sí",
-            "price": 1.85,
+            "price": 1.87,
             "handicap": 0.0
           },
           {
             "name": "No",
-            "price": 1.9,
+            "price": 1.87,
             "handicap": 0.0
           }
         ],
         "Ambos Jugadores Ganan un Set": [
           {
             "name": "Sí",
-            "price": 2.4,
+            "price": 2.42,
             "handicap": 0.0
           },
           {
             "name": "No",
-            "price": 1.53,
+            "price": 1.52,
             "handicap": 0.0
           }
         ],
@@ -47064,17 +47312,17 @@
           },
           {
             "name": "Toby Samuel y Menos 21.5",
-            "price": 2.4,
+            "price": 2.35,
             "handicap": 21.5
           },
           {
             "name": "Stefano Travaglia y Más de 21.5",
-            "price": 4.4,
+            "price": 4.5,
             "handicap": 21.5
           },
           {
             "name": "Stefano Travaglia y Menos 21.5",
-            "price": 9.5,
+            "price": 9.75,
             "handicap": 21.5
           }
         ]
@@ -48157,12 +48405,12 @@
         "Ganador": [
           {
             "name": "Lisa Pigato",
-            "price": 1.95,
+            "price": 1.98,
             "handicap": 0.0
           },
           {
             "name": "Sara Sorribes Tormo",
-            "price": 1.8,
+            "price": 1.78,
             "handicap": 0.0
           }
         ]
@@ -48865,54 +49113,6 @@
       }
     },
     {
-      "id": "98097737",
-      "sport": "tenis",
-      "tier": "general",
-      "market_focus": "estadistico",
-      "league": "UTR",
-      "name": "Devin Badenhorst - Saahil Gupte",
-      "start_time": 1798817400000,
-      "url": "https://www.betano.co/live/devin-badenhorst-saahil-gupte/98097737/",
-      "markets": {
-        "Ganador": [
-          {
-            "name": "Devin Badenhorst",
-            "price": 2.6,
-            "handicap": 0.0
-          },
-          {
-            "name": "Saahil Gupte",
-            "price": 1.4,
-            "handicap": 0.0
-          }
-        ]
-      }
-    },
-    {
-      "id": "97975791",
-      "sport": "tenis",
-      "tier": "general",
-      "market_focus": "estadistico",
-      "league": "UTR",
-      "name": "Colson Wells - Luka Butera",
-      "start_time": 1798821600000,
-      "url": "https://www.betano.co/live/colson-wells-luka-butera/97975791/",
-      "markets": {
-        "Ganador": [
-          {
-            "name": "Colson Wells",
-            "price": 1.37,
-            "handicap": 0.0
-          },
-          {
-            "name": "Luka Butera",
-            "price": 2.77,
-            "handicap": 0.0
-          }
-        ]
-      }
-    },
-    {
       "id": "97975830",
       "sport": "tenis",
       "tier": "general",
@@ -48925,12 +49125,12 @@
         "Ganador": [
           {
             "name": "Cyrus Mahjoob",
-            "price": 2.12,
+            "price": 5.9,
             "handicap": 0.0
           },
           {
             "name": "Aaron Sandler",
-            "price": 1.62,
+            "price": 1.09,
             "handicap": 0.0
           }
         ]
@@ -48949,36 +49149,36 @@
         "Ganador": [
           {
             "name": "Tej Bhagra",
-            "price": 1.47,
+            "price": 1.95,
             "handicap": 0.0
           },
           {
             "name": "Michael Bassem Sobhy",
-            "price": 2.42,
+            "price": 1.72,
             "handicap": 0.0
           }
         ]
       }
     },
     {
-      "id": "97975828",
+      "id": "98097739",
       "sport": "tenis",
       "tier": "general",
       "market_focus": "estadistico",
       "league": "UTR",
-      "name": "Callum Markowitz - Mikkel Zinder",
-      "start_time": 1798826400000,
-      "url": "https://www.betano.co/cuotas-de-partido/callum-markowitz-mikkel-zinder/97975828/",
+      "name": "Tomas Jirousek - Nour Fathalla",
+      "start_time": 1798828200000,
+      "url": "https://www.betano.co/cuotas-de-partido/tomas-jirousek-nour-fathalla/98097739/",
       "markets": {
         "Ganador": [
           {
-            "name": "Callum Markowitz",
-            "price": 1.36,
+            "name": "Tomas Jirousek",
+            "price": 1.95,
             "handicap": 0.0
           },
           {
-            "name": "Mikkel Zinder",
-            "price": 3.0,
+            "name": "Nour Fathalla",
+            "price": 1.78,
             "handicap": 0.0
           }
         ]
@@ -48997,12 +49197,12 @@
         "Ganador": [
           {
             "name": "Polina Koneva",
-            "price": 1.67,
+            "price": 1.55,
             "handicap": 0.0
           },
           {
             "name": "Erkezhan Arystanbekova",
-            "price": 2.02,
+            "price": 2.25,
             "handicap": 0.0
           }
         ]
@@ -49016,17 +49216,17 @@
       "league": "UTR (F)",
       "name": "Kaya Moe - Anna Putilina",
       "start_time": 1798826400000,
-      "url": "https://www.betano.co/cuotas-de-partido/kaya-moe-anna-putilina/98097761/",
+      "url": "https://www.betano.co/live/kaya-moe-anna-putilina/98097761/",
       "markets": {
         "Ganador": [
           {
             "name": "Kaya Moe",
-            "price": 1.25,
+            "price": 1.14,
             "handicap": 0.0
           },
           {
             "name": "Anna Putilina",
-            "price": 3.75,
+            "price": 4.75,
             "handicap": 0.0
           }
         ]
