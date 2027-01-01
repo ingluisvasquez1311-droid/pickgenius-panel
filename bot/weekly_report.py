@@ -10,7 +10,19 @@ from pathlib import Path
 
 BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "")
 CHAT_ID = os.getenv("TELEGRAM_CHAT_ID", "")
-BANCA_TOTAL = float(os.getenv("BANCA_TOTAL_COP", "46918"))
+def _obtener_banca_real() -> float:
+    for ruta in (Path("data/auditoria_acierto.json"), Path("bot/cache_sheets.json")):
+        if ruta.exists():
+            try:
+                d = json.loads(ruta.read_text(encoding="utf-8"))
+                val = d.get("banca_total") or (d.get("data", {}) if isinstance(d.get("data"), dict) else {}).get("banca_total")
+                if val and float(val) > 0:
+                    return float(val)
+            except Exception:
+                pass
+    return float(os.getenv("BANCA_TOTAL_COP", "82345"))
+
+BANCA_TOTAL = _obtener_banca_real()
 
 try:
     from bot.risk_guard import calcular_banca
