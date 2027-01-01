@@ -42,11 +42,15 @@ jobs:
         run: pytest -q
 
       - name: Actualizar cuotas 100% Betano CO (vía Proxy CO)
-        if: ${{ secrets.BETANO_PROXY_URL != '' }}
         continue-on-error: true
         env:
           BETANO_PROXY_URL: ${{ secrets.BETANO_PROXY_URL }}
-        run: python bot/betano_client.py
+        run: |
+          if [ -n "$BETANO_PROXY_URL" ]; then
+            python bot/betano_client.py
+          else
+            echo "Sin BETANO_PROXY_URL configurado, se omite."
+          fi
 
       - name: Ejecutar Motor Pro F9 + Auditor Estratégico IA
         env:
