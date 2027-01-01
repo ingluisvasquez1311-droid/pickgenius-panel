@@ -1,4 +1,4 @@
-﻿name: PickGenius CI & Quant Pipeline
+name: PickGenius CI & Quant Pipeline
 
 on:
   push:
@@ -96,6 +96,9 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/auditoria_acierto.json data/odds_history.json
-          git diff --cached --quiet || git commit -m "chore: actualizar auditoria_acierto.json"
+          mkdir -p data
+          touch data/auditoria_masiva.jsonl
+          git add data/auditoria_acierto.json data/odds_history.json data/auditoria_masiva.jsonl
+          git diff --cached --quiet || git commit -m "chore: actualizar auditoria y registro masivo"
+          git pull --rebase --autostash origin main
           git push
