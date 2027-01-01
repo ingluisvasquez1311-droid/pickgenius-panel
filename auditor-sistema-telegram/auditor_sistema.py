@@ -1,3 +1,5 @@
+import re
+from datetime import datetime, timedelta, timezone
 import unicodedata
 import math
 import os
@@ -46,6 +48,56 @@ class Pick:
 
 def _norm(t):
     return "".join(c for c in unicodedata.normalize("NFD", str(t or "")) if unicodedata.category(c) != "Mn").strip().upper()
+def _to_float(v):
+    s = str(v or "").strip().replace(",", ".")
+    return float(s) if s else 0.0
+def _es_hoy_o_futuro(texto_fecha: str) -> bool:
+    s = str(texto_fecha or "").strip()
+    if not s:
+        return True
+    hoy_cot = datetime.now(timezone(timedelta(hours=-5))).date()
+    m1 = re.search(r"(\d{4})-(\d{1,2})-(\d{1,2})", s)
+    if m1:
+        y, mo, d = map(int, m1.groups())
+        return datetime(y, mo, d).date() >= hoy_cot
+    m2 = re.search(r"(\d{1,2})/(\d{1,2})/(\d{4})", s)
+    if m2:
+        d, mo, y = map(int, m2.groups())
+        return datetime(y, mo, d).date() >= hoy_cot
+    return True
+def cargar_picks_sheets() -> list[Pick]:
+    creds = Credentials.from_service_account_file(os.environ["GOOGLE_CREDENTIALS_JSON"].strip(), scopes=["https://www.googleapis.com/auth/spreadsheets.readonly"])
+    ws = gspread.authorize(creds).open_by_key(os.environ["SHEET_ID"].strip()).worksheet(os.environ.get("SHEET_NAME", "Boletos_IA_24h").strip())
+    filas = ws.get_all_values()
+    idx = next((i for i, r in enumerate(filas) if "Partido" in r), None)
+    if idx is None: return []
+    hdr = [h.strip() for h in filas[idx]]
+    col_fecha = next((h for h in hdr if any(k in _norm(h) for k in ("FECHA", "DATE", "TIMESTAMP"))), None)
+    picks = []
+    for fila in reversed(filas[idx + 1:]):
+        row = {hdr[i]: (fila[i].strip() if i < len(fila) else "") for i in range(len(hdr))}
+        partido = row.get("Partido", "")
+        if not partido: continue
+        if col_fecha and not _es_hoy_o_futuro(row.get(col_fecha, "")): continue
+        es_ia = "Seleccion_Mercado" in row
+        deporte = row.get("Deporte_Liga") or row.get("Liga") or "General"
+        mercado = row.get("Tipo", "Mercado") if es_ia else row.get("Mercado", "")
+        seleccion = row.get("Seleccion_Mercado", "") if es_ia else row.get("Mercado", "")
+        estado = row.get("Decision_Operativa", "") if es_ia else row.get("Estado", "")
+        c_ini = row.get("Cuota_Ref", "") if es_ia else row.get("Cuota", "")
+        c_act = row.get("Cuota_Cierre", "") or c_ini
+        en = _norm(estado)
+        if (es_ia and "DESCART" in en) or (not es_ia and en not in ("PENDIENTE", "AUDITADO", "APROBADO")): continue
+        if not any(_norm(m) in _norm(f"{mercado} {seleccion}") for m in MERCADOS_PERMITIDOS): continue
+        try:
+            vi = _to_float(c_ini)
+            va = _to_float(c_act) or vi
+        except ValueError: continue
+        if vi <= 1.0: continue
+        picks.append(Pick(deporte=deporte, partido=partido, mercado=mercado, seleccion=seleccion, cuota_ini=vi, cuota_act=va, estado=estado or "PENDIENTE", url="https://www.betano.com.co/"))
+    return picks
+
+
 def _to_float(v):
     s = str(v or "").strip().replace(",", ".")
     return float(s) if s else 0.0
