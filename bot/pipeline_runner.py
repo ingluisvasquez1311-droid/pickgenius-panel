@@ -478,6 +478,22 @@ def ejecutar_pipeline_pro():
             }, timeout=45)
 
     candidatos.sort(key=prioridad_mercado_score, reverse=True)
+    try:
+        try:
+            from auditoria_masiva import registrar_candidatos_masivos
+        except ImportError:
+            from bot.auditoria_masiva import registrar_candidatos_masivos
+        banca_ref = float(
+            payload.get("bancaActual")
+            or payload.get("banca")
+            or payload.get("exposicion", {}).get("bancaTotal")
+            or payload.get("exposicion", {}).get("cupoLibre")
+            or 100000
+        )
+        n_reg = registrar_candidatos_masivos(candidatos, banca_ref)
+        print(f"📊 Auditoría masiva: {n_reg} candidatos guardados en data/auditoria_masiva.jsonl")
+    except Exception as exc:
+        print(f"⚠️ Error en auditoría masiva: {exc}")
 
     enviados_tg = 0
     candidatos_cuota_baja = []
