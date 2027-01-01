@@ -1,10 +1,10 @@
 {
   "action": "sync_quant",
   "timestamp": "2027-01-01T13:14:30.177330+00:00",
-  "banca_total": 46918,
-  "boveda_40": 18767,
-  "rotacion_60": 28151,
-  "tope_exposicion_cop": 12668,
+  "banca_total": 82345,
+  "boveda_40": 32938,
+  "rotacion_60": 49407,
+  "tope_exposicion_cop": 22233,
   "cb_modo": "NORMAL",
   "cb_multiplicador": 1.0,
   "cb_motivo": "Riesgo bajo control. Operación normal 1.0x.",
@@ -16,27 +16,27 @@
   "history": [
     {
       "t": "2026-12-21T15:17:59.513113+00:00",
-      "banca": 46918,
+      "banca": 82345,
       "modo": "NORMAL"
     },
     {
       "t": "2026-12-27T00:21:01.628443+00:00",
-      "banca": 46918,
+      "banca": 82345,
       "modo": "NORMAL"
     },
     {
       "t": "2026-12-28T07:42:19.037728+00:00",
-      "banca": 46918,
+      "banca": 82345,
       "modo": "NORMAL"
     },
     {
       "t": "2026-12-31T22:18:25.491786+00:00",
-      "banca": 46918,
+      "banca": 82345,
       "modo": "NORMAL"
     },
     {
       "t": "2027-01-01T13:14:30.177330+00:00",
-      "banca": 46918,
+      "banca": 82345,
       "modo": "NORMAL"
     }
   ]

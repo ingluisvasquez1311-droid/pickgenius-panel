@@ -2,7 +2,7 @@
 Módulo de Gestión de Riesgo PickGenius (Banca 40/60 - Betano Colombia COP)
 """
 
-BANCA_TOTAL_DEFAULT = 46918.0
+BANCA_TOTAL_DEFAULT = 82345.0
 PCT_BOVEDA = 0.40
 PCT_ROTACION = 0.60
 MAX_EXPOSICION_PCT_ROTACION = 0.45  # Máximo 45% de la rotación activa en juego

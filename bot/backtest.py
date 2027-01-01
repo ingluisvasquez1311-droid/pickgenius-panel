@@ -5,7 +5,7 @@ Calcula Win Rate, ROI, PnL Neto y Max Drawdown sobre boletos históricos.
 import json
 from pathlib import Path
 
-def simular_estrategia(boletos: list, banca_inicial: float = 46918.0, cuota_min: float = 1.35, cuota_max: float = 3.50) -> dict:
+def simular_estrategia(boletos: list, banca_inicial: float = 82345.0, cuota_min: float = 1.35, cuota_max: float = 3.50) -> dict:
     banca = float(banca_inicial)
     pico = banca
     max_dd_pct = 0.0

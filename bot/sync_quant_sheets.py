@@ -17,7 +17,7 @@ from clv_tracker import resumen_clv
 from backtest import simular_estrategia
 
 WEBHOOK = os.getenv("APPS_SCRIPT_WEBHOOK", "").strip()
-BANCA_TOTAL = float(os.getenv("BANCA_TOTAL_COP", "46918"))
+BANCA_TOTAL = float(os.getenv("BANCA_TOTAL_COP", "82345"))
 PNL_DIARIO = float(os.getenv("PNL_DIARIO_COP", "0"))
 PNL_SEMANAL = float(os.getenv("PNL_SEMANAL_COP", "0"))
 

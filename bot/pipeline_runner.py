@@ -71,7 +71,7 @@ except Exception:
     from clv_tracker import registrar_apertura
 
 
-def evaluar_pick_completo(deporte: str, mercado: str, cuota: float, evento: str = "", edge_pct: float = 5.0, exposicion_actual_cop: float = 10000.0, banca_total: float = 46918.0, roi_liga: float = 0.0) -> dict:
+def evaluar_pick_completo(deporte: str, mercado: str, cuota: float, evento: str = "", edge_pct: float = 5.0, exposicion_actual_cop: float = 10000.0, banca_total: float = 82345.0, roi_liga: float = 0.0) -> dict:
     """
     Aplica filtro duro de mercado (NHL/combinadas/cuotas) + Kelly fraccional + tope diario de exposici?n.
     """
