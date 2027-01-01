@@ -1,4 +1,5 @@
-﻿import math
+import unicodedata
+import math
 import os
 from dataclasses import dataclass
 from typing import List
@@ -43,49 +44,39 @@ class Pick:
         return f"ESTABLE ({self.cuota_ini:.2f} -> {self.cuota_act:.2f})"
 
 
-def cargar_picks_sheets() -> List[Pick]:
-    creds_path = os.environ["GOOGLE_CREDENTIALS_JSON"]
-    sheet_id = os.environ["SHEET_ID"]
-    sheet_name = os.getenv("SHEET_NAME", "Picks")
-
-    scopes = ["https://www.googleapis.com/auth/spreadsheets.readonly"]
-    creds = Credentials.from_service_account_file(creds_path, scopes=scopes)
-    client = gspread.authorize(creds)
-    ws = client.open_by_key(sheet_id).worksheet(sheet_name)
-    filas = ws.get_all_values()[1:]  # omite encabezados
-
-    picks: List[Pick] = []
-    for fila in filas:
-        if len(fila) < 7:
-            continue
-        deporte, partido, mercado, seleccion, c_ini, c_act, estado = fila[:7]
-        url = fila[7].strip() if len(fila) > 7 and fila[7].strip() else "https://www.betano.com.co/"
-
-        if not partido.strip() or not seleccion.strip():
-            continue
-        if estado.strip().upper() not in ("AUDITADO", "APROBADO"):
-            continue
-        if not any(m in mercado.strip().upper() for m in MERCADOS_PERMITIDOS):
-            continue
-
+def _norm(t):
+    return "".join(c for c in unicodedata.normalize("NFD", str(t or "")) if unicodedata.category(c) != "Mn").strip().upper()
+def _to_float(v):
+    s = str(v or "").strip().replace(",", ".")
+    return float(s) if s else 0.0
+def cargar_picks_sheets() -> list[Pick]:
+    creds = Credentials.from_service_account_file(os.environ["GOOGLE_CREDENTIALS_JSON"].strip(), scopes=["https://www.googleapis.com/auth/spreadsheets.readonly"])
+    ws = gspread.authorize(creds).open_by_key(os.environ["SHEET_ID"].strip()).worksheet(os.environ.get("SHEET_NAME", "Boletos_IA_24h").strip())
+    filas = ws.get_all_values()
+    idx = next((i for i, r in enumerate(filas) if "Partido" in r), None)
+    if idx is None: return []
+    hdr = [h.strip() for h in filas[idx]]
+    picks = []
+    for fila in filas[idx + 1:]:
+        row = {hdr[i]: (fila[i].strip() if i < len(fila) else "") for i in range(len(hdr))}
+        partido = row.get("Partido", "")
+        if not partido: continue
+        es_ia = "Seleccion_Mercado" in row
+        deporte = row.get("Deporte_Liga") or row.get("Liga") or "General"
+        mercado = row.get("Tipo", "Mercado") if es_ia else row.get("Mercado", "")
+        seleccion = row.get("Seleccion_Mercado", "") if es_ia else row.get("Mercado", "")
+        estado = row.get("Decision_Operativa", "") if es_ia else row.get("Estado", "")
+        c_ini = row.get("Cuota_Ref", "") if es_ia else row.get("Cuota", "")
+        c_act = row.get("Cuota_Cierre", "") or c_ini
+        en = _norm(estado)
+        if (es_ia and "DESCART" in en) or (not es_ia and en not in ("PENDIENTE", "AUDITADO", "APROBADO")): continue
+        if not any(_norm(m) in _norm(f"{mercado} {seleccion}") for m in MERCADOS_PERMITIDOS): continue
         try:
-            ini_val = float(str(c_ini).replace(",", ".").strip() or 0)
-            act_val = float(str(c_act).replace(",", ".").strip() or 0)
-        except ValueError:
-            ini_val, act_val = 0.0, 0.0
-
-        picks.append(
-            Pick(
-                deporte=deporte.strip() or "General",
-                partido=partido.strip(),
-                mercado=mercado.strip(),
-                seleccion=seleccion.strip(),
-                cuota_ini=ini_val,
-                cuota_act=act_val,
-                estado=estado.strip().upper(),
-                url=url,
-            )
-        )
+            vi = _to_float(c_ini)
+            va = _to_float(c_act) or vi
+        except ValueError: continue
+        if vi <= 1.0: continue
+        picks.append(Pick(deporte=deporte, partido=partido, mercado=mercado, seleccion=seleccion, cuota_ini=vi, cuota_act=va, estado=estado or "PENDIENTE", url="https://www.betano.com.co/"))
     return picks
 
 
