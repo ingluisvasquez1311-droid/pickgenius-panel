@@ -11,13 +11,11 @@ from dotenv import load_dotenv
 from google.oauth2.service_account import Credentials
 
 MERCADOS_PERMITIDOS = (
-    "GOLES",
-    "CORNERS",
-    "ESQUINAS",
-    "REMATES",
-    "TIROS",
-    "OVER",
-    "UNDER",
+    "GOLES", "CORNERS", "ESQUINAS", "REMATES", "TIROS",
+    "AMBOS", "MARCAN", "ANOTAN", "GANADOR", "RESULTADO",
+    "1X2", "ML", "COMBINADA", "POLLA", "CREAR APUESTA",
+    "PUNTOS", "REBOTES", "ASISTENCIAS", "HANDICAP", "MAS DE", "MENOS DE",
+    "TRIPLES", "TRIPLE", "INTENTOS DE TRIPLES", "INTENTOS", "3P", "3PA", "3PM",
 )
 
 
