@@ -2,7 +2,7 @@ const APPS_SCRIPT_URL =
   process.env.APPS_SCRIPT_WEBHOOK ||
   "https://script.google.com/macros/s/AKfycbxCiL5UD_82iR2kx2WAe-H64w9sy5vf0Vnefzr-kkYYCC51Waj_AwAywLRJkJSU3VEA/exec";
 
-module.exports = async (req, res) => {
+export default async function handler(req, res) {
   if (req.method !== "POST") {
     return res.status(200).json({ ok: true, service: "pickgenius-telegram-bridge" });
   }
@@ -20,4 +20,4 @@ module.exports = async (req, res) => {
   }
 
   return res.status(200).json({ ok: true });
-};
+}
